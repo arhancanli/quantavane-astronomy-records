@@ -1,0 +1,137 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}\usepackage{newtxtext,newtxmath}\usepackage[margin=2.1cm]{geometry}\usepackage{graphicx,booktabs,natbib,multicol,xcolor,microtype}
+\usepackage[colorlinks,allcolors=blue!50!black]{hyperref}
+\bibpunct{(}{)}{;}{a}{}{,}\setlength{\parskip}{2pt}
+\newcommand{\val}[2]{#2}\newcommand{\lit}[2]{#2}
+\makeatletter\newcommand{\rawinput}[1]{\@@input #1 }\makeatother
+\title{\bfseries How many close-in giant planets fall into their stars as strongly as WASP-12~b?\\ \large An update of Adams et al.\ (2024) with TESS transit times up to 2026}
+\author{Arhan Canli\\[2pt]\normalsize Quantavane, Dubai, United Arab Emirates\\\normalsize\href{mailto:arhan@quantavane.com}{arhan@quantavane.com}}
+\date{23 December 2026. Preprint, not peer reviewed.}
+\begin{document}
+\maketitle
+\begin{abstract}\noindent
+\citet{Adams2024} timed the transits of \lit{ad_n}{43} close-in giant planets and found that only one of them, WASP-12~b, is measurably falling into its star. We repeat this count with TESS data up to 2026 and on another scale: not in milliseconds per year, but by the strength of the pull, with mass, size and distance taken out. For \val{num/n13}{13} objects, \val{calc/n_planets}{12} planets and one brown dwarf (KELT-1~b), the times are good enough to tell whether they fall in as strongly as WASP-12~b. Only WASP-12~b surely does: 1 of \val{num/n13}{13}, or \val{num/share_1_of_13/0}{8}\% (\val{num/share_1_of_13/1}{0.2} to \val{num/share_1_of_13/2}{36}\% at 95\% confidence). By the rule we had fixed in advance WASP-4~b counts as well, which gives 2 of \val{num/n13}{13}, or \val{num/share_2_of_13/0}{15}\% (\val{num/share_2_of_13/1}{1.9} to \val{num/share_2_of_13/2}{45}\%). We set it aside after we had seen the result, because velocities measured by other teams point to a distant companion. Without three objects that would have vanished too quickly to be seen, the count is 1 of \val{calc/n10}{10}. For WASP-4~b we print the transit times that decay and companion predict for 2027 to 2031. In 2026 the two agree within \val{calc/w4_max2026}{3} seconds, so transit times cannot decide between them now. With one more TESS sector each year they should do so in \val{w4/year_3sigma_companion_true}{2029} or \val{w4/year_3sigma_decay_true}{2030}; velocities could be faster.
+\end{abstract}
+
+\section{What was known}
+A planet close to its star raises a tide on it. If the star turns more slowly than the planet goes round, the tide takes energy out of the orbit, the planet sinks, and its transits come earlier and earlier. WASP-12~b is the clear case \citep{Yee2020}. \citet{Adams2024} followed \lit{ad_n}{43} planets. In their words, ``Only \lit{ad_one}{1}/\lit{ad_n}{43} planets (WASP-12~b) in our sample is experiencing detectable orbital decay''. They measure $\lit{ad_p}{-29.8}\pm\lit{ad_e}{1.6}$~ms~yr$^{-1}$ for WASP-12~b, and for \lit{ad_20}{20} of the other \lit{ad_42}{42} they rule out a change of the period as fast as that.
+
+Others have come to the same view, and nothing in this note takes that from them. \citet{Alvarado2024} found decay in WASP-12~b and in none of the other systems they studied. \citet{Sodickson2025} timed \lit{so_n}{54} systems; \lit{so_8}{8} have a period that shrinks by more than three errors, WASP-4, WASP-12 and WASP-19 among them, and they warn that unreliable times may be behind some of these. \citet{Winn2025} showed that WASP-4~b is better explained by a companion and concluded that among the known hot Jupiters only WASP-12~b shows compelling evidence of decay. \citet{Kutluay2026} studied \lit{ku_n}{20} planets and found a changing period only in WASP-12~b ($\lit{ku_p}{-29.4}\pm\lit{ku_e}{4.0}$~ms~yr$^{-1}$), TrES-1~b and WASP-121~b; the change of TrES-1~b does not fit the theory of tides, and the period of WASP-121~b grows. \citet{Greklek2026} report a slow decrease for TOI-2109~b, $\lit{gr_p}{-3.46}\pm\lit{gr_e}{1.17}$~ms~yr$^{-1}$, on top of a wave in the transit times; they cannot rule out that another body, and not a tide, causes the decrease.
+
+What we add is small: a common scale for the strength, an interval for the share, TESS data up to sector~\val{calc/last_sector}{106} (mid-2026), all transit times in one file, and a prediction for WASP-4~b that anyone can test.
+
+\section{Strength of the pull}
+For a constant tidal quality factor $Q'$ of the star, the period changes as \citep{Goldreich1966,Patra2020}
+\begin{equation}
+\frac{dP}{dt}=-\frac{\lit{eq27}{27}\,\pi}{2\,Q'}\,\frac{M_{\rm p}}{M_\star}\left(\frac{R_\star}{a}\right)^{\lit{eq5}{5}}.\label{eq:tide}
+\end{equation}
+A small $Q'$ means a strong response of the star. We call \emph{strength} the measured $dP/dt$ divided by the value of equation~(\ref{eq:tide}) for $Q'=\lit{q0}{1.75}\times10^5$, the value of WASP-12 \citep{Yee2020}. Strength 1 means that the star responds as WASP-12 does, strength 0 that the orbit is constant. In milliseconds per year strength 1 is $\val{res/TOI-2109 b/dpdt_expected}{-422}$ for TOI-2109~b but only $\val{res/WASP-4 b/dpdt_expected}{-1.9}$ for WASP-4~b, so a comparison in milliseconds per year is not a comparison of the stars. The scale is a yardstick, not a law: $Q'$ may depend on the type of the star and on the period.
+
+\section{Data and method}
+\textbf{Choice of objects.} From published timing errors, brightness, masses and sizes we chose \val{calc/n_candidates}{27} planets for which the error of the strength could come out below 1.3. The rule was written down before any change of a period had been computed: every object whose strength has an error of at most 1/3 counts, whatever its value. With the errors and the $a/R_\star$ of our first program these are \val{num/n13}{13} objects (Table~\ref{tab:res}).
+
+\textbf{Transit times.} Published times come from the collections of \citet{Ivshina2022}, \citet{Harre2023,Harre2024} and \citet{Maciejewski2024}, only those stated in BJD$_{\rm TDB}$ or its equivalent; one time of KELT-1~b is that of its published ephemeris. The appendix lists the original papers. From TESS \citep{Ricker2015} we used the 2-minute light curves of all public sectors, \val{calc/n_sectors}{86} sectors in all. We had none for WASP-103~b and timed instead the CHEOPS light curves published by \citet{Barros2022}. Every transit is timed alone, with free depth and a curved baseline; the transits of a sector are then averaged. We left out \val{calc/w43_n}{6} times of WASP-43~b from one paper (2021AJ....162...18S), which come $\val{calc/w43_off}{158}\pm\val{calc/w43_err}{33}$~s early; with them $dP/dt$ is $\val{num/dpdt_all_times_WASP-43 b}{0.0}$ instead of $\val{res/WASP-43 b/dpdt}{-0.3}$~ms~yr$^{-1}$.
+
+\textbf{Period change and error.} We fit $t=T_0+PE+\frac12P\,(dP/dt)\,E^2$ with free extra scatter for the published times and for the times measured here. Papers can have errors of their own that all their times share. We therefore draw whole papers again with replacement, \val{calc/ndraw}{1000} times, and use the spread of the results as the error wherever it is larger than the formal one. (KELT-1~b has only \val{res/KELT-1 b/n_times}{4} times, too few for this.) With formal errors the \val{num/n_rest}{11} objects other than WASP-12~b and WASP-4~b scatter too much around zero ($\chi^2=\val{num/chi2_rest_formal}{33.3}$). With the errors used here they do not ($\chi^2=\val{num/chi2_rest_used}{15.4}$ for \val{num/n_rest}{11}, a chance of \val{calc/p_used}{17}\%).
+
+\textbf{Distances.} The strength goes with the fifth power of $a/R_\star$, so we took this number for each object from a published analysis of its transits, except for the two marked in Table~\ref{tab:res}. With the values from our own fits, given in the files, no verdict changes.
+
+\textbf{Checks.} A first program, with another transit fit and another statistic, agrees with the second one for all \val{num/n13}{13} objects within \val{calc/max_prog}{0.6} of the errors used here (Table~\ref{tab:res}). Both share the published times and the masses, and both were written with the same AI system, so they are separate but not fully independent. In a blind test we shifted the transits in the TESS and CHEOPS light curves of six objects \val{calc/inj_n}{24} times, \val{calc/inj_yes}{12} of them with a decay of \val{calc/inj_lo}{0.7} to \val{calc/inj_hi}{1.4} times the strength of WASP-12 (published times could only be shifted as numbers). All \val{calc/inj_n}{24} verdicts were right. We traced \val{calc/tr_n}{40} randomly drawn published times back: \val{calc/tr_src}{31} stand in the paper that measured them, \val{calc/tr_oth}{8} in a later paper that measured or listed the same transit again, and \val{calc/tr_utc}{1} is printed in UTC and had been moved to TDB correctly.
+
+\begin{table}[t]\centering\small\setlength{\tabcolsep}{4.5pt}\renewcommand{\arraystretch}{1.12}
+\caption{The \val{num/n13}{13} objects of the sample and, below the line, three that miss the limit. ``Strength 1'' is the change of the period expected if the star responded as WASP-12 does. ``First program'' is the check described in the text; it used all published times. ``Left'' is the time in which the orbit would shrink to nothing at strength 1.}\label{tab:res}
+\begin{tabular}{lrcllllcr}\toprule
+Object & times & years & $a/R_\star$ & strength 1 & $dP/dt$ & first program & strength & left\\
+ & & & & (ms/yr) & (ms/yr) & (ms/yr) & & (Myr)\\\midrule
+\rawinput{tab_strength.tex}\bottomrule\end{tabular}\\[3pt]
+\parbox{0.97\textwidth}{\footnotesize $^a$ A brown dwarf (\val{pl/KELT-1 b/mass_jup}{27} Jupiter masses). The errors of masses and $a/R_\star$ are not contained in the error of the strength. Sources of $a/R_\star$, in the order of the table: \citet{Wong2021}; \citet{Shporer2019}; \citet{Collins2017}; \citet{Siverd2012}; \citet{Cortes2020}; \citet{Hoyer2016}; \citet{Cameron2010}; \citet{Maciejewski2018}; \citet{Gaudi2017}; \citet{Hoyer2013}; \citet{Delrez2018}; \citet{Maciejewski2018}; \citet{Penev2016}; $^b$ value of a catalogue, as listed by \citet{Adams2024}; \citet{Anderson2014}; $^b$. Those of Wong, Shporer, Siverd, Cort\'es-Zuleta, Gaudi, Delrez and Anderson were read in the tables of \citet{Patra2020}, \citet{Maciejewski2018} and \citet{Kutluay2026}.}
+\end{table}
+
+\begin{figure}[t]\centering\includegraphics[width=0.78\textwidth]{fig_strength.pdf}
+\caption{Strength of the pull for the \val{num/n13}{13} objects, with one-sigma errors. Dashed line: as strong as WASP-12. Dotted line: half of that, the limit of our rule. The square is the brown dwarf.}\label{fig:s}\end{figure}
+
+\section{Result}
+WASP-12~b loses $\val{res/WASP-12 b/dpdt/neg}{30.3}\pm\val{res/WASP-12 b/dpdt_err}{1.1}$~ms per year, in agreement with earlier work. Our rule calls a planet as strong as WASP-12~b if its strength is above one half. Two objects pass, both by more than five of their errors: WASP-12~b, and WASP-4~b with $\val{res/WASP-4 b/strength}{2.4}\pm\val{res/WASP-4 b/strength_err}{0.3}$. The shortening of the period of WASP-4~b is real, but a tide is probably not the cause (Section~\ref{sec:w4}). We give the counts side by side:
+\begin{itemize}\setlength{\itemsep}{0pt}
+\item 1 of \val{num/n13}{13} = \val{num/share_1_of_13/0}{8}\% (\val{num/share_1_of_13/1}{0.2} to \val{num/share_1_of_13/2}{36}\%), if WASP-4~b is moved by a companion. This choice was made after the result was known.
+\item 2 of \val{num/n13}{13} = \val{num/share_2_of_13/0}{15}\% (\val{num/share_2_of_13/1}{1.9} to \val{num/share_2_of_13/2}{45}\%), by the letter of the rule.
+\item 1 of \val{calc/n10}{10} = \val{num/share_1_of_10/0}{10}\% (\val{num/share_1_of_10/1}{0.3} to \val{num/share_1_of_10/2}{45}\%), without TOI-2109~b, KELT-1~b and WASP-18~b. At the strength of WASP-12 these three would be gone within \val{res/TOI-2109 b/life_at_wasp12_strength_myr}{0.02}, \val{res/KELT-1 b/life_at_wasp12_strength_myr}{0.07} and \val{res/WASP-18 b/life_at_wasp12_strength_myr}{0.12} million years. Nobody would see them, so finding them at rest says next to nothing.
+\item 1 of \val{calc/n_planets}{12} = \val{num/share_1_of_12/0}{8}\% (\val{num/share_1_of_12/1}{0.2} to \val{num/share_1_of_12/2}{38}\%), without the brown dwarf.
+\end{itemize}
+The other \val{num/n_rest}{11} objects are excluded at the \emph{full} strength of WASP-12 by at least \val{num/min_sigma_below_full}{3.5} errors. The weakest case is KELT-16~b; if the error of its $a/R_\star$ is added, \val{res/KELT-16 b/sigma_below_full_with_shape_error}{2.9} errors remain. At \emph{half} the strength five of them are not excluded by three errors: KELT-16~b, KELT-9~b, WASP-103~b, WASP-33~b and HAT-P-23~b. By its error alone KELT-16~b has a chance of \val{calc/ch_k16}{14}\% to lie above one half, KELT-9~b \val{calc/ch_k9}{4}\%, WASP-103~b \val{calc/ch_w103}{1}\%, the last two less. For KELT-16~b \citet{Kutluay2026} find $\lit{ku_k16}{-16.8}\pm\lit{ku_k16e}{4.5}$~ms~yr$^{-1}$ without calling it decay; more times of this planet would be welcome. For TOI-2109~b the decrease reported by \citet{Greklek2026} would be a strength of only \val{calc/gr_strength}{0.008}. Our $\val{res/TOI-2109 b/dpdt}{-1.1}\pm\val{res/TOI-2109 b/dpdt_err}{1.5}$~ms~yr$^{-1}$ neither confirms nor excludes it. The largest sign of a growing period is that of HATS-18~b, at \val{calc/h18}{2.3} errors.
+
+The count does not hang on the limit of 1/3. With the errors and distances of Table~\ref{tab:res}, limits between \val{calc/cut_lo}{0.2} and \val{calc/cut_hi}{0.7} give \val{calc/cut_nmin}{7} to \val{calc/cut_nmax}{16} objects, and in each case WASP-12~b is the only sure one apart from WASP-4~b. At 1/3 itself WASP-103~b (\val{res/WASP-103 b/strength_err}{0.334}) then just drops out and WASP-87~b comes in, again \val{num/n13}{13}.
+
+\section{What the number does not say}
+\begin{itemize}\setlength{\itemsep}{0pt}
+\item \textbf{Only survivors are counted.} A star that pulls strongly loses a close planet soon. The share holds for objects that are still there, not for all hot Jupiters that ever were. The three objects above are the extreme case, but the effect touches all of them.
+\item \textbf{The sample is small} and was not drawn at random: it holds the best-timed objects, and they are heavy, large or very close in.
+\item \textbf{Masses and distances} come from the literature. For WASP-33~b, for example, our list has \val{pl/WASP-33 b/mass_jup}{2.8} Jupiter masses and that of \citet{Adams2024} \lit{ad_w33}{2.09}; with the smaller one the error of its strength is \val{calc/w33_err}{0.31} instead of \val{res/WASP-33 b/strength_err}{0.23}.
+\item \textbf{A rate} can only be illustrated. Suppose all \val{num/stars_g12}{778\,700} stars of Gaia DR3 brighter than $G=12$, with 5000 to 7000~K and 0.8 to 2.5 solar radii (counted in a one per cent sample), have been searched and no such planet was missed. One planet seen in its last \val{num/life_myr}{0.48} million years, with a chance of \val{num/transit_chance}{0.37} to transit, then means \val{calc/rate12}{7}$\times10^{-12}$ per star and year. If the planet breaks up at \val{num/breakup_at_star_radii}{2.5} stellar radii (after \val{num/life_breakup_myr}{0.33} million years) and only stars as bright as WASP-12 count, it is \val{calc/ratehigh12}{16}$\times10^{-12}$. A single event leaves a factor of \val{num/rate_factor_low}{39} downwards and \val{num/rate_factor_high}{5.6} upwards, and the limit in brightness was set with WASP-12 in mind. We would not build on this number.
+\end{itemize}
+
+\section{WASP-4~b: a test for the coming years}\label{sec:w4}
+\citet{Basturk2025} explain the shortening period of WASP-4~b by decay, \citet{Winn2025} by a companion of about \lit{wi_m}{7} Jupiter masses at about \lit{wi_au}{8}~au that pulls the star towards us, so that the light arrives earlier; \citet{HarreSmith2023} had proposed the same effect. New velocities by \citet{Harre2026} support the companion (at least \lit{ha_m}{7.1} Jupiter masses, about \lit{ha_y}{23} years), and adding decay makes their fit worse (by about \lit{ha_bic}{6} in BIC). The velocities thus speak for the companion. We asked whether transit times can decide too.
+
+Before our second program had timed any transit after TESS sector~\lit{s69}{69} (the first program had), we fixed a rule: take both models from the papers, fit nothing again, and compare only if they differ by three times the combined error. For the middle of the TESS sectors of 2026, \val{calc/s103}{103}, \val{calc/s105}{105} and \val{calc/s106}{106}, they differ by \val{w4/difference_s_sector_103}{0.6}, \val{w4/difference_s_sector_105}{2.0} and \val{w4/difference_s_sector_106}{2.8}~s. About \val{w4/needed_s_2026}{40}~s would be needed. The two curves happen to cross in 2026, so transit times cannot tell them apart now, and we give no odds.
+
+Table~\ref{tab:w4} gives one transit for each year from 2027 to 2031, chosen so that it is high in a dark sky in Chile. The difference grows to \val{pred/2028/companion_minus_decay_s}{38}~s in 2028 and \val{pred/2031/companion_minus_decay_s}{147}~s in 2031 (Figure~\ref{fig:w4}). A single good transit is not enough, because the predictions have errors too: without a new fit their difference reaches three combined errors only in \val{w4/difference_passes_3_errors}{2034}. It goes faster if the new times are joined to all earlier ones and both models are fitted again. With one more TESS sector each year, the wrong model should fall behind by nine in $\chi^2$, or three errors, in \val{w4/year_3sigma_companion_true}{2029} if the companion is right (it is at \val{w4/forecast_chi2/2028/0}{8.9} in 2028 already) and in \val{w4/year_3sigma_decay_true}{2030} if decay is right. New velocities could settle it earlier: the companion model lets the star's velocity rise by \val{w4/velocity_change_2020.98_to/2028}{101}~m~s$^{-1}$ between the end of 2020 and the start of 2028.
+
+\begin{table}[t]\centering\small\setlength{\tabcolsep}{5pt}
+\caption{Predicted mid-times of WASP-4~b. Epochs count from the reference transit of \citet{Basturk2025}. The date is UTC at La Silla; the predictions are in BJD$_{\rm TDB}$. In brackets: error of the decay model if its printed errors are independent. $\Delta$: companion minus decay. $\Delta_{\rm c}$: the same for the circular orbit of \citet{Harre2026}, added after the rule was fixed.}\label{tab:w4}
+\begin{tabular}{lrlclcrr}\toprule
+Date (UTC) & epoch & decay & error (s) & companion & error (s) & $\Delta$ (s) & $\Delta_{\rm c}$ (s)\\\midrule
+\rawinput{tab_wasp4.tex}\bottomrule\end{tabular}\end{table}
+
+\begin{figure}[t]\centering\includegraphics[width=0.8\textwidth]{fig_wasp4.pdf}
+\caption{Transit time of WASP-4~b predicted with a companion minus that predicted with decay. Both models are those of the papers. The dashed curve uses the circular orbit of \citet{Harre2026}.}\label{fig:w4}\end{figure}
+
+Three remarks on the models. The decay model is equation~3 of \citet{Basturk2025}. The companion model is the best fit of \citet{Winn2025}, a velocity that is a cubic in time; the text does not say where its time starts, and we used BJD~\lit{wi_zero}{2457000}, the zero of the times in their table, which also fits the published times better than their reference transit ($\chi^2=\val{w4/zero_test_2457000}{85}$ against \val{w4/zero_test_reference_transit}{131} for \val{w4/zero_test_n}{118} times). A cubic is a description and not an orbit, and beyond 2025 it is an extrapolation: the circular orbit gives differences of \val{pred/2027/circular_minus_decay_s}{14}~s in 2027 and \val{pred/2031/circular_minus_decay_s}{87}~s in 2031, somewhat smaller, and nine in $\chi^2$ in \val{w4/year_3sigma_circular_orbit_true}{2029} too. The papers do not print how their errors are related; we rebuilt this from the places of their data.
+
+\section*{Data and code}
+The files that come with this note contain all transit times with their sources, the \val{calc/n_single}{1752} single transits timed here, the tables with a description of every column, the programs, and a script that checks every number in this text against the files. TESS light curves are at MAST (\href{https://doi.org/10.17909/t9-nmc8-f686}{doi:10.17909/t9-nmc8-f686}), the CHEOPS light curves in VizieR (J/A+A/657/A52).
+
+\section*{Acknowledgements}
+We thank all observers whose transit times are used here; their papers are listed in the appendix. This paper includes data collected with the TESS mission, obtained from the MAST data archive at the Space Telescope Science Institute (STScI). Funding for the TESS mission is provided by the NASA Explorer Program. STScI is operated by the Association of Universities for Research in Astronomy, Inc., under NASA contract NAS 5--26555. CHEOPS is an ESA mission in partnership with Switzerland with important contributions to the payload and the ground segment from Austria, Belgium, France, Germany, Hungary, Italy, Portugal, Spain, Sweden, and the United Kingdom. This research has made use of the VizieR catalogue access tool, CDS, Strasbourg, France, of data obtained from the portal exoplanet.eu of The Extrasolar Planets Encyclopaedia, and of the NASA Exoplanet Archive, which is operated by the California Institute of Technology, under contract with the National Aeronautics and Space Administration under the Exoplanet Exploration Program. This work has made use of data from the European Space Agency (ESA) mission {\it Gaia} (\url{https://www.cosmos.esa.int/gaia}), processed by the {\it Gaia} Data Processing and Analysis Consortium (DPAC, \url{https://www.cosmos.esa.int/web/gaia/dpac/consortium}). Funding for the DPAC has been provided by national institutions, in particular the institutions participating in the {\it Gaia} Multilateral Agreement.
+
+The work was done with the help of Claude (Anthropic), an AI system, which carried out the searches, wrote the analysis code including the second program, and made the figures and the draft of the text, under the author's direction. The author is responsible for the content.
+
+\begin{multicols}{2}\raggedright
+\begin{thebibliography}{}\setlength{\itemsep}{0pt}\footnotesize
+\bibitem[Adams et al.(2024)]{Adams2024} Adams, E. R., Jackson, B., et al. 2024, Planet. Sci. J., 5, 163, arXiv:2404.07339
+\bibitem[Alvarado et al.(2024)]{Alvarado2024} Alvarado, E., Bostow, K. B., Patra, K. C., et al. 2024, arXiv:2409.04660
+\bibitem[Anderson et al.(2014)]{Anderson2014} Anderson, D. R., et al. 2014, value for WASP-87~b as listed by \citet{Kutluay2026}
+\bibitem[Barros et al.(2022)]{Barros2022} Barros, S. C. C., et al. 2022, A\&A, 657, A52
+\bibitem[Ba\c{s}t\"urk et al.(2025)]{Basturk2025} Ba\c{s}t\"urk, \"O., Kutluay, A. C., Barker, A., et al. 2025, arXiv:2506.15022
+\bibitem[Collier Cameron et al.(2010)]{Cameron2010} Collier Cameron, A., et al. 2010, MNRAS, 407, 507, arXiv:1004.4551
+\bibitem[Collins et al.(2017)]{Collins2017} Collins, K. A., et al. 2017, AJ, 153, 78, arXiv:1512.00464
+\bibitem[Cort\'es-Zuleta et al.(2020)]{Cortes2020} Cort\'es-Zuleta, P., Rojo, P., Wang, S., et al. 2020, arXiv:2001.11112
+\bibitem[Delrez et al.(2018)]{Delrez2018} Delrez, L., Madhusudhan, N., Lendl, M., et al. 2018, MNRAS, 474, 2334
+\bibitem[Gaudi et al.(2017)]{Gaudi2017} Gaudi, B. S., Stassun, K. G., Collins, K. A., et al. 2017, Nature, 546, 514
+\bibitem[Goldreich \& Soter(1966)]{Goldreich1966} Goldreich, P., \& Soter, S. 1966, Icarus, 5, 375
+\bibitem[Greklek-McKeon et al.(2026)]{Greklek2026} Greklek-McKeon, M., Inglis, J., Wallack, N. L., et al. 2026, arXiv:2609.26894
+\bibitem[Harre \& Smith(2023)]{HarreSmith2023} Harre, J.-V., \& Smith, A. M. S. 2023, Universe, 9, 506, arXiv:2311.07098
+\bibitem[Harre et al.(2023)]{Harre2023} Harre, J.-V., Smith, A. M. S., Barros, S. C. C., et al. 2023, A\&A, 669, A124
+\bibitem[Harre et al.(2024)]{Harre2024} Harre, J.-V., Smith, A. M. S., Barros, S. C. C., et al. 2024, A\&A, 692, A254
+\bibitem[Harre et al.(2026)]{Harre2026} Harre, J.-V., Nielsen, L. D., \& Smith, A. M. S. 2026, arXiv:2611.16782
+\bibitem[Hoyer et al.(2013)]{Hoyer2013} Hoyer, S., L\'opez-Morales, M., Rojo, P., et al. 2013, MNRAS, 434, 46, arXiv:1306.0489
+\bibitem[Hoyer et al.(2016)]{Hoyer2016} Hoyer, S., Pall\'e, E., Dragomir, D., et al. 2016, AJ, 151, 137, arXiv:1603.01144
+\bibitem[Ivshina \& Winn(2022)]{Ivshina2022} Ivshina, E. S., \& Winn, J. N. 2022, ApJS, 259, 62
+\bibitem[Kutluay et al.(2026)]{Kutluay2026} Kutluay, A. C., Ba\c{s}t\"urk, \"O., Barker, A. J., et al. 2026, arXiv:2602.01446
+\bibitem[Maciejewski et al.(2018)]{Maciejewski2018} Maciejewski, G., et al. 2018, Acta Astron., 68, 371, arXiv:1812.02438
+\bibitem[Maciejewski et al.(2024)]{Maciejewski2024} Maciejewski, G., Golonka, J., Fern\'andez, M., et al. 2024, A\&A, 692, A35
+\bibitem[Patra et al.(2020)]{Patra2020} Patra, K. C., et al. 2020, arXiv:2002.02606
+\bibitem[Penev et al.(2016)]{Penev2016} Penev, K., Hartman, J. D., Bakos, G. \'A., et al. 2016, AJ, 152, 127, arXiv:1606.00848
+\bibitem[Ricker et al.(2015)]{Ricker2015} Ricker, G. R., Winn, J. N., Vanderspek, R., et al. 2015, J. Astron. Telesc. Instrum. Syst., 1, 014003
+\bibitem[Shporer et al.(2019)]{Shporer2019} Shporer, A., Wong, I., Huang, C. X., et al. 2019, AJ, 157, 178
+\bibitem[Siverd et al.(2012)]{Siverd2012} Siverd, R. J., Beatty, T. G., Pepper, J., et al. 2012, ApJ, 761, 123
+\bibitem[Sodickson \& Grunblatt(2025)]{Sodickson2025} Sodickson, N., \& Grunblatt, S. 2025, ApJ, 993, 78, arXiv:2508.18355
+\bibitem[Winn \& Stef\'ansson(2025)]{Winn2025} Winn, J. N., \& Stef\'ansson, G. 2025, arXiv:2510.05229
+\bibitem[Wong et al.(2021)]{Wong2021} Wong, I., et al. 2021, value for TOI-2109~b as listed by \citet{Kutluay2026}
+\bibitem[Yee et al.(2020)]{Yee2020} Yee, S. W., Winn, J. N., Knutson, H. A., et al. 2020, ApJL, 888, L5
+\end{thebibliography}
+\end{multicols}
+
+\section*{Appendix: papers that measured the published transit times}
+{\scriptsize\raggedright\sloppy Bibcodes, as given in the collection of \citet{Ivshina2022}: \rawinput{sources.tex} Further times, through \citet{Harre2023,Harre2024} and \citet{Maciejewski2024}, are from Wilson et al.\ 2008, Gaudi et al.\ 2017, Baluev et al.\ 2020, Wong et al.\ 2021, Mancini et al.\ 2022, the WASP survey, the ExoClock project, CHEOPS, and Maciejewski et al.\ 2024 themselves. The file of transit times names the source of every single time.\par}
+\end{document}

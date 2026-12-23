@@ -1,0 +1,31 @@
+key,value,what,paper,place
+q0,1.75,"tidal quality factor of the star WASP-12, in units of 100 000",Yee et al. 2020,abstract
+eq27,27,factor in the formula for the tide,Goldreich & Soter 1966 in the form of Patra et al. 2020,equation 1
+eq5,5,power in the formula for the tide,Goldreich & Soter 1966 in the form of Patra et al. 2020,equation 1
+ad_n,43,planets followed,Adams et al. 2024 (arXiv:2404.07339),abstract
+ad_one,1,planets with detectable decay (WASP-12 b),Adams et al. 2024 (arXiv:2404.07339),abstract
+ad_20,20,planets for which a change as fast as that of WASP-12 b is ruled out,Adams et al. 2024 (arXiv:2404.07339),abstract
+ad_42,42,planets other than WASP-12 b,Adams et al. 2024 (arXiv:2404.07339),abstract
+ad_p,-29.8,change of the period of WASP-12 b in ms/yr,Adams et al. 2024 (arXiv:2404.07339),abstract
+ad_e,1.6,its error,Adams et al. 2024 (arXiv:2404.07339),abstract
+ad_w33,2.09,mass of WASP-33 b in Jupiter masses,Adams et al. 2024 (arXiv:2404.07339),table 3
+so_n,54,systems timed,Sodickson & Grunblatt 2025 (arXiv:2508.18355),abstract
+so_25,25,systems with a decrease of the period,Sodickson & Grunblatt 2025 (arXiv:2508.18355),abstract
+so_8,8,systems with a decrease beyond three errors,Sodickson & Grunblatt 2025 (arXiv:2508.18355),abstract
+ku_n,20,hot Jupiters timed,Kutluay et al. 2026 (arXiv:2602.01446),abstract
+ku_p,-29.4,change of the period of WASP-12 b in ms/yr,Kutluay et al. 2026 (arXiv:2602.01446),abstract
+ku_e,4.0,its error,Kutluay et al. 2026 (arXiv:2602.01446),abstract
+ku_k16,-16.8,change of the period of KELT-16 b in ms/yr,Kutluay et al. 2026 (arXiv:2602.01446),section 4.4.5
+ku_k16e,4.5,its error,Kutluay et al. 2026 (arXiv:2602.01446),section 4.4.5
+al_n,7,systems in the abstract,Alvarado et al. 2024 (arXiv:2409.04660),abstract
+gr_p,-3.46,change of the period of TOI-2109 b in ms/yr,Greklek-McKeon et al. 2026 (arXiv:2609.26894),abstract
+gr_e,1.17,its error,Greklek-McKeon et al. 2026 (arXiv:2609.26894),abstract
+ha_m,7.1,smallest mass of the companion of WASP-4 in Jupiter masses (7.09),Harre et al. 2026 (arXiv:2611.16782),abstract
+ha_y,23,period of the companion in years,Harre et al. 2026 (arXiv:2611.16782),abstract
+ha_bic,6,loss in BIC when decay is added,Harre et al. 2026 (arXiv:2611.16782),section 4
+wi_m,7,mass of the companion of WASP-4 in Jupiter masses,Winn & Stefansson 2025 (arXiv:2510.05229),abstract
+wi_au,8,distance of the companion in astronomical units,Winn & Stefansson 2025 (arXiv:2510.05229),abstract
+wi_zero,2457000,zero of the times in table 1,Winn & Stefansson 2025 (arXiv:2510.05229),table 1
+s69,69,last TESS sector in the decay paper,Basturk et al. 2025 (arXiv:2506.15022),data section
+s96,96,last TESS sector in the companion paper,Winn & Stefansson 2025 (arXiv:2510.05229),section 3
+g12,11.57,G magnitude of WASP-12,Gaia DR3,source table

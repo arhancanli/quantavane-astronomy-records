@@ -1,0 +1,83 @@
+{
+ "zero_test_2457000": 85.24,
+ "zero_test_n": 118,
+ "zero_test_reference_transit": 130.6,
+ "difference_s_sector_96": -4.856,
+ "err_decay_s_sector_96": 6.173,
+ "err_companion_s_sector_96": 6.839,
+ "difference_s_sector_103": 0.5521,
+ "err_decay_s_sector_103": 7.191,
+ "err_companion_s_sector_103": 9.075,
+ "difference_s_sector_105": 1.983,
+ "err_decay_s_sector_105": 7.425,
+ "err_companion_s_sector_105": 9.652,
+ "difference_s_sector_106": 2.773,
+ "err_decay_s_sector_106": 7.549,
+ "err_companion_s_sector_106": 9.968,
+ "needed_s_2026": 40.46,
+ "chi2_now_companion_true": 1.682,
+ "chi2_now_decay_true": 1.486,
+ "forecast_chi2": {
+  "2027": [
+   3.3,
+   2.5
+  ],
+  "2028": [
+   8.9,
+   4.9
+  ],
+  "2029": [
+   21.7,
+   7.9
+  ],
+  "2030": [
+   45.3,
+   11.0
+  ],
+  "2031": [
+   84.8,
+   14.1
+  ],
+  "2032": [
+   146.3,
+   17.4
+  ],
+  "2033": [
+   239.6,
+   21.1
+  ],
+  "2034": [
+   378.1,
+   25.3
+  ],
+  "2035": [
+   580.1,
+   30.1
+  ],
+  "2036": [
+   870.8,
+   35.6
+  ]
+ },
+ "forecast_chi2_circular_orbit_true": {
+  "2027": 2.6,
+  "2028": 5.7,
+  "2029": 11.6,
+  "2030": 20.5,
+  "2031": 32.3,
+  "2032": 46.2,
+  "2033": 61.4,
+  "2034": 77.0,
+  "2035": 91.9,
+  "2036": 105.0
+ },
+ "year_3sigma_circular_orbit_true": 2029,
+ "year_3sigma_companion_true": 2029,
+ "year_3sigma_decay_true": 2030,
+ "difference_passes_30s": 2028.0,
+ "difference_passes_3_errors": 2034.0,
+ "velocity_change_2020.98_to": {
+  "2027": 59,
+  "2028": 101
+ }
+}

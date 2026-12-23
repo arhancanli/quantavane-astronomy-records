@@ -1,0 +1,39 @@
+{
+ "dpdt_all_times_WASP-43 b": -0.03983,
+ "chi2_rest_formal": 33.33,
+ "p_rest_formal": 0.0004654,
+ "chi2_rest_used": 15.37,
+ "p_rest_used": 0.166,
+ "n_rest": 11,
+ "min_sigma_below_full": 3.465,
+ "share_1_of_13": [
+  7.692,
+  0.1946,
+  36.03
+ ],
+ "share_2_of_13": [
+  15.38,
+  1.921,
+  45.45
+ ],
+ "share_1_of_12": [
+  8.333,
+  0.2108,
+  38.48
+ ],
+ "share_1_of_10": [
+  10.0,
+  0.2529,
+  44.5
+ ],
+ "life_myr": 0.4784,
+ "life_breakup_myr": 0.3321,
+ "breakup_at_star_radii": 2.532,
+ "transit_chance": 0.3674,
+ "stars_g12": 778700,
+ "stars_g116": 504700,
+ "rate": 7.308e-12,
+ "rate_high": 1.624e-11,
+ "rate_factor_low": 39.49,
+ "rate_factor_high": 5.572
+}

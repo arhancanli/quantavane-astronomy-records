@@ -1,0 +1,41 @@
+object,epoch,bjd_tdb,reference,found_in,outcome
+KELT-16 b,-318,2458026.31752,2018AcA....68..371M,arXiv:1812.02438,in the paper that measured it
+WASP-33 b,1814,2458430.33394,2018AcA....68..371M,arXiv:1812.02438,in the paper that measured it
+KELT-16 b,-1206,2457165.85142,2017AJ....153...97O,arXiv:1812.02438,in a later paper that measured or listed the same transit
+WASP-19 b,721,2457546.53025,2020AJ....159..150P,arXiv:2002.02606,in the paper that measured it
+WASP-43 b,1377,2458543.60361,2020AJ....159..150P,arXiv:2002.02606,in the paper that measured it
+WASP-43 b,-2129,2455691.56382,2012A&A...542A...4G,arXiv:1201.2789,in the paper that measured it
+WASP-19 b,-1676,2455655.68222,2013A&A...552A...2L,arXiv:1212.3553,in the paper that measured it
+WASP-18 b,2627,2455876.55590,2013MNRAS.428.2645M,arXiv:1210.5585,in the paper that measured it
+WASP-19 b,-1716,2455624.12787,2013MNRAS.436....2M,arXiv:1306.6384,in the paper that measured it
+WASP-19 b,-1648,2455677.77038,2013MNRAS.436....2M,arXiv:1306.6384,in the paper that measured it
+WASP-12 b,-969,2455952.92720,2014AJ....147..161S,arXiv:1305.1670,in the paper that measured it
+WASP-43 b,-860,2456723.86516,2015PASP..127..143R,arXiv:1603.01144,in a later paper that measured or listed the same transit
+WASP-43 b,-843,2456737.69115,2015PASP..127..143R,arXiv:1603.01144,in a later paper that measured or listed the same transit
+WASP-12 b,-1609,2455254.41871,2016A&A...588L...6M,arXiv:1703.06582,in a later paper that measured or listed the same transit
+WASP-12 b,-1345,2455542.55273,2016A&A...588L...6M,arXiv:1602.09055,in the paper that measured it
+WASP-12 b,-1301,2455590.57561,2016A&A...588L...6M,arXiv:1602.09055,in the paper that measured it
+WASP-12 b,-349,2456629.60726,2016A&A...588L...6M,arXiv:1602.09055,in the paper that measured it
+WASP-12 b,-264,2456722.37807,2016A&A...588L...6M,arXiv:1602.09055,in the paper that measured it
+WASP-12 b,33,2457046.53019,2016A&A...588L...6M,arXiv:1602.09055,in the paper that measured it
+WASP-12 b,348,2457390.32708,2016A&A...588L...6M,arXiv:1602.09055,in the paper that measured it
+WASP-12 b,381,2457426.34324,2016A&A...588L...6M,arXiv:1602.09055,in the paper that measured it
+WASP-43 b,-849,2456732.80944,2016AJ....151...17J,arXiv:1603.01144,in a later paper that measured or listed the same transit
+WASP-43 b,-793,2456778.36467,2016AJ....151..137H,arXiv:1603.01144,in the paper that measured it
+WASP-43 b,-783,2456786.49990,2016AJ....151..137H,arXiv:1603.01144,in the paper that measured it
+HATS-18 b,-1346,2457089.90675,2016AJ....152..127P,arXiv:1606.00848,"in the paper in UTC, moved correctly to TDB"
+WASP-12 b,-1014,2455903.81357,2017AJ....153...78C,arXiv:1512.00464,in the paper that measured it
+WASP-12 b,-940,2455984.57797,2017AJ....153...78C,arXiv:1512.00464,in the paper that measured it
+WASP-12 b,-675,2456273.80514,2017AJ....153...78C,arXiv:1512.00464,in the paper that measured it
+WASP-12 b,638,2457706.83791,2017AJ....154....4P,arXiv:1703.06582,in the paper that measured it
+WASP-12 b,724,2457800.69978,2017AJ....154....4P,arXiv:1703.06582,in the paper that measured it
+WASP-18 b,4160,2457319.80100,2017ApJ...836L..24W,arXiv:1702.01123,in the paper that measured it
+WASP-4 b,-1138,2455053.76774,2011ApJ...733..127S,arXiv:1306.0489,in a later paper that measured or listed the same transit
+WASP-4 b,-1401,2454701.81280,2013MNRAS.434...46H,arXiv:1306.0489,in the paper that measured it
+WASP-4 b,-1147,2455041.72377,2013MNRAS.434...46H,arXiv:1306.0489,in the paper that measured it
+WASP-4 b,-559,2455828.60375,2013MNRAS.434...46H,arXiv:1306.0489,in the paper that measured it
+WASP-4 b,1319,2458341.80242,2019MNRAS.490.1294B,arXiv:2311.07098,in a later paper that measured or listed the same transit
+WASP-4 b,-597,2455777.75045,2019MNRAS.490.4230S,arXiv:1907.08269,in the paper that measured it
+WASP-19 b,-2160,2455273.88253,2020MNRAS.491.1243P,arXiv:1910.11930,in the paper that measured it
+WASP-19 b,-1212,2456021.70371,2020MNRAS.491.1243P,arXiv:1910.11930,in the paper that measured it
+WASP-43 b,-2302,2455550.83230,2021ApJS..255...15W,arXiv:1201.2789,in a later paper that measured or listed the same transit

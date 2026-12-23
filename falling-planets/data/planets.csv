@@ -1,0 +1,17 @@
+object,type,in_sample,period_d,mass_jup,star_mass_sun,mass_source,a_over_rstar,a_over_rstar_err_plus,a_over_rstar_err_minus,a_over_rstar_paper,read_in,a_over_rstar_own_fit,impact_own_fit,radius_ratio_own_fit,dpdt_first_program,dpdt_first_program_err
+TOI-2109 b,planet,1,0.67247414,5.02,1.447,"exoplanet.eu, 23 Dec 2026",2.268,0.021,0.021,Wong et al. 2021,"arXiv:2602.01446, table 1",2.216,0.77,0.0801,-1.1,1.74
+WASP-18 b,planet,1,0.941452422,10.4296,1.24,"exoplanet.eu, 23 Dec 2026",3.562,0.023,0.023,Shporer et al. 2019,"arXiv:2002.02606, table 1",3.455,0.39,0.0973,-0.74,0.39
+WASP-12 b,planet,1,1.091419108,1.47,1.434,"exoplanet.eu, 23 Dec 2026",3.039,0.034,0.033,Collins et al. 2017,arXiv:1512.00464,2.96,0.44,0.1164,-30.73,1.14
+KELT-1 b,brown dwarf,1,1.217514,27.23,1.335,"exoplanet.eu, 23 Dec 2026",3.619,0.055,0.087,Siverd et al. 2012,"arXiv:1812.02438, table 2",3.668,0.19,0.0751,6.68,15.44
+WASP-19 b,planet,1,0.788839025,1.139,0.904,"exoplanet.eu, 23 Dec 2026",3.533,0.048,0.052,Cortes-Zuleta et al. 2020,"arXiv:2602.01446, table 1",3.5,0.67,0.1398,-1.39,0.52
+WASP-43 b,planet,1,0.813474037,2.052,0.717,"exoplanet.eu, 23 Dec 2026",4.867,0.023,0.023,Hoyer et al. 2016,arXiv:1603.01144,4.878,0.66,0.1582,-0.57,0.41
+WASP-33 b,planet,1,1.2198707,2.8,1.495,"exoplanet.eu, 23 Dec 2026",3.788,0.084,0.08,Collier Cameron et al. 2010,"arXiv:1004.4551, table 3 (stellar radius over distance 0.2640 +- 0.0057)",3.604,0.21,0.1082,-1.03,3.16
+KELT-16 b,planet,1,0.96899285,2.75,1.211,"exoplanet.eu, 23 Dec 2026",3.238,0.084,0.075,Maciejewski et al. 2018,"arXiv:1812.02438, table 2",2.968,0.5,0.0931,-18.08,7.83
+KELT-9 b,planet,1,1.48111871,2.88,2.52,"exoplanet.eu, 23 Dec 2026",3.153,0.011,0.011,Gaudi et al. 2017,"arXiv:2602.01446, table 1",3.215,0.18,0.0799,-0.88,3.62
+WASP-4 b,planet,1,1.338231371,1.1974,0.93,"exoplanet.eu, 23 Dec 2026",5.463,0.025,0.02,Hoyer et al. 2013,arXiv:1306.0489,5.398,0.22,0.152,-4.56,0.49
+WASP-103 b,planet,1,0.92554542,1.49,1.22,"exoplanet.eu, 23 Dec 2026",3.01,0.013,0.013,Delrez et al. 2018,"arXiv:2002.02606, table 1",2.931,0.24,0.1125,9.24,6.87
+HAT-P-23 b,planet,1,1.212886397,2.09,1.13,"exoplanet.eu, 23 Dec 2026",4.465,0.062,0.059,Maciejewski et al. 2018,"arXiv:1812.02438, table 2",4.241,0.49,0.1138,1.07,1.81
+HATS-18 b,planet,1,0.8378434,1.98,1.037,"exoplanet.eu, 23 Dec 2026",3.71,0.11,0.22,Penev et al. 2016,arXiv:1606.00848,3.756,0.25,0.1231,8.33,3.27
+HIP 65 A b,planet,0,0.9809734,3.213,0.781,"exoplanet.eu, 23 Dec 2026",5.29,0,0,Kokori et al. 2022 or NASA Exoplanet Archive,"arXiv:2404.07339, table 3 (no error given)",5.922,0.93,0.1061,1.87,2.97
+WASP-87 b,planet,0,1.68279426,2.21,1.204,"exoplanet.eu, 23 Dec 2026",3.89,0.49,0.42,Anderson et al. 2014,"arXiv:2602.01446, table 1",3.645,0.67,0.079,0.89,5.39
+TrES-3 b,planet,0,1.30618627,1.91,0.924,"exoplanet.eu, 23 Dec 2026",6.0,0,0,Kokori et al. 2022 or NASA Exoplanet Archive,"arXiv:2404.07339, table 3 (no error given)",5.841,0.84,0.16,-0.25,1.03
