@@ -8,7 +8,7 @@
 \newcommand{\yr}{yr$^{-1}$}
 \title{\bfseries Fast shrinking orbits outnumber fast lengthening ones\\ almost three to one among close pairs of stars\\ with periods of 0.5 to 1.6 days}
 \author{Arhan Canli\\[2pt]\normalsize Quantavane, Dubai, United Arab Emirates\\\normalsize\href{mailto:arhan@quantavane.com}{arhan@quantavane.com}}
-\date{23 December 2026. Preprint, not peer reviewed.}
+\date{Version 2, 24 December 2026. Preprint, not peer reviewed.}
 \begin{document}
 \maketitle
 \begin{abstract}\noindent
@@ -18,7 +18,7 @@ We compare the orbital periods of \xusable{} close pairs of stars in the Galacti
 \section{Introduction}
 Most stars that orbit each other in less than a day or two touch or nearly touch. Their orbits change slowly. The period can grow or shrink because gas moves from one star to the other, because the stars lose spin through their magnetic wind, or only in appearance, because a third star pulls the pair towards us and away from us. In rare cases the orbit collapses. V1309~Sco did so and merged in 2008, after years in which its period fell faster and faster in the data of the OGLE survey \citep{Tylenda2011}.
 
-This made fast shrinking orbits interesting. \citet{Pietrukowicz2017} examined 22\,462 pairs of the OGLE survey and found 56 with a shrinking and 52 with a growing period. In their abstract they note ``an excess of systems with high negative period change rate over systems with positive rate'', and in the text that high negative rates belong to rather long periods. \citet{Hong2022} measured 14\,127 contact pairs with periods below one day and found the rates spread almost symmetrically around zero. \citet{Yang2026} deposited, on 2 December 2026, the frozen plan of a study with the same new OGLE data that we use. He reports from his earlier tests that a decrease lasts longer than an increase in pairs that nearly touch, that the reverse is true in contact pairs, and that the first effect appears only at periods above 0.5 days and is stronger when the two eclipses are less alike.
+This made fast shrinking orbits interesting. \citet{Pietrukowicz2017} examined 22\,462 pairs of the OGLE survey and found 56 with a shrinking and 52 with a growing period. In their abstract they note ``an excess of systems with high negative period change rate over systems with positive rate'', and in the text that high negative rates belong to rather long periods. \citet{Hong2022} measured 14\,127 contact pairs with periods below one day and found the rates spread almost symmetrically around zero. \citet{Yang2026} deposited, on 2 December 2026, the frozen plan of a study with the same new OGLE data that we use. The plan reports from earlier tests that a decrease lasts longer than an increase in pairs that nearly touch, that the reverse is true in contact pairs, and that the first effect appears only at periods above 0.5 days and is stronger when the two eclipses are less alike.
 
 We ask a simpler question: how many orbits shrink fast, how many lengthen as fast, and where in period and type do the two numbers differ?
 
@@ -66,15 +66,15 @@ In the disk, \xdiskusablelong{} pairs of 0.5 to 1.6 days are usable, but only \x
 \textit{Third stars.} Many close pairs have a distant companion, and the motion around it makes the period seem to change. This gives both signs equally often. If all \nallL{} lengthening orbits were of this kind, the same number of shrinking ones would be too, and \xex\% of the shrinking orbits would still need another cause.
 
 \section{Where the excess sits}
-\begin{table}[t]\centering\caption{Confirmed pairs of 0.5 to 1.6 days with rates above $3\ee{-6}$ \yr{} in the bulge.}\label{tab:s}\small
+\begin{table}[t]\centering\caption{Confirmed pairs of 0.5 to 1.6 days with rates above $3\ee{-6}$ \yr{} in the bulge.}\label{tab:s}\small\setlength{\tabcolsep}{3.8pt}
 \begin{tabular}{lcc@{\hspace{2em}}lcc}\toprule
 Part & shrink : lengthen & ratio & Part & shrink : lengthen & ratio\\\midrule
 two unequal eclipses & \nuneqS{} : \nuneqL & $\nuneqQ\pm\nuneqE$ & period 0.50--0.60 d & \nPOneS{} : \nPOneL & $\nPOneQ\pm\nPOneE$\\
 \quad very unequal & \nveryS{} : \nveryL & $\nveryQ\pm\nveryE$ & period 0.60--0.85 d & \nPTwoS{} : \nPTwoL & $\nPTwoQ\pm\nPTwoE$\\
 eclipses alike & \nalikeS{} : \nalikeL & $\nalikeQ\pm\nalikeE$ & period 0.85--1.60 d & \nPThreeS{} : \nPThreeL & $\nPThreeQ\pm\nPThreeE$\\
-OGLE type NC (not in contact) & \nNCS{} : \nNCL & $\nNCQ\pm\nNCE$ & brighter than $I=\xmI$ & \nbrightS{} : \nbrightL & $\nbrightQ\pm\nbrightE$\\
+OGLE type NC (not in contact) & \nNCS{} : \nNCL & $\nNCQ\pm\nNCE$ & $I$ below \xmI{} (median) & \nbrightS{} : \nbrightL & $\nbrightQ\pm\nbrightE$\\
 OGLE type C (contact) & \nCS{} : \nCL & $\nCQ\pm\nCE$ & fainter & \nfaintS{} : \nfaintL & $\nfaintQ\pm\nfaintE$\\
-OGLE type ELL (ellipsoidal) & \nELLS{} : \nELLL & $\nELLQ\pm\nELLE$ & amplitude below \xmA{} mag & \nsmallS{} : \nsmallL & $\nsmallQ\pm\nsmallE$\\
+OGLE type ELL (ellipsoidal) & \nELLS{} : \nELLL & $\nELLQ\pm\nELLE$ & amplitude below \xmA{} (median) & \nsmallS{} : \nsmallL & $\nsmallQ\pm\nsmallE$\\
 rate (3 to 5)$\ee{-6}$ & \nslowS{} : \nslowL & $\nslowQ\pm\nslowE$ & amplitude above & \nlargeS{} : \nlargeL & $\nlargeQ\pm\nlargeE$\\
 rate above $5\ee{-6}$ & \noverFiveS{} : \noverFiveL & $\noverFiveQ\pm\noverFiveE$ & & &\\
 \bottomrule\end{tabular}\end{table}
@@ -95,12 +95,15 @@ A pair on the way to a merger like V1309~Sco shrinks faster and faster. Of \xgn{
 Five stars were picked out because their shrinking has become faster in a smooth way since the first data: OGLE-BLG-ECL-159116, 052921, 176971, 036066 and 208109. Both programs see the speeding up. We give no date for a merger, and none should be derived, for these reasons. The five were chosen from hundreds with all data in hand. Among similar stars slowing down is more than twice as common as speeding up. A third star in a wide orbit together with a steady shrinking fits the five about as well as a merger does. And any date depends on the law assumed for the last years. New times of eclipse and spectra would help to tell what they are.
 
 \section{Comparison with earlier work}
-With our limits, the tables of \citet{Pietrukowicz2017} contain 12 shrinking and 4 lengthening pairs at 0.5 to 1.6 days, and 20 and 27 at 0.2 to 0.5 days. The ratio is the same as ours, from 16 stars instead of \xnone. (The first star on their list, OGLE-BLG-ECL-139622, has a period above 1.6 days and is not among these 12. In a separate note \citep{Canli2026} we show that its period is constant.) The nearly symmetric rates of \citet{Hong2022} are not in conflict: their pairs are all of contact type, all rates are counted, and most contact pairs have periods below 0.5 days, where we also find no excess. \citet{Yang2026} asks how long a change lasts and not how often each sign occurs, but the place of his effect, near-contact pairs with unequal eclipses above 0.5 days, is the place of ours. In the plan he counts 144 decreasing and 124 increasing near-contact pairs with a detectable change of any size, among bulge stars that have no OGLE-III data and are not in our bulge sample. His deposit is earlier than this paper, and the two results support each other.
+With our limits, the tables of \citet{Pietrukowicz2017} contain 12 shrinking and 4 lengthening pairs at 0.5 to 1.6 days, and 20 and 27 at 0.2 to 0.5 days. The ratio is the same as ours, from 16 stars instead of \xnone. (The first star on their list, OGLE-BLG-ECL-139622, has a period above 1.6 days and is not among these 12. In a separate note \citep{Canli2026} we show that its period is constant.) The nearly symmetric rates of \citet{Hong2022} are not in conflict: their pairs are all of contact type, all rates are counted, and most contact pairs have periods below 0.5 days, where we also find no excess. \citet{Yang2026} asks how long a change lasts and not how often each sign occurs, but the place of that effect, near-contact pairs with unequal eclipses above 0.5 days, is the place of ours. The plan counts 144 decreasing and 124 increasing near-contact pairs with a detectable change of any size, among bulge stars that have no OGLE-III data and are not in our bulge sample. That deposit is earlier than this paper, and the two results support each other.
 
 What we add is the count from a large sample with a control inside the data, the confirmation star by star and in a random sample, and the dependence on period, rate and type of pair.
 
 \section{Limits of this work}
 Both programs use OGLE light curves and were written with the same AI system, so they are separate but not fully independent. The confirmed list begins with the stars found by the first program; only the random sample is free of it. The even count at short periods rests on the first measurement, in the bulge and in the disk; the second program has measured only \xSZerousable{} usable stars there (\nSZeroThreeS{} against \nSZeroThreeL), because this control was planned with 1000 stars and stopped at \xSZerodrawn{} for lack of time. The type of a pair is taken from the light curve. Selection by brightness and light curve shape was not modelled, so the percentages describe the OGLE collection and not all pairs in the Galaxy.
+
+\section*{Changes against version 1}
+Version 1 printed the limits of the splits by brightness and by amplitude as $I=17.6$ and 0.21~mag. That was rounded too much. The splits are made at the medians, 17.568 and 0.207~mag; the table now says so. A reader who counts with the rounded limits gets 425~:~129 and 368~:~155 for the brightness, and 418~:~125 and 375~:~159 for the amplitude. The counts in the table were and are those at the medians. That both splits give the same four numbers looks like a copying error but is a coincidence: only 613 of the 1077 stars are on the same side in both. No result changes.
 
 \section*{Data and code}
 The files with this paper contain the rates of all \xusable{} usable bulge pairs, the \xlist{} fast ones with both measurements, the random sample, the disk stars, and the programs. The light curves are at \url{https://www.astrouw.edu.pl/ogle/ogle4/OCVS/}.

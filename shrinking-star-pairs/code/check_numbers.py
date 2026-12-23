@@ -29,4 +29,8 @@ for x in csv.DictReader(gzip.open(T + 'bulge_all_rates.csv.gz', 'rt')):
 c.update(q)
 for k, (a, b) in c.items():
     good = a == N[k + '_s'] and b == N[k + '_l']; print('%-13s counted again %d : %d, paper %d : %d %s' % (k, a, b, N[k + '_s'], N[k + '_l'], 'ok' if good else 'DIFFERENT')); bad += [] if good else [k]
+# the splits at the medians, and at the rounded limits that version 1 printed
+def halves(key, lim): return [sum((f(x, key) < lim) == low and s * f(x, 'rate_raw_curves_per_yr') > 0 for x in one) for low in (True, False) for s in (-1, 1)]
+v = [halves('I_mag', N['mI']), halves('amplitude_mag', N['mA']), halves('I_mag', 17.6), halves('amplitude_mag', .21), sum((f(x, 'I_mag') < N['mI']) == (f(x, 'amplitude_mag') < N['mA']) for x in one), len(one)]
+good = v == [[N[k] for k in ('bright_s', 'bright_l', 'faint_s', 'faint_l')], [N[k] for k in ('small_s', 'small_l', 'large_s', 'large_l')], [425, 129, 368, 155], [418, 125, 375, 159], 613, 1077]; print('splits by brightness and amplitude', v, 'ok' if good else 'DIFFERENT'); bad += [] if good else ['splits']
 print('ALL OK' if not bad else 'NOT OK'); sys.exit(bool(bad))

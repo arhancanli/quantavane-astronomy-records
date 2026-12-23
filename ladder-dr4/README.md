@@ -10,6 +10,8 @@ Astronomers measure how fast the universe expands (the Hubble constant, H0) with
 
 Preprint, not peer reviewed. Nobody outside has checked it yet.
 
+**Version 2, 24 December 2026.** Changes against version 1: the paper now tells all cuts of the programs (fit quality of giants, cluster members and quasars, the limit of five errors for quasars, members to G = 17.5 in the Cepheid clusters). No number has changed.
+
 ## Files
 - `paper.pdf`, source in `tex/`
 - `data/results.csv`: H0 for every treatment in both programs

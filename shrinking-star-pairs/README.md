@@ -1,5 +1,7 @@
 # Fast shrinking orbits outnumber fast lengthening ones almost three to one among close pairs of stars with periods of 0.5 to 1.6 days
 
+Version 2, 24 December 2026 (changes: the limits of the splits by brightness and amplitude are printed as they were used, 17.568 and 0.207 mag, the medians, instead of 17.6 and 0.21; no count and no result changes).
+
 We compared the periods of 174,133 close pairs of stars in the Galactic bulge in 2001-2009 and 2010-2024 (OGLE survey). At periods of 0.5 to 1.6 days 793 orbits shrink and 284 lengthen by more than three parts in a million per year (2.8 +- 0.2). At 0.2 to 0.5 days the two numbers are equal. A random sample measured by a second program and a test in the Galactic disk agree. An excess was seen before by Pietrukowicz et al. 2017 in a much smaller sample. The likely cause is gas that flows from the heavier to the lighter star. This is not a list of coming mergers, and no dates are given.
 
 - `paper.pdf`: the paper (preprint, not peer reviewed).

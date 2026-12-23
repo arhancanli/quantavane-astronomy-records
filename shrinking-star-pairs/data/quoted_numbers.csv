@@ -44,3 +44,17 @@ number;source
 208109;name of a star
 15;luminosity assumed in the example
 1000;stars planned for the control of the random sample, rule_random_sample.md
+17.6;limit printed in version 1, the median rounded
+0.21;limit printed in version 1, the median rounded
+17.568;median, numbers.json mI
+0.207;median, numbers.json mA
+425;counted in check_numbers.py with the limit 17.6
+129;counted in check_numbers.py with the limit 17.6
+368;counted in check_numbers.py with the limit 17.6
+155;counted in check_numbers.py with the limit 17.6
+418;counted in check_numbers.py with the limit 0.21
+125;counted in check_numbers.py with the limit 0.21
+375;counted in check_numbers.py with the limit 0.21
+159;counted in check_numbers.py with the limit 0.21
+613;counted in check_numbers.py
+1077;counted in check_numbers.py

@@ -125,3 +125,10 @@ number,context,source,basis
 0.10,.,rule 2,PRIMARY sample = published Pmemb >= 0.10
 5,.,rule 2,both 3 and 5 will be quoted
 48,pieces,"retrieval script fetchq2.py",summed on the archive side in 48 pieces of the sky
+5,below 5 in DR4,this work: cut in code/program2/b2.py,k=np.isfinite(p)&(g<5 if dr==4 else ruwe<1.4)
+1.4,RUWE below,this work: cut in code/program2/b2.py,k=np.isfinite(p)&(g<5 if dr==4 else ruwe<1.4)
+17.5,members down to|Cepheid clusters go to,this work: cut in code/program2/a2.py,"members 13.5 < G < 17.5, gof < 5"
+5,below 5 in both,this work: cut in code/program2/a2.py,"members 13.5 < G < 17.5, gof < 5"
+4,quality below 4,this work: cut in code/program2/fetchq2.py,gof < 4 and corrected parallax within 5 errors of zero
+17,not to,rule 2,Faint: 13.5 < G < 17
+1,against version|Version 1,definition or date,version 1 of this paper
