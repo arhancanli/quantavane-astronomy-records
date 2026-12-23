@@ -1,0 +1,11 @@
+star,program,method,band,east_arcsec,north_arcsec,distance_arcsec,fit_error_arcsec
+J085453,first,difference picture,W1,-0.066,0.148,0.16,0.15
+J085453,first,difference picture,W2,0.153,0.083,0.17,0.1
+J085453,second,yearly pictures,W1,,,0.14,
+J085453,second,yearly pictures,W2,,,0.14,
+J085453,second,catalogue positions,W1+W2,,,0.14,0.04
+J195819,first,difference picture,W1,-0.303,0.248,0.39,0.11
+J195819,first,difference picture,W2,-0.094,0.11,0.15,0.09
+J195819,second,yearly pictures,W1,,,0.60,
+J195819,second,yearly pictures,W2,,,0.11,
+J195819,second,catalogue positions,W1+W2,,,0.3,0.05

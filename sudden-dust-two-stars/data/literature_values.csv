@@ -1,0 +1,68 @@
+key,value,source
+T_round,900,rounded colour temperature of the extra light (dust_by_visit.csv)
+place_err60,0.16,"second program: 68 per cent radius of artificial rises of 60 per cent on 20 quiet stars; quoted as 0.2 where rounded"
+place_err20,0.57,second program: the same for a rise of 20 per cent
+place_w1,0.6,second program: offset found at 3.4 micron (place_of_new_light.csv)
+formal,0.1,typical fit error of the first program (place_of_new_light.csv)
+pairs_n,79,second program: real star pairs 3 to 7 arcsec apart; right member chosen in all
+T_21qj,1000,"Kenworthy et al. 2023, arXiv:2310.08360"
+delay_21qj,2.5,"Kenworthy et al. 2023, arXiv:2310.08360"
+flink_c,4.58,"Flink 2026, Zenodo 25563219, page 3"
+islam_field,197962,"Islam 2026, Zenodo 25115525, title"
+islam_young,4780,"Islam 2026, Zenodo 25115525, title"
+rule_each,3,rule of the first program
+rule_sum,7,rule of the first program
+rule_peak,0.10,rule of the first program
+rule_colour,0.15,rule of the first program
+seen_first,100,rule of the first program (note at the time of freezing)
+nb_lo,1,first program: check of the pictures
+nb_hi,5,first program: check of the pictures
+n_ms,61402,first program: selection from VarWISE, run again on 23 December 2026
+n_red,3998,first program: selection from VarWISE, run again on 23 December 2026
+n_pass,45,first program: stars without a failed test in its output
+n_pix,16,first program: HEALPix pixels of order 5
+sky_pct,0.13,16 of 12288 pixels
+trap_shift,0.98,blind_test.csv P04
+trap_limit,1.0,rule of the second program
+q_085,2018.34,infrared_halfyear.csv
+q_195,2017.34,infrared_halfyear.csv
+r_195,2017.80,infrared_halfyear.csv
+half,40,dust_by_visit.csv: 52.8 of 134.2
+nb1,15.7,neighbours.csv
+nb2,16.0,neighbours.csv
+nb1d,3.4,second program
+nb2d,3.8,second program
+nblimit,19.5,first program
+ch1,0.009,"second program: number of strongly variable VarWISE sources within 1.5 degrees, scaled to 0.5 arcsec and 61402 stars"
+ch2,0.002,"second program: as above"
+albedo,64,ratio 1.8 divided by 2.8
+hotter,1.45,second program: black bodies at 0.511 and 0.777 micron
+marton_sy,82,"Marton et al. 2019, VizieR II/360, column SY = 0.818"
+marton_err,6,"Marton et al. 2019, VizieR II/360, column e_SY = 0.058"
+marton_r,6,"Marton et al. 2019, VizieR II/360, column R = 0.062"
+marton_limit,90,"Marton et al. 2019, section 3.4: PR > 0.5 and PLY >= 0.9, or PR <= 0.5 and PSY >= 0.9"
+marton_half,12.5,"Marton et al. 2019, table 1: 12 528 308 sources with PSY >= 0.50"
+vsx,0.02,"VSX: range 15.12 to 15.14"
+pec1,16,second program
+pec2,29,second program
+j18,0.36,both programs
+j18p,3.74,second program: TESS sectors 40 and 54 and ZTF
+j18r,1.63,Gaia DR4
+j20,1.2,both programs
+alerts_n,27076,"Gaia Photometric Science Alerts, alerts.csv, read 23 December 2026"
+al1,44,"alerts.csv: 2642 arcsec"
+al2,39,"alerts.csv: 2314 arcsec"
+k1,13.3,2MASS: 13.344
+k2,11.4,2MASS: 11.420
+w1,12.8,infrared_halfyear.csv
+w2,11.2,infrared_halfyear.csv
+n40,10,first program: passes above significance 40
+own_off,0.10,second program: offset of the new light of Gaia DR4 6055847232492977408 (blind_test.csv)
+sh7,14,"first program, four random orders of the stars that do not pass, run again 23 December 2026: 62 passes above significance 7 in 6420 series, times 1455 different stars"
+sh40,1,"the same above significance 40: 4 passes in 6420 series, times 1455 stars = 0.9"
+n_drawn,1500,"first program: different stars with light curves, counted in its data"
+n_rest,2498,3998 minus 1500
+terr_lo,120,"dust_by_visit.csv: half of the 68 per cent range, 2020 to 2022, smallest"
+terr_hi,220,"dust_by_visit.csv: half of the 68 per cent range, 2020 to 2022, largest"
+tess_nb,43,Gaia DR4: distance of the star of TESS magnitude 9.8
+wtp,50,"De et al. 2026, arXiv:2611.38160: 50.45 million detections"
