@@ -1,0 +1,10 @@
+P {'drop': 'leo_4,pegasus_4', 'tag': 'variant'} n3 56 n4 44 faint both 34
+  classical DR3  n=10 ln B 5.29  f=0.62 (95%: 0.19-0.93)
+  classical DR4  n=10 ln B 4.07  f=0.53 (95%: 0.13-0.91)
+  faint DR3      n=34 ln B -0.59  f=0.16 (95%: 0.00-0.62)
+  faint DR4      n=34 ln B -0.75  f=0.12 (95%: 0.00-0.56)
+  all DR4        n=44 ln B 2.72  f=0.20 (95%: 0.04-0.52)
+   cones classical: DR3 +5.6 -1.0  DR4 +5.6 -1.2  chance 1.7 each
+   cones faint: DR3 +7.2 -4.7  DR4 +7.3 -3.9  chance 4.7 each
+  M = -0.47 largest single steps [(np.float64(0.84), 'bootes_5'), (np.float64(-0.61), 'aquarius_2'), (np.float64(0.6), 'canes_venatici_1'), (np.float64(-0.38), 'bootes_4'), (np.float64(-0.34), 'delve_2'), (np.float64(-0.26), 'pictor_1')]
+  chance: median -1.45 (16-84 -2.66 0.04) share >= M 0.255; plane: median 1.49 (-0.29 3.65) share <= M 0.142; limits 1.22 -1.26 -> UNDECIDED; power TOWARDS 0.56 AWAY 0.56

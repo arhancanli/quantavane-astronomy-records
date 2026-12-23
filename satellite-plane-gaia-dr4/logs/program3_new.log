@@ -1,0 +1,17 @@
+Hercules II     pole (291,40) angle to +normal 115 deg, in +cone 0.00, -cone 0.00, chance 0.19
+Pegasus VIII    pole (223,-48) angle to +normal 64 deg, in +cone 0.00, -cone 0.00, chance 0.17
+Virgo IV        pole (77,2) angle to +normal 92 deg, in +cone 0.00, -cone 0.00, chance 0.00
+Ursa Major III  pole (175,-48) angle to +normal 46 deg, in +cone 0.00, -cone 0.00, chance 0.00
+own best 35                    n=35 lnB 0.19 f 0.16 (0.01-0.57), width as classical <0.38, P(faint<classical) 0.945
++ Hercules II, Pegasus VIII    n=37 lnB -0.15 f 0.14 (0.01-0.51), width as classical <0.33, P(faint<classical) 0.957
++ Virgo IV too                 n=38 lnB -0.19 f 0.13 (0.01-0.47), width as classical <0.33, P(faint<classical) 0.958
++ Ursa Major III too           n=39 lnB -0.12 f 0.14 (0.01-0.51), width as classical <0.34, P(faint<classical) 0.957
+simulated faint satellites (44.6 percent within 36.87 deg of the axis, both senses, against 20) mean f about 0.31: P(f > 0.31) for the faint = 0.16; share with positive sense 0.73
+35: 8.4 against 4.9, p=0.031 (whole numbers: P(N>=8)=0.097, P(N>=9)=0.039)
+37: 8.3 against 5.2, p=0.050 (whole numbers: P(N>=8)=0.139, P(N>=9)=0.067)
+38: 8.3 against 5.2, p=0.051 (whole numbers: P(N>=8)=0.138, P(N>=9)=0.064)
+rule 36: 9.3 against 5.1, p=0.013 (whole numbers: P(N>=9)=0.053, P(N>=10)=0.020)
+38 without Tucana IV, Grus II: 6.4 against 4.9, p=0.203 (whole numbers: P(N>=6)=0.362, P(N>=7)=0.205)
+first run 34: 8.3 against 4.7, p=0.025 (whole numbers: P(N>=8)=0.083, P(N>=9)=0.034)
+classical: 5.6 against 1.7, p=0.001 (whole numbers: P(N>=5)=0.017, P(N>=6)=0.002)
+in the cone (35): [('Bootes V', 1.0), ('Canes Venatici I', 1.0), ('Canes Venatici II', 0.3), ('Crater II', 1.0), ('Grus II', 1.0), ('Leo IV', 0.93), ('Leo VI', 0.85), ('Pegasus IV', 0.99), ('Tucana IV', 0.99)]

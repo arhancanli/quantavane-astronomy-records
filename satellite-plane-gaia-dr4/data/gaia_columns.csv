@@ -1,0 +1,19 @@
+table_name,column_name,unit,description
+gaiadr4.gaia_source,ra,deg,Right ascension
+gaiadr4.gaia_source,bp_rp,mag,BP - RP colour
+gaiadr4.gaia_source,dec,deg,Declination
+gaiadr4.gaia_source,parallax,mas,Parallax
+gaiadr4.gaia_source,parallax_error,mas,Standard error of parallax
+gaiadr4.gaia_source,phot_g_mean_mag,mag,G-band mean magnitude
+gaiadr4.gaia_source,ruwe,,Renormalised unit weight error
+gaiadr4.gaia_source,pmra_error,mas.yr**-1,Standard error of proper motion in right ascension direction
+gaiadr4.gaia_source,pmdec,mas.yr**-1,Proper motion in declination direction
+gaiadr4.gaia_source,pmdec_error,mas.yr**-1,Standard error of proper motion in declination direction
+gaiadr4.gaia_source,pmra,mas.yr**-1,Proper motion in right ascension direction
+gaiadr4.gaia_source,astrometric_gof_al,,Goodness of fit statistic of model wrt along-scan observations
+gaiadr4.gaia_source,pmra_pmdec_corr,,Correlation between proper motion in RA and proper motion in Dec
+gaiadr4.gaia_source,visibility_periods_used,,Number of visibility periods used in Astrometric solution
+gaiadr4.total_galactic_extinction_map_opt,a0_median,mag,Median extinction parameter
+gaiadr4.total_galactic_extinction_map_opt,num_tracers_used,,Number of tracers used
+gaiadr4.total_galactic_extinction_map_opt,healpix_id,,HEALPix identification
+gaiadr4.total_galactic_extinction_map_opt,a0_uncertainty,mag,Uncertainty on the mean extinction parameter

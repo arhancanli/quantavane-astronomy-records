@@ -1,0 +1,39 @@
+classical 10: lnB 4.05 f 0.55 (95%: 0.14-0.93); width posterior median 11 deg
+--- lists
+nobody left out                                      n=42 +cone 14.3 chance 6.2 p=0.0013 -cone 3.3 | lnB  4.86 f 0.29 (95%: 0.10-0.59) | width as classical: f 0.29 <0.50 P(faint<class) 0.864
+Kallivayalil 2018, Patel 2020 long-term (4)          n=38 +cone 11.3 chance 5.4 p=0.0098 -cone 3.3 | lnB  2.13 f 0.24 (95%: 0.05-0.58) | width as classical: f 0.24 <0.46 P(faint<class) 0.898
+Erkal+Belokurov 2020, Patel 2020 all, the rule (6)   n=36 +cone 9.3 chance 5.1 p=0.0419 -cone 3.3 | lnB  0.49 f 0.19 (95%: 0.02-0.60) | width as classical: f 0.18 <0.41 P(faint<class) 0.937
++ DELVE 2 (Cerny 2026; own orbits) (7)               n=35 +cone 8.3 chance 4.9 p=0.0795 -cone 3.3 | lnB  0.20 f 0.16 (95%: 0.01-0.56) | width as classical: f 0.16 <0.38 P(faint<class) 0.944
+Battaglia 2022 likely + possible + captured (8)      n=34 +cone 7.4 chance 4.7 p=0.1481 -cone 3.3 | lnB  0.12 f 0.15 (95%: 0.01-0.51) | width as classical: f 0.16 <0.36 P(faint<class) 0.945
+Vasiliev 2024 present members (7 with DR4)           n=35 +cone 8.3 chance 4.9 p=0.0795 -cone 3.3 | lnB  0.20 f 0.16 (95%: 0.01-0.56) | width as classical: f 0.16 <0.38 P(faint<class) 0.944
+Vasiliev 2024 present + past P>0.2 (13)              n=29 +cone 5.0 chance 3.9 p=0.3402 -cone 3.2 | lnB -0.97 f 0.12 (95%: 0.00-0.52) | width as classical: f 0.12 <0.33 P(faint<class) 0.963
+own orbits, bound more than half of 3 Gyr, P>0.5     n=35 +cone 8.3 chance 4.9 p=0.0795 -cone 3.3 | lnB  0.20 f 0.16 (95%: 0.01-0.56) | width as classical: f 0.16 <0.38 P(faint<class) 0.944
+probability from own orbits                          sum of weights 35.5 +cone 9.0 chance 5.0 | lnB 1.02 f 0.20 (0.03-0.55) | width as classical f 0.21 <0.43 P 0.917
+probability from Vasiliev 2024                       sum of weights 33.6 +cone 7.7 chance 4.6 | lnB 0.25 f 0.17 (0.02-0.54) | width as classical f 0.18 <0.40 P 0.934
+--- samples
+the first run's 34 (Bootes V and Draco III missing)  n=34 +cone 8.3 chance 4.7 p=0.0673 -cone 3.3 | lnB -0.30 f 0.18 (95%: 0.01-0.68) | width as classical: f 0.17 <0.42 P(faint<class) 0.947
+own best: 36 minus DELVE 2                           n=35 +cone 8.3 chance 4.9 p=0.0795 -cone 3.3 | lnB  0.20 f 0.16 (95%: 0.01-0.56) | width as classical: f 0.16 <0.38 P(faint<class) 0.944
+poles worse than 15 deg: [('Bootes IV', 58), ('Canes Venatici II', 64), ('Draco III', 16), ('Grus I', 35), ('Hydra II', 18), ('Leo IV', 19), ('Leo V', 62)]
+best without poles worse than 15 deg                 n=28 +cone 6.8 chance 3.6 p=0.0692 -cone 2.4 | lnB  0.11 f 0.17 (95%: 0.01-0.61) | width as classical: f 0.17 <0.41 P(faint<class) 0.936
+best without Leo IV and Pegasus IV                   n=33 +cone 6.4 chance 4.5 p=0.2243 -cone 3.3 | lnB -0.75 f 0.12 (95%: 0.00-0.54) | width as classical: f 0.12 <0.34 P(faint<class) 0.962
+best without star counts N<10                        n=28 +cone 6.3 chance 3.6 p=0.1115 -cone 3.0 | lnB  0.11 f 0.20 (95%: 0.01-0.73) | width as classical: f 0.19 <0.47 P(faint<class) 0.919
+best beyond 60 kpc                                   n=21 +cone 6.4 chance 3.3 p=0.0722 -cone 1.0 | lnB  0.85 f 0.23 (95%: 0.03-0.61) | width as classical: f 0.22 <0.49 P(faint<class) 0.872
+best nearer than 60 kpc                              n=14 +cone 2.0 chance 1.6 p=0.4927 -cone 2.3 | lnB -0.41 f 0.22 (95%: 0.01-0.78) | width as classical: f 0.19 <0.59 P(faint<class) 0.875
+--- limit against the width (95 percent upper; first run 34 | own best)
+6 deg: 0.25|0.31  8 deg: 0.27|0.32  10 deg: 0.31|0.34  12.5 deg: 0.35|0.36  16 deg: 0.38|0.37  20 deg: 0.41|0.40  25 deg: 0.47|0.45  32 deg: 0.61|0.58  40 deg: 0.83|0.81
+  prior flat in f and in ln width  first34: lnB -0.30 f 0.18 <0.56 | best: lnB 0.20 f 0.16 <0.46
+  prior flat in width              first34: lnB -0.17 f 0.22 <0.66 | best: lnB 0.08 f 0.19 <0.57
+  prior f prior 1/sqrt(f(1-f))     first34: lnB -0.24 f 0.13 <0.52 | best: lnB 0.25 f 0.13 <0.41
+  prior only +normal               first34: lnB 0.16 f 0.17 <0.39 | best: lnB 0.68 f 0.15 <0.36
+  prior half and half              first34: lnB -0.35 f 0.18 <0.70 | best: lnB 0.07 f 0.16 <0.55
+--- errors
+  distance errors x2           lnB 0.20 f 0.16 (95%: 0.01-0.53), width as classical <0.38
+  distance errors 10 percent   lnB 0.26 f 0.16 (95%: 0.02-0.55), width as classical <0.39
+  motion errors x1.5           lnB 0.27 f 0.18 (95%: 0.02-0.58), width as classical <0.41
+  motion errors x0.7           lnB 0.00 f 0.15 (95%: 0.01-0.55), width as classical <0.36
+--- other normals (own best)
+  (157.3,-12.7) classical positions    +cone 8.6 chance 4.9 p=0.0623 lnB 0.17 f 0.24 (0.02-0.78)
+  (179.4,3.3) Martinez-Garcia 2026     +cone 7.9 chance 4.8 p=0.1012 lnB -0.49 f 0.15 (0.00-0.53)
+  (182,-2) Shao 2019 poles             +cone 8.9 chance 4.9 p=0.0499 lnB -0.97 f 0.15 (0.00-0.61)
+  LMC pole                             +cone 8.2 chance 5.0 p=0.0959 lnB -0.54 f 0.20 (0.00-0.72)
+RESULT like 52

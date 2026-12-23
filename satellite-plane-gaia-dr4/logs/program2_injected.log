@@ -1,0 +1,13 @@
+P {'drop': 'delve_2'} n3 57 n4 45 faint both 35
+  classical DR3  n=10 ln B 5.29  f=0.62 (95%: 0.19-0.93)
+  classical DR4  n=10 ln B 4.07  f=0.53 (95%: 0.13-0.91)
+  faint DR3      n=35 ln B -1.09  f=0.13 (95%: 0.00-0.60)
+  faint DR4      n=35 ln B -0.01  f=0.14 (95%: 0.00-0.54)
+  all DR4        n=45 ln B 3.95  f=0.21 (95%: 0.05-0.49)
+   cones classical: DR3 +5.6 -1.0  DR4 +5.6 -1.2  chance 1.7 each
+   cones faint: DR3 +6.7 -4.8  DR4 +8.3 -3.9  chance 4.9 each
+  M = 1.85 largest single steps [(np.float64(1.07), 'leo_4'), (np.float64(0.94), 'pegasus_4'), (np.float64(0.82), 'bootes_5'), (np.float64(0.59), 'canes_venatici_1'), (np.float64(-0.53), 'aquarius_2'), (np.float64(-0.35), 'bootes_4')]
+observed faint: ln B -0.01, ln B(classical plane) -0.76
+isotropic                      ln B median -1.78, share > 2.3 0.003, share <= observed 0.938 | ln B(classical plane) median -5.04, share <= observed 0.975 | f median 0.08 | +cone 4.8 +- 1.8
+f=0.3 k=20                     ln B median 4.59, share > 2.3 0.755, share <= observed 0.045 | ln B(classical plane) median 5.00, share <= observed 0.058 | f median 0.35 | +cone 10.8 +- 2.3
+f=0.6 k=30 c=0.8 (classical)   ln B median 13.60, share > 2.3 0.995, share <= observed 0.003 | ln B(classical plane) median 15.12, share <= observed 0.003 | f median 0.59 | +cone 13.8 +- 2.0

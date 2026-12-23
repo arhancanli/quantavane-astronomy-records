@@ -1,0 +1,9 @@
+objects 52 matched with table of program 1 52
+largest differences from the program 1 poles (deg, name, spread): [(11.6, 'Leo I', 53.4), (7.3, 'Canes Venatici II', 62.2), (6.3, 'Draco III', 16.4), (4.0, 'Grus I', 36.3), (3.5, 'Willman 1', 12.4), (2.2, 'Tucana III', 8.6), (1.9, 'Leo V', 61.1)]
+classical 10 faint 36 family 6
+classical in cone: [('LMC', 1.0), ('Sagittarius', 0.0), ('Ursa Minor', 1.0), ('Draco', 1.0), ('Sculptor', 0.0), ('Sextans', 0.0), ('Carina', 1.0), ('Fornax', 1.0), ('Leo II', 0.52), ('Leo I', 0.06)]
+classical 10                           n=10 +cone 5.57 chance 1.71+-1.15 p=0.0015 | flat circles, no rounding P(N>=obs) 0.0083, P(N>=ceil) 0.0024, hard count 6 p=0.0015 | -cone 1.20 p=0.566 | both 6.78 chance 3.42 p=0.0125
+faint                                  n=36 +cone 9.37 chance 5.07+-1.83 p=0.0147 | flat circles, no rounding P(N>=obs) 0.0409, P(N>=ceil) 0.0206, hard count 9 p=0.0454 | -cone 3.30 p=0.830 | both 12.66 chance 10.10 p=0.1288
+faint + family                         n=42 +cone 14.37 chance 6.21+-2.03 p=0.0000 | flat circles, no rounding P(N>=obs) 0.0011, P(N>=ceil) 0.0004, hard count 14 p=0.0006 | -cone 3.30 p=0.928 | both 17.66 chance 12.44 p=0.0214
+classical without LMC                  n= 9 +cone 4.57 chance 1.53+-1.08 p=0.0081 | flat circles, no rounding P(N>=obs) 0.0252, P(N>=ceil) 0.0083, hard count 5 p=0.0090 | -cone 1.20 p=0.502 | both 5.78 chance 3.06 p=0.0319
+classical without LMC, Carina, Fornax  n= 7 +cone 2.57 chance 1.12+-0.92 p=0.0795 | flat circles, no rounding P(N>=obs) 0.1828, P(N>=ceil) 0.0839, hard count 3 p=0.0834 | -cone 1.20 p=0.345 | both 3.78 chance 2.25 p=0.1211

@@ -1,0 +1,11 @@
+O {'loo': '1', 'tag': 'O'} n3 43 n4 43 faint both 33
+  classical DR3  n=10 ln B 4.34  f=0.54 (95%: 0.13-0.91)
+  classical DR4  n=10 ln B 4.18  f=0.56 (95%: 0.14-0.92)
+  faint DR3      n=33 ln B -0.56  f=0.16 (95%: 0.00-0.60)
+  faint DR4      n=33 ln B 0.87  f=0.21 (95%: 0.02-0.61)
+  all DR4        n=43 ln B 5.33  f=0.29 (95%: 0.09-0.57)
+   cones classical: DR3 +5.2 -1.1  DR4 +5.7 -1.3  chance 1.7 each
+   cones faint: DR3 +6.8 -4.6  DR4 +8.9 -3.8  chance 4.5 each
+  M = 1.77 largest single steps [(np.float64(1.12), 'aquarius_3'), (np.float64(1.09), 'leo_4'), (np.float64(0.82), 'bootes_5'), (np.float64(0.7), 'pegasus_4'), (np.float64(-0.64), 'aquarius_2'), (np.float64(-0.4), 'delve_2')]
+  leave one out: [(np.float64(0.72), 'leo_4'), (np.float64(0.74), 'aquarius_3'), (np.float64(1.05), 'bootes_5'), (np.float64(1.06), 'pegasus_4')] [(np.float64(2.13), 'canes_venatici_2'), (np.float64(2.18), 'delve_2'), (np.float64(2.48), 'aquarius_2')]
+  chance: median -1.40 (16-84 -2.58 0.04) share >= M 0.026; plane: median 1.62 (-0.33 4.01) share <= M 0.523; limits 1.22 -1.54 -> TOWARDS; power TOWARDS 0.58 AWAY 0.46

@@ -1,0 +1,9 @@
+dwarf galaxies of the Milky Way in the database: 71
+  no DR3 motion: ['aquarius_4', 'phoenix_3', 'sextans_2', 'virgo_2']
+  other exclusions: [('carina_2', 'family of the Large Magellanic Cloud (li'), ('carina_3', 'family of the Large Magellanic Cloud (li'), ('eridanus_2', 'farther than 300 kpc from the centre'), ('horologium_1', 'family of the Large Magellanic Cloud (li'), ('hydrus_1', 'family of the Large Magellanic Cloud (li'), ('phoenix_2', 'family of the Large Magellanic Cloud (li'), ('pictor_2', 'family of the Large Magellanic Cloud (li'), ('reticulum_2', 'family of the Large Magellanic Cloud (li'), ('smc', 'apart: Small Magellanic Cloud, bound to ')]
+sample of the rule with DR3: 58 Counter({'faint': 48, 'classical': 10})
+  lost by the first version: ['bootes_5', 'bootes_6', 'draco_3', 'leo_minor_1']
+with DR4: 46 Counter({'faint': 36, 'classical': 10}) ; faint without DR4: ['aquarius_3', 'bootes_6', 'carina_4', 'cetus_3', 'horologium_2', 'leo_minor_1', 'pegasus_3', 'pisces_2', 'reticulum_3', 'tucana_5', 'virgo_1', 'virgo_3']
+main sample: Counter({'faint': 35, 'classical': 10})
+rows of del Pino: 63 = Counter({'in': 44, 'not a satellite of the Milky Way within 300 ': 10, 'family of the Large Magellanic Cloud (list o': 6, 'may be a star cluster: listed among the clus': 2, 'farther than 300 kpc from the centre': 1})
+RESULT sample 92 86

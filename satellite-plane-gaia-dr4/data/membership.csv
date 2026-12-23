@@ -1,0 +1,87 @@
+key,name,group,kpc,dr3,dr4,rule,main,reason
+antlia_2,Antlia II,faint,125,Battaglia2022A&A...657A..54B,yes,in,yes,faint
+aquarius_2,Aquarius II,faint,105,Battaglia2022A&A...657A..54B,yes,in,yes,faint
+aquarius_3,Aquarius III,faint,86,Cerny2025ApJ...979..164C,no,"in, DR3 step only",no,faint; no published DR4 motion
+aquarius_4,Aquarius IV,faint,105,,no,out,no,no published DR3 motion in the database
+bootes_1,Bootes I,faint,64,Battaglia2022A&A...657A..54B,yes,in,yes,faint
+bootes_2,Bootes II,faint,40,Battaglia2022A&A...657A..54B,yes,in,yes,faint
+bootes_3,Bootes III,faint,47,Battaglia2022A&A...657A..54B,yes,in,yes,faint
+bootes_4,Bootes IV,faint,207,Battaglia2022A&A...657A..54B,yes,in,yes,"faint, no radial velocity: 0 +- 120 km/s in the Galactic rest frame"
+bootes_5,Bootes V,faint,101,Cerny2026arXiv261007182C,yes,in,yes,faint; LOST by the first version of the program
+bootes_6,Bootes VI,faint,108,Smith2026arXiv261134775S,no,"in, DR3 step only",no,"faint, no radial velocity: 0 +- 120 km/s in the Galactic rest frame; no published DR4 motion; LOST by the first version of the program"
+canes_venatici_1,Canes Venatici I,faint,211,Battaglia2022A&A...657A..54B,yes,in,yes,faint
+canes_venatici_2,Canes Venatici II,faint,161,Battaglia2022A&A...657A..54B,yes,in,yes,faint
+carina_1,Carina,classical,105,Battaglia2022A&A...657A..54B,yes,in,yes,classical
+carina_2,Carina II,LMCsat,38,Battaglia2022A&A...657A..54B,yes,out,no,family of the Large Magellanic Cloud (list of the rule)
+carina_3,Carina III,LMCsat,29,Battaglia2022A&A...657A..54B,yes,out,no,family of the Large Magellanic Cloud (list of the rule)
+carina_4,Carina IV,faint,105,Tan2026ApJ..1000...46T,no,"in, DR3 step only",no,"faint, no radial velocity: 0 +- 120 km/s in the Galactic rest frame; no published DR4 motion"
+centaurus_1,Centaurus I,faint,114,Battaglia2022A&A...657A..54B,yes,in,yes,faint
+cetus_2,Cetus II,faint,32,Battaglia2022A&A...657A..54B,yes,in,yes,faint
+cetus_3,Cetus III,faint,255,Battaglia2022A&A...657A..54B,no,"in, DR3 step only",no,faint; no published DR4 motion
+columba_1,Columba I,faint,187,Battaglia2022A&A...657A..54B,yes,in,yes,faint
+coma_berenices_1,Coma Berenices,faint,43,Battaglia2022A&A...657A..54B,yes,in,yes,faint
+crater_2,Crater II,faint,116,Battaglia2022A&A...657A..54B,yes,in,yes,faint
+delve_2,DELVE 2,faint,69,Battaglia2022A&A...657A..54B,yes,in,no,"faint; in the main sample moved to the family of the Cloud (Vasiliev 2024, Cerny 2026)"
+draco_1,Draco,classical,82,Battaglia2022A&A...657A..54B,yes,in,yes,classical
+draco_2,Draco II,faint,24,Battaglia2022A&A...657A..54B,yes,in,yes,faint
+draco_3,Draco III,faint,132,Smith2026arXiv261134775S,yes,in,yes,"faint, no radial velocity: 0 +- 120 km/s in the Galactic rest frame; LOST by the first version of the program"
+eridanus_2,Eridanus II,faint,372,Battaglia2022A&A...657A..54B,yes,out,no,farther than 300 kpc from the centre
+eridanus_4,Eridanus IV,faint,76,Cerny2021ApJ...920L..44C,yes,in,yes,faint
+fornax_1,Fornax,classical,145,Battaglia2022A&A...657A..54B,yes,in,yes,classical
+grus_1,Grus I,faint,123,Battaglia2022A&A...657A..54B,yes,in,yes,faint
+grus_2,Grus II,faint,51,Battaglia2022A&A...657A..54B,yes,in,yes,faint
+hercules_1,Hercules,faint,125,Battaglia2022A&A...657A..54B,yes,in,yes,faint
+horologium_1,Horologium I,LMCsat,80,Battaglia2022A&A...657A..54B,yes,out,no,family of the Large Magellanic Cloud (list of the rule)
+horologium_2,Horologium II,faint,79,Battaglia2022A&A...657A..54B,no,"in, DR3 step only",no,"faint, no radial velocity: 0 +- 120 km/s in the Galactic rest frame; no published DR4 motion"
+hydra_2,Hydra II,faint,149,Battaglia2022A&A...657A..54B,yes,in,yes,faint
+hydrus_1,Hydrus I,LMCsat,26,Battaglia2022A&A...657A..54B,yes,out,no,family of the Large Magellanic Cloud (list of the rule)
+leo_1,Leo I,classical,262,Battaglia2022A&A...657A..54B,yes,in,yes,classical
+leo_2,Leo II,classical,211,Battaglia2022A&A...657A..54B,yes,in,yes,classical
+leo_4,Leo IV,faint,152,Battaglia2022A&A...657A..54B,yes,in,yes,faint
+leo_5,Leo V,faint,170,Battaglia2022A&A...657A..54B,yes,in,yes,faint
+leo_6,Leo VI,faint,114,Tan2025ApJ...979..176T,yes,in,yes,faint
+leo_minor_1,Leo Minor I,faint,85,Cerny2026arXiv261007182C,no,"in, DR3 step only",no,faint; no published DR4 motion; LOST by the first version of the program
+lmc,LMC,classical,49,Kallivayalil2013ApJ...764..161K,yes,in,yes,classical
+pegasus_3,Pegasus III,faint,213,Pace2022ApJ...940..136P,no,"in, DR3 step only",no,faint; no published DR4 motion
+pegasus_4,Pegasus IV,faint,89,Cerny2023ApJ...942..111C,yes,in,yes,faint
+phoenix_2,Phoenix II,LMCsat,80,Battaglia2022A&A...657A..54B,yes,out,no,family of the Large Magellanic Cloud (list of the rule)
+phoenix_3,Phoenix III,faint,115,,no,out,no,no published DR3 motion in the database
+pictor_1,Pictor I,faint,116,Battaglia2022A&A...657A..54B,yes,in,yes,"faint, no radial velocity: 0 +- 120 km/s in the Galactic rest frame"
+pictor_2,Pictor II,LMCsat,46,Battaglia2022A&A...657A..54B,no,out,no,family of the Large Magellanic Cloud (list of the rule)
+pisces_2,Pisces II,faint,182,Battaglia2022A&A...657A..54B,no,"in, DR3 step only",no,faint; no published DR4 motion
+reticulum_2,Reticulum II,LMCsat,33,Battaglia2022A&A...657A..54B,yes,out,no,family of the Large Magellanic Cloud (list of the rule)
+reticulum_3,Reticulum III,faint,92,Battaglia2022A&A...657A..54B,no,"in, DR3 step only",no,faint; no published DR4 motion
+sagittarius_1,Sagittarius,classical,19,An2024MNRAS.532.3713A,yes,in,yes,classical
+sculptor_1,Sculptor,classical,84,Battaglia2022A&A...657A..54B,yes,in,yes,classical
+segue_1,Segue 1,faint,28,Battaglia2022A&A...657A..54B,yes,in,yes,faint
+segue_2,Segue 2,faint,42,Battaglia2022A&A...657A..54B,yes,in,yes,faint
+sextans_1,Sextans,classical,89,Battaglia2022A&A...657A..54B,yes,in,yes,classical
+sextans_2,Sextans II,faint,129,,no,out,no,no published DR3 motion in the database
+smc,SMC,LMCsat,60,Zivick2018ApJ...864...55Z,no,out,no,"apart: Small Magellanic Cloud, bound to the Large one"
+triangulum_2,Triangulum II,faint,35,Battaglia2022A&A...657A..54B,yes,in,yes,faint
+tucana_2,Tucana II,faint,52,Battaglia2022A&A...657A..54B,yes,in,yes,faint
+tucana_3,Tucana III,faint,21,Battaglia2022A&A...657A..54B,yes,in,yes,faint
+tucana_4,Tucana IV,faint,44,Battaglia2022A&A...657A..54B,yes,in,yes,faint
+tucana_5,Tucana V,faint,52,Battaglia2022A&A...657A..54B,no,"in, DR3 step only",no,faint; no published DR4 motion
+ursa_major_1,Ursa Major I,faint,102,Battaglia2022A&A...657A..54B,yes,in,yes,faint
+ursa_major_2,Ursa Major II,faint,41,Battaglia2022A&A...657A..54B,yes,in,yes,faint
+ursa_minor_1,Ursa Minor,classical,72,Battaglia2022A&A...657A..54B,yes,in,yes,classical
+virgo_1,Virgo I,faint,91,McConnachie2020RNAAS...4..229M,no,"in, DR3 step only",no,"faint, no radial velocity: 0 +- 120 km/s in the Galactic rest frame; no published DR4 motion"
+virgo_2,Virgo II,faint,68,,no,out,no,no published DR3 motion in the database
+virgo_3,Virgo III,faint,151,Pai2026OJAp....972595P,no,"in, DR3 step only",no,"faint, no radial velocity: 0 +- 120 km/s in the Galactic rest frame; no published DR4 motion"
+willman_1,Willman 1,faint,43,Battaglia2022A&A...657A..54B,yes,in,yes,faint
+sagittarius_2,Sagittarius II,cluster?,57,,yes,out,no,may be a star cluster: listed among the clusters in the database
+ursa_major_3,Ursa Major III,cluster?,14,,yes,out,no,may be a star cluster: listed among the clusters in the database
+hercules_2,Hercules II,faint,96,,yes,out,no,"announced after the rule was written (Chandra et al. 2026, arXiv:2612.35461); added in the count with new galaxies"
+pegasus_8,Pegasus VIII,faint,59,,yes,out,no,"announced after the rule was written (Chandra et al. 2026, arXiv:2612.35461); added in the count with new galaxies"
+virgo_4,Virgo IV,faint,,,yes,out,no,"announced after the rule was written (Wechsler et al. 2026, arXiv:2612.15439); added in the count with new galaxies"
+andromeda_2,andromeda 2,far,,,yes,out,no,not a satellite of the Milky Way within 300 kpc
+ic_10,ic 10,far,,,yes,out,no,not a satellite of the Milky Way within 300 kpc
+ic_1613,IC 1613,far,734,,yes,out,no,not a satellite of the Milky Way within 300 kpc
+leo_a,Leo A,far,803,,yes,out,no,not a satellite of the Milky Way within 300 kpc
+leo_t,Leo T,far,418,,yes,out,no,not a satellite of the Milky Way within 300 kpc
+lgs_3,LGS 3,far,609,,yes,out,no,not a satellite of the Milky Way within 300 kpc
+ngc_147,ngc 147,far,,,yes,out,no,not a satellite of the Milky Way within 300 kpc
+ngc_185,ngc 185,far,,,yes,out,no,not a satellite of the Milky Way within 300 kpc
+ngc_6822,NGC 6822,far,563,,yes,out,no,not a satellite of the Milky Way within 300 kpc
+phoenix,phoenix,far,,,yes,out,no,not a satellite of the Milky Way within 300 kpc

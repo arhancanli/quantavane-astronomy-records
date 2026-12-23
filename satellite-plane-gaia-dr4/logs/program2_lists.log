@@ -1,0 +1,25 @@
+P {'lmcfam': '1', 'new': '1'} n3 64 n4 55 faint both 42
+  classical DR3  n=10 ln B 5.29  f=0.62 (95%: 0.19-0.93)
+  classical DR4  n=10 ln B 4.07  f=0.53 (95%: 0.13-0.91)
+  faint DR3      n=42 ln B 3.09  f=0.30 (95%: 0.08-0.65)
+  faint DR4      n=45 ln B 3.52  f=0.23 (95%: 0.06-0.52)
+  all DR4        n=55 ln B 8.30  f=0.27 (95%: 0.11-0.49)
+   cones classical: DR3 +5.6 -1.0  DR4 +5.6 -1.2  chance 1.7 each
+   cones faint: DR3 +12.6 -4.8  DR4 +14.3 -3.9  chance 6.6 each
+  M = 1.35 largest single steps [(np.float64(1.23), 'pegasus_4'), (np.float64(1.2), 'leo_4'), (np.float64(0.75), 'bootes_5'), (np.float64(-0.74), 'aquarius_2'), (np.float64(0.53), 'canes_venatici_1'), (np.float64(-0.43), 'bootes_4')]
+nobody left out                                                      n=42 +cone 14.25 chance 6.27 p(sim) 0.0003, P(N>=14) 0.002 P(N>=15) 0.001 | -cone 3.9 | lnB 4.41 f 0.28 (0.09-0.60) | classical shape: f 0.27 < 0.47, P(faint<classical) 0.876
+Kallivayalil 2018, Patel 2020 long-term                              n=38 +cone 11.25 chance 5.45 p(sim) 0.0032, P(N>=11) 0.013 P(N>=12) 0.004 | -cone 3.9 | lnB 1.76 f 0.22 (0.03-0.58) | classical shape: f 0.22 < 0.43, P(faint<classical) 0.911
+Erkal and Belokurov 2020, Patel 2020 all; the rule                   n=36 +cone 9.25 chance 5.08 p(sim) 0.0210, P(N>=9) 0.054 P(N>=10) 0.021 | -cone 3.9 | lnB 0.27 f 0.16 (0.00-0.58) | classical shape: f 0.16 < 0.38, P(faint<classical) 0.945
+Vasiliev 2024 present members, Cerny 2026, own orbits: MAIN SAMPLE   n=35 +cone 8.25 chance 4.89 p(sim) 0.0423, P(N>=8) 0.101 P(N>=9) 0.043 | -cone 3.9 | lnB -0.01 f 0.14 (0.00-0.54) | classical shape: f 0.14 < 0.35, P(faint<classical) 0.951
+Battaglia 2022, with Tucana IV and Grus II                           n=34 +cone 7.25 chance 4.75 p(sim) 0.0912, P(N>=7) 0.184 P(N>=8) 0.087 | -cone 3.9 | lnB -0.11 f 0.13 (0.00-0.48) | classical shape: f 0.13 < 0.33, P(faint<classical) 0.953
+Vasiliev 2024 present and past, P above 0.2                          n=29 +cone 4.95 chance 3.87 p(sim) 0.2510, P(N>=4) 0.558 P(N>=5) 0.342 | -cone 3.9 | lnB -1.09 f 0.10 (0.00-0.49) | classical shape: f 0.10 < 0.29, P(faint<classical) 0.968
+main sample and three galaxies announced later                       n=38 +cone 8.25 chance 5.26 p(sim) 0.0665, P(N>=8) 0.141 P(N>=9) 0.066 | -cone 3.9 | lnB -0.38 f 0.11 (0.00-0.44) | classical shape: f 0.11 < 0.30, P(faint<classical) 0.962
+main sample, Hercules II and Pegasus VIII only                       n=37 +cone 8.25 chance 5.26 p(sim) 0.0665, P(N>=8) 0.141 P(N>=9) 0.066 | -cone 3.9 | lnB -0.33 f 0.12 (0.00-0.48) | classical shape: f 0.12 < 0.31, P(faint<classical) 0.961
+main sample without Leo IV and Pegasus IV                            n=33 +cone 6.33 chance 4.48 p(sim) 0.1540, P(N>=6) 0.284 P(N>=7) 0.147 | -cone 3.9 | lnB -0.93 f 0.10 (0.00-0.52) | classical shape: f 0.10 < 0.31, P(faint<classical) 0.968
+first version, 34 (Bootes V and Draco III lost)                      n=34 +cone 8.25 chance 4.73 p(sim) 0.0350, P(N>=8) 0.085 P(N>=9) 0.035 | -cone 3.9 | lnB -0.46 f 0.16 (0.00-0.66) | classical shape: f 0.15 < 0.40, P(faint<classical) 0.952
+main sample beyond 60 kpc                                            n=21 +cone 6.25 chance 3.29 p(sim) 0.0297, P(N>=6) 0.094 P(N>=7) 0.033 | -cone 0.9 | lnB 0.57 f 0.20 (0.01-0.58) | classical shape: f 0.20 < 0.45, P(faint<classical) 0.889
+main sample nearer than 60 kpc                                       n=14 +cone 2.00 chance 1.60 p(sim) 0.3892, P(N>=1) 0.827 P(N>=2) 0.493 | -cone 3.0 | lnB -0.60 f 0.19 (0.00-0.78) | classical shape: f 0.16 < 0.56, P(faint<classical) 0.893
+classical +cone 5.59 chance 1.72 p(sim) 0.0013 P(N>=5) 0.0160 P(N>=6) 0.0024
+new galaxies: [('hercules_2', 0.0, 0.19, 117), ('pegasus_8', 0.0, 0.17, 64), ('virgo_4', 0.0, 0.0, 93)]
+in the cone, main sample: [('tucana_4', 1.0), ('grus_2', 1.0), ('pegasus_4', 1.0), ('bootes_5', 1.0), ('leo_6', 0.84), ('crater_2', 1.0), ('leo_4', 0.92), ('canes_venatici_2', 0.25), ('canes_venatici_1', 1.0)]
+RESULT lists 12

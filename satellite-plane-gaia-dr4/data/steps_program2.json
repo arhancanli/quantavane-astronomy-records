@@ -1,0 +1,249 @@
+{
+"repaired": 1.487091922798319,
+"single": [
+[
+-0.0719155507452145,
+"tucana_3"
+],
+[
+-0.02652653439462682,
+"draco_2"
+],
+[
+-0.0002501717559439953,
+"segue_1"
+],
+[
+0.0007558686859301389,
+"cetus_2"
+],
+[
+-8.80855419733706e-05,
+"triangulum_2"
+],
+[
+0.0015973988449253795,
+"bootes_2"
+],
+[
+-4.84649858467634e-06,
+"ursa_major_2"
+],
+[
+4.437621639308276e-05,
+"segue_2"
+],
+[
+0.010439606207610197,
+"willman_1"
+],
+[
+0.0006441987745544608,
+"coma_berenices_1"
+],
+[
+-0.07213908641574829,
+"tucana_4"
+],
+[
+0.07361303431799726,
+"bootes_3"
+],
+[
+0.018171469671555585,
+"grus_2"
+],
+[
+-0.0185494610055299,
+"tucana_2"
+],
+[
+-0.0005003451668912362,
+"bootes_1"
+],
+[
+-0.3082849440773998,
+"delve_2"
+],
+[
+0.0002445078974186998,
+"eridanus_4"
+],
+[
+1.0097318262819162,
+"pegasus_4"
+],
+[
+0.796427013110117,
+"bootes_5"
+],
+[
+-0.00152171963885106,
+"ursa_major_1"
+],
+[
+-0.5747742253402812,
+"aquarius_2"
+],
+[
+0.03506283229638374,
+"leo_6"
+],
+[
+0.007502663769753504,
+"centaurus_1"
+],
+[
+-0.15480216030456617,
+"crater_2"
+],
+[
+-0.22976686654589962,
+"pictor_1"
+],
+[
+-0.004475350794459487,
+"grus_1"
+],
+[
+0.008676245320884846,
+"hercules_1"
+],
+[
+-0.012021613114896468,
+"antlia_2"
+],
+[
+-0.04822013025694627,
+"draco_3"
+],
+[
+0.004365146604030201,
+"hydra_2"
+],
+[
+1.098635875713355,
+"leo_4"
+],
+[
+-0.003083016406145056,
+"canes_venatici_2"
+],
+[
+-0.12994512907726286,
+"leo_5"
+],
+[
+-0.007622939243375093,
+"columba_1"
+],
+[
+-0.36266633080524,
+"bootes_4"
+],
+[
+0.5727961018988914,
+"canes_venatici_1"
+]
+],
+"names": {
+"hydrus_1": "Hydrus I",
+"carina_3": "Carina III",
+"reticulum_2": "Reticulum II",
+"carina_2": "Carina II",
+"pictor_2": "Pictor II",
+"smc": "SMC",
+"horologium_1": "Horologium I",
+"phoenix_2": "Phoenix II",
+"eridanus_3": "Eridanus III",
+"sagittarius_1": "Sagittarius",
+"lmc": "LMC",
+"ursa_minor_1": "Ursa Minor",
+"draco_1": "Draco",
+"sculptor_1": "Sculptor",
+"sextans_1": "Sextans",
+"carina_1": "Carina",
+"fornax_1": "Fornax",
+"leo_2": "Leo II",
+"leo_1": "Leo I",
+"delve_1": "DELVE 1",
+"kim_1": "Kim 1",
+"ursa_minor_2_euclid_ufss_dr1_1": "Ursa Minor II",
+"koposov_2": "Koposov 2",
+"balbinot_1": "Balbinot 1",
+"delve_7": "DELVE 7",
+"delve_5": "DELVE 5",
+"delve_4": "DELVE 4",
+"unions_2": "UNIONS 2",
+"hsc_1": "HSC 1",
+"delve_3": "DELVE 3",
+"smash_1": "SMASH 1",
+"unions_3": "UNIONS 3",
+"alice_1": "Alice",
+"des_3": "DES 3",
+"des_1": "DES 1",
+"delve_6": "DELVE 6",
+"kim_2": "Kim 2",
+"delve_8_gemini_1": "DELVE 8",
+"eridanus_5_euclid_ufss_dr1_3": "Eridanus V",
+"tucana_3": "Tucana III",
+"draco_2": "Draco II",
+"segue_1": "Segue 1",
+"cetus_2": "Cetus II",
+"triangulum_2": "Triangulum II",
+"bootes_2": "Bootes II",
+"ursa_major_2": "Ursa Major II",
+"segue_2": "Segue 2",
+"willman_1": "Willman 1",
+"coma_berenices_1": "Coma Berenices",
+"tucana_4": "Tucana IV",
+"bootes_3": "Bootes III",
+"grus_2": "Grus II",
+"tucana_5": "Tucana V",
+"tucana_2": "Tucana II",
+"bootes_1": "Bootes I",
+"virgo_2": "Virgo II",
+"delve_2": "DELVE 2",
+"eridanus_4": "Eridanus IV",
+"horologium_2": "Horologium II",
+"leo_minor_1": "Leo Minor I",
+"aquarius_3": "Aquarius III",
+"pegasus_4": "Pegasus IV",
+"virgo_1": "Virgo I",
+"reticulum_3": "Reticulum III",
+"bootes_5": "Bootes V",
+"ursa_major_1": "Ursa Major I",
+"carina_4": "Carina IV",
+"aquarius_4": "Aquarius IV",
+"aquarius_2": "Aquarius II",
+"bootes_6": "Bootes VI",
+"leo_6": "Leo VI",
+"centaurus_1": "Centaurus I",
+"phoenix_3": "Phoenix III",
+"crater_2": "Crater II",
+"pictor_1": "Pictor I",
+"grus_1": "Grus I",
+"hercules_1": "Hercules",
+"antlia_2": "Antlia II",
+"sextans_2": "Sextans II",
+"draco_3": "Draco III",
+"hydra_2": "Hydra II",
+"virgo_3": "Virgo III",
+"leo_4": "Leo IV",
+"canes_venatici_2": "Canes Venatici II",
+"leo_5": "Leo V",
+"pisces_2": "Pisces II",
+"columba_1": "Columba I",
+"bootes_4": "Bootes IV",
+"canes_venatici_1": "Canes Venatici I",
+"pegasus_3": "Pegasus III",
+"cetus_3": "Cetus III",
+"eridanus_2": "Eridanus II"
+},
+"n": 36,
+"first": 0.7974381054480322,
+"without": -1.09828555173664,
+"main": 1.8481960118431786,
+"without_bootes": 0.7308842692563546,
+"without_two": -0.47350404132074697
+}

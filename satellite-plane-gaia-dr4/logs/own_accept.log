@@ -1,0 +1,6 @@
+measured 58 ; DR4 accepted 42 ; DR3 accepted 34 ; published DR3 used for ['aquarius_2', 'aquarius_3', 'canes_venatici_2', 'columba_1', 'draco_3', 'hydra_2', 'leo_4', 'pictor_1']
+DR4 not accepted: ['bootes_4', 'bootes_6', 'carina_3', 'carina_4', 'cetus_3', 'eridanus_2', 'horologium_2', 'leo_5', 'leo_6', 'leo_minor_1', 'pegasus_3', 'pisces_2', 'reticulum_3', 'tucana_5', 'virgo_1', 'virgo_3']
+k1 own DR3 - published DR3 (errors of both, same stars, so below 1 expected; published error <0.1): n=32 rms pull 0.69 (ra) 0.75 (dec), median difference -0.0020 -0.0015 mas/yr; largest [('fornax_1', 2.9), ('sextans_1', 1.6), ('bootes_1', 1.6), ('sculptor_1', 1.5)]
+k1b the same with only the published error: n=32 rms pull 0.68 (ra) 0.82 (dec), median difference -0.0020 -0.0015 mas/yr; largest [('bootes_1', 2.1), ('fornax_1', 1.8), ('ursa_major_1', 1.8), ('sextans_1', 1.7)]
+k2 own DR4 - own DR3: n=34 rms pull 0.88 (ra) 1.00 (dec), median difference 0.0109 0.0017 mas/yr; largest [('centaurus_1', 2.5), ('triangulum_2', 2.3), ('cetus_2', 2.1), ('leo_1', 2.1)]
+own DR4 - del Pino DR4 uncorrected (both errors): n=41 rms pull 0.60 (ra) 0.61 (dec), median difference -0.0001 -0.0004 mas/yr; largest [('fornax_1', 2.8), ('sculptor_1', 1.9), ('cetus_2', 1.1), ('bootes_3', 1.1)]

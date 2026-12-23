@@ -1,0 +1,37 @@
+52 galaxies, 36 faint of the rule
+rule: n=36 room 4 | observed M 1.29, change of count 1.69, mean angle change -11.9 deg
+  chance: M -1.52 (16-84 -2.78..-0.07) share>=obs 0.038 | count share>=obs 0.032 | angle share<=obs 0.147
+  plane DR3 posterior  M 1.80 (16-84 -0.50..4.48) share<=obs 0.407 | power at 5 percent false alarm: M 0.62, count 0.50, angle 0.24 | AWAY power (chance below its 5 percent point) 0.48
+  plane f=0.3          M 1.36 (16-84 -0.53..3.37) share<=obs 0.490 | power at 5 percent false alarm: M 0.53, count 0.48, angle 0.23 | AWAY power (chance below its 5 percent point) 0.54
+  plane f=0.6          M 2.91 (16-84 0.97..4.98) share<=obs 0.212 | power at 5 percent false alarm: M 0.81, count 0.72, angle 0.26 | AWAY power (chance below its 5 percent point) 0.83
+RESULT step rule 4 1000
+without DELVE 2: n=35 room 4 | observed M 1.82, change of count 1.85, mean angle change -14.9 deg
+  chance: M -1.32 (16-84 -2.48..0.10) share>=obs 0.026 | count share>=obs 0.035 | angle share<=obs 0.025
+  plane DR3 posterior  M 1.47 (16-84 -0.58..3.87) share<=obs 0.557 | power at 5 percent false alarm: M 0.53, count 0.40, angle 0.22 | AWAY power (chance below its 5 percent point) 0.41
+  plane f=0.3          M 1.30 (16-84 -0.36..3.32) share<=obs 0.605 | power at 5 percent false alarm: M 0.50, count 0.46, angle 0.22 | AWAY power (chance below its 5 percent point) 0.50
+  plane f=0.6          M 2.88 (16-84 1.05..4.97) share<=obs 0.289 | power at 5 percent false alarm: M 0.81, count 0.72, angle 0.25 | AWAY power (chance below its 5 percent point) 0.83
+RESULT step without DELVE 2 4 1000
+without Bootes V: n=35 room 4 | observed M 0.59, change of count 1.49, mean angle change -9.2 deg
+  chance: M -1.41 (16-84 -2.42..-0.11) share>=obs 0.067 | count share>=obs 0.046 | angle share<=obs 0.152
+  plane DR3 posterior  M 1.35 (16-84 -0.58..3.69) share<=obs 0.354 | power at 5 percent false alarm: M 0.60, count 0.46, angle 0.24 | AWAY power (chance below its 5 percent point) 0.42
+  plane f=0.3          M 1.06 (16-84 -0.55..3.14) share<=obs 0.389 | power at 5 percent false alarm: M 0.53, count 0.45, angle 0.22 | AWAY power (chance below its 5 percent point) 0.51
+  plane f=0.6          M 2.73 (16-84 0.95..4.84) share<=obs 0.109 | power at 5 percent false alarm: M 0.85, count 0.73, angle 0.25 | AWAY power (chance below its 5 percent point) 0.83
+RESULT step without Bootes V 4 1000
+without Leo IV, Pegasus IV: n=34 room 5 | observed M -0.85, change of count 0.25, mean angle change -11.1 deg
+  chance: M -1.50 (16-84 -2.83..0.01) share>=obs 0.329 | count share>=obs 0.385 | angle share<=obs 0.041
+  plane DR3 posterior  M 1.51 (16-84 -0.60..3.83) share<=obs 0.128 | power at 5 percent false alarm: M 0.57, count 0.36, angle 0.34 | AWAY power (chance below its 5 percent point) 0.43
+  plane f=0.3          M 0.91 (16-84 -0.88..2.79) share<=obs 0.165 | power at 5 percent false alarm: M 0.46, count 0.34, angle 0.28 | AWAY power (chance below its 5 percent point) 0.44
+  plane f=0.6          M 2.06 (16-84 0.42..3.96) share<=obs 0.040 | power at 5 percent false alarm: M 0.72, count 0.58, angle 0.36 | AWAY power (chance below its 5 percent point) 0.73
+RESULT step without Leo IV, Pegasus IV 4 1000
+without the three: n=33 room 4 | observed M -1.16, change of count 0.03, mean angle change -8.3 deg
+  chance: M -0.95 (16-84 -2.05..0.37) share>=obs 0.562 | count share>=obs 0.472 | angle share<=obs 0.251
+  plane DR3 posterior  M 1.20 (16-84 -0.45..3.12) share<=obs 0.068 | power at 5 percent false alarm: M 0.47, count 0.27, angle 0.20 | AWAY power (chance below its 5 percent point) 0.40
+  plane f=0.3          M 1.06 (16-84 -0.44..2.81) share<=obs 0.056 | power at 5 percent false alarm: M 0.42, count 0.30, angle 0.23 | AWAY power (chance below its 5 percent point) 0.41
+  plane f=0.6          M 2.16 (16-84 0.56..3.84) share<=obs 0.015 | power at 5 percent false alarm: M 0.69, count 0.52, angle 0.30 | AWAY power (chance below its 5 percent point) 0.69
+RESULT step without the three 4 1000
+first run: n=34 room 5 | observed M 0.86, change of count 1.59, mean angle change -6.2 deg
+  chance: M -1.31 (16-84 -2.30..0.00) share>=obs 0.070 | count share>=obs 0.049 | angle share<=obs 0.267
+  plane DR3 posterior  M 1.21 (16-84 -0.53..3.49) share<=obs 0.408 | power at 5 percent false alarm: M 0.50, count 0.39, angle 0.22 | AWAY power (chance below its 5 percent point) 0.41
+  plane f=0.3          M 1.10 (16-84 -0.46..3.09) share<=obs 0.444 | power at 5 percent false alarm: M 0.48, count 0.38, angle 0.22 | AWAY power (chance below its 5 percent point) 0.54
+  plane f=0.6          M 2.80 (16-84 0.99..4.96) share<=obs 0.145 | power at 5 percent false alarm: M 0.81, count 0.69, angle 0.32 | AWAY power (chance below its 5 percent point) 0.83
+RESULT step first run 4 1000

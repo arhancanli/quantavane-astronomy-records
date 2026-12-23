@@ -1,0 +1,24 @@
+P DR3: 57 DR4: 45 faint DR4 35
+(a3)
+  classical DR3          n=10 ln B(plane/chance)=5.29  f=0.62 (68%: 0.39-0.82; 95%: 0.19-0.93) co-share 0.77
+  classical DR4          n=10 ln B(plane/chance)=4.19  f=0.55 (68%: 0.31-0.77; 95%: 0.14-0.92) co-share 0.74
+  faint DR3 (all)        n=47 ln B(plane/chance)=-0.95  f=0.12 (68%: 0.03-0.28; 95%: 0.00-0.54) co-share 0.68
+  faint DR3 (same as 4)  n=35 ln B(plane/chance)=-1.01  f=0.13 (68%: 0.03-0.31; 95%: 0.00-0.59) co-share 0.61
+  faint DR4              n=35 ln B(plane/chance)=0.11  f=0.15 (68%: 0.05-0.29; 95%: 0.00-0.54) co-share 0.72
+  all DR4                n=45 ln B(plane/chance)=4.17  f=0.22 (68%: 0.12-0.35; 95%: 0.06-0.51) co-share 0.78
+  faint DR4 under the plane model learnt from the classical DR3 alone: ln B = -0.54
+(a1)
+  classical DR3  n=10 possible  9 | +cone 5.6 (chance 1.7, whole numbers P(N>=5)=0.0153 P(N>=6)=0.0023) | -cone 1.0 | both 6.6 (chance 3.4)
+  classical DR4  n=10 possible  9 | +cone 5.6 (chance 1.7, whole numbers P(N>=5)=0.0164 P(N>=6)=0.0024) | -cone 1.3 | both 6.9 (chance 3.4)
+  faint DR3      n=47 possible 41 | +cone 9.6 (chance 7.1, whole numbers P(N>=9)=0.2738 P(N>=10)=0.1605) | -cone 5.6 | both 15.2 (chance 14.2)
+  faint DR4      n=35 possible 29 | +cone 8.3 (chance 4.9, whole numbers P(N>=8)=0.0994 P(N>=9)=0.0425) | -cone 3.2 | both 11.5 (chance 9.8)
+(a2)
+  classical  n=10 best +cone 6 at (l,b)=(187,11), 22 deg from the published normal; chance best 4.0, p=0.0473 | best both cones 7 at (3,30), p=0.1822
+  faint      n=35 best +cone 11 at (l,b)=(143,-7), 26 deg from the published normal; chance best 9.7, p=0.2243 | best both cones 17 at (320,3), p=0.1467
+  all        n=45 best +cone 15 at (l,b)=(175,2), 7 deg from the published normal; chance best 11.6, p=0.0387 | best both cones 22 at (320,3), p=0.0525
+(b) faint with DR3 and DR4: 35  power: TOWARDS|plane 0.57, AWAY|chance 0.49
+  M (the number)  observed 1.84 | chance -1.35 (16-84: -2.53 0.20) share of chance >= obs 0.025 | plane 1.84 (-0.15 3.85) share of plane <= obs 0.500
+  M claim         observed 0.82 | chance -3.00 (16-84: -4.59 -1.02) share of chance >= obs 0.035 | plane 1.24 (-1.55 4.33) share of plane <= obs 0.455
+  degrees         observed -10.60 | chance -0.95 (16-84: -12.57 10.49) share of chance >= obs 0.185 | plane -9.54 (-17.60 2.45) share of plane <= obs 0.540
+  95% point of chance 1.24, 5% point of plane -1.39 -> TOWARDS ; classical (not blind) M=-0.36
+  room: [('tucana_4', 30, 31), ('bootes_5', 30, 8), ('leo_6', 53, 29), ('bootes_4', 80, 86), ('canes_venatici_1', 21, 6)]
