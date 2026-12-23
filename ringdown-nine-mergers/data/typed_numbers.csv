@@ -1,0 +1,42 @@
+number,times,where from,test
+31,2,"LVK GWTC-5.0 tests paper, sect. 7.2",'Across all 31 events' in txt('2607.19293')
+2025,2,"January 2025: end of O4b, GWTC-5.0",
+0.07,4,LVK joint damping time (eq. 21),"re.search('220 = 0.07\\+0.06 .0.05 .21.',txt('2607.19293'))"
+0.06,2,"upper error of the same, 90%",'0.07+0.06' in txt('2607.19293')
+0.05,2,"lower error of the same, 90%",'0.07+0.06 −0.05' in txt('2607.19293')
+0.11,5,LVK joint value without GW250114; the same value is the target of the frozen rule,'0.11+0.09 −0.07' in txt('2607.19293') and '+0.11' in open(R+'rule_first_program.md').read()
+0.09,2,LVK errors: +0.11 (+0.09 -0.07) and GW250114 -0.01 (+0.10 -0.09),'0.11+0.09 −0.07' in txt('2607.19293') and '−0.01+0.10 −0.09' in txt('2607.19293')
+0.01,1,LVK value for GW250114,'−0.01+0.10 −0.09' in txt('2607.19293')
+0.10,1,LVK upper error for GW250114,'−0.01+0.10 −0.09' in txt('2607.19293')
+98.1,1,"LVK quantile of relativity, joint",'98.1% when multiplying the posteriors' in txt('2607.19293')
+16,1,"release date of the O4c strain, 16 December 2026",
+2026,2,dates,
+23,1,"date of the search for other work, 23 December 2026",
+34,2,power written down before the opening (score.py before the nine events were read); computed again here,abs(N['power again']['0.11']-.34)<.02
+2,5,"mode numbers, upper end of the prior, item (2), table layout",
+0,1,overtone number n=0,
+90,5,level of the intervals,
+10,6,start time 10 M; false alarm rate 10^-3 per year,"'third, from 10 M' in N"
+3,2,false alarm rate 10^-3 per year (rule of the first program); table layout,'1e-3 per year' in open(R+'rule_first_program.md').read()
+8,3,limit of the selection; signals per event in the second set and in the second program,"set(N['first, measured loudness']['n_per_event'])=={8} and set(N[N['second key']]['n_per_event'])=={8,9} and min(min(float(v['snr_below_isco']),float(v['snr_above_isco'])) for v in S.values() if v['chosen']=='yes')>=8"
+9,1,signals per event in the second program,max(N[N['second key']]['n_per_event'])==9
+19,1,rows of selection.csv,len(S)==19 and sum(v['chosen']=='yes' for v in S.values())==9
+7.87,1,"selection.csv, the two events that miss narrowly",S['GW250827_012757']['snr_below_isco']=='7.87' and S['GW250904_134952']['snr_above_isco']=='7.87'
+20,2,"lower end of the frequency band; detector files compared (10 events, 2 detectors, output of verify.py: all the same)",
+1000,1,upper end of the frequency band (model.py),'<1000' in open(R+'code/first/model.py').read()
+0.8,2,lower end of the priors (run.py),"'.8,-.8' in open(R+'code/first/run.py').read().replace(' ','')"
+0.4,1,prior of the frequency change in the second program (core.py),'<.4' in open(R+'code/second/core.py').read()
+14,3,control events; signals per event planned for the second program (seeds 0 to 13),len(N['controls first'])==14
+12,3,signals per event of the first set; events in Maynard (2026); pass mark of the control test (rule of the first program: at least 12 of the 15),"set(N['first, catalogue loudness']['n_per_event'])=={12}"
+0.3,1,change put into the simulated signals,"'first, +0.3 injected' in N"
+36,1,number of these signals,"N['first, +0.3 injected']['n_injections']==36"
+0.5,1,range of the mass ratios of the simulated signals (inject.py: cube root of a number from 0.125 to 1),"'uniform(.125,1)' in open(R+'code/first/inject.py').read()"
+1,4,upper end of the mass ratio; lower limit of the change; item (1),
+95,1,percentile in the frozen rule,'95% point' in open(R+'rule_first_program.md').read()
+1.645,1,frozen rule,'1.645' in open(R+'rule_first_program.md').read()
+1200,1,samples per event in the first combination (combine.py),'n=1200' in open(R+'code/first/combine.py').read()
+8960,1,samples per event of the first program,"all(len(v)==8960 for v in [np.load(R+'data/first_program_events.npz')[e] for e in N['first, single']])"
+4,1,section number,
+7,2,start time 7 M; events in Maynard (2026),"'third, from 7 M' in N"
+13,1,start time 13 M,"'third, from 13 M' in N"
+33,2,public LVK posteriors,"N['width, LVK public']['n']==33"

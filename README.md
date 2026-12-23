@@ -1,6 +1,6 @@
 # Astronomy records
 
-Finds made with public space-telescope data (Gaia DR4, TESS, WISE/NEOWISE), by Arhan Canli, Quantavane, Dubai. Everything here is a **preprint or a candidate: not peer reviewed**. Each folder says what is new, what others had already published, and what could still be wrong.
+Finds and measurements made with public data (Gaia DR4, TESS, WISE/NEOWISE, LIGO), by Arhan Canli, Quantavane, Dubai. Everything here is a **preprint or a candidate: not peer reviewed**. Each folder says what is new, what others had already published, and what could still be wrong.
 
 | Folder | What it is | State on 23 December 2026 |
 |---|---|---|
@@ -14,6 +14,7 @@ Finds made with public space-telescope data (Gaia DR4, TESS, WISE/NEOWISE), by A
 | [sudden-dust-two-stars](sudden-dust-two-stars) | Two quiet stars that suddenly began to glow in the infrared in 2017 and 2018: Gaia DR4 5524663853586024832 and TYC 3137-2851-1. Warm dust fits best; **a collision of rocky bodies is one possible cause and is not proven**; one star may be young, the other may have an unseen companion | preprint, [doi:10.5281/zenodo.25576054](https://doi.org/10.5281/zenodo.25576054); found again by a second program among 42 positions without names; visible light seen by Gaia and from the ground |
 | [ladder-dr4](ladder-dr4) | The Hubble constant when the new Gaia DR4 parallaxes are put into the Milky Way step of the published SH0ES 2022 ladder and everything else is left unchanged: **72.7 +- 1.0** (72.5 to 73.1) against 73.0 with DR3. The new parallaxes alone do not remove the disagreement with the early universe (67.4 +- 0.5). One step redone, not a new ladder | preprint, [doi:10.5281/zenodo.25576948](https://doi.org/10.5281/zenodo.25576948); two programs, answer sealed until the controls passed; the evidence against it is in the paper |
 | [direction-test-wide-pairs](direction-test-wide-pairs) | **UNDER CORRECTION, see below.** A test of one form of MOND, a rival of dark matter: do 59,544 wide pairs of stars move differently along and across the Milky Way's pull? The effect that QUMOND predicts is **disfavoured at 2.7 to 3.5 standard errors, not excluded**; Newton's law fits. The case is not a strong one, and the paper says why | preprint; rule fixed before the result was opened; an error found afterwards by our own second program was repaired and is described |
+| [ringdown-nine-mergers](ringdown-nine-mergers) | Does the ringing of new black holes fade as Einstein's theory says? Nine mergers released on 16 December 2026: the fading time is changed by **+0.03 +- 0.11** (second program +0.09 +- 0.10). Agrees with relativity and also with the small excess that LIGO-Virgo-KAGRA reported (+0.07): **undecided**, by the rule written down beforehand | preprint; the way the second program combines its samples was changed after opening, both values are given; the LVK's own test will replace this one |
 | [oldest-star](oldest-star) | A bright giant with about 1/12,000 of the Sun's metals | candidate note; colour-based values were in print since 2024, the first support from a spectrum is new |
 
 ## How it was done

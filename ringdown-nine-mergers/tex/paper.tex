@@ -1,0 +1,108 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}\usepackage{newtxtext,newtxmath}\usepackage[margin=2.1cm]{geometry}\usepackage{graphicx,booktabs,natbib,xcolor,microtype}
+\usepackage[colorlinks,allcolors=blue!50!black]{hyperref}
+\bibpunct{(}{)}{;}{a}{}{,}
+\setlength{\parskip}{2pt}\newcommand{\dt}{\delta\tau}
+\input{numbers.tex}
+\makeatletter\newcommand{\rawinput}[1]{\@@input #1 }\makeatother
+\title{\bfseries The damping time of the main ringdown tone\\in nine new black hole mergers}
+\author{Arhan Canli\\[2pt]\normalsize Quantavane, Dubai, United Arab Emirates\\\normalsize\href{mailto:arhan@quantavane.com}{arhan@quantavane.com}}
+\date{23 December 2026. Preprint, not peer reviewed.}
+\begin{document}
+\maketitle
+\begin{abstract}\noindent
+After two black holes merge, the new black hole rings and falls silent. Relativity fixes how fast its main tone fades once the mass and the spin are known. In 31 events up to January 2025 the LIGO--Virgo--KAGRA collaboration (LVK) found that the tone seems to fade slightly too slowly, with a fractional change of the damping time of $\dt=+0.07^{+0.06}_{-0.05}$. We measured the same quantity in nine mergers of the last part of the fourth observing run. Their data were released on 16 December 2026 and are not in that result. Taken together, and corrected for the lean that the method shows for simulated signals which obey relativity, they give $\dt=$ \nFirst{} (one standard deviation, with the uncertainty of the lean included). A second, separately written program gives \nSecond{}; in the form fixed beforehand, which turned out to be unstable, it gave \nFrozen{}. The result agrees with relativity and also with the LVK value, so the small excess is neither confirmed nor excluded. It rests on two events that pull in opposite directions, and for exactly these two the LVK reports that the measured spins depend somewhat on the waveform. By the rule fixed before the events were opened the verdict is ``undecided''. The chance to recognise a true change of $+0.11$ had been put at 34 per cent beforehand.
+\end{abstract}
+
+\section{The question}
+The remnant of a merger rings in a set of damped tones whose frequencies and damping times depend only on its mass and spin \citep{Berti2006}. The LVK tests this with a waveform in which the frequency and the damping time of the main tone ($\ell=m=2$, $n=0$) may differ from relativity by fractions $\delta f$ and $\dt$ \citep{Brito2018,Ghosh2021}. For 31 events up to January 2025 the product of the posteriors gives $\dt=+0.07^{+0.06}_{-0.05}$, and $+0.11^{+0.09}_{-0.07}$ without the very loud GW250114 (90\% intervals). Relativity lies at the 98.1\% quantile. The LVK calls for more events and for studies with simulated signals, and names noise, waveform errors, the small number of events, priors and selection as possible causes \citep{GWTC5TGR}. We ask whether the excess comes back in events which that result does not contain.
+
+\section{Events and data}
+The events are fixed by a rule. They are in GWTC-6.0 \citep{GWTC6}, their false alarm rate is at most $10^{-3}$ per year, both LIGO detectors took part, and the signal is at least 8 times as strong as the noise both below and above the frequency of the last stable orbit of the final hole. We computed this split from the catalogue masses and loudness. Of the 19 candidates that are loud enough in total, nine pass (Table~\ref{tab}), and none of the nine was dropped. The loudest event, GW250207\_115645, is not among the candidates: the catalogue lists it without Hanford, and the LVK has already published this test for it \citep{GW250207}.
+
+One weak point must be stated: the split was computed with one noise curve for all events, that of the Livingston detector at the time of GW250114, and not with the noise of each event. GW250827\_012757 and GW250904\_134952 miss the limit narrowly, with 7.87. With these two and the next two near misses added, the joint value of the second program, with the same correction, becomes \nNear{}.
+
+We used the public strain of the two LIGO detectors \citep{OpenData}. For the nine events and GW250114 it was read twice from the public files by separate programs. All 20 detector files agree sample by sample, have no gaps, and have all data-quality marks set.
+
+\section{Three measurements}
+\textit{First program.} The signal is the main mode of IMRPhenomXAS \citep{Pratten2020} in the implementation of \citet{Edwards2024}. After the peak it is multiplied by a factor that changes its frequency and damping smoothly, with switch-on times read off the LVK's public model. The fit uses 20 to 1000 Hz of both detectors with free amplitude, phase and arrival time in each. The priors follow the LVK: uniform in the component masses, isotropic spins, uniform in volume, and $\delta f$ and $\dt$ flat from $-0.8$ to 2.
+
+\textit{Second program.} It was written separately, works in the time domain with its own estimate of the noise and its own table of the tones of a rotating black hole, and uses another waveform, IMRPhenomT \citep{Estelles2021}. The frequency and the damping time of its ringdown part are set free after the peak ($\dt$ from $-0.8$ to 2, $\delta f$ within $\pm 0.4$).
+
+\textit{Third method: the damped tone alone.} The second program also fits a single damped tone to the data that begin 10 $M$ after the peak ($M$ is the mass of the final hole in units of time). The expected frequency and damping time come only from the data before that moment. This does not depend on how the merger itself is described, but it uses a much weaker signal.
+
+All three use the same data, and the programs were written with the same AI system (see the acknowledgements). They are separate, but not independent measurements.
+
+\textit{Controls.} For 14 of 14 earlier events the median of the first program lies inside the 90\% interval of the LVK (the rule asked for 12). For GW250114, where the LVK finds $-0.01^{+0.10}_{-0.09}$, the two programs give \nCtlA{} and \nCtlB{} (here and below, brackets are 90\% intervals), and the damped tone alone gives \nCtlC{}. On average the missing higher tones and precession matter little: \nWaveN{} simulated signals without noise were made both with our waveform and with SEOBNRv4PHM, which contains them \citep{Ossokine2020}, and the difference in $\dt$ is \nWave{}.
+
+\section{The lean of the method}
+As in the joint result of the LVK, the nine posteriors in ($\delta f,\dt$) are multiplied, and we take the median of $\dt$. To see what this gives when relativity is true, we added simulated signals to real noise from the few minutes around each event and analysed them in the same way. For the first program these are \nNinjA{} signals (12 per event) as loud as the catalogue says, and \nNinjB{} (8 per event) as loud as in our own fits, which is quieter for some events. The second program has \nNinjC{} (8 or 9 per event) at the loudness of its own fits; 14 per event were planned. One more was left out because its fit had failed. Drawing one signal per event gives a simulated catalogue (Figure~\ref{fig:cats}a).
+
+These catalogues do not centre on zero. The mean, which we call the lean, is \nLeanA{} and \nLeanB{} for the two sets of the first program and \nLeanC{} for the second. The scatter is \nScatA{}, \nScatB{} and \nScatC{}. \textbf{The raw joint interval is too narrow:} for the first program the nominal 90\% interval contains the true value in only \nCoverA{}\% of the simulated catalogues, for single events in \nCovSA{}\% and \nCovSB{}\%. For the second program the numbers are \nCoverC{}\% and \nCovSC{}\%. We therefore quote only corrected values, that is, the median minus the lean. The error is the scatter and the uncertainty of the lean added in quadrature.
+
+About two thirds of the lean comes from the priors on masses and spins. If the posteriors of the first program are weighted to the population from which the simulated signals were drawn, the lean falls from \nLeanAs{} to \nPopA{} and from \nLeanBs{} to \nPopB{}, and the corrected value stays at \nPopFirst{}. That such priors shift tests of relativity is known \citep{Payne2023}. Subtracting a mean is fair, because a simulated change of $+0.3$ (36 signals) raises the result by \nResp{}. It holds only for the assumed population: mass ratios from 0.5 to 1, mostly near 1, and small aligned spins.
+
+\begin{table}[t]\centering\small
+\caption{The nine events. Loudness (signal-to-noise ratio) from the catalogue and from the fit of the first program; $\dt$ is the median with the 90\% interval as measured, not corrected. Only the last line is corrected.}\label{tab}\vspace{3pt}
+\renewcommand{\arraystretch}{1.32}\begin{tabular}{lccccc}\toprule
+ & \multicolumn{2}{c}{loudness} & \multicolumn{3}{c}{change of the damping time $\dt$}\\
+Event & catalogue & our fit & first program & second program & damped tone, 10 $M$\\\midrule
+\rawinput{tab_events.tex}\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]\centering\includegraphics[width=\textwidth]{fig_events.pdf}
+\caption{(a) The nine events in the three measurements, as measured. (b) The nine together, corrected for the lean, with one standard deviation (the LVK interval was scaled to it). Filled: the values we quote and the LVK result for earlier events. Open: other versions, which are discussed in the text.}\label{fig:events}\end{figure}
+
+\section{Result}
+The first program gives $\dt=$ \nFirst{}. With the quieter signals the correction is larger and the value is \nFirstM{}. The second program gives \nSecond{}. Of the simulated relativity catalogues, \nShareA{}\%, \nShareB{}\% and \nShareC{}\% lie at or above the measured value. Running the nine events again so that the tails of their posteriors are well filled changes the first program's value only to \nFillA{}.
+
+\textit{The rule.} Before any of the nine events was analysed we wrote down that the excess ``comes back'' if the raw joint value of the first program is above the 95\% point of its relativity catalogues, and that an excess of $+0.11$ is ``disfavoured'' if the corrected value lies more than 1.645 times the scatter below $+0.11$. Neither is the case, so the verdict is \textbf{undecided}. The chance of ``comes back'' for a true change of $+0.11$ was computed before opening: 34\%. Our nine events are too few and too quiet to decide the question.
+
+\textit{Changes made after opening.} There are two. (1) The first program at first combined 1200 randomly drawn samples per event. Twelve such draws give raw values between \nDrawLo{} and \nDrawHi{}, so we now use all 8960. (2) The second program was to combine its posterior samples directly. In the frozen form this gives \nFrozen{}, and only \nShareF{}\% of its relativity catalogues are as high; by the rule of the first program that would count as ``comes back''. The joint value is decided where the posteriors of the two most different events overlap, in thin tails with few samples; if the chains of samples are drawn again, the frozen kind of product moves by \nWalkP{}. We therefore ran the nine events and all simulated signals again with a flattened likelihood that fills the tails. This brings the movement down to \nWalkF{} and gives the value we quote. The reader should know that this choice was made with the results in view, and that it lowered the value.
+
+\textit{The damped tone alone} gives \nTten{} from 10 $M$, and only \nTtenShare{}\% of the relativity catalogues (up to \nTtenHi{}\% within the uncertainty of the simulations) are as high. We do not read this as a deviation, because the method is not stable. From 7 $M$ it gives \nTseven{}, from 13 $M$ \nTthirteen{}, and from 10 $M$ without GW250331\_013448 \nTtenX{}. The lean that must be subtracted at 10 $M$, \nLeanT{}, is as large as the result.
+
+\textit{Two events pull in opposite directions.} GW250331\_013448 is high and GW250727\_180329 is low, in all three measurements. Without the first, the joint value is \nOutA{} (first program) and \nOutC{} (second); without the other it is \nOutB{} and \nOutD{}; without both, \nOutE{} and \nOutF{}. So the joint value rests on two events that nearly cancel. A disagreement of this size among the nine occurs in \nClashA{}\% to \nClashB{}\% of the relativity catalogues of the first program and in \nClashC{}\% of those of the second. We found no defect in the data: neither event is in the LVK's list of events with glitches, and the signs stay the same with a third waveform, SEOBNRv4 \citep[\nWaveS{} and \nWaveT{};][]{Bohe2017}. For GW250727\_180329 one detector alone is not enough for a deviation: Hanford gives \nOneH{} and Livingston \nOneL{}.
+
+There is a warning, however. The LVK names six events of this part of the run whose masses or spins come out differently with different waveforms \citep{GWTC6}. Of our nine events exactly these two are among the six: GW250331\_013448 (marginally) for the spin along the orbital axis, GW250727\_180329 for the precession, which our waveforms do not contain. The LVK also finds that GW250727\_180329 prefers unequal masses, while most of our simulated signals have nearly equal ones. A waveform without precession can produce a false change of the ringdown when the real signal has it \citep{Pompili2025}. The two outliers may therefore come from the description of the signal and not from the black holes. An analysis with a precessing waveform can show it.
+
+\begin{figure}[t]\centering\includegraphics[width=.96\textwidth]{fig_cats.pdf}
+\caption{(a) Joint values of simulated catalogues in which relativity is true, before the correction. Dashed: the values measured in the nine events. (b) Median against width for single events: simulated signals of the first program and the public posteriors of the LVK.}\label{fig:cats}\end{figure}
+
+\section{Why wide posteriors sit high}
+In the LVK events the wider posteriors have the higher medians, as \citet{Zhang2026} noted. The same happens when relativity is true (Figure~\ref{fig:cats}b): in our \nNinjA{} simulated signals the mean median is \nThirdLo{}, \nThirdMid{} and \nThirdHi{} in the narrow, middle and wide third, and the rank correlation is \nRankGr{} (\nRankLvk{} for 33 public LVK posteriors). So this trend needs no new physics. It comes mostly from the priors on masses and spins (Section 4) and from the scale: $\dt$ cannot fall below $-1$ but is open upwards. With a prior that is flat in the damping rate instead of the damping time, the mean median of the 33 LVK posteriors changes from \nMeanLvk{} $\pm$ \nMeanLvkE{} to \nRateLvk{} $\pm$ \nRateLvkE{}. This does not remove the joint excess of the LVK, which is a product of posteriors and not a mean of medians, and our lean must not be carried over to the LVK's program, which has been tested with simulated signals of its own \citep{GWTC4TGR}. The LVK itself notes that its quieter events raise the joint value and that selection may favour long damping times.
+
+\section{Limits and other work}
+The error is wide: the difference between relativity and $+0.07$ is smaller than one standard deviation. Both programs leave out higher tones and precession, and the simulated signals from which the lean was measured contain neither. The finite number of samples alone moves the joint value of the first program by about \nWalk{}; the simulated signals carry the same noise, so it is part of the quoted error.
+
+On 23 December 2026 we found no other test of the damping time in these nine events on arXiv, in the DataCite index or on GitHub. The LVK has announced its own tests of relativity for GWTC-6.0; they had not appeared. They can use a waveform with precession and more events, and should replace this note. \citet{Maynard2026}, posted the same day, tests the frequency (not the damping time) in 7 and 12 loud events of the third and fourth runs. We could read only its description, which names one of them, so an overlap in events is possible.
+
+\section*{Data and code}
+The posterior samples of both programs for the events and the simulated signals, the tables, the two rules and the code are published with this paper. A script computes the joint values from the samples, and another compares every number in the text with the files.
+
+\section*{Acknowledgements}
+This research has made use of data or software obtained from the Gravitational Wave Open Science Center (gwosc.org), a service of the LIGO Scientific Collaboration, the Virgo Collaboration, and KAGRA. This material is based upon work supported by NSF's LIGO Laboratory which is a major facility fully funded by the National Science Foundation, as well as the Science and Technology Facilities Council (STFC) of the United Kingdom, the Max-Planck-Society (MPS), and the State of Niedersachsen/Germany for support of the construction of Advanced LIGO and construction and operation of the GEO600 detector. Additional support for Advanced LIGO was provided by the Australian Research Council. Virgo is funded, through the European Gravitational Observatory (EGO), by the French Centre National de Recherche Scientifique (CNRS), the Italian Istituto Nazionale di Fisica Nucleare (INFN) and the Dutch Nikhef, with contributions by institutions from Belgium, Germany, Greece, Hungary, Ireland, Japan, Monaco, Poland, Portugal, Spain. KAGRA is supported by Ministry of Education, Culture, Sports, Science and Technology (MEXT), Japan Society for the Promotion of Science (JSPS) in Japan; National Research Foundation (NRF) and Ministry of Science and ICT (MSIT) in Korea; Academia Sinica (AS) and National Science and Technology Council (NSTC) in Taiwan.
+
+The work was done with the help of Claude (Anthropic), an AI system, which carried out the searches, wrote the analysis code including the second program, inspected the results, and made the figures and the draft of the text, under the author's direction. The author is responsible for the content.
+
+\begin{thebibliography}{}\setlength{\itemsep}{0pt}\small
+\bibitem[Berti et~al.(2006)]{Berti2006} Berti, E., Cardoso, V., \& Will, C. M. 2006, PhRvD, 73, 064030
+\bibitem[Boh\'e et~al.(2017)]{Bohe2017} Boh\'e, A., Shao, L., Taracchini, A., et~al. 2017, PhRvD, 95, 044028 (arXiv:1611.03703)
+\bibitem[Brito et~al.(2018)]{Brito2018} Brito, R., Buonanno, A., \& Raymond, V. 2018, PhRvD, 98, 084038
+\bibitem[Edwards et~al.(2023)]{Edwards2024} Edwards, T. D. P., Wong, K. W. K., Lam, K. K. H., et~al. 2023, ripple: Differentiable and Hardware-Accelerated Waveforms for Gravitational Wave Data Analysis, arXiv:2302.05329
+\bibitem[Estell\'es et~al.(2020)]{Estelles2021} Estell\'es, H., Ramos-Buades, A., Husa, S., et~al. 2020, IMRPhenomTP: A phenomenological time domain model for dominant quadrupole gravitational wave signal of coalescing binary black holes, arXiv:2004.08302
+\bibitem[Ghosh et~al.(2021)]{Ghosh2021} Ghosh, A., Brito, R., \& Buonanno, A. 2021, PhRvD, 103, 124041
+\bibitem[LVK(2026a)]{GWTC4TGR} LIGO Scientific Collaboration, Virgo Collaboration, \& KAGRA Collaboration (LVK) 2026a, GWTC-4.0: Tests of General Relativity. III. Tests of the Remnants, arXiv:2603.19021
+\bibitem[LVK(2026b)]{GW250207} LVK 2026b, GW240925 and GW250207: Astrophysical Calibration of Gravitational-wave Detectors, arXiv:2605.11703
+\bibitem[LVK(2026c)]{GWTC5TGR} LVK 2026c, GWTC-5.0: Tests of General Relativity, arXiv:2607.19293; posteriors: Zenodo, doi:10.5281/zenodo.21454847
+\bibitem[LVK(2026d)]{GWTC6} LVK 2026d, GWTC-6.0: Observations Up to the End of the Fourth LIGO-Virgo-KAGRA Observing Run, arXiv:2612.23563
+\bibitem[LVK(2026e)]{OpenData} LVK 2026e, Open Data from LIGO, Virgo, and KAGRA through the End of the Fourth Observing Run, arXiv:2612.24172
+\bibitem[Maynard(2026)]{Maynard2026} Maynard, D. 2026, Gravitational Geodes in a Partially Ordered Multiverse, Part 05, Zenodo, doi:10.5281/zenodo.25562004
+\bibitem[Ossokine et~al.(2020)]{Ossokine2020} Ossokine, S., Buonanno, A., Marsat, S., et~al. 2020, PhRvD, 102, 044055 (arXiv:2004.09442)
+\bibitem[Payne et~al.(2023)]{Payne2023} Payne, E., Isi, M., Chatziioannou, K., \& Farr, W. M. 2023, PhRvD, 108, 124060
+\bibitem[Pompili et~al.(2025)]{Pompili2025} Pompili, L., Maggio, E., Silva, H. O., \& Buonanno, A. 2025, Parametrized spin-precessing inspiral-merger-ringdown waveform model for tests of general relativity, arXiv:2504.10130
+\bibitem[Pratten et~al.(2020)]{Pratten2020} Pratten, G., Husa, S., Garc\'ia-Quir\'os, C., et~al. 2020, PhRvD, 102, 064001 (arXiv:2001.11412)
+\bibitem[Zhang(2026)]{Zhang2026} Zhang, Q. 2026, Where Is the Ringdown Damping-Time Tension? A Chronological Split of the GWTC-5.0 pSEOBNR Test, Zenodo, doi:10.5281/zenodo.25289369
+\end{thebibliography}
+\end{document}

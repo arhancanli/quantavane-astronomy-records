@@ -1,0 +1,30 @@
+"""numbers.json -> tex/numbers.tex (every measured number of the paper), tex/tab_events.tex, and the small tables events.csv, joint.csv, injections.csv"""
+import json,os,csv
+R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))+'/'; N=json.load(open(R+'data/numbers.json')); S={r['event']:r for r in csv.DictReader(open(R+'data/selection.csv'))}
+s=lambda v,d=2: f'${v:+.{d}f}$'; p=lambda v,d=2: f'{v:.{d}f}'; pc=lambda v: f'{100*v:.0f}'; iv=lambda x,d=2: f'${x[1]:+.{d}f}$ [${x[0]:+.{d}f}$, ${x[2]:+.{d}f}$]'
+pm=lambda o,d=2: f"${o['corrected']:+.{d}f}\\pm{o['error']:.{d}f}$"; pe=lambda o,d=3: f"${o['lean']:+.{d}f}\\pm{o['lean_error']:.{d}f}$"
+A,B=N['first, catalogue loudness'],N['first, measured loudness']; C=N[N['second key']]; F=N['second, frozen way']; T7,T10,T13,T10x=(N['third, from %s'%k] for k in ('7 M','10 M','13 M','10 M, without GW250331')); W=N; ev=list(N['first, single'])
+def macros():
+    m=dict(First=pm(A),FirstM=pm(B),Second=pm(C),Frozen=pm(F),LeanA=pe(A),LeanB=pe(B),LeanC=pe(C),LeanAs=s(A['lean'],3),LeanBs=s(B['lean'],3),ScatA=p(A['scatter']),ScatB=p(B['scatter']),ScatC=p(C['scatter']),ShareA=pc(A['share_at_or_above']),ShareB=pc(B['share_at_or_above']),ShareC=pc(C['share_at_or_above']),ShareF=pc(F['share_at_or_above']),
+     CoverA=pc(A['raw_joint_interval_contains_truth']),CoverB=pc(B['raw_joint_interval_contains_truth']),CoverC=pc(C['raw_joint_interval_contains_truth']),CovSA=pc(A['raw_single_interval_contains_truth']),CovSB=pc(B['raw_single_interval_contains_truth']),CovSC=pc(C['raw_single_interval_contains_truth']),
+     NinjA=A['n_injections'],NinjB=B['n_injections'],NinjC=C['n_injections'],Tseven=pm(T7),Tten=pm(T10),Tthirteen=pm(T13),TtenX=pm(T10x),TtenShare=pc(T10['share_at_or_above']),TtenHi=pc(T10['share_range'][1]),LeanT=pe(T10,2),
+     DrawLo=s(N['first, 1200 samples only, twelve draws']['low']),DrawHi=s(N['first, 1200 samples only, twelve draws']['high']),Walk=p(N['first, sampling error (walkers drawn again)']),
+     PopA=s(N['first, catalogue loudness, population prior']['lean'],3),PopB=s(N['first, measured loudness, population prior']['lean'],3),PopFirst=pm(N['first, catalogue loudness, population prior']),RateShift=s(N['first, prior flat in the damping rate']-A['x'][1],3),
+     ThirdLo=s(N['width, gr']['thirds'][0]),ThirdMid=s(N['width, gr']['thirds'][1]),ThirdHi=s(N['width, gr']['thirds'][2]),MeanGr=s(N['width, gr']['mean']),MeanGrE=p(N['width, gr']['error']),RankGr=p(N['width, gr']['rank']),RankLvk=p(N['width, LVK public']['rank']),MeanLvk=s(N['width, LVK public']['mean']),MeanLvkE=p(N['width, LVK public']['error']),RateLvk=s(N['width, LVK public, rate prior']['mean']),RateLvkE=p(N['width, LVK public, rate prior']['error']),RateGr=s(N['width, gr, rate prior']['mean']),RateGrE=p(N['width, gr, rate prior']['error']),
+     Resp=p(N['first, +0.3 injected']['lean']-A['lean']),WaveN=N['waveform']['n'],Wave=f"${N['waveform']['shift']:+.3f}\\pm{N['waveform']['error']:.3f}$",
+     OutA=pm(N['first without GW250331']),OutB=pm(N['first without GW250727_180329']),OutC=pm(N['second without GW250331']),OutD=pm(N['second without GW250727_180329']),OutE=pm(N['first without both']),OutF=pm(N['second without both']),ClashA=pc(N['clash, first, catalogue loudness']['share']),ClashB=pc(N['clash, first, measured loudness']['share']),ClashC=pc(N['clash, second']['share']) if 'clash, second' in N else '??',
+     OneH=iv(N['second, one detector'][ev[3]+' H1']),OneL=iv(N['second, one detector'][ev[3]+' L1']),WaveS=s(N['second, one detector'][ev[0]+' E'][1]),WaveT=s(N['second, one detector'][ev[3]+' E'][1]),
+     CtlA=iv(N['GW250114']['first']),CtlB=iv(N['GW250114']['second']),CtlC=iv(N['GW250114']['third']),Near=s(N['second, nine and four near misses'][1]-C['lean']),
+     FillA=pm(N['first, filled events, plain signals']),WalkFA=p(N['first, sampling error, filled']),
+     WalkP=p(N['second, sampling error, plain']),WalkF=p(N['second, sampling error, filled']),PlainB=pm(N['second, plain both']))
+    if 'extra macros' in N: m.update(N['extra macros'])
+    return m
+def tex(): return ''.join(f'\\newcommand{{\\n{k}}}{{{v}}}\n' for k,v in macros().items())
+def table():
+    r=[]; f=lambda v: f'${v[1]:+.2f}^{{+{v[2]-v[1]:.2f}}}_{{-{v[1]-v[0]:.2f}}}$'
+    for e in ev: r.append(e.replace('_','\\_')+' & '+' & '.join([S[e]['catalogue_snr'],p(N['first, loudness'][e],1)]+[f(N[k][e]) for k in ('first, single','second, single','third, single')])+r' \\')
+    r.append(r'\midrule nine together, corrected ($1\sigma$) & & & '+' & '.join([pm(A),pm(C),pm(T10)])+r' \\'); return '\n'.join(r)+'\n'
+if __name__=='__main__':
+    open(R+'tex/numbers.tex','w').write(tex()); open(R+'tex/tab_events.tex','w').write(table()); w=lambda n,rows: csv.writer(open(R+'data/'+n,'w'),lineterminator='\n').writerows(rows); q=lambda k,e:[f'{v:.3f}' for v in N[k][e]]
+    w('events.csv',[['event','catalogue_snr','snr_first_program','snr_second_program']+[f'{a}_dtau_{b}' for a in ('first','second','damped_tone_10M') for b in ('p05','p50','p95')]+[f'first_dfreq_{b}' for b in ('p05','p50','p95')]]+[[e,S[e]['catalogue_snr'],'%.1f'%N['first, loudness'][e],'%.1f'%N['second, loudness'][e]]+q('first, single',e)+q('second, single',e)+q('third, single',e)+q('first, single dfreq',e) for e in ev])
+    K=[k for k,v in N.items() if isinstance(v,dict) and 'corrected' in v and '+0.3' not in k]; w('joint.csv',[['version','raw_p05','raw_p50','raw_p95','lean','error_of_lean','scatter_of_relativity_catalogues','corrected','error_1sigma','share_of_relativity_catalogues_at_or_above','n_injections','raw_90pct_interval_contains_truth_joint','same_single','verdict_of_the_frozen_rule']]+[[k]+[f'{v:.3f}' for v in N[k]['x']+[N[k][j] for j in ('lean','lean_error','scatter','corrected','error','share_at_or_above')]]+[N[k]['n_injections']]+['%.2f'%N[k][j] for j in ('raw_joint_interval_contains_truth','raw_single_interval_contains_truth')]+[N[k]['verdict'] if 'without' not in k else ''] for k in K]); print('written',len(macros()),'macros,',len(K),'joint versions')
