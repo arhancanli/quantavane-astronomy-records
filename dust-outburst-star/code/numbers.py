@@ -1,4 +1,9 @@
-import numpy as np,json,csv,math,sys; sys.path.insert(0,'..'); from judge import arr
+import numpy as np,json,csv,math,sys
+# Gaia DR4 zero points (catalogue magnitude + 2.5 log10 of the catalogue flux). Version 1 used those of DR3 by mistake: 25.687, 25.339, 24.748.
+Z=dict(G=25.6237,BP=25.3313,RP=24.7747)
+BC_G=+0.042   # bolometric correction that Gaia DR4 gives for this star (bc_flame): M_bol = M_G + BC_G. Version 1 had -0.06.
+def arr(lc,B):
+    t,f,e=(np.array(x,float) for x in lc[B]); k=np.isfinite(t)&np.isfinite(f)&(f>0)&np.isfinite(e); return t[k],Z[B]-2.5*np.log10(f[k]),1.0857*e[k]/f[k]
 from scipy.optimize import brentq,curve_fit; import matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
 PX=1.375; ZP=json.load(open('data/zp.json')); yy,xx=np.mgrid[:241,:241]; E,N=-(xx-120)*PX,(yy-120)*PX; F0={1:309540.,2:171787.}; O={}; rng=np.random.default_rng(3)
 sky=[p for p in rng.uniform(-105,105,(400,2)) if np.hypot(*p)>18 and np.hypot(p[0]+12,p[1]-55)>40][:120]
@@ -7,7 +12,7 @@ for b in (1,2):
     z=np.load(f'data/diff{b}.npz'); t=z['t']; v=np.array([amp(d,(0,0)) for d in z['D']]); e=np.array([1.48*np.median(abs(np.array([amp(d,p) for p in sky]))) for d in z['D']]); k=F0[b]*10**(-.4*ZP[str(b)]); O[b]=(t,v*k,np.hypot(e*k,.03*abs(v*k)))
 t=O[1][0]; r=lambda T:(4.603/3.353)**3*np.expm1(14387.8/4.603/T)/np.expm1(14387.8/3.353/T)
 D=1850*3.0857e16; Ls=3.828e26; def_=0
-G=json.load(open('data/lcg/6055847232492977408.json')); tg,mg,eg=arr(G,'G'); quiet=tg<3340; g0=np.median(mg[quiet]); MG=g0-5*math.log10(185.)-.878; Teff=5710.; Lst=10**(-.4*(MG-.06-4.74)); print('quiet G %.3f scatter %.4f n %d | M_G %.2f L*=%.1f Lsun R*=%.2f Rsun'%(g0,1.48*np.median(abs(mg[quiet]-g0)),quiet.sum(),MG,Lst,math.sqrt(Lst)*(5772/Teff)**2))
+G=json.load(open('data/lcg/6055847232492977408.json')); tg,mg,eg=arr(G,'G'); quiet=tg<3340; g0=np.median(mg[quiet]); MG=g0-5*math.log10(185.)-.878; Teff=5710.; Lst=10**(-.4*(MG+BC_G-4.74)); print('quiet G %.3f scatter %.4f n %d | M_G %.2f L*=%.2f Lsun R*=%.2f Rsun'%(g0,1.48*np.median(abs(mg[quiet]-g0)),quiet.sum(),MG,Lst,math.sqrt(Lst)*(5772/Teff)**2))
 R=[]
 for i in range(len(t)):
     f1,e1,f2,e2=O[1][1][i],O[1][2][i],O[2][1][i],O[2][2][i]; row=[t[i],f1,e1,f2,e2]

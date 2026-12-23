@@ -1,9 +1,9 @@
-> **Correction, 23 December 2026:** the remaining lifetimes given here and in the paper are too short by a factor of 1.5 (a formula for the size of the orbit was used with the period). The count of falling planets is not affected. A new version is being prepared.
-
 # How many close-in giant planets fall into their stars as strongly as WASP-12 b?
 
 An update of Adams et al. 2024 (arXiv:2404.07339) with TESS transit times up to 2026.
-Arhan Canli, Quantavane, Dubai. 23 December 2026. Preprint, not peer reviewed.
+Arhan Canli, Quantavane, Dubai. Version 2, 23 December 2026. Preprint, not peer reviewed.
+
+**Changes against version 1:** version 1 gave remaining lifetimes that were too short by a factor of 1.5, because a formula for the size of the orbit was used with the period (2/13 instead of 3/13). Corrected are the column `life_at_wasp12_strength_myr`, `life_myr`, `life_breakup_myr`, `rate` and `rate_high` in `data/numbers.json`, and the sentences that use them. WASP-12 b has 0.72 million years left at its measured rate, not 0.48. The counts, strengths and predicted times are the same as before.
 
 ## In plain words
 A star can pull a close planet inwards. The planet's year then gets shorter, and its transits come early.
@@ -11,7 +11,7 @@ We looked at 13 objects, 12 planets and one brown dwarf (KELT-1 b), whose transi
 
 - Only WASP-12 b surely falls in that strongly: 1 of 13, about 8 per cent. With so few objects the true share could be anywhere from 0.2 to 36 per cent.
 - WASP-4 b also passes the rule we had written down in advance (2 of 13, about 15 per cent, 1.9 to 45). We set it aside after we had seen the result, because velocities measured by other teams point to a distant companion that moves the star.
-- Three of the 13 would be gone in about 0.1 million years or less if they were pulled that strongly. Nobody would see them, so they say nothing. Without them it is 1 of 10.
+- Three of the 13 would be gone in less than 0.2 million years if they were pulled that strongly. Nobody would see them, so they say nothing. Without them it is 1 of 10.
 - This counts only planets that are still there. It is not the share of planets that end in their stars.
 
 That only WASP-12 b surely decays had been said before, by Adams et al. 2024 (1 of 43 planets), Alvarado et al. 2024, Winn & Stefansson 2025 and others. New here are the common scale, the interval, the newer TESS times, and the files.
@@ -50,7 +50,7 @@ Times are mid-transit times in BJD (TDB). ms/yr = milliseconds per year. Errors 
 
 **transit_times.csv** `object`; `epoch` transit number; `bjd_tdb`; `error_s` error as published or measured; `error_used_s` the same, at least 5 s for published times, 2 s added in square to our own; `kind` published, TESS or CHEOPS; `source` who measured it; `collection` where we took it from (bibcode); `references` references as given by the collection, the last one measured the time; `scatter_group` 0 published and 1 measured here with the second program (each group has its own extra scatter); `used` 0 for six times of WASP-43 b that come early.
 
-**results.csv** `in_sample` 1 for the 13; `n_times`, `n_sources`; `first_year`, `last_year`; `dpdt` change of the period in ms/yr; `dpdt_err` error used, the larger of `dpdt_err_formal` and `dpdt_err_resampled` (empty for KELT-1 b: too few times); `dpdt_first_program`, `..._err` from the first program; `dpdt_expected` change at strength 1; `strength`, `strength_err`; `sigma_below_full` and `sigma_below_half` distance from strength 1 and 0.5 in errors; `sigma_below_full_with_shape_error` with the error of the distance added; `chance_above_half` chance that the true strength is above 0.5 by the error alone; `..._own_shape` the same with the distance from our own fits; `life_at_wasp12_strength_myr` time until the orbit has shrunk to nothing at strength 1, in million years.
+**results.csv** `in_sample` 1 for the 13; `n_times`, `n_sources`; `first_year`, `last_year`; `dpdt` change of the period in ms/yr; `dpdt_err` error used, the larger of `dpdt_err_formal` and `dpdt_err_resampled` (empty for KELT-1 b: too few times); `dpdt_first_program`, `..._err` from the first program; `dpdt_expected` change at strength 1; `strength`, `strength_err`; `sigma_below_full` and `sigma_below_half` distance from strength 1 and 0.5 in errors; `sigma_below_full_with_shape_error` with the error of the distance added; `chance_above_half` chance that the true strength is above 0.5 by the error alone; `..._own_shape` the same with the distance from our own fits; `life_at_wasp12_strength_myr` time until the orbit has shrunk to nothing at strength 1, in million years: 3/13 of the period divided by the size of `dpdt_expected`.
 
 **planets.csv** `type`; `in_sample`; `period_d`; `mass_jup`; `star_mass_sun`; `mass_source`; `a_over_rstar` distance in units of the star's radius, with `..._err_plus`, `..._err_minus` (0 = not given), the paper and `read_in` where we read the value; `..._own_fit` distance, impact parameter and radius ratio from our light-curve fits; first program as above.
 

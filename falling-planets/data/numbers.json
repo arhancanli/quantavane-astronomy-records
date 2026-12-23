@@ -26,14 +26,14 @@
   0.2529,
   44.5
  ],
- "life_myr": 0.4784,
- "life_breakup_myr": 0.3321,
+ "life_myr": 0.7175,
+ "life_breakup_myr": 0.4982,
  "breakup_at_star_radii": 2.532,
  "transit_chance": 0.3674,
  "stars_g12": 778700,
  "stars_g116": 504700,
- "rate": 7.308e-12,
- "rate_high": 1.624e-11,
+ "rate": 4.872e-12,
+ "rate_high": 1.083e-11,
  "rate_factor_low": 39.49,
  "rate_factor_high": 5.572
 }

@@ -18,6 +18,7 @@ YEAR_MS = 365.25 * 86400 * 1e3          # dimensionless dP/dt to ms per year
 Q0 = 1.75e5                             # tidal quality factor of WASP-12 (Yee et al. 2020)
 MJUP = 9.5458e-4                        # Jupiter mass in solar masses
 NDRAW = 1000
+LEFT = 3 / 13                           # time left = 3/13 P/|dP/dt|, because dP/dt goes like a^-5, that is P^(-10/3); 2/13 belongs to a/|da/dt|
 
 def read(name): return list(csv.DictReader(open(D + name)))
 
@@ -64,7 +65,7 @@ def main():
                  dpdt=f['pd'], dpdt_err=er, dpdt_err_formal=f['e'], dpdt_err_resampled=b, dpdt_first_program=float(p['dpdt_first_program']), dpdt_first_program_err=float(p['dpdt_first_program_err']),
                  dpdt_expected=x1, strength=f['pd'] / x1, strength_err=er / abs(x1), sigma_below_full=(1 - f['pd'] / x1) / (er / abs(x1)), sigma_below_half=(.5 - f['pd'] / x1) / (er / abs(x1)),
                  sigma_below_full_with_shape_error=(1 - f['pd'] / x1) / np.hypot(er / abs(x1), sa), chance_above_half=float(norm.sf((.5 - f['pd'] / x1) / (er / abs(x1)))), strength_own_shape=f['pd'] / x2, strength_own_shape_err=er / abs(x2), sigma_below_full_own_shape=(1 - f['pd'] / x2) / (er / abs(x2)),
-                 life_at_wasp12_strength_myr=2 / 13 * f['P'] * 86400e3 / abs(x1) / 1e6)
+                 life_at_wasp12_strength_myr=LEFT * f['P'] * 86400e3 / abs(x1) / 1e6)
         out.append(o)
         if len(A) != len(R): h = arr(A); N['dpdt_all_times_' + p['object']] = fit(*h[:4])['pd']
         print('%-11s n %3d  dP/dt %7.2f +- %5.2f (formal %.2f, resampled %s)  strength %.3f +- %.3f  own shape %.3f +- %.3f  below full %.1f (%.1f with shape error)  life %.3f Myr' % (o['object'], len(R), f['pd'], er, f['e'], 'none' if b is None else '%.2f' % b, o['strength'], o['strength_err'], o['strength_own_shape'], o['strength_own_shape_err'], o['sigma_below_full'], o['sigma_below_full_with_shape_error'], o['life_at_wasp12_strength_myr']), flush=True)
@@ -84,7 +85,7 @@ def main():
     for c in cuts: print(c['shape'], c['largest_strength_error'], c['n_objects'], c['strong_and_sure'], c['percent_1_of_n'], c['low95'], c['high95'])
     # illustration of a rate: one planet caught, seen over its remaining life, corrected for the chance to transit
     p = [q for q in read('planets.csv') if q['object'] == 'WASP-12 b'][0]; o = [q for q in out if q['object'] == 'WASP-12 b'][0]; aR = float(p['a_over_rstar']); k = float(p['radius_ratio_own_fit'])
-    life = 2 / 13 * float(p['period_d']) * 86400e3 / abs(o['dpdt']) / 1e6; roche = 2.16 * k * (float(p['star_mass_sun']) / (float(p['mass_jup']) * MJUP))**(1 / 3); lb = life * (1 - (roche / aR)**6.5); tr = (1 + k) / aR; n12, n116 = 778700, 504700
+    life = LEFT * float(p['period_d']) * 86400e3 / abs(o['dpdt']) / 1e6; roche = 2.16 * k * (float(p['star_mass_sun']) / (float(p['mass_jup']) * MJUP))**(1 / 3); lb = life * (1 - (roche / aR)**6.5); tr = (1 + k) / aR; n12, n116 = 778700, 504700
     r0 = 1 / (tr * life * 1e6 * n12); N.update(life_myr=life, life_breakup_myr=lb, breakup_at_star_radii=roche, transit_chance=tr, stars_g12=n12, stars_g116=n116, rate=r0, rate_high=1 / (tr * lb * 1e6 * n116), rate_factor_low=1 / .02532, rate_factor_high=5.572)
     N = {k: ([float('%.4g' % q) for q in v] if isinstance(v, list) else (float('%.4g' % v) if isinstance(v, float) else v)) for k, v in N.items()}; json.dump(N, open(D + 'numbers.json', 'w'), indent=1); print(json.dumps(N))
 if __name__ == '__main__': main()
