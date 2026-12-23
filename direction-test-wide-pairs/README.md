@@ -1,3 +1,5 @@
+> **Under correction since 23 December 2026, 21:58 (Dubai).** One cut is described wrongly in the paper: the table `gaiadr4.nss_multiplicity` lists stars with a neighbour within 4 arcseconds, not stars with an orbit. Pairs in which a star has a DR4 orbit are still in the sample. The test is being run again without them; please do not use the numbers until this note is gone.
+
 # The direction test of wide star pairs with Gaia DR4
 
 Does the relative motion of two distant stars depend on the direction of the Milky Way's pull? Newton says no. QUMOND, one common
