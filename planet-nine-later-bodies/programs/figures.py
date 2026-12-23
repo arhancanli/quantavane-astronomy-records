@@ -1,0 +1,32 @@
+"""The three figures. Run in the release folder: python programs/figures.py"""
+import csv,json,re,numpy as np,matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
+plt.rcParams.update({'font.size':9,'font.family':'serif','mathtext.fontset':'stix','axes.linewidth':.7,'pdf.fonttype':42})
+B=list(csv.DictReader(open('tables/bodies.csv'))); S=json.load(open('third_program/data/seven.json')); NAVY,RED,ORA,GRY='#1f4e79','#c0392b','#e08e0b','#7a7a7a'
+f=lambda x: float(x); r=lambda o: np.radians(f(o['varpi_own_fit_deg'] or o['varpi_deg'])); a=lambda o: f(o['a_own_fit_au'] or o['a_au'])
+# 1 directions
+fig=plt.figure(figsize=(6.1,5.3)); ax=fig.add_axes([.06,.14,.88,.8],projection='polar'); g=np.radians(np.linspace(7,118.3,80)); ax.fill_between(g,0,1050,color='#dbe7f3',lw=0)
+def draw(L,lab,**k): ax.plot([r(o) for o in L],[a(o) for o in L],ls='',label=lab,**k)
+old=[o for o in B if o['group']=='table of 2021']; new=[o for o in B if o['group'].startswith('later')]; pub=[o for o in B if o['group'].startswith('public')]; r3=[o for o in B if o['a_own_fit_au']]; r5=[o for o in B if o['group'].startswith('Rubin') and not o['a_own_fit_au']]
+for o in new: ax.plot([r(o)]*2,[f(o['a_low_au']),min(1050,f(o['a_high_au']))],color=RED,lw=1.1,alpha=.7)
+draw(old,'the 11 bodies of 2021',marker='o',ms=6.5,color=NAVY); draw(new,'7 published later, two or more seasons (main sample)',marker='D',ms=6.5,color=RED); draw(pub,'2 public before the cut-off, not in the table of 2021',marker='D',ms=6,mfc='w',mec=NAVY,mew=1.2); draw(r3,'3 of 2026, more seasons only in public deposits',marker='^',ms=7,color=ORA); draw(r5,'5 of 2026, one season only (no weight)',marker='x',ms=5.5,color=GRY)
+off={'2016 SD106':(7,-9),'2017 OF201':(-60,-4),'2021 DK18':(-12,9),'2021 RR205':(-30,8),'2023 KQ14':(8,-2),'2024 FX28':(-54,-9),'2025 LS2':(8,-2)}
+for o in new: ax.annotate(o['body'],(r(o),a(o)),xytext=off[o['body']],textcoords='offset points',fontsize=7.8,color=RED,bbox=dict(fc='w',ec='none',alpha=.8,pad=.6))
+ax.set_rmax(1050); ax.set_rticks([250,500,750,1000]); ax.set_yticklabels(['250','500','750','1000 au'],fontsize=7,color='#444'); ax.set_rlabel_position(217); ax.set_xticks(np.radians(range(0,360,45))); ax.set_xticklabels(['%d°'%d for d in range(0,360,45)]); ax.grid(lw=.4,color='#bbb'); ax.text(np.radians(62),905,'side of 2021',ha='center',fontsize=9,color=NAVY,rotation=0)
+ax.legend(loc='upper center',bbox_to_anchor=(.5,-.05),fontsize=7.6,ncol=2,frameon=False,handletextpad=.3,columnspacing=1.2); fig.savefig('figures/directions.pdf'); fig.savefig('figures/directions.png',dpi=130)
+# 2 where surveys looked, and how many to expect
+fig,ax=plt.subplots(1,2,figsize=(7,2.75)); x=np.arange(0,361,30)
+for k,c,lab,ls in (('effort before Aug 2021',NAVY,'before August 2021','-'),('effort since 2016',ORA,'since 2016','--'),('effort since 2021',RED,'since 2021','-')): h=100*np.array(S[k]['share']); ax[0].stairs(h,x,color=c,lw=1.6,ls=ls,label=lab)
+ax[0].axvspan(0,120,color='#dbe7f3',lw=0,zorder=0); ax[0].text(60,31.5,'where bodies of\nthe 2021 side\nare found',ha='center',va='center',fontsize=7.2,color=NAVY); ax[0].set(xlim=(0,360),ylim=(0,37),xlabel='ecliptic longitude (deg)',ylabel='share of search effort (%)'); ax[0].set_xticks(range(0,361,60)); ax[0].legend(fontsize=7.4,frameon=False,loc='upper right')
+def pb(e):
+    p=[1.]
+    for q in e: p=np.convolve(p,[1-q,q])
+    return p
+c=S['lat_since2016']; p0,p1=pb(c['per_body_chance']),pb(c['per_body_cluster']); n=np.arange(8); ax[1].bar(n-.2,100*p0,.38,color=GRY,label='chance alone (mean %.1f)'%c['chance7']); ax[1].bar(n+.2,100*p1,.38,color=NAVY,label='cluster of 2021 (mean %.1f)'%c['cluster7']); ax[1].axvline(1,color=RED,lw=1.4,ls=':'); ax[1].text(1.1,48,'found: 1 of 7',color=RED,fontsize=8); ax[1].set(xlabel='later bodies on the side of 2021',ylabel='probability (%)',ylim=(0,52),xlim=(-.6,7.6)); ax[1].legend(fontsize=7.4,frameon=False,loc='upper right',bbox_to_anchor=(1,.93)); fig.tight_layout(); fig.savefig('figures/search.pdf'); fig.savefig('figures/search.png',dpi=130)
+# 3 factors and the number still needed
+F={x[0]:(float(x[1]),float(x[2])) for x in list(csv.reader(open('tables/factors.csv')))[1:]}; rows=[('all finds alike (way of 2021)','raw all finds (BB19 way)'),('all finds, corrected for latitude','latitude-corrected, all'),('place of discovery given','place of discovery given, cluster fitted with sky coverage'),('finds within 1.5 years','lat-corr, within 1.5 years'),('finds since 2016, 30 to 80 au','lat-corr, 30-80 au, since 2016'),('finds since 2021','lat-corr, since 2021'),('place given, for the cluster too','place of discovery given, cluster fitted the same way')]
+fig,ax=plt.subplots(1,2,figsize=(7,2.9),gridspec_kw=dict(width_ratios=[1.15,1])); A=ax[0]
+for i,(lab,k) in enumerate(rows): y=-i; A.plot(F[k][1],y,'D',mfc='w',mec=NAVY,ms=5.5,label='eight, as in our first version' if i==0 else None); A.plot(F[k][0],y,'D',color=RED,ms=6,label='seven later bodies' if i==0 else None)
+A.plot([4,20],[-4,-4],color=RED,lw=1.6,zorder=0); A.plot(115,0,'*',color=GRY,ms=8,label='first program, eight'); A.plot(54,-2,'*',color=GRY,ms=8); A.axvline(10,color='#999',lw=.7,ls=':'); A.axvline(1,color='#999',lw=.7); A.set_xscale('log'); A.set_xlim(.8,200); A.set_ylim(-9.4,.6); A.set_yticks([-i for i in range(len(rows))]); A.set_yticklabels([x[0] for x in rows],fontsize=7.6); A.set_xticks([1,10,100]); A.set_xticklabels(['1','10','100']); A.set_xlabel('to 1 against the cluster of 2021'); A.legend(fontsize=6.8,frameon=False,loc='lower left',handletextpad=.1,labelspacing=.25,bbox_to_anchor=(0,-.01))
+P=[[float(q) for q in m] for m in re.findall(r'N=(\d+): no cluster, below 1/10 ([\d.]+) below 1/100 ([\d.]+) \| cluster, above 10 ([\d.]+) above 100 ([\d.]+)',open('third_program/logs/c.log').read())]; P=np.array(P); A=ax[1]
+for j,c,ls,lab in ((1,GRY,'-','no cluster, 10 to 1'),(3,NAVY,'-','cluster, 10 to 1'),(2,GRY,'--','no cluster, 100 to 1'),(4,NAVY,'--','cluster, 100 to 1')): A.plot(P[:,0],100*P[:,j],ls,color=c,lw=1.4,marker='o',ms=2.4,label=lab)
+A.axhline(90,color='#999',lw=.7,ls=':'); A.set(xlabel='number of later bodies',ylabel='chance to reach that evidence (%)',ylim=(0,103),xlim=(5,99)); A.legend(fontsize=7.2,frameon=False,loc='lower right',handlelength=3.4); fig.tight_layout(); fig.savefig('figures/evidence.pdf'); fig.savefig('figures/evidence.png',dpi=130); print('RESULT three figures',len(P),'points in the last')

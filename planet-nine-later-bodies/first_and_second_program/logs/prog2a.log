@@ -1,0 +1,22 @@
+2000CR105 printed table minus Horizons: varpi 0.0 node 0.0 incl 0.0 deg, a 218 / 222
+2003VB12 printed table minus Horizons: varpi 0.1 node 0.1 incl 0.0 deg, a 479 / 506
+2004VN112 printed table minus Horizons: varpi 0.2 node 0.0 incl 0.1 deg, a 319 / 328
+2010GB174 printed table minus Horizons: varpi 0.2 node 0.1 incl 0.0 deg, a 351 / 349
+2012VP113 printed table minus Horizons: varpi 0.5 node 0.1 incl 0.0 deg, a 258 / 262
+2013FT28 printed table minus Horizons: varpi 0.1 node 0.1 incl 0.1 deg, a 312 / 292
+2013RA109 printed table minus Horizons: varpi 0.2 node 0.1 incl 0.0 deg, a 458 / 463
+2013SY99 printed table minus Horizons: varpi 0.1 node 0.0 incl 0.0 deg, a 694 / 742
+2013UT15 printed table minus Horizons: varpi 0.0 node 0.0 incl 0.0 deg, a 197 / 200
+2014SR349 printed table minus Horizons: varpi 0.6 node 0.1 incl 0.0 deg, a 302 / 304
+2015RX245 printed table minus Horizons: varpi 0.0 node 0.0 incl 0.0 deg, a 412 / 424
+finds 8536 before 20 Aug 2021 5353
+old: evidence 35.7 to 1, varpi direction 64, mean k 1.79, node 99, mean kp 1.41, effective vectors 77
+  2016SD106 varpi 22 node 219 BF1 1.82 BF2 1.65
+  2017OF201 varpi 306 node 329 BF1 0.50 BF2 0.11
+  2018VM35 varpi 136 node 192 BF1 0.50 BF2 0.99
+  2021DK18 varpi 197 node 322 BF1 0.05 BF2 0.08
+  2021RR205 varpi 317 node 108 BF1 0.35 BF2 0.72
+  2023KQ14 varpi 271 node 72 BF1 1.37 BF2 0.42
+  2024FX28 varpi 140 node 349 BF1 0.54 BF2 0.28
+  2025LS2 varpi 335 node 144 BF1 2.49 BF2 1.14
+RESULT2 BF1 0.02166 BF2 0.009664 ; all 19 evidence 0.345 to 1

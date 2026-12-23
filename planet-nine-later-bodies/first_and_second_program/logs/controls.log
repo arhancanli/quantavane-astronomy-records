@@ -1,0 +1,7 @@
+Thu Dec 24 00:00:13 +04 2026
+BB21 11 objects r2   mean [ 0.338  0.537 -0.032  0.12 ] dir 58 bias mean [-0.014 -0.019 -0.021  0.011] dir 233 chance {'all': 0.0011, 'varpi': 0.0044, 'pole': 0.0228}
+BB21 11 objects flat mean [ 0.338  0.537 -0.032  0.12 ] dir 58 bias mean [-0.014 -0.02  -0.02   0.011] dir 235 chance {'all': 0.001, 'varpi': 0.0035, 'pole': 0.0229}
+BB19 14 objects r2   mean [ 0.138  0.442 -0.016  0.128] dir 73 bias mean [-0.07   0.023 -0.017  0.004] dir 162 chance {'all': 0.0002, 'varpi': 0.0554, 'pole': 0.0006}
+BB19 14 objects flat mean [ 0.138  0.442 -0.016  0.128] dir 73 bias mean [-0.07   0.026 -0.016  0.005] dir 159 chance {'all': 0.0002, 'varpi': 0.0528, 'pole': 0.0007}
+K3 at discovery: Z=2.07 dir=46 k=1.65 | at 2026: Z=2.19 dir=38 k=3.00
+sec 4

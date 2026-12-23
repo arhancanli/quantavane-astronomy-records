@@ -1,0 +1,25 @@
+"""Makes tables/bodies.csv and tables/factors.csv. Run in the release folder: python programs/reader_tables.py"""
+import json,re,csv
+src=open('third_program/code/a.py').read(); T21="T21='"+src.split("T21='")[1].split("'")[0]+"'"; exec(T21); T21=T21.split(',')
+head='import numpy as np\nfrom astropy.time import Time\nfrom astropy.coordinates import get_body_barycentric_posvel\nfrom astropy.utils import iers; iers.conf.auto_download=False\n'; exec(head+src.split('# --- barycentric')[1].split('rng=np.random')[0].split('\n',1)[1])
+PUB={'2016 SD106':'batches from September 2021','2017 OF201':'May 2025 (Cheng and others)','2021 DK18':'batches from September 2022','2021 RR205':'batches from September 2022','2023 KQ14':'April 2025 (Chen and others)','2024 FX28':'MPEC 2026-Y40, 18 December 2026','2025 LS2':'2025; second season MPEC 2026-N55, July 2026','2018 VM35':'batches of February 2019 to about May 2020','2014 WB556':'batches from January 2020, most August 2021'}
+fit=json.load(open('results/orbit_fit.json')); seven=json.load(open('third_program/data/seven.json')); A=json.load(open('third_program/data/all.json')); ix={k:n for n,k in enumerate(A['fields'])}; H={}
+for r in A['data']:
+    for m in re.findall(r'\d{4} [A-Z]{2}\d*',r[ix['full_name']]): H[m]=r
+FILE={'2003 VB12':'90377','2000 CR105':'148209','2004 VN112':'474640','2013 UT15':'505478','2013 RA109':'765047'}; rng=np.random.default_rng(5); out=[]
+S7='2016 SD106,2017 OF201,2021 DK18,2021 RR205,2023 KQ14,2024 FX28,2025 LS2'.split(','); R8='2026 BT17,2026 DE92,2026 EW147,2026 EZ127,2026 FA47,2026 HP19,2026 HR22,2026 HZ21'.split(',')
+for n in T21+['2014 WB556','2018 VM35']+S7+R8:
+    d=json.load(open('third_program/data/obj/%s.json'%FILE.get(n,n.replace(' ','_')))); o=d['orbit']; E={x['name']:float(x['value']) for x in o['elements']}; ep=float(o['epoch']); a,q,e,i,O,w=[float(np.ravel(x)[0]) for x in h2b(E['q'],E['e'],E['i'],E['om'],E['w'],E['tp'],ep)[:6]]; c=o.get('covariance'); lo=hi=vl=vh=''
+    if c and c.get('data'):
+        L=c['labels']; el={x['name']:float(x['value']) for x in (c.get('elements') or o['elements'])}; key={'e':'e','q':'q','tp':'tp','node':'om','peri':'w','i':'i'}; S=rng.multivariate_normal([el[key[k]] if k in key else 0 for k in L],np.array(c['data'],float),4000,check_valid='ignore'); g=lambda k:S[:,L.index(k)]; ok=(g('e')<1)&(g('q')>1); a2,q2,_,_,O2,w2,_=h2b(g('q')[ok],g('e')[ok],g('i')[ok],g('node')[ok],g('peri')[ok],g('tp')[ok],float(c['epoch'])); lo,hi=np.percentile(a2,[2.5,97.5]).round(1); v=(O2+w2-O-w+180)%360-180; vl,vh=(np.percentile(v,[2.5,97.5])+(O+w)%360).round(1)
+    vp=(O+w)%360; grp='table of 2021' if n in T21 else 'later (main sample)' if n in S7 else 'Rubin 2026, one season' if n in R8 else 'public before the cut-off, not in the table of 2021'
+    out.append(dict(body=n,name=d['object'].get('fullname','').strip(),group=grp,a_au=round(a,1),a_low_au=lo,a_high_au=hi,q_au=round(q,2),e=round(e,4),incl_deg=round(i,2),node_deg=round(O,1),peri_deg=round(w,1),varpi_deg=round(vp,1),varpi_low_deg=vl,varpi_high_deg=vh,on_2021_side='yes' if 7<=vp<=118.6 else 'no',epoch_jd_tdb=ep,H_mag=H[n][ix['H']],arc_days=o['data_arc'],observations=o['n_obs_used'],first_obs=o['first_obs'],last_obs=o['last_obs'],condition_code=o['condition_code'],published=PUB.get(n,''),factor_for_cluster=round(seven['lat_since2016']['singles'][n],2) if n in S7 else '',source='JPL small-body database, queried 23 and 24 December 2026',a_own_fit_au=round(fit[n]['a'][0],2) if n in fit else '',q_own_fit_au=round(fit[n]['q'][0],3) if n in fit else '',node_own_fit_deg=round(fit[n]['node'][0],2) if n in fit else '',varpi_own_fit_deg=round(fit[n]['varpi'][0],2) if n in fit else ''))
+with open('tables/bodies.csv','w') as f: w=csv.DictWriter(f,out[0].keys(),lineterminator='\n'); w.writeheader(); w.writerows(out)
+# factors: every line of the third program's log b.log
+rows=[]; b=open('third_program/logs/b.log').read()
+for l in b.split('\n'):
+    m=re.match(r'(.+?)\s+eight (\d+) to 1, seven (\d+), nine (\d+)',l)
+    if m: rows.append((m[1].strip(),m[3],m[2],m[4]))
+m=re.search(r'eight +against, 4 options: (\d+) to 1 \| ([\d.]+)',b); k=re.search(r'seven published after 20 Aug 2021 +against, 4 options: (\d+) to 1 \| ([\d.]+)',b); y=re.search(r'nine, every body not in the table +against, 4 options: (\d+) to 1 \| ([\d.]+)',b); rows+=[('place of discovery given, cluster fitted with sky coverage',k[1],m[1],y[1]),('place of discovery given, cluster fitted the same way',k[2],m[2],y[2])]
+with open('tables/factors.csv','w') as f: w=csv.writer(f,lineterminator='\n'); w.writerow(['coverage or method','seven later bodies','eight (with 2018 VM35)','nine (also 2014 WB556)']); w.writerows(rows)
+print(len(out),'bodies',sum(o['group'].startswith('later') for o in out),'later;',len(rows),'factors'); [print(o['body'],o['a_au'],o['a_low_au'],o['a_high_au'],o['q_au'],o['incl_deg'],o['node_deg'],o['varpi_deg'],o['varpi_low_deg'],o['varpi_high_deg'],o['arc_days'],o['observations'],o['on_2021_side'],o['factor_for_cluster']) for o in out if not o['group'].startswith('table')]

@@ -1,0 +1,10 @@
+raw all                SEVEN: chance 1.70, cluster 4.72 of 7; 1 or fewer: chance 0.46, cluster 0.0055
+     leave one out of seven: {'16 SD106': 79, '17 OF201': 30, '21 DK18': 17, '21 RR205': 63, '23 KQ14': 47, '24 FX28': 30, '25 LS2': 71} | all 18 for a free cluster 0.46 to 1
+lat-corr all           SEVEN: chance 1.63, cluster 4.64 of 7; 1 or fewer: chance 0.49, cluster 0.0066
+     leave one out of seven: {'16 SD106': 31, '17 OF201': 15, '21 DK18': 8, '21 RR205': 24, '23 KQ14': 18, '24 FX28': 14, '25 LS2': 26} | all 18 for a free cluster 0.50 to 1
+lat-corr since 2016    SEVEN: chance 1.21, cluster 4.09 of 7; 1 or fewer: chance 0.65, cluster 0.0213
+     leave one out of seven: {'16 SD106': 17, '17 OF201': 6, '21 DK18': 3, '21 RR205': 11, '23 KQ14': 8, '24 FX28': 7, '25 LS2': 14} | all 18 for a free cluster 1.14 to 1
+lat-corr within 1.5 y  SEVEN: chance 1.32, cluster 3.94 of 7; 1 or fewer: chance 0.60, cluster 0.0215
+place given, seven, leave one out (hypothesis from maps): {'16 SD106': 31, '17 OF201': 18, '21 DK18': 2, '21 RR205': 12, '23 KQ14': 33, '24 FX28': 16, '25 LS2': 39} | (all place given): {'16 SD106': 6.1, '17 OF201': 4.6, '21 DK18': 0.9, '21 RR205': 3.9, '23 KQ14': 6.1, '24 FX28': 4.7, '25 LS2': 6.3}
+surveys drawn again, seven: 5, 50, 95 percent [ 4. 10. 20.]
+sec 70

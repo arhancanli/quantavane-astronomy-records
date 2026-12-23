@@ -1,0 +1,52 @@
+calibration points 8645
+2018_VM35 ~2ygZ=MPS819935 batch not before 2019-02-05: obs 2018-11-06..2019-02-03 (7); ~3d16=MPS974968 batch not before 2020-01-02: obs 2019-02-28..2019-11-30 (4); ~3qUU=MPS1026762 batch not before 2020-04-16: obs 2019-12-28..2019-12-28 (2); ~5ZeM=MPS1438682 batch not before 2022-04-09: obs 2020-12-16..2020-12-17 (2)
+2016_SD106 ~55a2=MPS1323094 batch not before 2021-09-17: obs 2013-09-08..2018-09-17 (18); ~89UD=MPS2053093 batch not before 2024-07-13: obs 2016-07-07..2016-07-07 (4);      =MPS batch not before ?: obs 2016-07-29..2025-07-19 (31); ~7zpO=MPS2015966 batch not before 2024-04-16: obs 2019-10-27..2019-10-27 (4)
+2021_DK18 ~5rBm=MPS1506102 batch not before 2022-09-23: obs 2020-02-26..2020-02-26 (2); ~5oWe=MPS1495864 batch not before 2022-09-08: obs 2021-02-17..2022-04-09 (14); ~7um0=MPS1996536 batch not before 2024-03-08: obs 2024-03-07..2024-03-08 (2)
+2021_RR205 ~5rCe=MPS1506156 batch not before 2022-09-23: obs 2017-07-24..2021-09-15 (9); ~5oXv=MPS1495943 batch not before 2022-09-08: obs 2021-09-05..2022-09-03 (8);      =MPS batch not before ?: obs 2024-07-07..2024-07-16 (8)
+2014_WB556 ~3cpS=MPS974246 batch not before 2020-01-02: obs 2014-11-21..2014-11-21 (1); ~4yVK=MPS1295894 batch not before 2021-08-09: obs 2014-12-20..2018-12-03 (14); ~3cpT=MPS974247 batch not before 2020-01-02: obs 2015-01-12..2015-01-12 (1); ~4qQP=MPS1264837 batch not before 2021-05-29: obs 2016-12-28..2016-12-28 (3); ~4Kxw=MPS1143908 batch not before 2020-10-26: obs 2020-10-20..2020-10-20 (2); ~5BVN=MPS1345869 batch not before 2021-11-05: obs 2021-11-05..2021-11-05 (3); ~5J6g=MPS1375090 batch not before 2021-12-01: obs 2021-12-01..2021-12-01 (3)
+2013_RA109 ~4yQo=MPS1295614 batch not before 2021-08-09: obs 2013-09-12..2018-11-07 (24); ~352C=MPS844340 batch not before 2019-04-24: obs 2014-10-03..2016-11-25 (2);      =MPS batch not before ?: obs 2019-11-02..2019-11-02 (3); ~8SOy=MPS2125804 batch not before 2024-11-10: obs 2024-08-27..2024-08-27 (1)
+2017_OF201 ~8vJ3=MPS2236913 batch not before 2025-05-20: obs 2004-09-21..2009-09-26 (6); ~8uae=MPS2234160 batch not before 2025-05-10: obs 2011-08-31..2018-10-31 (19)
+2023_KQ14 ~8rAj=MPS2221021 batch not before 2025-04-07: obs 2005-04-11..2024-07-04 (24);      =MPS batch not before ?: obs 2025-04-26..2026-07-20 (78)
+OLD 2000 CR105  a= 221.9 (helio    229) q=44.12 i=22.8 varpi= 85.0 node=128.3 arc=5547 cc=3 Pcut=1.00 | a 221..223 q 44.11..44.13 varpi -0.0..+0.0
+OLD 2003 VB12   a= 506.4 (helio    544) q=76.19 i=11.9 varpi= 95.7 node=144.4 arc=12939 cc=1 Pcut=1.00 | a 506..507 q 76.19..76.19 varpi -0.0..+0.0
+OLD 2004 VN112  a= 328.0 (helio    342) q=47.32 i=25.5 varpi= 33.0 node= 66.0 arc=8737 cc=3 Pcut=1.00 | a 326..330 q 47.32..47.33 varpi -0.0..+0.0
+OLD 2010 GB174  a= 348.6 (helio    360) q=48.59 i=21.6 varpi=118.0 node=130.7 arc=2130 cc=4 Pcut=1.00 | a 334..365 q 48.44..48.73 varpi -0.1..+0.1
+OLD 2012 VP113  a= 262.3 (helio    268) q=80.52 i=24.1 varpi= 24.7 node= 90.8 arc=6187 cc=3 Pcut=1.00 | a 262..263 q 80.50..80.53 varpi -0.0..+0.0
+OLD 2013 FT28   a= 291.7 (helio    288) q=43.50 i=17.4 varpi=258.4 node=217.7 arc=2926 cc=3 Pcut=1.00 | a 289..295 q 43.45..43.56 varpi -0.1..+0.1
+ .  2013 GP136  a= 150.3 (helio    149) q=41.03 i=33.5 varpi=253.3 node=210.7 arc=4457 cc=3 Pcut=0.00 | a 150..150 q 41.03..41.04 varpi -0.0..+0.0
+OLD 2013 RA109  a= 462.7 (helio    480) q=46.01 i=12.4 varpi=  7.7 node=104.8 arc=4002 cc=3 Pcut=1.00 | a 460..465 q 46.01..46.02 varpi -0.0..+0.0
+OLD 2013 SY99   a= 742.0 (helio    813) q=49.95 i=4.2 varpi= 61.7 node= 29.5 arc=4433 cc=2 Pcut=1.00 | a 737..747 q 49.94..49.96 varpi -0.0..+0.0
+OLD 2013 UT15   a= 200.1 (helio    205) q=43.93 i=10.7 varpi= 84.1 node=192.0 arc=4726 cc=3 Pcut=1.00 | a 200..200 q 43.92..43.94 varpi -0.0..+0.0
+OLD 2014 SR349  a= 304.3 (helio    304) q=47.45 i=18.0 varpi= 16.3 node= 34.9 arc=3578 cc=3 Pcut=1.00 | a 302..306 q 47.44..47.46 varpi -0.0..+0.0
+ .  2014 SS349  a= 146.1 (helio    146) q=45.30 i=48.2 varpi=291.7 node=144.2 arc=4496 cc=3 Pcut=0.00 | a 146..147 q 45.28..45.32 varpi -0.1..+0.1
+NEW 2014 WB556  a= 280.2 (helio    285) q=42.70 i=24.2 varpi=350.2 node=114.9 arc=2567 cc=3 Pcut=1.00 | a 279..281 q 42.69..42.70 varpi -0.0..+0.0
+OLD 2015 RX245  a= 423.5 (helio    446) q=45.55 i=12.1 varpi= 73.7 node=  8.6 arc=2327 cc=3 Pcut=1.00 | a 417..430 q 45.51..45.60 varpi -0.1..+0.1
+ .  2015 TG387  a=1212.1 (helio   1345) q=64.77 i=11.7 varpi= 59.2 node=301.0 arc=7592 cc=2 Pcut=0.00 | a 1202..1223 q 64.76..64.77 varpi -0.0..+0.0
+ .  2015 UN105  a= 184.9 (helio    188) q=41.41 i=37.0 varpi=  0.8 node=129.3 arc=1116 cc=4 Pcut=0.00 | a 181..189 q 41.38..41.44 varpi -0.3..+0.3
+NEW 2016 SD106  a= 350.3 (helio    357) q=42.70 i=4.8 varpi= 22.3 node=219.4 arc=2240 cc=3 Pcut=1.00 | a 348..353 q 42.69..42.72 varpi -0.1..+0.0
+NEW 2017 OF201  a= 828.5 (helio    824) q=44.92 i=16.2 varpi=306.3 node=328.6 arc=5153 cc=2 Pcut=1.00 | a 823..834 q 44.91..44.93 varpi -0.0..+0.0
+NEW 2018 VM35   a= 289.4 (helio    307) q=44.54 i=8.5 varpi=136.0 node=192.4 arc=772 cc=5 Pcut=1.00 | a 260..328 q 44.04..45.05 varpi -1.0..+1.0
+one 2019 EE6    a= 164.4 (helio    165) q=74.74 i=163.0 varpi=245.4 node=201.1 arc=63 cc=9 Pcut=0.01 | a 759..100000 q nan..nan varpi +nan..+nan
+ .  2019 EU5    a=1228.2 (helio   1341) q=46.75 i=18.2 varpi=218.4 node=109.2 arc=1837 cc=4 Pcut=0.18 | a 812..2592 q 46.36..47.15 varpi -0.1..+0.1
+ .  2020 KB56   a= 140.1 (helio    146) q=42.86 i=7.8 varpi=300.9 node=119.9 arc=79 cc=8 Pcut=0.37 | a 95..245 q 39.04..46.58 varpi -64.6..+63.0
+one 2020 KW54   a= 173.4 (helio    182) q=43.01 i=6.2 varpi=277.0 node=127.9 arc=75 cc=8 Pcut=0.17 | a 59..1496 q 40.40..49.11 varpi -37.1..+84.7
+ .  2020 MQ53   a=12428.7 (helio  13940) q=53.48 i=72.8 varpi=316.5 node=287.1 arc=56 cc=None Pcut=0.17 | a 59..3991 q nan..nan varpi +nan..+nan
+NEW 2021 DK18   a= 783.9 (helio    859) q=44.41 i=15.4 varpi=197.1 node=322.3 arc=1472 cc=4 Pcut=0.99 | a 664..949 q 44.17..44.67 varpi -0.2..+0.2
+NEW 2021 RR205  a= 988.5 (helio    949) q=55.55 i=7.6 varpi=316.9 node=108.3 arc=2549 cc=2 Pcut=0.98 | a 978..1000 q 55.52..55.57 varpi -0.1..+0.1
+ .  2022 LK14   a= 145.7 (helio    144) q=47.22 i=32.6 varpi=311.2 node=285.5 arc=465 cc=7 Pcut=0.43 | a 109..245 q 42.68..51.76 varpi -30.2..+29.8
+NEW 2023 KQ14   a= 252.1 (helio    248) q=65.90 i=11.0 varpi=270.8 node= 72.1 arc=7770 cc=3 Pcut=1.00 | a 252..252 q 65.88..65.91 varpi -0.0..+0.0
+ .  2024 FX26   a= 246.5 (helio    254) q=40.84 i=15.7 varpi=193.2 node=158.3 arc=4414 cc=3 Pcut=0.00 | a 244..249 q 40.82..40.87 varpi -0.1..+0.1
+NEW 2024 FX28   a= 192.7 (helio    198) q=45.05 i=27.1 varpi=139.6 node=348.8 arc=803 cc=5 Pcut=1.00 | a 189..196 q 44.87..45.23 varpi -1.4..+1.4
+NEW 2025 LS2    a= 522.9 (helio    505) q=43.28 i=12.6 varpi=335.5 node=144.1 arc=350 cc=5 Pcut=0.99 | a 392..818 q 42.47..44.06 varpi -5.2..+5.5
+ .  2025 NH561  a= 159.5 (helio    160) q=40.79 i=2.4 varpi= 23.0 node=  2.7 arc=58 cc=8 Pcut=nan | 
+one 2026 BT17   a= 241.9 (helio    253) q=42.15 i=24.3 varpi=131.9 node=204.0 arc=94 cc=6 Pcut=nan | 
+one 2026 DE92   a= 575.4 (helio    623) q=51.48 i=24.0 varpi=131.6 node=174.9 arc=126 cc=7 Pcut=nan | 
+ .  2026 EJ144  a= 232.1 (helio    232) q=41.67 i=6.8 varpi=207.2 node=103.6 arc=107 cc=6 Pcut=nan | 
+ .  2026 EP142  a= 361.2 (helio    359) q=41.56 i=11.3 varpi=223.7 node= 61.8 arc=62 cc=6 Pcut=nan | 
+one 2026 EW147  a= 500.5 (helio    477) q=42.23 i=11.4 varpi=300.0 node=163.2 arc=111 cc=6 Pcut=nan | 
+one 2026 EZ127  a= 160.5 (helio    161) q=42.41 i=1.5 varpi=209.3 node= 43.0 arc=17 cc=9 Pcut=nan | 
+one 2026 FA47   a= 175.2 (helio    180) q=47.43 i=49.5 varpi=131.4 node=228.4 arc=76 cc=7 Pcut=nan | 
+ .  2026 GR28   a= 179.4 (helio    176) q=41.55 i=25.7 varpi=257.1 node= 40.2 arc=58 cc=7 Pcut=nan | 
+one 2026 HP19   a= 277.3 (helio    273) q=44.55 i=26.1 varpi=246.0 node=343.7 arc=29 cc=8 Pcut=nan | 
+one 2026 HR22   a= 206.4 (helio    202) q=44.24 i=16.5 varpi=289.0 node=117.7 arc=52 cc=8 Pcut=nan | 
+one 2026 HZ21   a= 483.9 (helio    474) q=46.84 i=23.1 varpi=231.3 node=223.5 arc=69 cc=6 Pcut=nan | 

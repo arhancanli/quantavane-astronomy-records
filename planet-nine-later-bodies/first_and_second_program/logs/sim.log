@@ -1,0 +1,15 @@
+H1 from old: varpi peak 67 deg k 1.75 (mean k 1.85) | node peak 97 deg kp 1.75 (mean 1.58) | evidence old, log10 BF 1.58
+K4 no planet: mean BF1 0.935 BF2 1.228 (must be 1) +- [0.067, 0.635]
+K4 BF1 5 percent level hit 0.0478 low side 0.0526
+K4 BF2 5 percent level hit 0.0515 low side 0.053
+sec 13
+N=8 BF1 planet: >10 0.57 >100 0.17 <1/10 0.02 median 1.17 | none: <1/10 0.52 <1/100 0.11 >10 0.016 median -1.05 sec 20
+N=8 BF2 planet: >10 0.80 >100 0.59 <1/10 0.02 median 2.37 | none: <1/10 0.76 <1/100 0.34 >10 0.011 median -1.66 sec 20
+N=16 BF1 planet: >10 0.81 >100 0.58 <1/10 0.01 median 2.30 | none: <1/10 0.75 <1/100 0.35 >10 0.010 median -1.65 sec 25
+N=16 BF2 planet: >10 0.93 >100 0.85 <1/10 0.01 median 4.91 | none: <1/10 0.91 <1/100 0.63 >10 0.003 median -2.27 sec 25
+N=32 BF1 planet: >10 0.93 >100 0.85 <1/10 0.01 median 4.67 | none: <1/10 0.91 <1/100 0.66 >10 0.004 median -2.35 sec 30
+N=32 BF2 planet: >10 0.97 >100 0.95 <1/10 0.01 median 9.95 | none: <1/10 0.97 <1/100 0.85 >10 0.002 median -2.93 sec 30
+N=64 BF1 planet: >10 0.98 >100 0.96 <1/10 0.01 median 9.51 | none: <1/10 0.97 <1/100 0.87 >10 0.000 median -3.08 sec 35
+N=64 BF2 planet: >10 0.99 >100 0.99 <1/10 0.00 median 20.65 | none: <1/10 0.99 <1/100 0.96 >10 0.000 median -3.81 sec 35
+N=128 BF1 planet: >10 0.99 >100 0.99 <1/10 0.00 median 19.25 | none: <1/10 1.00 <1/100 0.95 >10 0.000 median -3.84 sec 42
+N=128 BF2 planet: >10 1.00 >100 0.99 <1/10 0.00 median 40.50 | none: <1/10 1.00 <1/100 0.99 >10 0.000 median -5.06 sec 42

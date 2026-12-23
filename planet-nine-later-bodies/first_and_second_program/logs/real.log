@@ -1,0 +1,30 @@
+MAIN                               N=8 BF1 0.01869 BF2 0.008717
+H1 from old: varpi peak 67 deg k 1.75 (mean k 1.85) | node peak 97 deg kp 1.50 (mean 1.56) | evidence old, log10 BF 1.57
+p1 exact: chance of BF1 as large 0.7923, as small 0.2077 (of 65536)
+place of the real BF2 among artificial samples: no planet, as large 0.7200 as small 0.2800 | with planet, as small 0.0020 ; BF1 with planet as small 0.0015
+object      varpi  node  incl  |  away from 60 | log10 BF1, BF2 alone | main without it BF1 BF2
+2016 SD106     22   219   4.8 |   38 |   0.26   0.18 | 0.0139 0.00668
+2017 OF201    306   329  16.2 |  114 |  -0.30  -1.00 | 0.0292 0.0238
+2018 VM35     136   192   8.5 |   76 |  -0.32  -0.03 | 0.0346 0.0104
+2021 DK18     197   322  15.4 |  137 |  -1.37  -1.12 | 0.182 0.0324
+2021 RR205    317   108   7.6 |  103 |  -0.46  -0.12 | 0.0352 0.01
+2023 KQ14     271    72  11.0 |  149 |   0.15  -0.34 | 0.0146 0.0132
+2024 FX28     140   349  27.1 |   80 |  -0.33  -0.60 | 0.0307 0.0178
+2025 LS2      335   144  12.6 |   85 |   0.41   0.08 | 0.0113 0.0083
+V1 flat in true anomaly            N=8 BF1 0.01932 BF2 0.01081
+V2 divided by latitude density     N=8 BF1 0.03978 BF2 0.02656
+V3 finds beyond 50 au              N=8 BF1 0.01869 BF2 0.006488
+V4 finds within 1.5 years          N=8 BF1 0.01869 BF2 0.01706
+V5 with 2014 WB556                 N=9 BF1 0.01302 BF2 0.0188
+V6 designated after 20 Aug 2021    N=4 BF1 0.4298 BF2 0.1089
+V7 a below 600                     N=5 BF1 0.9805 BF2 0.1331
+V8 perihelion alone                BF1 0.07163 BF2 0.06012
+V9 pole alone                      BF1 0.2517 BF2 0.1438
+published procedure, old 11 mean [ 0.338  0.537 -0.032  0.12 ] chance: plain distance 0.0036, ellipse 0.0012 | direction of mean varpi 57
+published procedure, new 8  mean [ 0.13  -0.215  0.049 -0.001] chance: plain distance 0.7740, ellipse 0.7568 | direction of mean varpi 301
+published procedure, all 19 mean [0.251 0.22  0.002 0.069] chance: plain distance 0.0507, ellipse 0.0418 | direction of mean varpi 41
+p2 along the old direction: real -0.110, by discovery alone -0.108 +- 0.252, chance as large 0.5001 as small 0.4999
+all 19 refitted: H1 from old: varpi peak 52 deg k 0.75 (mean k 0.76) | node peak 82 deg kp 0.75 (mean 0.64) | evidence old, log10 BF -0.42
+evidence for a cluster against none, 11 old: 37.2 to 1, all 19: 0.38 to 1 (free direction)
+wider list ['2015 TG387', '2013 FL28', '2013 RA109', '2013 SL102', '2014 SX403', '2014 TU115', '2014 WB556', '2015 DY248', '2015 DM319', '2016 SG58', '2016 SA59', '2016 SD106', '2017 OF201', '2018 VM35', '2019 EU5', '2021 DK18', '2021 RR205', '2023 KQ14', '2024 FX26', '2025 LS2']
+WIDER (a>230 q>30), BB19 direction N=20 BF1 0.03865 BF2 0.444

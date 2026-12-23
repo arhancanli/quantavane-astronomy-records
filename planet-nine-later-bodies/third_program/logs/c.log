@@ -1,0 +1,33 @@
+start
+new three: [('2026 BT17', 132, 204), ('2026 DE92', 132, 175), ('2026 HZ21', 231, 224)]
+RULE 2021 (window) coverage raw all       against: eight 121, with edge allowance 61 | seven 72 39 | nine 202 92 | with the three of 2026: 475 185
+RULE 2021 (window) coverage lat all       against: eight 104, with edge allowance 53 | seven 63 35 | nine 174 81 | with the three of 2026: 416 165
+RULE 2021 (window) coverage lat since2016 against: eight 43, with edge allowance 25 | seven 27 17 | nine 72 38 | with the three of 2026: 162 75
+LABEL SWAP: difference of mean directions 0.78, chance 0.0427 ; share of the new in the shortest arc holding all but one of the old 0.12, chance of an arc as short AND as few new inside: 0.0012
+CLUSTER PLUS STRAYS raw all       against: eight 7 seven 7 nine 7 with three 9 | share in cluster from the old 0.69
+CLUSTER PLUS STRAYS lat all       against: eight 6 seven 6 nine 6 with three 9 | share in cluster from the old 0.69
+CLUSTER PLUS STRAYS lat since2016 against: eight 4 seven 3 nine 3 with three 5 | share in cluster from the old 0.69
+SHARE raw all       best 0.00, below 0.65 (95 percent); full cluster 0.0135 of best
+SHARE lat all       best 0.00, below 0.72 (95 percent); full cluster 0.0308 of best
+SHARE lat since2016 best 0.00, below 0.80 (95 percent); full cluster 0.0774 of best
+--- published pictures; the direction of the planet is learned from the 11 old bodies; stray share 0.1; numbers: against (above 1) the picture compared with random angles
+Brown Batygin 2021, 5 Me 300 au e0.15 i16  old for it 11.9 to 1, planet at 239 | new, all finds 8 (fixed 254: 53), since 2016 4, with the three 46 | place given 13.1 | chance under the picture 0.0022 | singles {'16 SD106': 1.84, '17 OF201': 0.37, '18 VM35': 1.25, '21 DK18': 0.33, '21 RR205': 0.55, '23 KQ14': 0.48, '24 FX28': 1.09, '25 LS2': 0.89}
+Siraj 2025, 4.1 Me 296 au                  old for it 20.0 to 1, planet at 243 | new, all finds 10 (fixed 254: 10), since 2016 5, with the three 20 | place given 5.1 | chance under the picture 0.0165 | singles {'16 SD106': 1.79, '17 OF201': 0.36, '18 VM35': 1.2, '21 DK18': 0.42, '21 RR205': 0.46, '23 KQ14': 0.73, '24 FX28': 1.25, '25 LS2': 0.85}
+Siraj 2025, 4.66 Me 319 au                 old for it 17.9 to 1, planet at 243 | new, all finds 6 (fixed 254: 8), since 2016 3, with the three 16 | place given 4.1 | chance under the picture 0.0267 | singles {'16 SD106': 1.89, '17 OF201': 0.47, '18 VM35': 1.29, '21 DK18': 0.42, '21 RR205': 0.49, '23 KQ14': 0.69, '24 FX28': 1.03, '25 LS2': 1.14}
+Siraj 2025, 2.55 Me 247 au                 old for it 17.4 to 1, planet at 246 | new, all finds 4 (fixed 254: 4), since 2016 2, with the three 10 | place given 4.3 | chance under the picture 0.0452 | singles {'16 SD106': 2.18, '17 OF201': 0.66, '18 VM35': 1.41, '21 DK18': 0.38, '21 RR205': 0.79, '23 KQ14': 0.45, '24 FX28': 1.46, '25 LS2': 0.7}
+Siraj 2025, 2.36 Me 258 au                 old for it 11.3 to 1, planet at 255 | new, all finds 6 (fixed 254: 6), since 2016 2, with the three 13 | place given 4.3 | chance under the picture 0.0260 | singles {'16 SD106': 2.06, '17 OF201': 0.47, '18 VM35': 1.67, '21 DK18': 0.42, '21 RR205': 0.67, '23 KQ14': 0.46, '24 FX28': 1.25, '25 LS2': 0.68}
+Siraj 2025, 3.89 Me 285 au                 old for it 12.1 to 1, planet at 246 | new, all finds 4 (fixed 254: 5), since 2016 2, with the three 8 | place given 4.2 | chance under the picture 0.0432 | singles {'16 SD106': 1.7, '17 OF201': 0.5, '18 VM35': 1.18, '21 DK18': 0.48, '21 RR205': 0.69, '23 KQ14': 0.87, '24 FX28': 1.24, '25 LS2': 0.96}
+Siraj 2025, 5.88 Me 308 au                 old for it 34.6 to 1, planet at 246 | new, all finds 8 (fixed 254: 12), since 2016 3, with the three 28 | place given 5.9 | chance under the picture 0.0253 | singles {'16 SD106': 2.15, '17 OF201': 0.47, '18 VM35': 1.14, '21 DK18': 0.43, '21 RR205': 0.57, '23 KQ14': 0.59, '24 FX28': 1.03, '25 LS2': 0.93}
+Siraj 2025, 3.51 Me 266 au                 old for it 13.1 to 1, planet at 239 | new, all finds 6 (fixed 254: 6), since 2016 3, with the three 17 | place given 4.8 | chance under the picture 0.0283 | singles {'16 SD106': 1.84, '17 OF201': 0.47, '18 VM35': 1.14, '21 DK18': 0.39, '21 RR205': 0.62, '23 KQ14': 0.83, '24 FX28': 1.3, '25 LS2': 0.7}
+ROUND BUMP raw all       eight 74, with the three of 2026 271
+ROUND BUMP lat all       eight 29, with the three of 2026 126
+ROUND BUMP lat since2016 eight 12, with the three of 2026 56
+place given: eight 42 | 6.9, with the three 49 | 6.7 (hypothesis from maps | also place given)
+N=8: no cluster, below 1/10 0.66 below 1/100 0.07 | cluster, above 10 0.71 above 100 0.47
+N=16: no cluster, below 1/10 0.85 below 1/100 0.34 | cluster, above 10 0.89 above 100 0.80
+N=24: no cluster, below 1/10 0.91 below 1/100 0.55 | cluster, above 10 0.94 above 100 0.85
+N=32: no cluster, below 1/10 0.94 below 1/100 0.65 | cluster, above 10 0.94 above 100 0.90
+N=48: no cluster, below 1/10 0.96 below 1/100 0.81 | cluster, above 10 0.97 above 100 0.95
+N=64: no cluster, below 1/10 0.98 below 1/100 0.85 | cluster, above 10 0.98 above 100 0.97
+N=96: no cluster, below 1/10 0.99 below 1/100 0.89 | cluster, above 10 0.99 above 100 0.98
+sec 29

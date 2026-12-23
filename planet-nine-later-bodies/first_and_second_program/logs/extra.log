@@ -1,0 +1,24 @@
+WIDER N=20 BF1 0.0354 BF2 0.528 H1 from old: varpi peak 67 deg k 1.00 (mean k 0.95) | node peak 97 deg kp 1.25 (mean 1.26) | evidence old, log10 BF 0.56
+ of these q>42 (11): BF1 0.194 BF2 0.767 ; 30<q<42 (9): BF1 0.0784 BF2 0.616
+SHORT ARCS (no weight) N=8 BF1 6.01 BF2 0.00119
+   2026 BT17 a=242 q=42.1 arc=94 varpi 131 node 204 BF1 2.63 BF2 0.38
+   2026 DE92 a=575 q=51.5 arc=126 varpi 131 node 174 BF1 2.50 BF2 1.01
+   2026 EZ127 a=161 q=42.4 arc=17 varpi 209 node 42 BF1 1.01 BF2 0.20
+   2026 EW147 a=501 q=42.2 arc=111 varpi 300 node 163 BF1 0.81 BF2 0.36
+   2026 FA47 a=175 q=47.4 arc=76 varpi 131 node 228 BF1 2.49 BF2 0.10
+   2026 HP19 a=277 q=44.5 arc=29 varpi 245 node 343 BF1 1.19 BF2 0.04
+   2026 HZ21 a=484 q=46.8 arc=69 varpi 231 node 223 BF1 0.20 BF2 0.03
+   2026 HR22 a=206 q=44.2 arc=52 varpi 288 node 117 BF1 1.83 BF2 0.62
+ADDED window 7 to 118 deg:
+  old 10 of 11, new 1 of 8, by discovery alone expected 1.87; a side with the old share (beta 11,2) gives <=1 of 8 with chance 7.6e-04
+ADDED share in the cluster: best 0.00, below 0.52 (90 percent) 0.64 (95 percent); L(1)/L(best) 0.0115
+  the same with statistic 1: best 0.00 below 0.71 (95 percent)
+  fixed strength k=0.25, frozen direction: BF2 of the 8 new = 0.708
+  fixed strength k=0.50, frozen direction: BF2 of the 8 new = 0.361
+  fixed strength k=0.75, frozen direction: BF2 of the 8 new = 0.134
+  fixed strength k=1.00, frozen direction: BF2 of the 8 new = 0.037
+  fixed strength k=1.50, frozen direction: BF2 of the 8 new = 0.001
+  fixed strength k=2.00, frozen direction: BF2 of the 8 new = 0.000
+  fixed strength k=3.00, frozen direction: BF2 of the 8 new = 0.000
+ADDED a of DK18, LS2, VM35 -1 sigma: BF1 0.0173 BF2 0.00842
+ADDED a of DK18, LS2, VM35 +1 sigma: BF1 0.0173 BF2 0.00851

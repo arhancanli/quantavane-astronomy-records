@@ -1,0 +1,32 @@
+finds 8482 since 2016 4496 check of options (deg): 0.6913541994355419
+thrown 18 s
+H1 from the 11 old [0]: evidence 27.5 to 1; peak varpi 59 k 2.0 mean k 1.84; node 100 kp 1.5 mean 1.47
+H1 from the 11 old [1]: evidence 11.6 to 1; peak varpi 59 k 2.0 mean k 1.79; node 90 kp 1.5 mean 1.11
+H1 from the 11 old [c4]: evidence 0.4 to 1; peak varpi 50 k 1.5 mean k 1.50; node 100 kp 1.5 mean 1.01
+H1 from the 11 old [c2]: evidence 1.1 to 1; peak varpi 50 k 1.5 mean k 1.53; node 160 kp 3.0 mean 2.00
+--- conditional statistic (place given). H1 from raw bias | H1 also conditional (free of sky maps throughout)
+eight                                against, 4 options: 42 to 1 | 6.9 to 1 ; 2 options (perihelion only) 14.1 | 4.2
+seven published after 20 Aug 2021    against, 4 options: 23 to 1 | 5.4 to 1 ; 2 options (perihelion only) 9.5 | 3.6
+nine, every body not in the table    against, 4 options: 58 to 1 | 7.9 to 1 ; 2 options (perihelion only) 18.2 | 4.7
+leave one out, conditional throughout: {'16 SD106': 7.5, '17 OF201': 5.0, '18 VM35': 5.4, '21 DK18': 2.9, '21 RR205': 5.4, '23 KQ14': 6.9, '24 FX28': 6.0, '25 LS2': 7.5}
+single factors for the cluster (H1 cond / H1 raw): {'16 SD106': (1.56, 1.81), '17 OF201': (0.82, 0.5), '18 VM35': (0.61, 0.48), '21 DK18': (0.25, 0.05), '21 RR205': (0.56, 0.34), '23 KQ14': (1.35, 1.39), '24 FX28': (0.84, 0.55), '25 LS2': (1.9, 2.51)}
+--- statistic with sky coverage
+raw all finds (BB19 way)          eight 75 to 1, seven 60, nine 38 | perihelion 16 pole 5.3 | in window by discovery alone 1.93 of 8 (1 or fewer: 0.39), with the published cluster 5.38 (1 or fewer: 0.0021)
+latitude-corrected, all           eight 30 to 1, seven 23, nine 17 | perihelion 12 pole 2.5 | in window by discovery alone 1.85 of 8 (1 or fewer: 0.42), with the published cluster 5.27 (1 or fewer: 0.0027)
+lat-corr, 30-80 au, since 2016    eight 13 to 1, seven 10, nine 6 | perihelion 6 pole 2.3 | in window by discovery alone 1.37 of 8 (1 or fewer: 0.59), with the published cluster 4.62 (1 or fewer: 0.0109)
+raw, 30-80 au, since 2016         eight 35 to 1, seven 30, nine 16 | perihelion 8 pole 5.1 | in window by discovery alone 1.41 of 8 (1 or fewer: 0.58), with the published cluster 4.68 (1 or fewer: 0.0095)
+lat-corr, within 1.5 years        eight 16 to 1, seven 11, nine 11 | perihelion 8 pole 2.2 | in window by discovery alone 1.59 of 8 (1 or fewer: 0.50), with the published cluster 4.62 (1 or fewer: 0.0080)
+lat-corr, beyond 50 au            eight 44 to 1, seven 31, nine 26 | perihelion 14 pole 3.3 | in window by discovery alone 2.10 of 8 (1 or fewer: 0.33), with the published cluster 5.52 (1 or fewer: 0.0014)
+lat-corr, since 2021              eight 6 to 1, seven 5, nine 2 | perihelion 2 pole 2.9 | in window by discovery alone 0.89 of 8 (1 or fewer: 0.78), with the published cluster 3.70 (1 or fewer: 0.0524)
+lat-corr, 2+ oppositions          eight 68 to 1, seven 53, nine 49 | perihelion 25 pole 2.7 | in window by discovery alone 2.54 of 8 (1 or fewer: 0.22), with the published cluster 5.80 (1 or fewer: 0.0006)
+lat-corr, only bodies tilted > 10 deg eight 28 to 1, seven 21, nine 16 | perihelion 13 pole 2.3 | in window by discovery alone 1.88 of 8 (1 or fewer: 0.40), with the published cluster 5.26 (1 or fewer: 0.0027)
+lat-corr, tilted > 10, since 2016 eight 11 to 1, seven 9, nine 5 | perihelion 6 pole 2.1 | in window by discovery alone 1.35 of 8 (1 or fewer: 0.60), with the published cluster 4.49 (1 or fewer: 0.0134)
+raw all finds (BB19 way) | leave one out: {'16 SD106': 95, '17 OF201': 33, '18 VM35': 60, '21 DK18': 23, '21 RR205': 71, '23 KQ14': 54, '24 FX28': 41, '25 LS2': 81} | singles: {'16 SD106': 1.57, '17 OF201': 0.11, '18 VM35': 0.95, '21 DK18': 0.08, '21 RR205': 0.75, '23 KQ14': 0.45, '24 FX28': 0.29, '25 LS2': 1.15}
+   all 19 together, for a cluster of free direction: 0.37 to 1
+latitude-corrected, all | leave one out: {'16 SD106': 40, '17 OF201': 17, '18 VM35': 23, '21 DK18': 11, '21 RR205': 29, '23 KQ14': 22, '24 FX28': 20, '25 LS2': 32} | singles: {'16 SD106': 1.68, '17 OF201': 0.18, '18 VM35': 0.98, '21 DK18': 0.13, '21 RR205': 0.72, '23 KQ14': 0.45, '24 FX28': 0.47, '25 LS2': 1.03}
+   all 19 together, for a cluster of free direction: 0.39 to 1
+lat-corr, 30-80 au, since 2016 | leave one out: {'16 SD106': 21, '17 OF201': 7, '18 VM35': 10, '21 DK18': 5, '21 RR205': 13, '23 KQ14': 9, '24 FX28': 10, '25 LS2': 16} | singles: {'16 SD106': 2.22, '17 OF201': 0.2, '18 VM35': 1.09, '21 DK18': 0.15, '21 RR205': 0.81, '23 KQ14': 0.47, '24 FX28': 0.63, '25 LS2': 1.29}
+   all 19 together, for a cluster of free direction: 0.91 to 1
+all 19, conditional: 0.06 to 1 (11 old 0.4)
+survey bootstrap (lat-corr, 30-80 au, since 2016): 5, 50, 95 percent: [ 5. 13. 25.]
+sec 120

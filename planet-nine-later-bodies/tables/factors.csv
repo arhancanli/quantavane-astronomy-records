@@ -1,0 +1,13 @@
+coverage or method,seven later bodies,eight (with 2018 VM35),nine (also 2014 WB556)
+raw all finds (BB19 way),60,75,38
+"latitude-corrected, all",23,30,17
+"lat-corr, 30-80 au, since 2016",10,13,6
+"raw, 30-80 au, since 2016",30,35,16
+"lat-corr, within 1.5 years",11,16,11
+"lat-corr, beyond 50 au",31,44,26
+"lat-corr, since 2021",5,6,2
+"lat-corr, 2+ oppositions",53,68,49
+"lat-corr, only bodies tilted > 10 deg",21,28,16
+"lat-corr, tilted > 10, since 2016",9,11,5
+"place of discovery given, cluster fitted with sky coverage",23,42,58
+"place of discovery given, cluster fitted the same way",5.4,6.9,7.9

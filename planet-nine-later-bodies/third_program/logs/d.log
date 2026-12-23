@@ -1,0 +1,17 @@
+THE 2021 TEST (mean of the four coordinates, distance from the mean expected by discovery alone), inclinations held
+raw, all finds | 11 old 0.0042 | 8 new 0.7540 [with the published cluster this test would give below 5 percent in 0.80 of cases, and a mean as close to chance as the real one in 0.0023] | 7 published later 0.4309 | 9 not in table 0.5210 | all 19 0.0474 | all 20 0.0296
+lat-corr, all finds | 11 old 0.0041 | 8 new 0.6097 [with the published cluster this test would give below 5 percent in 0.80 of cases, and a mean as close to chance as the real one in 0.0053] | 7 published later 0.3216 | 9 not in table 0.3686 | all 19 0.0351 | all 20 0.0208
+lat-corr, new: since 2016 | 11 old 0.0035 | 8 new 0.4268 [with the published cluster this test would give below 5 percent in 0.80 of cases, and a mean as close to chance as the real one in 0.0181] | 7 published later 0.2182 | 9 not in table 0.1976 | all 19 0.0142 | all 20 0.0063
+window widened by  0 deg on both sides: old 10 of 11, new 1 of 8; discovery alone 1.8, published cluster 5.2; chance of so few with the cluster 0.0028
+window widened by 10 deg on both sides: old 10 of 11, new 1 of 8; discovery alone 2.2, published cluster 5.9; chance of so few with the cluster 0.0005
+window widened by 17 deg on both sides: old 10 of 11, new 1 of 8; discovery alone 2.5, published cluster 6.1; chance of so few with the cluster 0.0002
+window widened by 22 deg on both sides: old 10 of 11, new 3 of 8; discovery alone 2.7, published cluster 6.4; chance of so few with the cluster 0.0102
+window widened by 30 deg on both sides: old 10 of 11, new 3 of 8; discovery alone 3.2, published cluster 6.8; chance of so few with the cluster 0.0028
+window widened by 45 deg on both sides: old 10 of 11, new 4 of 8; discovery alone 4.0, published cluster 7.2; chance of so few with the cluster 0.0045
+mean poles (x,y of sin i): old [-0.039  0.158] new [ 0.066 -0.006]
+poles, labels exchanged: difference 0.194, chance 0.092
+search effort by ecliptic longitude 0-60-120-180-240-300-360, before Aug 2021  [0.29 0.04 0.19 0.26 0.08 0.14] n 4917
+search effort by ecliptic longitude 0-60-120-180-240-300-360, since 2016       [0.06 0.01 0.17 0.38 0.15 0.23] n 4146
+search effort by ecliptic longitude 0-60-120-180-240-300-360, since 2021       [0.01 0.01 0.11 0.43 0.17 0.27] n 3005
+search effort by ecliptic longitude 0-60-120-180-240-300-360, 2026 only        [0.   0.   0.18 0.7  0.11 0.01] n 1417
+discovery places of the new: {'16 SD106': 350, '17 OF201': 34, '18 VM35': 80, '21 DK18': 125, '21 RR205': 351, '23 KQ14': 237, '24 FX28': 159, '25 LS2': 313} true anomaly {'16 SD106': -32, '17 OF201': 89, '18 VM35': -55, '21 DK18': -72, '21 RR205': 34, '23 KQ14': -34, '24 FX28': 18, '25 LS2': -23}
