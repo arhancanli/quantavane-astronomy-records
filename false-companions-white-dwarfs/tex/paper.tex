@@ -1,0 +1,141 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}\usepackage{newtxtext,newtxmath}\usepackage[margin=2.1cm]{geometry}\usepackage{graphicx,booktabs,natbib,xcolor,microtype}
+\usepackage[colorlinks,allcolors=blue!50!black]{hyperref}
+\bibpunct{(}{)}{;}{a}{}{,}
+\setlength{\parskip}{2pt}\emergencystretch=2.5em
+\input{numbers.tex}
+\title{\bfseries False companions of nearby white dwarfs in Gaia DR4 from invalid radial velocities}
+\author{Arhan Canli\\[2pt]\normalsize Quantavane, Dubai, United Arab Emirates\\\normalsize\href{mailto:arhan@quantavane.com}{arhan@quantavane.com}}
+\date{23 December 2026. Preprint, not peer reviewed.}
+\begin{document}
+\maketitle
+\begin{abstract}\noindent
+A star that passes near the Sun seems to change its speed on the sky, because its distance changes. Gaia removes this effect with the radial velocity of the star before it looks for companions. For five nearby white dwarfs the fourth data release (DR4) used a velocity of several hundred km\,s$^{-1}$ that the same release marks as not valid. The correction then puts a false bend into the path of the star, and the search for companions finds it: a planet candidate at Stein 2051~B, at EGGR~199 and at van Maanen~2, an acceleration at G~99-47, and a poorly constrained orbit at LP~783-3 in a supplementary table. We fitted the raw positions with the velocity as a free number. The published solutions come back only near the wrong velocity; without them the positions give ordinary velocities, and for four of the five stars a table of the Gaia team itself says the same. The cause was found before us for EGGR~199 and van Maanen~2 (SkyDex). For Stein 2051~B, G~99-47 and LP~783-3 we found no earlier text that names it. In all orbit and acceleration tables of DR4 we found no further case among stars for which the effect would be large. As a second result, \N{nwd} nearby white dwarfs show no confirmed planet of 2 to 13 Jupiter masses with a period of 1 to 6 years, so that fewer than \N{lim}\% have one (95\% confidence; \N{lima}\% with a first, separate program). For heavy planets a stronger limit had been published on 15 December.
+\end{abstract}
+
+\section{Introduction}
+Gaia DR4 \citep{Gaia2016,GaiaDR4} is the first release with the single measured positions of the stars and with a large catalogue of orbits, accelerations and planet candidates \citep{Arenou2026,Sozzetti2026}. White dwarfs are good targets: they are light, close and faint, and a giant planet moves them by a measurable amount. The strongest limits on their planets so far are those of an entry in the open collection SkyDex \citep{SkyDexLimit}: among 1067 white dwarfs within 40\,pc, at 1 to 3\,au from the star, fewer than \N{skb}\% of those without metals in the spectrum have a planet of 4 to 13 Jupiter masses, and fewer than \N{ska}\% one of 1 to 4. For heavy planets this is stronger than our own limit in Section~\ref{sec:limit}, which rests mostly on the same stars and serves as a check.
+
+While we measured our limit, three published solutions did not fit the positions they were made from. This note explains why, lists all cases we could find, and says which numbers should not be used. It is about a handful of stars in an enormous catalogue. The table \texttt{nss\_\allowbreak two\_\allowbreak body\_\allowbreak orbit} alone has \N{norb} rows with a velocity other than zero, and all but a few of their stars are so far away or so slow that the velocity does not matter.
+
+\section{The effect}
+A star with position vector $\boldsymbol r_0$, proper motion $\boldsymbol\mu$, parallax $\varpi$ and radial velocity $v_r$ moves on a straight line in space. Seen from the Sun its place on the sky is
+\begin{equation}
+\boldsymbol\xi(t)=\frac{\boldsymbol\mu t}{1+\rho t}\simeq\boldsymbol\mu t-\rho\boldsymbol\mu t^2,\qquad \rho=\frac{v_r}{r_0}=\frac{v_r\varpi}{A},
+\end{equation}
+with $A$ the astronomical unit, and its parallax changes as $\varpi/(1+\rho t)$. This is the perspective acceleration \citep{Dravins1999,Lindegren2003}. Before the search for companions, DR4 adds $\rho\boldsymbol\mu t^2$ (and the matching term of the parallax) to the positions of all stars with $\varpi>5$\,mas; the documentation gives the formula in Section 11.1.3.3. If the velocity used, $v_{\rm used}$, is not the true one, a false acceleration stays in the data,
+\begin{equation}\label{eq:false}
+\boldsymbol a_{\rm false}=2.0454\times10^{-9}\;\varpi\,(v_{\rm used}-v_{\rm true})\,\boldsymbol\mu\quad\mathrm{mas\,yr^{-2}}
+\end{equation}
+($\varpi$ in mas, $\boldsymbol\mu$ in mas\,yr$^{-1}$, velocities in km\,s$^{-1}$). It lies along the proper motion, forward if the velocity used is too large and backward if it is too small. Over 5.5 years a constant acceleration looks much like a piece of a long orbit seen exactly edge-on.
+
+\paragraph{Where the velocity is in DR4.} The value is given in the column \texttt{rv\_\allowbreak used\_\allowbreak in\_\allowbreak astrometry} of \texttt{nss\_\allowbreak two\_\allowbreak body\_\allowbreak orbit}, \texttt{nss\_\allowbreak acceleration\_\allowbreak astro} and their supplementary tables. \texttt{nss\_\allowbreak multiple\_\allowbreak orbits} has only the flag \texttt{rv\_\allowbreak used}, whose second bit says that a velocity was used for this correction. The result of the spectrometer is in \texttt{all\_\allowbreak source\_\allowbreak rvs}, in \texttt{radial\_\allowbreak velocity\_\allowbreak single}, next to \texttt{radial\_\allowbreak velocity\_\allowbreak single\_\allowbreak is\_\allowbreak valid}, which says whether the value is deemed valid, and \texttt{rv\_\allowbreak invalid\_\allowbreak reason}, which says why not. Only valid values are copied to \texttt{gaia\_\allowbreak source}. The documentation also says openly that, because the astrometry and the spectra were processed in cycles, the velocity used may differ from the latest one. For G~99-47 it does (\N{Gvu} against \N{Gva}\,km\,s$^{-1}$). This suggests that the astrometry took velocities from a stage before the final validation. We infer this; only the Gaia team can confirm it.
+
+\paragraph{Why white dwarfs.} The spectrometer covers a narrow red band in which these stars have few usable lines. For all five the velocity was found by comparison with spectra of ordinary stars (surface gravity $\log g=4.5$; white dwarfs have about 8), and the values of single transits scatter from \N{tmin} to \N{tmax}\,km\,s$^{-1}$. The spectroscopic validation recognised this. Three are marked as a template mismatch (bit 20) and two for an invalid correlation function (bit 9).
+
+\section{Five stars}\label{sec:five}
+\subsection{Fits of the raw positions}
+We used the published single positions of DR4 (all CCD measurements that Gaia's own solution used). The model is a straight line in space (Eq.~1, not the series), parallax, and a companion, with a robust measure of the misfit. Each star was fitted in two ways, always with the radial velocity as a free number: once with the published companion kept as it is, once without a companion. Table~\ref{tab:main} and Figure~\ref{fig:one} show the results.
+
+\begin{table}[t]\centering\footnotesize\setlength{\tabcolsep}{4.2pt}
+\caption{The five stars. Velocities in km\,s$^{-1}$, accelerations along the proper motion in mas\,yr$^{-2}$. ``Published solution fits at'' is the velocity at which the published companion agrees best with the raw positions. ``Positions alone'' is our velocity without any companion. ``Gaia's own'' is \texttt{rv\_\allowbreak astrom} of the DR4 table \texttt{nearest\_\allowbreak stars\_\allowbreak dynamics} (stars within 10\,pc). ``Expected'' is Eq.~(\ref{eq:false}) with the velocity used and our own velocity. For orbits, ``published'' is the acceleration that fits the published path best.}\label{tab:main}
+\begin{tabular}{lcccccc}\toprule
+Star & velocity & published & positions & Gaia's & expected & published\\
+ & used & solution fits at & alone & own & acceleration & acceleration\\\midrule
+Stein 2051 B & \N{Svu} & \N{Svp} $\pm$ \N{Sep} & \N{Svf} $\pm$ \N{Sef} & \N{SvE} $\pm$ \N{SeE} & \N{Sax} & \N{Sap}\\
+van Maanen 2 & \N{Mvu} & \N{Mvp} $\pm$ \N{Mep} & \N{Mvf} $\pm$ \N{Mef} & \N{MvE} $\pm$ \N{MeE} & \N{Max} & \N{Map}\\
+EGGR 199 & \N{Evu} & \N{Evp} $\pm$ \N{Eep} & \N{Evf} $\pm$ \N{Eef} & -- & \N{Eax} & \N{Eap}\\
+LP 783-3 & \N{Lvu} & \N{Lvp} $\pm$ \N{Lep} & \N{Lvf} $\pm$ \N{Lef} & \N{LvE} $\pm$ \N{LeE} & \N{Lax} & \N{Lap}\\
+G 99-47 & \N{Gvu} & \N{Gvp} $\pm$ \N{Gep} & \N{Gvf} $\pm$ \N{Gef} & \N{GvE} $\pm$ \N{GeE} & \N{Gax} & \N{Gap}\\\bottomrule
+\end{tabular}\end{table}
+
+\begin{figure}[t]\centering\includegraphics[width=\textwidth]{../fig1.pdf}
+\caption{Top: how badly the raw positions fit, as a function of the assumed radial velocity, with the published companion kept (red) and without any companion (blue). Dotted lines: the velocity used by DR4 (red) and our own result (blue). Bottom: the bend of the path along the proper motion according to the published solution (red) and the false bend expected from Eq.~(\ref{eq:false}) (black, dashed). For van Maanen~2 the published 6.2-day orbit makes the red line thick.}\label{fig:one}\end{figure}
+
+In every star the published solution fits only near the velocity that DR4 used. With a velocity of zero the misfit rises from \N{Scu} to \N{Scz} for Stein 2051~B, from \N{Ecu} to \N{Ecz} for EGGR~199, from \N{Lcu} to \N{Lcz} for LP~783-3, from \N{Mcu} to \N{Mcz} for van Maanen~2 and from \N{Gcu} to \N{Gcz} for G~99-47. For EGGR~199 we also fitted the orbit afresh to positions corrected with the wrong velocity. It returns the published one: period \N{refitP}\,d (published \N{refpubP}), eccentricity \N{refite} (\N{refpube}), size \N{refita}\,mas (\N{refpuba}), inclination \N{refiti}$^\circ$ (\N{refpubi}). With a velocity of zero nothing of this kind is left.
+
+The velocities from the positions alone are ordinary. For the four stars within 10\,pc the Gaia team has done the same measurement for its study of the nearest stars \citep{Kervella2026}, and the values agree with ours within the errors. So the correct velocities are already in DR4, in another table. That paper also warns that a wrong velocity (there: zero instead of a high true one) can imitate a planet with a long period.
+
+\textbf{Stein 2051~B.} \citet{Sarin2026} showed on 5 December that the raw positions contain only the pull of the partner, Stein 2051~A. We confirm this: after the perspective term of the pair (velocity +27.86\,km\,s$^{-1}$, from the partner) an acceleration of \N{Spull}\,mas\,yr$^{-2}$ is left, across the proper motion. But the published orbit bends the path \N{Sratio} times more, and along the proper motion. That part is the velocity.
+
+\textbf{van Maanen~2.} The published solution has an acceleration and a 6.2-day orbit. The false velocity explains the acceleration. According to the SkyDex entry \citep{SkyDexMaanen} the short orbit takes up the matching error of the parallax term. We did not search for such short periods ourselves.
+
+\textbf{EGGR~199.} Our velocity of \N{Evf}\,$\pm$\,\N{Eef}\,km\,s$^{-1}$ agrees with about $-$146\,km\,s$^{-1}$, which the SkyDex entry \citep{SkyDexEggr} derived from optical spectra taken in 2018.
+
+\textbf{LP~783-3} is a wide pair with a red dwarf, whose velocity is $-27.93\pm0.40$\,km\,s$^{-1}$ \citep{Kervella2026}. Our value is higher by about three errors. The pull of the partner can shift it by this order, and we fitted no such term. Its orbit has a significance of only \N{Lsig}, so no careful user would have trusted it; it is a case of the same fault, not a planet claim.
+
+\textbf{G~99-47.} Without a companion and with an ordinary velocity the fit is as good as the published one (\N{Gcn} against \N{Gcu}), with fewer free numbers. No acceleration is needed.
+
+\subsection{Search of all tables, and what chance would do}
+We read the solutions of DR4 with an orbit or acceleration (\texttt{nss\_\allowbreak two\_\allowbreak body\_\allowbreak orbit}, \texttt{nss\_\allowbreak acceleration\_\allowbreak astro}, \texttt{nss\_\allowbreak multiple\_\allowbreak orbits} and their supplementary tables) for all stars so near and fast that a wrong velocity of 1000\,km\,s$^{-1}$ would make more than 0.02\,mas\,yr$^{-2}$ (0.005 for \texttt{nss\_\allowbreak multiple\_\allowbreak orbits}). To these we added, from the first two, every solution with an unpublished velocity that makes more than 0.003\,mas\,yr$^{-2}$. This gives \N{nsol} solutions of \N{nstar} stars. A velocity counts as a problem if it is not published in \texttt{gaia\_\allowbreak source}, is marked invalid, or differs from the published one by more than 20\,km\,s$^{-1}$ and five errors. In \N{ntest} entries of \N{ntests} stars such a velocity would make at least 0.005\,mas\,yr$^{-2}$ (an orbit and an acceleration of the same solution are counted apart). For each we asked, by a rule written before the search, whether size and direction agree with Eq.~(\ref{eq:false}). Of these, \N{nok} pass: Stein 2051~B, van Maanen~2, EGGR~199 and G~99-47. LP~783-3 agrees in size and direction (within $1^\circ$) but fails the rule because of its low significance; the raw positions decide its case. For the other \N{othn} stars the expected effect is at most \N{othmax}\,mas\,yr$^{-2}$, and their solutions are not explained by it.
+
+As a control we exchanged the problem velocities between the tested stars. On average \N{permmean} entries agree, and \N{permn} of 2000 exchanges reached \N{nok}. When we gave a random problem velocity to each of the \N{nheal} solutions without a velocity problem, \N{healthp}\% agreed, which means \N{healthe} by chance among those tested. For resolved pairs, a separate table, the effect is far smaller than the published accelerations. We did not search stars for which DR4 gives no companion; a wrong velocity harms their fit too.
+
+\subsection{Who said what first}
+Many people work on DR4 at the same time, so we give dates (Table~\ref{tab:first}). We searched DataCite, arXiv, GitHub and the texts of all 2239 entries of SkyDex on 23 December, and read the files of the closest records. ESA's page of known issues of DR4, as updated on 21 December, does not mention the subject. ``This note'' means that we found nothing earlier, not that nothing exists.
+
+\begin{table}[t]\centering\small
+\caption{Earlier statements about the five stars (December 2026).}\label{tab:first}
+\begin{tabular}{p{2.2cm}p{10.0cm}p{3.2cm}}\toprule
+Star & Earlier statements & Wrong velocity named as the cause by\\\midrule
+Stein 2051 B & Candidate of the Gaia team \citep{Sozzetti2026}. 5 Dec: the raw positions show the pull of the partner \citep{Sarin2026}. & this note\\
+EGGR 199 & Candidate of the Gaia team. 8 Dec: orbit lies along the proper motion, perspective suspected but the correction thought missing \citep{Russell2026}, softened on 11 Dec. 11 Dec: called a perspective artefact after a fit of the raw positions \citep{Sharma2026}. By 8 Dec: the velocity appears in a data file without comment \citep{Pinho2026}. & SkyDex, 10 Dec\\
+van Maanen 2 & Candidate of the Gaia team. & SkyDex, 15 Dec\\
+LP 783-3 & Supplementary orbit listed without comment in a SkyDex table of 15 Dec, which found no signal of its own. & this note\\
+G 99-47 & Nothing found on the acceleration. & this note\\\bottomrule
+\end{tabular}\end{table}
+
+\subsection{What users should do}\label{sec:users}
+Do not use the solutions of Table~\ref{tab:use}: neither the orbit or acceleration nor the companion masses derived from them. For any other near star, compare \texttt{rv\_\allowbreak used\_\allowbreak in\_\allowbreak astrometry} with \texttt{radial\_\allowbreak velocity\_\allowbreak single\_\allowbreak is\_\allowbreak valid} and put the velocity into Eq.~(\ref{eq:false}). If the result is as large as the published acceleration and lies along the proper motion, or if a long orbit is seen edge-on with its node along the proper motion, the solution is suspect. The cure is simple, because the correction can be undone exactly.
+
+\begin{table}[t]\centering\footnotesize
+\caption{Published DR4 solutions that should not be used.}\label{tab:use}
+\begin{tabular}{lllll}\toprule
+Gaia DR4 number & star & table & type & candidate name\\\midrule
+470826482637310848 & Stein 2051 B & \texttt{nss\_\allowbreak two\_\allowbreak body\_\allowbreak orbit} & OrbitalPoorlyConstrained & Gaia-ASOI-01310\\
+1711005951573009792 & EGGR 199 & \texttt{nss\_\allowbreak two\_\allowbreak body\_\allowbreak orbit} & Orbital & Gaia-ASOI-02222\\
+2552928187080872832 & van Maanen 2 & \texttt{nss\_\allowbreak multiple\_\allowbreak orbits} & OrbitalAlternativeJerk & Gaia-ASOI-07932\\
+5717278911884258176 & LP 783-3 & \texttt{nss\_\allowbreak two\_\allowbreak body\_\allowbreak orbit\_\allowbreak supp} & OrbitalPoorlyConstrained & --\\
+3320184202856435840 & G 99-47 & \texttt{nss\_\allowbreak acceleration\_\allowbreak astro} & JerkColour & --\\\bottomrule
+\end{tabular}\end{table}
+
+\section{A limit on planets of white dwarfs}\label{sec:limit}
+We took \N{nwd} white dwarfs from the catalogue of \citet{GentileFusillo2021}, ordered by how well a planet would show, brighter than $G=15.95$ and between \N{dmin} and \N{dmax}\,pc (median \N{dmed}\,pc). \N{skc} of them are also in the SkyDex sample. Their raw positions were searched by two programs. The first was tuned on control stars before its result was opened, with four changes of its rule on the way. The second was written later, knowing the result of the first but not its fits. It uses one point per transit, a free offset between Gaia's two telescopes in each of four periods of the mission \citep[the telescopes place blue and red stars differently;][]{ElBadry2026}, and an acceleration where the data ask for it. Its threshold (a gain of \N{T} in $\chi^2$) comes from scrambled data of one half of the control stars and was tested on the other half. There \N{falsa} of \N{falsb} scrambled searches passed, more than the 1 in 2000 we aimed at, which means about \N{falsw} false signals in our sample.
+
+\begin{figure}[t]\centering\includegraphics[width=.7\textwidth]{../fig2.pdf}
+\caption{Left: share of artificial planets found in the real positions, by both programs. Right: the blind test. Lines connect the hidden values with those found.}\label{fig:two}\end{figure}
+
+\textbf{Sensitivity.} In the second program each star received \N{nper} artificial planets, evenly spread in the logarithm of mass (2 to 13 Jupiter masses) and period (1 to 6 years), for a white dwarf of 0.62 solar masses. The shares found add up to \N{neff} stars (first program: \N{neffa}). \N{nzero} stars contribute almost nothing, mostly because they have a stellar companion or too much scatter. \textbf{Blind test.} \N{blindn} planets were hidden in stars chosen by a random key, and all \N{nwd} stars were searched before the key was read. \N{blindf} were found; the sensitivity of these stars predicts \N{blinde}\,$\pm$\,\N{blinds}.
+
+\textbf{Result.} The first program finds no signal in this range. The second finds \N{nbox}, and neither is convincing. Gaia DR4 4203108841963846016 disappears when the telescope offset may drift within each period. The other star, Gaia DR4 5353122722363361920 (3 Jupiter masses, 1621\,d), falls below the threshold when a single visit of three transits is left out, and stays below the threshold of the first program. With no confirmed planet, fewer than \N{lim}\% of white dwarfs have a planet in this range (95\% confidence; first program \N{lima}\%). If both weak signals are counted as planets, the limit is \N{limc}\%. By mass, for periods of 1 to 3 years, the limits are \N{c21}\% (2 to 4 Jupiter masses), \N{c41}\% (4 to 8) and \N{c81}\% (8 to 13); for 3 to 6 years \N{c23}\%, \N{c43}\% and \N{c83}\%.
+
+\section{Limits of this work}
+Both programs were written with the same AI system, so they are separate but not fully independent; the agreement with the table of the Gaia team is the stronger check. Our fits use the public positions, not the exact weights and filters of the Gaia pipeline, so misfits are comparable within one star only. The limit assumes one mass for all white dwarfs, dark planets, and the stated spread of masses and periods. Signals below 250 days were not searched. We have not shown our result to the Gaia team before posting this note.
+
+\section*{Data and code}
+The files with this note contain the raw positions of the five stars, all tested solutions, the numbers per star, all artificial planets, the blind test, the programs, and a script that compares the numbers in this text with the tables.
+
+\section*{Acknowledgements}
+This work has made use of data from the European Space Agency (ESA) mission {\it Gaia} \citep{Gaia2016} (\url{https://www.cosmos.esa.int/gaia}), processed by the {\it Gaia} Data Processing and Analysis Consortium (DPAC, \url{https://www.cosmos.esa.int/web/gaia/dpac/consortium}). Funding for the DPAC has been provided by national institutions, in particular the institutions participating in the {\it Gaia} Multilateral Agreement. This research has made use of the VizieR catalogue access tool, CDS, Strasbourg, France.
+
+The work was done with the help of Claude (Anthropic), an AI system, which carried out the searches, wrote the analysis code including the second program, and made the figures and the draft of the text, under the author's direction. The author is responsible for the content.
+
+\begin{thebibliography}{}\setlength{\itemsep}{0pt}\footnotesize
+\bibitem[Arenou et~al.(2026)]{Arenou2026} Arenou, F., Panuzzo, P., Leclerc, N., et~al. 2026, Gaia DR4: Astrometric Binary Processing, arXiv:2612.04623
+\bibitem[Dravins et~al.(1999)]{Dravins1999} Dravins, D., Lindegren, L., \& Madsen, S. 1999, A\&A, 348, 1040
+\bibitem[El-Badry et~al.(2026)]{ElBadry2026} El-Badry, K., Rix, H.-W., Lam, C. Y., et~al. 2026, OpenOrbit: Four million binaries and 45 black hole candidates from Gaia DR4 astrometry, arXiv:2612.30798
+\bibitem[Gaia Collaboration et~al.(2016)]{Gaia2016} Gaia Collaboration, Prusti, T., de Bruijne, J. H. J., et~al. 2016, A\&A, 595, A1
+\bibitem[Gaia Collaboration(2026)]{GaiaDR4} Gaia Collaboration 2026, Gaia Data Release 4: Content and properties, arXiv:2612.06191
+\bibitem[Gentile Fusillo et~al.(2021)]{GentileFusillo2021} Gentile Fusillo, N. P., Tremblay, P.-E., Cukanovaite, E., et~al. 2021, MNRAS, 508, 3877
+\bibitem[Kervella et~al.(2026)]{Kervella2026} Gaia Collaboration, Kervella, P., Panuzzo, P., et~al. 2026, Gaia Data Release 4: High-accuracy dynamics of the nearest stars, arXiv:2612.03619
+\bibitem[Lindegren \& Dravins(2003)]{Lindegren2003} Lindegren, L., \& Dravins, D. 2003, A\&A, 401, 1185
+\bibitem[Pinho(2026)]{Pinho2026} Pinho, R. 2026, planet-hunt, folder gaia\_dr4/wave3\_quintuple, \url{https://github.com/rpinho/planet-hunt} (state of 8 December 2026, commit 6ff8c51)
+\bibitem[Russell(2026)]{Russell2026} Russell, S. 2026, study AS-047, Zenodo, doi:10.5281/zenodo.24980823 (8 December) and doi:10.5281/zenodo.25082097 (11 December)
+\bibitem[Sarin(2026)]{Sarin2026} Sarin, T. 2026, The Gaia DR4 planet candidate around the white dwarf Stein 2051 B is the binary's own orbital motion, Zenodo, doi:10.5281/zenodo.24851258
+\bibitem[Sharma(2026)]{Sharma2026} Sharma, N. V. 2026, Two Unclaimed Gaia DR4 M-Dwarf Binaries Hosting Dark Compact-Remnant Candidates at 164 and 303 pc, Zenodo, doi:10.5281/zenodo.25095849
+\bibitem[SkyDex(2026a)]{SkyDexEggr} SkyDex 2026a, anonymous entry eggr-199-orbit-interpretation, 10 December, \url{https://github.com/macrogrants/skydex}
+\bibitem[SkyDex(2026b)]{SkyDexMaanen} SkyDex 2026b, entry van-maanen-2-dr4-orbit-perspective-artefact, by lbillings-pixel, 15 December, same address
+\bibitem[SkyDex(2026c)]{SkyDexLimit} SkyDex 2026c, entry gaia-dr4-polluted-white-dwarf-companion-limits, by lbillings-pixel, 15 December, same address
+\bibitem[Sozzetti et~al.(2026)]{Sozzetti2026} Gaia Collaboration, Sozzetti, A., Pinamonti, M., et~al. 2026, Gaia Data Release 4: The Exoplanet Candidate Catalogue, arXiv:2612.15775
+\end{thebibliography}
+\end{document}

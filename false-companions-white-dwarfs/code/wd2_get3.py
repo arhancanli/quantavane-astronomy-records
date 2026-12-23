@@ -1,0 +1,5 @@
+"""resolved pairs: small queries, no joins in the first step"""
+import sys; sys.path.insert(0,'.'); from wd2_schema import run
+c="source_id,source_id_secondary,solution_type,parallax,pmra_primary,pmdec_primary,pmra_barycentre,pmdec_barycentre,pmra_diff,pmdec_diff,acceleration_ra_primary,acceleration_dec_primary,acceleration_ra_primary_error,acceleration_dec_primary_error,acceleration_ra_diff,acceleration_dec_diff,acceleration_ra_diff_error,acceleration_dec_diff_error,perspective_accel_in_primary,perspective_accel_in_secondary,rv_used,rv_primary_used_in_astrometry,rv_secondary_used_in_astrometry,separation"
+for n in ('nss_resolved_pair','nss_resolved_pair_supp'): run('dr4_'+n,"select %s from gaiadr4.%s where parallax>5 and (abs(rv_primary_used_in_astrometry)*parallax*sqrt(pmra_primary*pmra_primary+pmdec_primary*pmdec_primary)>2.445e6 or abs(rv_secondary_used_in_astrometry)*parallax*sqrt(pmra_primary*pmra_primary+pmdec_primary*pmdec_primary)>2.445e6)"%(c,n),100000,170)
+print('RESULT done')

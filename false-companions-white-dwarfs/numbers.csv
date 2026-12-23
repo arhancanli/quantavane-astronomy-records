@@ -1,0 +1,166 @@
+key,value,file,how
+Svu,$+$950.9,five_stars.csv,"velocity_used of Stein 2051 B, 1 decimals"
+Svp,$+$948,five_stars.csv,"velocity_that_fits_published_solution of Stein 2051 B, 0 decimals"
+Sep,7,five_stars.csv,"velocity_that_fits_published_solution_error of Stein 2051 B, 0 decimals"
+Svf,$+$39,five_stars.csv,"velocity_from_positions of Stein 2051 B, 0 decimals"
+Sef,8,five_stars.csv,"velocity_from_positions_error of Stein 2051 B, 0 decimals"
+SvE,$+$33,five_stars.csv,"velocity_ESA_nearest_stars of Stein 2051 B, 0 decimals"
+SeE,7,five_stars.csv,"velocity_ESA_nearest_stars_error of Stein 2051 B, 0 decimals"
+Sax,$+$0.798,five_stars.csv,"acceleration_expected of Stein 2051 B, 3 decimals"
+Sap,$+$0.775,five_stars.csv,"acceleration_published_along_pm of Stein 2051 B, 3 decimals"
+Sac,$-$0.046,five_stars.csv,"acceleration_published_across_pm of Stein 2051 B, 3 decimals"
+SP,2011,five_stars.csv,"period_d of Stein 2051 B, 0 decimals"
+Scu,574,five_stars.csv,"misfit_published_with_used_velocity of Stein 2051 B, 0 decimals"
+Scz,5992,five_stars.csv,"misfit_published_with_zero_velocity of Stein 2051 B, 0 decimals"
+Scn,649,five_stars.csv,"misfit_no_companion_own_velocity of Stein 2051 B, 0 decimals"
+Stt,14000,five_stars.csv,"template_teff of Stein 2051 B, 0 decimals"
+Sfa,$-$0.035,five_stars.csv,"free_acceleration_along_pm of Stein 2051 B, 3 decimals"
+Sfc,$-$0.059,five_stars.csv,"free_acceleration_across_pm of Stein 2051 B, 3 decimals"
+Sfe,0.006,five_stars.csv,"free_acceleration_error of Stein 2051 B, 3 decimals"
+Sva,$+$950.9,five_stars.csv,"velocity_all_source_rvs of Stein 2051 B, 1 decimals"
+SG,12.4,five_stars.csv,"G of Stein 2051 B, 1 decimals"
+Spm,2361,five_stars.csv,"proper_motion_mas_yr of Stein 2051 B, 0 decimals"
+Mvu,$+$902.5,five_stars.csv,"velocity_used of van Maanen 2, 1 decimals"
+Mvp,$+$895,five_stars.csv,"velocity_that_fits_published_solution of van Maanen 2, 0 decimals"
+Mep,5,five_stars.csv,"velocity_that_fits_published_solution_error of van Maanen 2, 0 decimals"
+Mvf,$-$13,five_stars.csv,"velocity_from_positions of van Maanen 2, 0 decimals"
+Mef,4,five_stars.csv,"velocity_from_positions_error of van Maanen 2, 0 decimals"
+MvE,$-$12,five_stars.csv,"velocity_ESA_nearest_stars of van Maanen 2, 0 decimals"
+MeE,3,five_stars.csv,"velocity_ESA_nearest_stars_error of van Maanen 2, 0 decimals"
+Max,$+$1.292,five_stars.csv,"acceleration_expected of van Maanen 2, 3 decimals"
+Map,$+$1.329,five_stars.csv,"acceleration_published_along_pm of van Maanen 2, 3 decimals"
+Mac,$+$0.072,five_stars.csv,"acceleration_published_across_pm of van Maanen 2, 3 decimals"
+MP,6,five_stars.csv,"period_d of van Maanen 2, 0 decimals"
+Mcu,723,five_stars.csv,"misfit_published_with_used_velocity of van Maanen 2, 0 decimals"
+Mcz,8277,five_stars.csv,"misfit_published_with_zero_velocity of van Maanen 2, 0 decimals"
+Mcn,536,five_stars.csv,"misfit_no_companion_own_velocity of van Maanen 2, 0 decimals"
+Mtt,6750,five_stars.csv,"template_teff of van Maanen 2, 0 decimals"
+Mfa,$+$0.021,five_stars.csv,"free_acceleration_along_pm of van Maanen 2, 3 decimals"
+Mfc,$-$0.013,five_stars.csv,"free_acceleration_across_pm of van Maanen 2, 3 decimals"
+Mfe,0.007,five_stars.csv,"free_acceleration_error of van Maanen 2, 3 decimals"
+Mva,$+$902.5,five_stars.csv,"velocity_all_source_rvs of van Maanen 2, 1 decimals"
+MG,12.3,five_stars.csv,"G of van Maanen 2, 1 decimals"
+Mpm,2978,five_stars.csv,"proper_motion_mas_yr of van Maanen 2, 0 decimals"
+Evu,$+$746.3,five_stars.csv,"velocity_used of EGGR 199, 1 decimals"
+Evp,$+$754,five_stars.csv,"velocity_that_fits_published_solution of EGGR 199, 0 decimals"
+Eep,20,five_stars.csv,"velocity_that_fits_published_solution_error of EGGR 199, 0 decimals"
+Evf,$-$156,five_stars.csv,"velocity_from_positions of EGGR 199, 0 decimals"
+Eef,20,five_stars.csv,"velocity_from_positions_error of EGGR 199, 0 decimals"
+Eax,$+$0.408,five_stars.csv,"acceleration_expected of EGGR 199, 3 decimals"
+Eap,$+$0.391,five_stars.csv,"acceleration_published_along_pm of EGGR 199, 3 decimals"
+Eac,$+$0.011,five_stars.csv,"acceleration_published_across_pm of EGGR 199, 3 decimals"
+EP,1896,five_stars.csv,"period_d of EGGR 199, 0 decimals"
+Ecu,599,five_stars.csv,"misfit_published_with_used_velocity of EGGR 199, 0 decimals"
+Ecz,1790,five_stars.csv,"misfit_published_with_zero_velocity of EGGR 199, 0 decimals"
+Ecn,605,five_stars.csv,"misfit_no_companion_own_velocity of EGGR 199, 0 decimals"
+Ett,5500,five_stars.csv,"template_teff of EGGR 199, 0 decimals"
+Efa,$+$0.071,five_stars.csv,"free_acceleration_along_pm of EGGR 199, 3 decimals"
+Efc,$+$0.009,five_stars.csv,"free_acceleration_across_pm of EGGR 199, 3 decimals"
+Efe,0.009,five_stars.csv,"free_acceleration_error of EGGR 199, 3 decimals"
+Eva,$+$746.3,five_stars.csv,"velocity_all_source_rvs of EGGR 199, 1 decimals"
+EG,14.2,five_stars.csv,"G of EGGR 199, 1 decimals"
+Epm,3613,five_stars.csv,"proper_motion_mas_yr of EGGR 199, 0 decimals"
+Lvu,$+$743.1,five_stars.csv,"velocity_used of LP 783-3, 1 decimals"
+Lvp,$+$754,five_stars.csv,"velocity_that_fits_published_solution of LP 783-3, 0 decimals"
+Lep,16,five_stars.csv,"velocity_that_fits_published_solution_error of LP 783-3, 0 decimals"
+Lvf,$+$24,five_stars.csv,"velocity_from_positions of LP 783-3, 0 decimals"
+Lef,16,five_stars.csv,"velocity_from_positions_error of LP 783-3, 0 decimals"
+LvE,$+$26,five_stars.csv,"velocity_ESA_nearest_stars of LP 783-3, 0 decimals"
+LeE,20,five_stars.csv,"velocity_ESA_nearest_stars_error of LP 783-3, 0 decimals"
+Lax,$+$0.202,five_stars.csv,"acceleration_expected of LP 783-3, 3 decimals"
+Lap,$+$0.205,five_stars.csv,"acceleration_published_along_pm of LP 783-3, 3 decimals"
+Lac,$+$0.004,five_stars.csv,"acceleration_published_across_pm of LP 783-3, 3 decimals"
+LP,1905,five_stars.csv,"period_d of LP 783-3, 0 decimals"
+Lcu,1337,five_stars.csv,"misfit_published_with_used_velocity of LP 783-3, 0 decimals"
+Lcz,3048,five_stars.csv,"misfit_published_with_zero_velocity of LP 783-3, 0 decimals"
+Lcn,1328,five_stars.csv,"misfit_no_companion_own_velocity of LP 783-3, 0 decimals"
+Ltt,5500,five_stars.csv,"template_teff of LP 783-3, 0 decimals"
+Lfa,$-$0.011,five_stars.csv,"free_acceleration_along_pm of LP 783-3, 3 decimals"
+Lfc,$-$0.011,five_stars.csv,"free_acceleration_across_pm of LP 783-3, 3 decimals"
+Lfe,0.006,five_stars.csv,"free_acceleration_error of LP 783-3, 3 decimals"
+Lva,$+$743.1,five_stars.csv,"velocity_all_source_rvs of LP 783-3, 1 decimals"
+LG,13.0,five_stars.csv,"G of LP 783-3, 1 decimals"
+Lpm,1261,five_stars.csv,"proper_motion_mas_yr of LP 783-3, 0 decimals"
+Gvu,$-$414.0,five_stars.csv,"velocity_used of G 99-47, 1 decimals"
+Gvp,$-$402,five_stars.csv,"velocity_that_fits_published_solution of G 99-47, 0 decimals"
+Gep,44,five_stars.csv,"velocity_that_fits_published_solution_error of G 99-47, 0 decimals"
+Gvf,$-$62,five_stars.csv,"velocity_from_positions of G 99-47, 0 decimals"
+Gef,44,five_stars.csv,"velocity_from_positions_error of G 99-47, 0 decimals"
+GvE,$-$92,five_stars.csv,"velocity_ESA_nearest_stars of G 99-47, 0 decimals"
+GeE,40,five_stars.csv,"velocity_ESA_nearest_stars_error of G 99-47, 0 decimals"
+Gax,$-$0.091,five_stars.csv,"acceleration_expected of G 99-47, 3 decimals"
+Gap,$-$0.093,five_stars.csv,"acceleration_published_along_pm of G 99-47, 3 decimals"
+Gac,$-$0.010,five_stars.csv,"acceleration_published_across_pm of G 99-47, 3 decimals"
+Gcu,465,five_stars.csv,"misfit_published_with_used_velocity of G 99-47, 0 decimals"
+Gcz,544,five_stars.csv,"misfit_published_with_zero_velocity of G 99-47, 0 decimals"
+Gcn,466,five_stars.csv,"misfit_no_companion_own_velocity of G 99-47, 0 decimals"
+Gtt,5500,five_stars.csv,"template_teff of G 99-47, 0 decimals"
+Gfa,$+$0.017,five_stars.csv,"free_acceleration_along_pm of G 99-47, 3 decimals"
+Gfc,$-$0.008,five_stars.csv,"free_acceleration_across_pm of G 99-47, 3 decimals"
+Gfe,0.011,five_stars.csv,"free_acceleration_error of G 99-47, 3 decimals"
+Gva,$-$461.3,five_stars.csv,"velocity_all_source_rvs of G 99-47, 1 decimals"
+GG,14.0,five_stars.csv,"G of G 99-47, 1 decimals"
+Gpm,1026,five_stars.csv,"proper_motion_mas_yr of G 99-47, 0 decimals"
+tmin,$-$979,five_stars.csv,smallest transit_velocity_min
+tmax,$+$990,five_stars.csv,largest transit_velocity_max
+refitP,1894,eggr199_orbit_refits.csv,orbit refitted at the used velocity: P
+refpubP,1896,eggr199_orbit_refits.csv,published: P
+refite,0.70,eggr199_orbit_refits.csv,orbit refitted at the used velocity: e
+refpube,0.69,eggr199_orbit_refits.csv,published: e
+refita,0.66,eggr199_orbit_refits.csv,orbit refitted at the used velocity: a0
+refpuba,0.67,eggr199_orbit_refits.csv,published: a0
+refiti,89.8,eggr199_orbit_refits.csv,orbit refitted at the used velocity: i
+refpubi,89.8,eggr199_orbit_refits.csv,published: i
+refitO,155.2,eggr199_orbit_refits.csv,orbit refitted at the used velocity: Om
+refpubO,155.0,eggr199_orbit_refits.csv,published: Om
+refzero,0.13,eggr199_orbit_refits.csv,size of the best orbit at zero velocity
+Sratio,13,five_stars.csv,published bend / true pull of the partner
+Spull,0.059,five_stars.csv,acceleration left after the perspective term of +27.86 km/s
+nsol,3688,scan_log.txt,solutions read
+nstar,2228,scan_log.txt,stars
+ntest,25,tested_solutions.csv,rows
+ntests,18,tested_solutions.csv,different stars
+nok,4,tested_solutions.csv,rows that pass the rule
+permmean,0.81,scan_log.txt,permuted velocities
+permn,1,scan_log.txt,permutations with as many
+healthp,0.86,scan_log.txt,"healthy solutions with a random velocity, percent"
+healthe,0.22,scan_log.txt,expected by chance
+nheal,3510,scan_log.txt,healthy solutions
+othn,13,tested_solutions.csv,other tested stars
+othmax,0.011,tested_solutions.csv,largest expected effect among them
+norb,"144\,720",archive count,rows of nss_two_body_orbit with a non-zero velocity
+Lsig,1.1,tested_solutions.csv,significance of LP 783-3
+nwd,349,limit_stars.csv,stars
+neff,217.1,limit_stars.csv,sum of sensitivity
+neffa,254.4,limit_stars.csv,sum of sensitivity_first_program
+lim,1.38,limit_stars.csv,299.573/sum
+lima,1.18,limit_stars.csv,"299.573/sum, first program"
+nbox,2,limit_stars.csv,stars above the threshold in the box
+limc,2.9,limit_stars.csv,limit when all of them are counted
+dmin,2.7,limit_stars.csv,"nearest, pc"
+dmax,59,limit_stars.csv,"farthest, pc"
+dmed,24.6,limit_stars.csv,"median distance, pc"
+nzero,97,limit_stars.csv,stars with sensitivity below 0.05
+ninj,"34\,900",limit_injections.csv.gz,rows
+nper,100,limit_injections.csv.gz,planets per star
+blindn,40,blind_test.csv,rows
+blindf,29,blind_test.csv,found
+blinde,26.8,blind_test.csv,sum of sensitivity
+blinds,1.5,blind_test.csv,its scatter
+T,33.3,limit_log.txt,threshold
+falsa,18,limit_log.txt,shuffled searches of the second half above the threshold
+falsb,8900,limit_log.txt,of
+falsw,0.7,limit_log.txt,"expected false signals, any period 250 to 3000 d"
+conb,34,control_stars_second_half.csv,in the box
+conn,356,control_stars_second_half.csv,rows
+c21,1.30,limit_injections.csv.gz,"limit for 2 to 4 Jupiter masses, 1 to 3 years"
+c23,1.65,limit_injections.csv.gz,"limit for 2 to 4 Jupiter masses, 3 to 6 years"
+c41,1.28,limit_injections.csv.gz,"limit for 4 to 8 Jupiter masses, 1 to 3 years"
+c43,1.54,limit_injections.csv.gz,"limit for 4 to 8 Jupiter masses, 3 to 6 years"
+c81,1.29,limit_injections.csv.gz,"limit for 8 to 13 Jupiter masses, 1 to 3 years"
+c83,1.45,limit_injections.csv.gz,"limit for 8 to 13 Jupiter masses, 3 to 6 years"
+ska,1.0,"SkyDex, s40_limits.csv","UL95_N at 1 to 3 au, [1, 4)"
+skan,328,"SkyDex, s40_limits.csv",sum_c_N
+skb,0.7,"SkyDex, s40_limits.csv","UL95_N at 1 to 3 au, [4, 13)"
+skbn,742,"SkyDex, s40_limits.csv",sum_c_N
+skc,306,"SkyDex, s40_stars.csv",stars in common

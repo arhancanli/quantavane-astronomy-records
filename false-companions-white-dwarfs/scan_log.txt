@@ -1,0 +1,38 @@
+solutions read 3688 (stars 2228); with a problem velocity 178; tested (effect >= 0.005) 25 rows, 18 stars
+table     kind  ok   
+acc       acc   False     2
+                True      1
+mul       acc   False     2
+                True      1
+          orb   False     3
+orb       orb   False    13
+                True      2
+orb_supp  orb   False     1
+          source_id    table                           type      G     plx       mu   v_used  v_pub       v1 valid     reason  a_false    par  a_perp  s_par     ang    R2        P  signif    ok
+2552928187080872832      mul         OrbitalAlternativeJerk 12.315 231.749 2978.265  902.479    NaN  902.479 false      512.0    1.274  1.329   0.072  0.010   3.097 1.000    6.238   5.324  True
+ 470826482637310848      orb       OrbitalPoorlyConstrained 12.355 181.232 2361.124  950.918    NaN  950.918 false  1048576.0    0.832  0.775  -0.046  0.169   3.394 0.996 2011.369   4.599  True
+1711005951573009792      orb                        Orbital 14.234  61.134 3612.558  746.304    NaN  746.304 false  1048576.0    0.337  0.391   0.011  0.046   1.611 0.987 1895.641   8.423  True
+3320184202856435840      acc                     JerkColour 13.985 123.182 1026.475 -414.015    NaN -461.342 false  1048576.0    0.107  0.093  -0.010  0.012   6.010 1.000      NaN   7.697  True
+2552928187080872832      mul         OrbitalAlternativeJerk 12.315 231.749 2978.265  902.479    NaN  902.479 false      512.0    1.274 -0.001  -0.003  0.001 116.565 0.001    6.238   5.324 False
+5717278911884258176 orb_supp       OrbitalPoorlyConstrained 12.988 109.224 1261.164  743.144    NaN  743.144 false      512.0    0.209  0.205   0.004  0.184   0.994 0.954 1905.191   1.112 False
+2552121179905893888      orb             OrbitalAlternative 13.955  44.490  398.631 -305.512    NaN -305.512 false  1048576.0    0.011 -0.005   0.000  0.000 177.198 0.000   14.001  90.025 False
+2552121179905893888      orb                        Orbital 13.955  44.490  398.631 -305.512    NaN -305.512 false  1048576.0    0.011 -0.005   0.000  0.000 177.217 0.000   14.001  75.888 False
+6195316777737618688      orb                        Orbital 15.932  20.937  345.196 -733.066    NaN -733.066 false      512.0    0.011 -0.187  -1.478  0.041  97.200 0.160 1223.698  36.253 False
+6195316777737618688      orb             OrbitalAlternative 15.932  20.936  345.195 -733.066    NaN -733.066 false      512.0    0.011 -0.187  -1.479  0.035  97.209 0.160 1223.765  42.369 False
+5338871638612709120      mul OrbitalAlternativeAcceleration 14.584  26.835  408.858  440.909    NaN  440.909 false      512.0    0.010 -0.134   0.174  0.042 127.472 1.000  326.090   1.645 False
+5338871638612709120      mul OrbitalAlternativeAcceleration 14.584  26.835  408.858  440.909    NaN  440.909 false      512.0    0.010  0.011   0.019  0.013  60.853 0.005  326.090   1.645 False
+ 898506097466756352      acc                     JerkColour 12.270  83.184  342.239  153.836    NaN      NaN false 16777216.0    0.009 -3.876  -2.916  0.045 143.046 1.000      NaN 128.353 False
+4284122782775063552      orb             OrbitalAlternative 13.937  22.732  377.677 -465.149    NaN -465.149 false  1048576.0    0.008 -0.002   0.003  0.000 117.760 0.000    6.266  51.226 False
+1703848714991597824      orb                        Orbital 15.978  27.260  168.928 -803.696    NaN -803.696 false  1048576.0    0.008  0.098   0.055  0.001  29.152 0.000  686.021 127.716 False
+1703848714991597824      orb             OrbitalAlternative 15.978  27.260  168.928 -803.696    NaN -803.696 false  1048576.0    0.008  0.098   0.055  0.001  29.162 0.000  686.024 143.136 False
+6217502963891801088      orb                        Orbital 15.485  22.794  203.664 -788.903    NaN -788.903 false  1048576.0    0.007 -0.000  -0.001  0.000 108.197 0.000   21.845   8.838 False
+1235555958122899840      orb             OrbitalAlternative 16.008  23.588  177.242 -833.410    NaN -833.410 false  1048576.0    0.007  0.003   0.002  0.000  30.366 0.000   27.528  10.622 False
+1235555958122899840      orb                        Orbital 16.008  23.588  177.243 -833.410    NaN -833.410 false  1048576.0    0.007  0.003   0.002  0.000  30.228 0.000   27.529   9.422 False
+5060587895604134400      orb             OrbitalAlternative 13.605  43.324  813.451  -91.664    NaN  -91.664 false  1048576.0    0.007 -0.000   0.000  0.000 112.714 0.000    1.876  53.062 False
+2875086399690220672      acc                     JerkColour 15.589  16.302  302.014 -642.650    NaN  220.643 false  5242880.0    0.006 -0.116   0.037  0.029 162.287 1.000      NaN   6.519 False
+5044165727370002304      mul OrbitalAlternativeAcceleration 16.069  44.872  159.268 -431.952    NaN -431.952 false      512.0    0.006 -0.120  -0.125  0.055 133.788 1.000    5.038   3.785 False
+5044165727370002304      mul OrbitalAlternativeAcceleration 16.069  44.872  159.268 -431.952    NaN -431.952 false      512.0    0.006  0.006  -0.019  0.005  72.678 0.001    5.038   3.785 False
+3630035787972473600      orb             OrbitalAlternative 12.371  62.090 1207.555   40.400    NaN  714.086 false  8388608.0    0.006 -0.000   0.000  0.000 138.917 0.000    1.044   6.956 False
+ 104648944047154432      orb             OrbitalAlternative 13.249  25.496  435.747 -256.406    NaN -256.406 false  1048576.0    0.006 -0.000   0.000  0.000  97.435 0.000    2.008   9.747 False
+velocities permuted among the tested: mean 0.81, 95% 2, max 4; share of permutations with as many as seen: 1 of 2000
+healthy solutions 3510 given a random problem velocity: 30.29 agree on average, i.e. 0.86 percent; expected among 25 tested: 0.22

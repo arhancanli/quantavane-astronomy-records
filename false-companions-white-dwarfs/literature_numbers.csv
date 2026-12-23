@@ -1,0 +1,56 @@
+number,source
+0,zero (counting)
+0.003,cut of the download (code wd2_get2.py)
+0.005,cut of the rule
+0.02,cut of the download (code wd2_get.py)
+0.40,"Kervella et al. 2026, Table A.3"
+0.62,assumed mass of a white dwarf
+01310,name of the candidate (gaia_exoplanet_candidates)
+02222,name of the candidate (gaia_exoplanet_candidates)
+07932,name of the candidate (gaia_exoplanet_candidates)
+1,range or count
+10,limit of the nearest-star sample; date
+1000,cut of the download
+1067,SkyDex 2026c
+11,date
+11.1.3.3,section of the DR4 documentation
+13,range of masses
+146,SkyDex 2026a
+15,date
+15.95,magnitude limit of the sample
+1621,"limit_stars.csv, period of star 5353122722363361920"
+1711005951573009792,Gaia DR4
+199,name of a star
+2,range or count
+2.0454,2 x (365.25 d) / (astronomical unit) x 1 mas
+20,cut of the rule; bit number (DR4 documentation)
+2000,number of exchanges; 1 in 2000 = aim for the threshold
+2018,SkyDex 2026a
+2026,date
+2051,name of a star
+21,date of the known-issues page
+2239,"count of entries in the SkyDex repository, 23 December 2026"
+23,date
+250,shortest period searched
+2552928187080872832,Gaia DR4
+27.86,"radial velocity of Stein 2051 A, Gaia DR4 gaia_source"
+27.93,"Kervella et al. 2026, Table A.3"
+3,range; mass of star 5353122722363361920 in limit_stars.csv
+3320184202856435840,Gaia DR4
+4,range or count
+4.5,"rv_template_logg, all_source_rvs"
+40,SkyDex 2026c
+4203108841963846016,Gaia DR4
+47,number of a study (AS-047)
+470826482637310848,Gaia DR4
+5,parallax limit in the DR4 documentation; date; range
+5.5,length of DR4 in years
+5353122722363361920,Gaia DR4
+5717278911884258176,Gaia DR4
+6,range
+6.2,"period of van Maanen 2, nss_multiple_orbits (6.238 d)"
+783,name of a star
+8,range; date; typical log g of white dwarfs
+9,bit number (DR4 documentation)
+95,confidence level
+99,name of a star
