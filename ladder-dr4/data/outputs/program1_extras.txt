@@ -1,0 +1,10 @@
+PLAIN medians, primary box: corrected median -0.9 +- 0.6, uncorrected +1.8, n 672
+  G<9: corrected median -1.0 +- 1.4, uncorrected +1.5, n 147
+  near clusters plx>0.7: corrected median -0.5 +- 0.8, uncorrected +2.4, n 343
+  far clusters plx<0.45: corrected median -0.8 +- 1.3, uncorrected +1.3, n 135
+dr4 all: Cepheid minus cluster -4.9 +- 4.4 uas  chi2 42.2 for 16; median -5.5
+dr4 good astrometry: Cepheid minus cluster -3.5 +- 4.7 uas  chi2 30.2 for 12; median -4.7
+ROUTE D: M -5.939 shift +6.9 +- 3.2 chi2 125.0 | H0 all 72.85 +- 1.01  MW only 72.57 +- 1.19
+shift fixed 0: M -5.910 chi2 127.1 (error scale 1.42) H0 all 73.24, MW only 73.31
+shift fixed 14: M -5.968 chi2 119.0 (error scale 1.37) H0 all 72.08, MW only 71.45
+H0(DR4)-H0(DR3): all -0.08, MW only -0.14; tension with 67.4+-0.5 using +-1.03: 4.8 sigma

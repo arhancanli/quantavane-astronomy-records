@@ -1,0 +1,15 @@
+2021 table: rows read 74 flagged 9 ; rows that differ from the first program's copy: [] | only there: []
+used 65 no identification: []
+my DR3 corrected parallaxes - table: mean -0.03 worst 0.5 uas
+of 69 HST Cepheids gaia_source does not hold the ordinary solution for 11 (no parallax for 4 ); astro_pipeline of all: {'3'}
+   BN PUP ordinary 188 gaia_source 199 nss_vim_fl
+   DL CAS ordinary 424 gaia_source 492 nss_two_body_orbit
+   VX PER ordinary 350 gaia_source 342 nss_vim_fl
+   YZ CAR ordinary 237 gaia_source 253 nss_two_body_orbit
+CONTROL DR3 as in 2021 (independent errors, prior 0 +- 10): M -5.918 +- 0.022 shift +14.1 +- 5.1 chi2 67.4; published -5.915 +- 0.022, 14 +- 6, 68.2
+   same, weights 'ml': M -5.937 shift +19.2
+   same, weights 'chi': M -5.930 shift +17.8
+DR3, 2021 slopes: M -5.936 +- 0.026 shift +19.7 +- 7.0 chi2 57.3/63
+DR3, 2022 slopes: M -5.946 +- 0.026 shift +22.6 +- 7.0
+matrices as published H0 73.043 +- 1.007 M -5.8935; gaia row [3208] HST row [3207]
+single-parameter rows (row, parameter, y, sigma): [(3207, 38, np.float64(-5.8039), np.float64(0.0819)), (3208, 38, np.float64(-5.9034), np.float64(0.025)), (3209, 43, np.float64(-0.215), np.float64(0.12)), (3210, 44, np.float64(0.0), np.float64(0.0)), (3211, 45, np.float64(0.0), np.float64(0.1)), (3212, 41, np.float64(0.0), np.float64(10.0)), (3213, 37, np.float64(0.0), np.float64(0.0324)), (3214, 39, np.float64(0.0), np.float64(0.0263))]

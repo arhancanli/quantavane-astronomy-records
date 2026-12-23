@@ -1,0 +1,18 @@
+dr4 all: Cepheid minus cluster -4.9 +- 4.4 uas  chi2 42.2 for 16; median -5.5
+dr4 good astrometry: Cepheid minus cluster -3.5 +- 4.7 uas  chi2 30.2 for 12; median -4.7
+  CF-CAS    G 10.7 diff    +6.0 +-   7.0 good 1  cluster 316 +- 2.1 (98 stars)
+  CG-CAS    G 10.9 diff   -16.9 +-   7.8 good 1  cluster 340 +- 1.9 (122 stars)
+  CS-VEL    G 11.1 diff    +3.0 +-   6.4 good 1  cluster 268 +- 1.6 (140 stars)
+  CV-MON    G  9.7 diff   -19.3 +-  11.1 good 1  cluster 581 +- 4.2 (41 stars)
+  RS-ORI    G  8.2 diff    -5.5 +-  17.6 good 1  cluster 599 +- 2.5 (110 stars)
+  TW-NOR    G 10.5 diff   -14.5 +-  10.1 good 1  cluster 403 +- 2.3 (128 stars)
+  V-CEN     G  6.6 diff    -4.0 +-  14.5 good 1  cluster 1320 +- 2.0 (135 stars)
+  V340-NOR  G  8.0 diff   -55.5 +-  15.1 good 1  cluster 516 +- 1.0 (539 stars)
+  V367-SCT  G 10.6 diff    +2.7 +-  11.0 good 1  cluster 489 +- 1.7 (336 stars)
+  X-VUL     G  8.3 diff    +0.0 +-  11.8 good 0  cluster 889 +- 1.8 (138 stars)
+  DL-CAS    G  8.5 diff   -81.6 +-  22.9 good 0  cluster 563 +- 1.2 (221 stars)
+  U-SGR     G  6.3 diff   -13.1 +-  17.0 good 1  cluster 1541 +- 1.8 (242 stars)
+  XZ-CAR    G  8.2 diff    +1.4 +-  10.5 good 1  cluster 429 +- 1.0 (321 stars)
+  S-NOR     G  6.2 diff    -5.5 +-  13.5 good 0  cluster 1078 +- 2.1 (120 stars)
+  WX-PUP    G  8.8 diff   +26.2 +-  10.2 good 1  cluster 342 +- 2.8 (45 stars)
+  SV-VUL    G  6.7 diff   -11.5 +-  10.8 good 0  cluster 423 +- 1.9 (81 stars)

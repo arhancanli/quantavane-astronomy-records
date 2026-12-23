@@ -1,0 +1,38 @@
+cluster not accepted DR3 UBC 375 V0438 Cyg offset 0.33 mas/yr members 99 of 160 parallax 594 published 562
+--- DR3 PRIMARY: 27 Cepheids in 23 clusters
+PRIMARY cluster parallax mine - published: mean +0.4 median -0.8 scatter 6.1 uas; worst [(-13, 'Cl IQ Nor', 39), (13, 'UBC 290', 147), (11, 'NGC 6087', 149), (-7, 'Berkeley 58', 192)]
+PRIMARY published table, same stars: -6.5 +- 3.6; my Cepheid parallaxes - table: +0.0
+PRIMARY MEAN                                   n 27 mean   -6.6 +-  4.0 (chi2 27.1, scale 1.02) median   -4.2 +- 5.9  scatter 23
+without the 5 highest gof                      n 22 mean   -7.2 +-  4.4 (chi2 22.4, scale 1.03) median   -4.3 +- 5.4  scatter 23
+separation < 10 pc and probability > 0.1       n 22 mean   -3.9 +-  4.6 (chi2 23.7, scale 1.06) median   +2.0 +- 5.2  scatter 24
+HST stars only                                 n 13 mean  -11.5 +-  7.1 (chi2 18.5, scale 1.24) median  -18.6 +- 10.9  scatter 30
+stars not in the HST list                      n 14 mean   -2.3 +-  5.3 (chi2 7.2, scale 1.00) median   +2.0 +- 3.6  scatter 14
+flat independent errors                        n 27 mean   -6.6 +-  3.9 (chi2 27.1, scale 1.02) median   -4.2 +- 5.9  scatter 23
+--- DR3 FULL: 32 Cepheids in 26 clusters
+FULL cluster parallax mine - published: mean +1.1 median -0.3 scatter 6.6 uas; worst [(-13, 'Cl IQ Nor', 39), (13, 'Cl ST Tau', 46), (13, 'UBC 290', 147), (11, 'NGC 6087', 149)]
+FULL published table, same stars: -2.1 +- 3.4; my Cepheid parallaxes - table: +0.0
+FULL MEAN                                      n 32 mean   -4.0 +-  4.4 (chi2 44.1, scale 1.19) median   -2.5 +- 6.0  scatter 30
+without the 5 highest gof                      n 27 mean   -4.5 +-  4.9 (chi2 39.6, scale 1.23) median   -4.2 +- 5.8  scatter 30
+separation < 10 pc and probability > 0.1       n 22 mean   -3.9 +-  4.6 (chi2 23.7, scale 1.06) median   +2.0 +- 5.2  scatter 24
+HST stars only                                 n 15 mean   -6.3 +-  7.6 (chi2 27.9, scale 1.41) median   -8.3 +- 13.9  scatter 37
+stars not in the HST list                      n 17 mean   -2.0 +-  5.0 (chi2 15.8, scale 1.00) median   +1.5 +- 5.4  scatter 24
+flat independent errors                        n 32 mean   -4.0 +-  4.4 (chi2 44.1, scale 1.19) median   -2.5 +- 6.0  scatter 30
+outlier mixture, prior 1 - Pmemb               n 32 mean   -4.9 +-  3.8 (jackknife)
+cluster not accepted DR4 UBC 375 V0438 Cyg offset 0.37 mas/yr members 83 of 160 parallax 592 published 562
+--- DR4 PRIMARY: 27 Cepheids in 23 clusters
+my Z against the archive value: max difference 0.228 uas; formal error of mean Z difference 0.32 uas
+PRIMARY MEAN                                   n 27 mean   -2.1 +-  3.2 (chi2 62.9, scale 1.56) median   +0.7 +- 4.6  scatter 22
+without the 5 highest gof                      n 22 mean   -1.7 +-  3.3 (chi2 47.4, scale 1.50) median   +2.4 +- 4.7  scatter 18
+separation < 10 pc and probability > 0.1       n 22 mean   -3.5 +-  3.7 (chi2 57.4, scale 1.65) median   -5.8 +- 4.9  scatter 23
+HST stars only                                 n 13 mean   -8.2 +-  4.6 (chi2 29.9, scale 1.58) median  -11.7 +- 5.0  scatter 25
+stars not in the HST list                      n 14 mean   +4.1 +-  3.8 (chi2 23.9, scale 1.36) median   +7.0 +- 3.5  scatter 15
+flat independent errors                        n 27 mean   -1.7 +-  3.1 (chi2 63.7, scale 1.57) median   +0.7 +- 4.6  scatter 22
+--- DR4 FULL: 32 Cepheids in 26 clusters
+my Z against the archive value: max difference 0.228 uas; formal error of mean Z difference 0.31 uas
+FULL MEAN                                      n 32 mean   -0.5 +-  3.8 (chi2 113.5, scale 1.91) median   -0.9 +- 4.0  scatter 27
+without the 5 highest gof                      n 27 mean   +0.6 +-  4.0 (chi2 94.4, scale 1.91) median   +2.3 +- 3.7  scatter 25
+separation < 10 pc and probability > 0.1       n 22 mean   -3.5 +-  3.7 (chi2 57.4, scale 1.65) median   -5.8 +- 4.9  scatter 23
+HST stars only                                 n 15 mean   -5.9 +-  4.8 (chi2 40.5, scale 1.70) median   -5.9 +- 4.9  scatter 26
+stars not in the HST list                      n 17 mean   +4.8 +-  5.5 (chi2 65.5, scale 2.02) median   +5.7 +- 4.6  scatter 28
+flat independent errors                        n 32 mean   -0.1 +-  3.7 (chi2 114.2, scale 1.92) median   -0.9 +- 4.0  scatter 27
+outlier mixture, prior 1 - Pmemb               n 32 mean   -0.0 +-  4.2 (jackknife)

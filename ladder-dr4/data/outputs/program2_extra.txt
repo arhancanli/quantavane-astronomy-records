@@ -1,0 +1,14 @@
+(a) Student-t estimate -0.1 +- 4.4
+leave one out, largest changes of the mean: [(np.float64(-1.2), 'CE CAS A'), (np.float64(1.2), 'SX VEL'), (np.float64(1.0), 'CG CAS'), (np.float64(1.0), 'V340 NOR'), (np.float64(-0.7), 'CE CAS B')]
+gof < 5                                        n 23 mean   -1.7 +-  3.2 (chi2 47.5, scale 1.47) median   +2.3 +- 4.2  scatter 18
+gof >= 5                                       n  4 mean   -3.3 +- 13.5 (chi2 16.1, scale 2.32) median   -9.1 +- 22.5  scatter 41
+without V340 Nor, DL Cas, WX Pup               n 25 mean   -0.5 +-  2.6 (chi2 37.8, scale 1.25) median   +2.3 +- 4.0  scatter 13
+G < 9                                          n 14 mean  -10.0 +-  5.9 (chi2 35.3, scale 1.65) median   -5.8 +- 4.8  scatter 28
+G >= 9                                         n 13 mean   +1.8 +-  3.3 (chi2 20.2, scale 1.30) median   +4.0 +- 4.3  scatter 12
+corrected parallax of the faint members, DR4 - DR3: mean -6.9 +- 1.8 median -8.0 scatter 9 uas in 23 clusters
+faint cluster members minus photometric parallax (M -5.892 +- 0.028 without Milky Way), luminosity fixed: +1.2 +- 4.4 uas, n 13, chi2 13.8
+faint cluster members minus photometric parallax (M -5.892 +- 0.028 without Milky Way), with luminosity error: +3.4 +- 6.5 uas, n 13, chi2 13.6
+the same Cepheids, their own parallaxes: -6.3 +- 7.2, chi2 18.9
+DR4                                          stars  606 clusters 264 shift  +0.1  weighted mean  -0.3 +- 0.8  extra scatter 0 nu 2.6
+
+Cepheids with G < 8.5                          n 11 mean   -9.8 +-  6.1 (chi2 23.9, scale 1.55) median   -5.9 +- 5.5  scatter 22

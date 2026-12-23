@@ -1,0 +1,28 @@
+DR3 check: mine - published parallax: median -0.1, MAD 0.2, max |0| uas, n 65; HST Cepheids G 6.1-11.1 median 8.3, BP-RP 0.95-2.55 median 1.49
+DR3 route A: M -5.925 +- 0.022 shift +16.2 +- 5.0 chi2 67.4
+DR4 stars 65 missing set() fail quality: ['AD-PUP', 'AQ-PUP', 'BN-PUP', 'KN-CEN', 'RW-CAS', 'S-NOR', 'T-MON', 'U-CAR', 'UU-MUS', 'VX-PER', 'VZ-PUP', 'X-CYG', 'YZ-CAR', 'Z-LAC', 'AP-PUP', 'AP-SGR', 'R-CRU', 'R-MUS', 'RV-SCO', 'RY-CMA', 'S-CRU', 'S-TRA', 'V0636-SCO', 'W-GEM']
+error ratio DR4/DR3 median 0.51, median DR4 error 9.1 uas; DR4 bias Z median -59 (DR3 -21)
+DR3 route A (public)               M -5.925 +- 0.023  shift +16.2 +- 5.2  chi2 67.4/65 | H0 all 73.05 +- 1.01  MW only 72.98 +- 1.20
+---- DR4 UNBLINDED
+A: shift free, 10 uas prior        M -5.959 +- 0.025  shift +11.7 +- 5.1  chi2 120.1/65 | H0 all 72.62 +- 1.01  MW only 72.01 +- 1.22
+A, clean sample                    M -5.952 +- 0.026  shift  +9.5 +- 4.9  chi2 46.2/41 | H0 all 72.71 +- 1.02  MW only 72.21 +- 1.23
+A, gaia_source parallaxes          M -5.954 +- 0.025  shift +11.4 +- 5.0  chi2 96.2/60 | H0 all 72.68 +- 1.01  MW only 72.16 +- 1.22
+largest pulls A [('YZ-CAR', -4.0), ('AQ-PUP', -3.4), ('BK-AUR', 3.0), ('R-MUS', -3.0), ('KN-CEN', 2.7), ('AA-GEM', 2.6)]
+B: shift from clusters (PRIMARY)   M -5.927 +- 0.020  shift  +4.2 +- 3.4  chi2 125.2/65 | H0 all 72.97 +- 0.99  MW only 72.84 +- 1.14
+B, quality cut                     M -5.920 +- 0.019  shift  +2.3 +- 2.9  chi2 49.3/41 | H0 all 73.08 +- 0.99  MW only 73.05 +- 1.12
+B, slope -3.26, Z -.17             M -5.927 +- 0.019  shift  +3.3 +- 3.4  chi2 119.8/65 | H0 all 72.86 +- 0.99  MW only 72.64 +- 1.12
+B, Z -.38 (C-MetaLL XI)            M -5.915 +- 0.021  shift  +4.5 +- 3.6  chi2 138.3/65 | H0 all 73.00 +- 1.00  MW only 72.89 +- 1.15
+leave one out: M moves by at most 0.007 (R-MUS)
+largest pulls [('YZ-CAR', -3.8), ('AQ-PUP', -3.2), ('R-MUS', -3.2), ('BK-AUR', 3.1), ('KN-CEN', 2.9)]
+C DR3: M -5.889 +- 0.022 chi2 15.5/16 (published, shift 0: -5.890 +- 0.018)
+C: cluster parallaxes, faint stars M -5.912 +- 0.027  shift  +0.3 +- 3.5  chi2 20.9/16 | H0 all 72.98 +- 1.02  MW only 72.81 +- 1.26
+ARBITER, no Milky Way: M -5.892 +- 0.028  H0 73.10 +- 1.17
+   DR3 route A (public)               row -5.903  minus arbiter -0.012 = -0.3 sigma
+   A: shift free, 10 uas prior        row -5.937  minus arbiter -0.045 = -1.2 sigma
+   A, clean sample                    row -5.930  minus arbiter -0.039 = -1.0 sigma
+   A, gaia_source parallaxes          row -5.932  minus arbiter -0.040 = -1.0 sigma
+   B: shift from clusters (PRIMARY)   row -5.906  minus arbiter -0.014 = -0.4 sigma
+   B, quality cut                     row -5.898  minus arbiter -0.007 = -0.2 sigma
+   B, slope -3.26, Z -.17             row -5.905  minus arbiter -0.013 = -0.4 sigma
+   B, Z -.38 (C-MetaLL XI)            row -5.894  minus arbiter -0.002 = -0.1 sigma
+   C: cluster parallaxes, faint stars row -5.912  minus arbiter -0.020 = -0.5 sigma

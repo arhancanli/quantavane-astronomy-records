@@ -1,0 +1,5 @@
+PRIMARY 27 stars 23 clusters: cluster parallaxes mine - published 0.4 | Cepheid - cluster -6.6 +- 4.0 against published -6.5
+FULL 32 stars 26 clusters: cluster parallaxes mine - published 1.1 | Cepheid - cluster -4.0 +- 4.4 against published -2.1
+giants +5.3 +- 1.5 against +3.5 +- 1.9 | 2021 fit -5.918 +14.1 | pass: [True, True, True, True, True, True]
+DR4 primary clusters 23 DR3 primary clusters 23
+Wed Dec 23 20:49:19 +04 2026

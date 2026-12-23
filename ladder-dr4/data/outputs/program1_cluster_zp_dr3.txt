@@ -1,0 +1,12 @@
+dr3 stars 74049 pass 71249 clusters 1899 median cluster error 5.1 uas, faint chi2/n 0.95
+PRIMARY 6-10.8, 1.0-2.2  delta   +3.6 +- 1.1 uas  extra scatter 13  outliers 0.02  stars 813 in 493 clusters
+red  6-8                 delta   -6.3 +- 3.3 uas  extra scatter 12  outliers 0.03  stars 74 in 62 clusters
+red  8-9                 delta   +1.5 +- 2.6 uas  extra scatter 15  outliers 0.01  stars 99 in 84 clusters
+red  9-10                delta   +4.0 +- 1.9 uas  extra scatter 15  outliers 0.02  stars 235 in 165 clusters
+red  10-10.8             delta   +5.0 +- 1.3 uas  extra scatter 12  outliers 0.01  stars 405 in 251 clusters
+red  10.8-11.5           delta   -2.5 +- 1.4 uas  extra scatter 16  outliers 0.01  stars 615 in 335 clusters
+red  6-11 (Flynn)        delta   +2.6 +- 0.8 uas  extra scatter 14  outliers 0.01  stars 1256 in 730 clusters
+mid  6-10.8 0.6-1.0      delta   +1.7 +- 1.3 uas  extra scatter 15  outliers 0.03  stars 396 in 260 clusters
+blue 6-10.8 <0.6         delta   -4.2 +- 1.2 uas  extra scatter 19  outliers 0.02  stars 2588 in 730 clusters
+blue 10.8-11.5 <0.6      delta   -2.4 +- 1.2 uas  extra scatter 28  outliers 0.01  stars 2249 in 771 clusters
+C4 null 13.5-14.5 vs 14.5-17: +0.3 +- 0.2  scatter 12 f 0.03  n 15275 in 1630

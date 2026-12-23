@@ -1,0 +1,163 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}\usepackage{newtxtext,newtxmath}\usepackage[margin=2.1cm]{geometry}\usepackage{graphicx,booktabs,natbib,xcolor,microtype}
+\usepackage[colorlinks,allcolors=blue!50!black]{hyperref}
+\bibpunct{(}{)}{;}{a}{}{,}
+\setlength{\parskip}{2pt}\setlength{\belowcaptionskip}{4pt}
+\newcommand{\uas}{\ensuremath{\mu}as}\newcommand{\kms}{km\,s$^{-1}$\,Mpc$^{-1}$}
+\input{numbers.tex}
+\makeatletter\newcommand{\rawinput}[1]{\@@input #1 }\makeatother
+\title{\bfseries The Milky Way step of the SH0ES 2022 distance ladder\\with Gaia DR4 parallaxes}
+\author{Arhan Canli\\[2pt]\normalsize Quantavane, Dubai, United Arab Emirates\\\normalsize\href{mailto:arhan@quantavane.com}{arhan@quantavane.com}}
+\date{23 December 2026. Preprint, not peer reviewed.}
+\begin{document}
+\maketitle
+\begin{abstract}\noindent
+We replace the Gaia EDR3/DR3 parallaxes by those of Gaia DR4 in one step of the published SH0ES 2022 distance ladder, the luminosity of \NnCep{} Milky Way Cepheids with HST photometry, and leave everything else as published. The Hubble constant becomes $H_0=\NHone\pm\NeHone$~\kms{} with all three anchors (\NHlow{} to \NHhigh{} depending on how much leftover parallax error is allowed) and $\NWone\pm\NeWone$ with the Milky Way alone (\NWlow{} to \NWhigh), against 73.0 with DR3. The new parallaxes alone do not remove the disagreement with the early-universe value. The result depends on a possible leftover shift of the corrected parallaxes of bright stars. Red giants as bright as the Cepheids show no shift relative to faint members of the same \NkGi{} clusters ($\NtGi\pm\NetGi$ statistical $\pm5$ systematic, in \uas), nor do \NnPr{} Cepheids relative to their own clusters ($\NtPr\pm\NetPr\pm5$). These tests cannot see an error shared by a whole cluster. The $+14$~\uas{} found for Cepheids in the Gaia DR4 pulsator paper is neither shown nor excluded: it lies \NzGi$\sigma$ from our star tests, while the Cepheid luminosity fit without a prior prefers $\NsFree\pm\NesFree$. If the shifts reported for bright orbital binaries held for Cepheids, $H_0$ would be \NGoodOne{} or \NAllbOne. Two programs were used. Their quoted values differ by more than the limits we had fixed in advance, because they allowed for a systematic error of 3 and of 5~\uas; we quote the one with 5.
+\end{abstract}
+
+\section{Introduction}
+The Cepheid and supernova ladder of the SH0ES team gives $H_0=73.04\pm1.04$~\kms{} \citep{Riess2022}, five standard deviations above the $67.4\pm0.5$ inferred from the cosmic microwave background with the standard cosmological model \citep{Planck2020}. A community combination of local methods gives $73.50\pm0.81$ (\citealt{H0DN2026}, as quoted by \citealt{Ripepi2026}), while a recent supernova ladder on the tip of the red giant branch gives $68.65$ with an error near 2 \citep{Dhawan2026}. One of the three geometric anchors of the SH0ES ladder is the Milky Way, through Gaia parallaxes of Cepheids with HST photometry \citep{Riess2021}. These parallaxes are a few hundred \uas, and the bias of Gaia parallaxes is some tens of \uas, so a small error of the bias correction moves $H_0$. With EDR3, \citet{Riess2021} found that the parallaxes corrected with the recipe of \citet{Lindegren2021} were still too large by $14\pm6$~\uas, and fitted this shift together with the luminosity.
+
+Gaia DR4 \citep{GaiaDR4}, released on 2 December 2026, roughly halves the parallax errors of these stars and comes with a new tentative correction \citep{Lindegren2026}. In December 2026 three groups gave three answers for its leftover shift in Cepheids. All three rest on the pulsating stars themselves, where the shift is tied up with the unknown luminosity: about 14~\uas{} \citep{Clementini2026}, 3 to 7~\uas{} with a prior of $0\pm3$ \citep{Ripepi2026}, and 2~\uas{} as an average over the sample \citep{Deng2026}. \citet{Ripepi2026} also give 72.65 for $H_0$, but through the metallicity term only. We ask two questions. What does the published ladder give if only its Gaia Cepheid row is redone with DR4? And is there a leftover shift for stars as bright and as red as the Cepheids, tested without their luminosity?
+
+On 23 December 2026 we searched arXiv, the DataCite index of public deposits and GitHub, and found no $H_0$ from the HST Cepheids with DR4. Others are likely to be working on it, the SH0ES team first of all.
+
+\section{What is redone and what is not}\label{sec:what}
+This is not a new distance ladder. One number of the published one is recomputed: the luminosity $M_H^W$ of Milky Way Cepheids of 10 days and solar metallicity in the HST Wesenheit system, which enters the public SH0ES matrices as one row, $-5.9034\pm0.0250$ mag. Taken over as published are the supernovae and the Hubble flow, all Cepheids outside the Milky Way with their crowding corrections, the distances of the LMC and NGC~4258, the older HST parallaxes of eight Milky Way Cepheids, the slope ($-3.299$) and the metallicity term ($-0.217$) of the period-luminosity relation, and the HST photometry, periods and metallicities of the Milky Way Cepheids \citep{Riess2021,Riess2022}. An error in any of these is still in our result. ``Milky Way alone'' means that the distances of the LMC and NGC~4258 are switched off; the older HST parallaxes stay in.
+
+\section{Data and method}
+\subsection{Parallaxes}
+We use the \NnCep{} stars of Table~1 of \citet{Riess2021} that were not flagged there (they used 66; one star is missing from the version of the table we read). Every DR4 parallax is corrected with the archive's \texttt{tentative\_parallax\_bias}. The median formal error falls from \NeMedOld{} to \NeMedNew~\uas, and the median correction changes from \NbiasOld{} to \NbiasNew~\uas. As \citet{Riess2021} and the Gaia papers do, we multiply the formal errors by 1.1.
+
+One trap is worth telling. For \NnTrap{} of the 69 Cepheids of that table with a DR4 entry, the main DR4 table \texttt{gaia\_source} does not hold the ordinary single-star solution but one with orbital, acceleration or variability terms, and for \NnTrapNo{} of them no parallax at all. For DL~Cas it gives \NdlB{} instead of \NdlA~\uas. This is documented \citep{Hernandez2026} but easily missed. The ordinary solution, which corresponds to the DR3 one, is in \texttt{all\_source\_astrometry} with \texttt{astro\_pipeline}~=~3. We use it for all stars. The \NnTrap{} stars are listed in the released files.
+
+\subsection{Luminosity and shift}
+For each star the corrected parallax in \uas{} is compared with
+\begin{equation}
+\varpi = 10^{\,6-0.2\,[m_H^W-M_H^W-b(\log P-1)-Z_W{\rm [Fe/H]}+5]}+\delta ,\label{eq:fit}
+\end{equation}
+with $b=-3.299$, $Z_W=-0.217$ and an intrinsic scatter of 0.06~mag. $M_H^W$ and the common shift $\delta$ are fitted; $\delta>0$ means that the corrected parallaxes are too large. The two are strongly correlated, so the result depends on what is assumed about $\delta$ beforehand. In the second program the stars are tied together by the covariance of the correction itself, computed with ESA's public code, and by an angular covariance of $(3.5)^2e^{-\theta/0.5^\circ}+(4)^2e^{-\theta/10^\circ}$~\uas$^2$, chosen by us to match the small and medium scale errors in Table~12 of \citet{Hernandez2026}. All errors of the fit are multiplied by $\sqrt{\chi^2/{\rm dof}}$, here \NscaleHead, because the DR4 Cepheids scatter more than their errors.
+
+With DR3 and the prior $\delta=0\pm10$~\uas{} of \citet{Riess2021} our fit gives $\NLOld$, not $-5.903$. We have not traced the difference of 0.02~mag. We therefore change the published row by the difference between our DR4 and DR3 fits, and add 0.010~mag to its error in quadrature. Entering our luminosity directly would lower $H_0$ by 0.3 with DR3 and with DR4 alike.
+
+\subsection{Two programs, and hidden numbers}
+Two programs were written. They share the idea, the input table and the public matrices, but not the code, the cluster catalogue, the choice of cluster stars, the covariance or the statistics. Both were frozen with written rules before their results were opened, with a secret number added to the bright DR4 parallaxes (first program: also to $M_H^W$). The hiding was imperfect. In the first program the secret parallax shift leaked twice through our own printouts: once because a result with a tight prior on the shift was printed, and once because the same shift was printed with an old and a new secret number. A third number was drawn and no hidden shift was printed after that. The value of $H_0$ stayed hidden until the end. In the second program the secret shift (\Nhidden~\uas) did not leak, but the answers of the first were known when its rules were written. It protects only the choices made in the second.
+
+\subsection{The systematic error of 5 \texorpdfstring{\uas}{uas}}
+How well does the correction hold for bright stars? \citet{Clementini2026} adopt 5~\uas{} and refer to the authors of the correction. We have read only the abstract of \citet{Lindegren2026}, so for us this value is second-hand. The first program used 3~\uas, a guess written into its rules before the data were seen. We now think that this was too small, and quote 5 everywhere.
+
+\section{Result}\label{sec:result}
+\begin{table}[t]\centering\small
+\caption{Leftover shift and Hubble constant (\kms) for different treatments of the shift. Errors are those of the ladder fit; the published total error contains a further 0.3. ``3~\uas'' and ``5~\uas'' are the systematic errors added to the measured shift, which then serves as the prior.}\label{tab:h0}
+\begin{tabular}{lccc}\toprule Treatment & fitted shift (\uas) & $H_0$, three anchors & $H_0$, Milky Way alone\\\midrule
+\rawinput{tab_h0.tex}\bottomrule\end{tabular}\end{table}
+
+\begin{figure}[t]\centering\includegraphics[width=0.97\textwidth]{fig_h0.pdf}
+\caption{Left: $H_0$ for the treatments of Table~\ref{tab:h0}. ``3'' and ``5'' are the systematic errors in \uas. Right: $H_0$ (second program) if the corrected DR4 parallaxes of the Cepheids were too large by a given amount, with four estimates of that amount above. For the giants the bar includes the 5~\uas.}\label{fig:h0}\end{figure}
+
+With the shift measured on cluster giants (Section~\ref{sec:tests}) and 5~\uas{} of systematic error, the second program gives
+\[ H_0=\NHHead\pm\NeHHead\ \hbox{(three anchors)},\qquad H_0=\NWHead\pm\NeWHead\ \hbox{(Milky Way alone)}. \]
+The same program gives $\NHOld\pm\NeHOld$ and $\NWOld\pm\NeWOld$ with DR3. All routes are in Table~\ref{tab:h0} and Figure~\ref{fig:h0}. If DR4 is treated exactly as DR3 was, with a prior of $0\pm10$~\uas, $H_0$ changes by $\NdPriH$ (Milky Way alone: $\NdPriW$). With no prior at all it is $\NHFree\pm\NeHFree$, with no leftover shift allowed $\NHZero\pm\NeHZero$. The range, \NHlow{} to \NHhigh, is smaller than the error, because the LMC and NGC~4258 hold the ladder in place; without any Milky Way Cepheid parallax the matrices give $\NHnoMW\pm\NeHnoMW$. The Milky Way alone moves more, from \NWlow{} to \NWhigh.
+
+\paragraph{The two programs do not agree in their headlines.} Before the opening we wrote down that we would speak of agreement if $H_0$ agreed within 0.2 for three anchors and 0.4 for the Milky Way alone. The first program's quoted values are $\NHPaThree\pm\NeHPaThree$ and $\NWPaThree\pm\NeWPaThree$, higher by \NdProgH{} and \NdProgW: outside both limits. The cause is the choice of 3 or 5~\uas, not the data. With 3~\uas{} in both, the differences are \NdSameH{} and \NdSameW. With 5~\uas{} in both, \NdFiveH{} and \NdFiveW; that run of the first program was made after the opening. The first program had also compared its value with a DR3 fit that had the wider prior of 10~\uas, and so found a change of only $\NdPaH$. That number is not a measure of what DR4 changes, and we do not use it.
+
+Other choices in the first program (the slope and metallicity term of \citealt{Riess2021}; a metallicity term of $-0.38$, close to that of \citealt{Ripepi2026}; only stars with a good astrometric fit) give \NHPaSl{} to \NHPaCut. Leaving out any one star moves $M_H^W$ by at most 0.007~mag.
+
+\paragraph{Against the early universe.} With the extra 0.3 of \citet{Riess2022}, the quoted value is \Ntens$\sigma$ above $67.4\pm0.5$, everything else being as published by SH0ES. The same arithmetic gives \NtensOld$\sigma$ for the published ladder. This is not new evidence for the disagreement, since most of the error comes from the steps we did not touch. It only shows that the DR4 parallaxes alone do not take the disagreement away.
+
+\section{Is there a leftover shift for bright stars?}\label{sec:tests}
+\begin{table}[t]\centering\small
+\caption{Tests of the leftover shift (corrected parallax too large, in \uas). The second error is the 5~\uas{} systematic, common to the rows that have it. The last column is the distance from $+14$ in standard deviations, with the value 14 taken as exact.}\label{tab:tests}
+\begin{tabular}{lcccc}\toprule Test (second program unless noted) & number & DR3 (control) & DR4 & from $+14$\\\midrule
+\multicolumn{5}{l}{\textit{Bright against faint stars of one cluster}}\\
+Giants, $6\le G<10.8$, minus faint members & \NnGi{} in \NkGi{} & $\NtGiOld\pm\NetGiOld$ & $\NtGi\pm\NetGi\pm5$ & \NzGi\\
+The same, weighted like the Cepheids & \NnGiW{} in \NkGiW{} & -- & $\NtGiW\pm\NetGiW\pm5$ & \NzGiW\\
+The same, first program & \NnPaG{} in \NkPaG{} & $\NtPaGOld\pm\NetPaGOld$ & $\NtPaG\pm\NetPaG\pm5$ & --\\
+Cepheids minus own cluster & \NnPr{} in \NkPr{} & $\NtPrOld\pm\NetPrOld$ & $\NtPr\pm\NetPr\pm5$ & \NzPr\\
+The same, full sample & \NnFu{} in \NkFu{} & $\NtFuOld\pm\NetFuOld$ & $\NtFu\pm\NetFu\pm5$ & \NzFu\\
+The same, first program & \NnPaC & $\NtPaCOld\pm\NetPaCOld$ & $\NtPaC\pm\NetPaC\pm5$ & --\\\addlinespace
+\multicolumn{5}{l}{\textit{Tests that can see a shift of the whole disc}}\\
+Faint cluster members, LMC and NGC~4258 scale & \NnAnc{} Cepheids & -- & $\NtAnc\pm\NetAnc$ & \NzAnc\\
+Quasars, $|b|<10^\circ$, $G<20$ & \NnQl & -- & $\NtQl\pm\NetQl\pm5$ & \NzQl\\
+Quasars, $|b|<5^\circ$, $G<20$ & \NnQp & -- & $\NtQp\pm\NetQp\pm5$ & \NzQp\\
+Quasars, $|b|>30^\circ$, $G<20$ & \NnQh & -- & $\NtQh\pm\NetQh$ & --\\\addlinespace
+\multicolumn{5}{l}{\textit{From the luminosity of the Cepheids}}\\
+Shift free, no prior & \NnCep{} & $\NsOld\pm\NesOld$\,$^a$ & $\NsFree\pm\NesFree$ & --\\
+Luminosity from LMC and NGC~4258 & \NnCep{} & -- & $\NtLmc\pm\NetLmc$ & --\\\bottomrule
+\end{tabular}\\[2pt]\footnotesize $^a$ With the prior $0\pm10$~\uas. \citet{Riess2021} give $14\pm6$ with this prior and $17\pm6$ without.\end{table}
+
+\begin{figure}[t]\centering\includegraphics[width=0.95\textwidth]{fig_stars.pdf}
+\caption{Left: red giants ($1.0\le G_{\rm BP}-G_{\rm RP}\le2.2$) minus the faint members of their clusters, clipped means in steps of magnitude with statistical errors. Band: the 5~\uas{} systematic. Right: \NnFu{} Cepheids minus their clusters in DR4. The band is the mean of the primary sample (blue) with its total error. The two stars far below are V340~Nor and DL~Cas.}\label{fig:stars}\end{figure}
+
+\subsection{Bright against faint members of the same cluster}
+All members of a cluster have nearly the same parallax. The correction is tied to quasars at faint magnitudes, so faint members ($13.5<G<17$) can serve as reference for bright ones. The second program uses the members of \citet{CantatGaudin2020}, the first those of \citet{HuntReffert2023}. The second finds $\NtGi\pm\NetGi$~\uas{} for \NnGi{} giants with $6\le G<10.8$ and $1.0\le G_{\rm BP}-G_{\rm RP}\le2.2$, and $\NtGiW\pm\NetGiW$ when they are weighted to the magnitudes and colours of the Cepheids. With DR3 the same code gives $\NtGiOld\pm\NetGiOld$ (Figure~\ref{fig:stars}).
+
+We are not the first to do this with DR4. \citet{Fabricius2026} compared 125\,000 members of 2043 clusters with the cluster medians and report steps of the order of 15~\uas{} at $G<10.5$ for very red stars ($G_{\rm BP}-G_{\rm RP}$ of 2 to 2.5) and values near zero for fainter stars. In that colour range we see $\NredNine\pm\NeredNine$ at $G=9$ to 10 and $\NredTen\pm\NeredTen$ at 10.5 to 11, a step of the same kind of $\Nstep\pm\Nestep$~\uas. Between 1.0 and 1.6, where most of the Cepheids lie, the steps in magnitude stay between $\NyelLo$ and $\NyelHi$~\uas.
+
+There is a limit in principle. According to its abstract, the correction was itself fitted with quasars, pairs of stars and members of clusters, and the pairs and clusters fix the relative bias inside each pair or cluster \citep{Lindegren2026}. A value near zero in this test is therefore partly built in. We could not repeat the test with clusters that were not used, since we do not have their list.
+
+\subsection{Cepheids against their own clusters}
+The gold sample of \citet{CruzReyes2023} has 34 Cepheids in 28 clusters. For each cluster we fitted the parallax and proper motion of the faint members anew. The mean difference is $\NtPr\pm\NetPr$~\uas{} for the primary sample of \NnPr{} Cepheids and $\NtFu\pm\NetFu$ for the full sample of \NnFu. The first program finds $\NtPaC\pm\NetPaC$ for \NnPaC{} Cepheids of \citet{Riess2022b}. The scatter is larger than the errors ($\chi^2=\NxPr$ for \NnPr{} stars); the errors include this factor. The \NnHst{} Cepheids with HST photometry give $\NtHst\pm\NetHst$. For comparison, \citet{Clementini2026} find a mean of $+6$ with a scatter of 21~\uas{} for the Cepheids of their list in clusters.
+
+\subsection{Is the whole disc shifted?}\label{sec:disc}
+\citet{Clementini2026} explain their 14~\uas{} by the place of the Cepheids: near the Galactic plane, where few quasars are seen and the solution is less well tied. The cluster tests are blind to this. We tried two others. (i)~For \NnAnc{} cluster Cepheids with HST photometry, the parallax of the {\it faint} members was compared with the photometric parallax on the luminosity scale of the LMC and NGC~4258. The difference is $\NtAnc\pm\NetAnc$~\uas. (ii)~The corrected parallaxes of quasars should be zero. The \NnQl{} quasars of Gaia-CRF4 with $|b|<10^\circ$ and $G<20$ in the parts of the sky we could retrieve (\NqPieces{} of 48 pieces are complete, with all \NqCep{} Cepheids inside), give $\NtQl\pm\NetQl$~\uas, and $\NtQp\pm\NetQp$ below $5^\circ$, against $\NtQh\pm\NetQh$ above $30^\circ$. So near the plane there is a small positive shift, of the sign \citet{Clementini2026} need but a quarter of the size. It may be real, or due to a few stars left among the quasars: objects near the plane that are in the same table but not in the reference frame have means of $\NtQn$ to $\NtQm$~\uas. These quasars are also typically some ten thousand times fainter than the Cepheids, and the correction was fitted to quasars. If the $\NtQl$ is added to the shift from the giants, $H_0$ becomes \NHQ{} instead of \NHHead{} (computed after the opening).
+
+\section{The evidence against us}\label{sec:against}
+\begin{figure}[t]\centering\includegraphics[width=0.74\textwidth]{fig_shift.pdf}
+\caption{Estimates of the leftover shift of corrected DR4 parallaxes. Thick bars: statistical errors. Thin bars: with 5~\uas{} added in quadrature. Dashed: the $+14$~\uas{} of \citet{Clementini2026}. The last four rows are from \citet{Ding2026}.}\label{fig:shift}\end{figure}
+
+\paragraph{The Cepheids themselves.} Without a prior, the \NnCep{} Cepheids prefer a shift of $\NsFree\pm\NesFree$~\uas, and with the luminosity of the LMC and NGC~4258 $\NtLmc\pm\NetLmc$. DR3 behaved in the same way. The star tests pull the other way by about 2$\sigma$. We do not know why. The photometry, the metallicity or colour term, an error of the parallaxes that faint stars do not share, and chance are all possible.
+
+\paragraph{The +14 of the Gaia pulsator paper} \citep{Clementini2026}. It is \NzGi$\sigma$ from the giants, \NzPr$\sigma$ from the Cepheids in clusters (\NzFu$\sigma$ for the full sample), \NzAnc$\sigma$ from the faint members and \NzQl$\sigma$ from the quasars. The first two share the 5~\uas, so they are not two independent objections, and they do not test an error common to a cluster. Our rule asked for 3$\sigma$ in a test that can see the claimed kind of shift. That is not reached. A shift of 14~\uas{} for the Cepheids is neither shown nor excluded. If it is right, $H_0$ is $\NHPuls\pm\NeHPuls$, or $\NWPuls\pm\NeWPuls$ for the Milky Way alone.
+
+\paragraph{Bright orbital binaries.} \citet{Ding2026} compare corrected DR4 parallaxes with parallaxes of other origin. For 138 binaries with orbital parallaxes DR4 is larger by $45.05\pm6.78$~\uas, for the 40 binaries they consider good by $26.67\pm9.90$, and for the 32 of these with $G<8$ by $34.32\pm13.04$. This is the same sign as the $+14$, and it would point to an over-correction of bright stars; \NnBright{} of our \NnCep{} Cepheids also have $G<8$. If these values held for the Cepheids, $H_0$ would be \NGoodOne{} ($+26.7$), \NGbrOne{} ($+34.3$) or \NAllbOne{} ($+45$), and the distance to the early-universe value would shrink to \NtensGood{}$\sigma$ for the first and \NtensAllb{}$\sigma$ for the last. With their own errors, the good binaries are \NzGoodGi{}, \NzGoodPr{} and \NzGoodAnc$\sigma$ from our giants, cluster Cepheids and faint members, and \NzGoodFr$\sigma$ from the free Cepheid fit: no contradiction. The full set of binaries is \NzAllbGi{}, \NzAllbPr{}, \NzAllbAnc{} and \NzAllbFr$\sigma$ away. The authors name orbital motion in the Gaia data and errors of the orbits as other possible causes and do not claim a general over-correction. Their 89 sources with radio interferometry ($-13.20\pm7.13$) and 63 stars with HST parallaxes ($+0.39\pm13.13$) do not show it.
+
+\paragraph{Colour, companions, scatter.} \citet{Deng2026} find that at the red end the corrected parallaxes of their standard candles are 13 to 14~\uas{} lower than at intermediate colours, the opposite sign. The images of a Cepheid shift slightly with its colour during the pulsation; \citet{Jimenez2026} estimates an effect of 6~\uas{} rms for 52 HST Cepheids. Companions and variability change the parallax of a single-star fit \citep{Sivkova2026}. Two of our \NnCep{} stars, KN~Cen and RY~CMa, are in a list of Cepheids with an unseen close neighbour \citep{Flanagan2026}. The excess scatter sits in stars with a poor astrometric fit: the \NnGof{} stars with \texttt{astrometric\_gof\_al}~$<5$ have $\chi^2/{\rm dof}=\NxGof$ and change $M_H^W$ by only 0.003~mag, while the half with the poorer fits has \NxBad. So we see no sign that the poor fits move the mean, but their cause is not known.
+
+\section{Controls, failures and repairs}\label{sec:controls}
+\paragraph{Passed.} The public matrices give back $\NctlH\pm\NectlH$ (published fit error 1.01). The 2021 fit to the DR3 parallaxes gives $\NctlM\pm\NectlM$~mag and $\NctlS\pm\NectlS$~\uas{} in the second program ($\NctlaM$ and $\NctlaS\pm\NectlaS$ in the first; published $-5.915\pm0.022$ and $14\pm6$). Our DR3 cluster parallaxes differ from those of \citet{CruzReyes2023} by $\NctrlCl$~\uas{} on average (full sample $\NctrlClF$), and the Cepheids minus clusters give $\NtPrOld\pm\NetPrOld$ where their table gives $\NtPubPr$ for the same stars ($\NtFuOld\pm\NetFuOld$ and $\NtPubFu$ for the full sample). An artificial shift of 14~\uas{} put into the first program's cluster data comes back as \NmockLo. Faint members against still fainter ones give $\NtNull\pm\NetNull$~\uas, small but not zero.
+
+\paragraph{Failed.} The first program's control of the giants with DR3 failed the mark we had frozen. The mark was a shift between $+4$ and $+20$~\uas; the program gave $+2.1\pm1.2$ with the data at hand at the opening and $\NtPaGOld\pm\NetPaGOld$ with all of them. The mark was badly chosen. It came from the 10~\uas{} that \citet{Flynn2022} find between bright stars of different colour, not between bright and faint ones. The comparable value is $+3.5\pm1.9$, our mean of three cells in Table~2 of \citet{Maiz2022}, and both programs agree with it. This second mark was added when part of the DR3 result had been seen.
+
+\paragraph{Repaired with the residuals in view.} Two cluster fits of the second program were wrong at first. The published table puts UBC~231 (host of WX~Pup) one degree away from where the separation of the Cepheid in the same table places it; we use the position of \citet{CantatGaudin2020}. The group UBC~375 (V438~Cyg) is two clumps in proper motion and was not accepted by the rule we then wrote for all clusters. The same change limited the primary sample to Cepheids with a published membership probability of at least 0.10, which removes \NnDrop{} stars. When this was written the hidden number was still closed, but we knew how far each star lay from the hidden mean. This is why the full sample stands beside the primary one everywhere; it leads to the same conclusion.
+
+\paragraph{Mistakes in the record.} A note in the rules of the first program says that no DR4 cluster star had been downloaded when the second mark was added. The file times show that a first part was on disk. Nothing shows that it was looked at. One script of the first program differs from the version whose checksum was stored. Both rule files are released as they are.
+
+\section{Conclusion}
+Putting Gaia DR4 parallaxes into the Milky Way step of the published SH0ES 2022 ladder, with everything else unchanged, gives $H_0=\NHone\pm\NeHone$~\kms{} (\NHlow{} to \NHhigh{} depending on how much leftover parallax error is allowed) against 73.0 with DR3. The new parallaxes alone do not remove the disagreement with the early-universe value. The parallaxes are now good enough that the bias correction, not the noise, limits this step. Three things would help most: a test of the correction for stars of $G$ between 6 and 10 against parallaxes that do not come from Gaia, a list of the clusters and pairs that went into the correction, and an explanation of the excess scatter of the Cepheids. Both programs were written with the same AI system (see the acknowledgements), so they are separate but not fully independent. Nobody outside has checked this work yet.
+
+\section*{Data and code}
+\begin{sloppypar}All data are public: Gaia DR3 and DR4 (ESA archive), the SH0ES matrices (\url{https://github.com/PantheonPlusSH0ES/DataRelease}), ESA's code for the correction (\url{https://github.com/esa/gaia-dr4-parallax-bias-correction}), and VizieR tables J/A+A/640/A1, J/A+A/672/A85 and J/A+A/673/A114. The tables of all Cepheids, clusters and giants with both sets of parallaxes and corrections, the results, both programs, a short stand-alone script that goes from the tables to $H_0$, and the script that compares the numbers of this paper with the files are at \url{https://github.com/arhancanli/quantavane-astronomy-records} in the folder ladder-dr4.\end{sloppypar}
+
+\section*{Acknowledgements}
+This work has made use of data from the European Space Agency (ESA) mission {\it Gaia} \citep{Gaia2016} (\url{https://www.cosmos.esa.int/gaia}), processed by the {\it Gaia} Data Processing and Analysis Consortium (DPAC, \url{https://www.cosmos.esa.int/web/gaia/dpac/consortium}). Funding for the DPAC has been provided by national institutions, in particular the institutions participating in the {\it Gaia} Multilateral Agreement. It uses photometry from observations with the NASA/ESA Hubble Space Telescope, and the ladder matrices, as published and made public by the SH0ES team \citep{Riess2021,Riess2022b,Riess2022}; the author has no connection with that team. The Space Telescope Science Institute is operated by the Association of Universities for Research in Astronomy, Inc., under NASA contract NAS 5--26555. This research has made use of the VizieR catalogue access tool, CDS, Strasbourg, France.
+
+The work was done with the help of Claude (Anthropic), an AI system, which carried out the searches, wrote the analysis code including the second program, and made the figures and the draft of the text, under the author's direction. The author is responsible for the content.
+
+\begin{thebibliography}{}\setlength{\itemsep}{0pt}\small
+\bibitem[Cantat-Gaudin et~al.(2020)]{CantatGaudin2020} Cantat-Gaudin, T., Anders, F., Castro-Ginard, A., et~al. 2020, A\&A, 640, A1
+\bibitem[Cruz Reyes \& Anderson(2023)]{CruzReyes2023} Cruz Reyes, M., \& Anderson, R. I. 2023, A\&A, 672, A85
+\bibitem[Deng et~al.(2026)]{Deng2026} Deng, S., Huang, Y., He, S., et~al. 2026, Characterizing the Gaia DR4 parallax zero point with standard candles, arXiv:2612.30241
+\bibitem[Dhawan et~al.(2026)]{Dhawan2026} Dhawan, S., M\"uller-Bravo, T., Galbany, L., et~al. 2026, How uncertain is $H_0$?, arXiv:2612.05932
+\bibitem[Ding et~al.(2026)]{Ding2026} Ding, Y., Liao, S., Lattanzi, M. G., et~al. 2026, An independent test of the Gaia DR4 parallax bias at bright magnitudes, preprint, doi:10.13140/RG.2.2.15601.72806
+\bibitem[Fabricius et~al.(2026)]{Fabricius2026} Fabricius, C., Babusiaux, C., Luri, X., et~al. 2026, Gaia Data Release 4: Catalogue validation, arXiv:2612.02792
+\bibitem[Flanagan(2026)]{Flanagan2026} Flanagan, R. 2026, 85 Cepheids with an unseen close neighbour, Zenodo, doi:10.5281/zenodo.25108165
+\bibitem[Flynn et~al.(2022)]{Flynn2022} Flynn, C., Sekhri, R., Venville, T., et~al. 2022, MNRAS, 509, 4276
+\bibitem[Gaia Collaboration et~al.(2016)]{Gaia2016} Gaia Collaboration, Prusti, T., de Bruijne, J. H. J., et~al. 2016, A\&A, 595, A1
+\bibitem[Gaia Collaboration et~al.(2026)]{GaiaDR4} Gaia Collaboration, Brown, A. G. A., Vallenari, A., et~al. 2026, Gaia Data Release 4: Content and properties, arXiv:2612.06191
+\bibitem[Gaia Collaboration, Clementini et~al.(2026)]{Clementini2026} Gaia Collaboration, Clementini, G., Garofalo, A., et~al. 2026, Gaia Data Release 4: Classical pulsating stars, a gold mine for exploring the Milky Way in space and time, arXiv:2612.03531
+\bibitem[H0DN Collaboration et~al.(2026)]{H0DN2026} H0DN Collaboration, Casertano, S., Anand, G., et~al. 2026, A\&A, 708, A166
+\bibitem[Hern\'andez et~al.(2026)]{Hernandez2026} Hern\'andez, J., Lindegren, L., Klioner, S., et~al. 2026, Gaia Data Release 4: The astrometric solution, arXiv:2612.03167
+\bibitem[Hunt \& Reffert(2023)]{HuntReffert2023} Hunt, E. L., \& Reffert, S. 2023, A\&A, 673, A114
+\bibitem[Jimenez Alba(2026)]{Jimenez2026} Jimenez Alba, D. 2026, Pulsation-linked within-transit Gaia DR4 CCD chromaticity in 52 HST Cepheid anchors, Zenodo, doi:10.5281/zenodo.25386614
+\bibitem[Lindegren et~al.(2021)]{Lindegren2021} Lindegren, L., Bastian, U., Biermann, M., et~al. 2021, A\&A, 649, A4
+\bibitem[Lindegren et~al.(2026)]{Lindegren2026} Lindegren, L., Torra, F., Ramos-Lerate, M., et~al. 2026, Gaia Data Release 4: A tentative recipe for the parallax bias versus magnitude, colour, and position, A\&A, doi:10.1051/0004-6361/202661211
+\bibitem[Ma\'iz Apell\'aniz(2022)]{Maiz2022} Ma\'iz Apell\'aniz, J. 2022, A\&A, 657, A130
+\bibitem[Planck Collaboration et~al.(2020)]{Planck2020} Planck Collaboration, Aghanim, N., Akrami, Y., et~al. 2020, A\&A, 641, A6
+\bibitem[Riess et~al.(2021)]{Riess2021} Riess, A. G., Casertano, S., Yuan, W., et~al. 2021, ApJL, 908, L6
+\bibitem[Riess et~al.(2022a)]{Riess2022} Riess, A. G., Yuan, W., Macri, L. M., et~al. 2022a, ApJL, 934, L7
+\bibitem[Riess et~al.(2022b)]{Riess2022b} Riess, A. G., Breuval, L., Yuan, W., et~al. 2022b, ApJ, 938, 36
+\bibitem[Ripepi et~al.(2026)]{Ripepi2026} Ripepi, V., Catanzaro, G., Clementini, G., et~al. 2026, Cepheid metallicity in the Leavitt law (C-MetaLL) survey XI, arXiv:2612.06011
+\bibitem[Sivkova et~al.(2026)]{Sivkova2026} Sivkova, K., Kervella, P., Gallenne, A., et~al. 2026, Impact of variability and multiplicity on Gaia DR4 parallax measurements of Cepheids, poster, doi:10.5281/zenodo.25091115
+\end{thebibliography}
+\end{document}

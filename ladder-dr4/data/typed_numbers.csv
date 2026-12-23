@@ -1,0 +1,127 @@
+number,context,source,basis
+73.04,SH0ES team,"Riess et al. 2022, abstract and sect. 6.14",H 0 = 73.04 ± 1.04 km s−1 Mpc−1 (baseline with systematics); H0=73.04 ± 1.01 from the baseline fit; a further 0.3 is added in quadrature
+1.04,SH0ES team|five standard,"Riess et al. 2022, abstract and sect. 6.14",H 0 = 73.04 ± 1.04 km s−1 Mpc−1 (baseline with systematics); H0=73.04 ± 1.01 from the baseline fit; a further 0.3 is added in quadrature
+1.01,published fit error,"Riess et al. 2022, abstract and sect. 6.14",H 0 = 73.04 ± 1.04 km s−1 Mpc−1 (baseline with systematics); H0=73.04 ± 1.01 from the baseline fit; a further 0.3 is added in quadrature
+0.3,contains a further|With the extra,"Riess et al. 2022, abstract and sect. 6.14",H 0 = 73.04 ± 1.04 km s−1 Mpc−1 (baseline with systematics); H0=73.04 ± 1.01 from the baseline fit; a further 0.3 is added in quadrature
+73.0,against,"this work, results.csv: 73.04 rounded","73.0 = 73.04 (DR3, published and re-made)"
+67.4,.,"Planck 2018 VI, abstract",Hubble constant H0 = (67.4 ± 0.5) km/s/Mpc
+0.5,67.4|inferred|everything else,"Planck 2018 VI, abstract",Hubble constant H0 = (67.4 ± 0.5) km/s/Mpc
+73.50,.,"Ripepi et al. 2026, introduction",H0DN Collaboration et al. (2026) measured H 0 = 73.50 ± 0.81 km s−1 Mpc−1
+0.81,.,"Ripepi et al. 2026, introduction",H0DN Collaboration et al. (2026) measured H 0 = 73.50 ± 0.81 km s−1 Mpc−1
+68.65,.,"Dhawan et al. 2026, abstract","H_0 = 68.65 ± 0.98 (stat) ± 1.21 (sys, SN) ± 1.2 (sys, TRGB); in quadrature 1.97, about 2"
+2,error near,"Dhawan et al. 2026, abstract","H_0 = 68.65 ± 0.98 (stat) ± 1.21 (sys, SN) ± 1.2 (sys, TRGB); in quadrature 1.97, about 2"
+14,too large by|with this prior|published|and \$14,"Riess et al. 2021, sect. 3 and table 2",zp=−14 ± 6 µas and M =−5.915 ± 0.022 mag with a prior of 10 µas; −17 ± 6 µas with no prior
+6,too large by|with this prior|without|published|and \$14,"Riess et al. 2021, sect. 3 and table 2",zp=−14 ± 6 µas and M =−5.915 ± 0.022 mag with a prior of 10 µas; −17 ± 6 µas with no prior
+17,without,"Riess et al. 2021, sect. 3 and table 2",zp=−14 ± 6 µas and M =−5.915 ± 0.022 mag with a prior of 10 µas; −17 ± 6 µas with no prior
+5.915,.,"Riess et al. 2021, sect. 3 and table 2",zp=−14 ± 6 µas and M =−5.915 ± 0.022 mag with a prior of 10 µas; −17 ± 6 µas with no prior
+0.022,.,"Riess et al. 2021, sect. 3 and table 2",zp=−14 ± 6 µas and M =−5.915 ± 0.022 mag with a prior of 10 µas; −17 ± 6 µas with no prior
+66,flagged,Riess et al. 2021,the 66 Cepheids of their Table 1; uncertainty of 10 µas assumed for the offset
+1,stars of Table,Riess et al. 2021,the 66 Cepheids of their Table 1; uncertainty of 10 µas assumed for the offset
+10,prior|DR3 was|with DR3|With the prior|wider prior|Riess|With DR3,Riess et al. 2021,the 66 Cepheids of their Table 1; uncertainty of 10 µas assumed for the offset
+0,pm  ?10,definition or date,prior centred on 0
+0,pm  ?3,definition or date,prior centred on 0
+2,released on,definition or date,Gaia DR4 was released on 2 December 2026; the search was made on 23 December 2026
+2026,December,definition or date,Gaia DR4 was released on 2 December 2026; the search was made on 23 December 2026
+23,On 23 December,definition or date,Gaia DR4 was released on 2 December 2026; the search was made on 23 December 2026
+2022,SH0ES,definition or date,"names: SH0ES 2022, the 2021 fit"
+2021,The 2021 fit,definition or date,"names: SH0ES 2022, the 2021 fit"
+14,.,"Clementini et al. 2026, app. A.3.4","The raw parallax residuals yield a median offset of +14 µas (σ=19.1 µas); ϵ ∼ −14 µas is required, mainly because DCEPs reside in the Galactic disc"
+3,3 to 7|pm  ?3,"Ripepi et al. 2026, table 1","ϵ between −6.9 and −2.9 µas (3 to 7), prior N(0,3) µas"
+7,3 to 7,"Ripepi et al. 2026, table 1","ϵ between −6.9 and −2.9 µas (3 to 7), prior N(0,3) µas"
+72.65,also give,"Ripepi et al. 2026, abstract","−0.39 km s−1 Mpc−1, to 72.65 km s−1 Mpc−1; γ=−0.382±0.059 for WcHVI, here −0.38"
+0.38,close to that of,"Ripepi et al. 2026, abstract","−0.39 km s−1 Mpc−1, to 72.65 km s−1 Mpc−1; γ=−0.382±0.059 for WcHVI, here −0.38"
+2,average over,"Deng et al. 2026, abstract","+3.90, +1.79, and +2.15 µas for the three populations: about 2 for Cepheids; median residuals at the red end approximately 13–14 µas lower"
+13,lower,"Deng et al. 2026, abstract","+3.90, +1.79, and +2.15 µas for the three populations: about 2 for Cepheids; median residuals at the red end approximately 13–14 µas lower"
+14,lower,"Deng et al. 2026, abstract","+3.90, +1.79, and +2.15 µas for the three populations: about 2 for Cepheids; median residuals at the red end approximately 13–14 µas lower"
+5.9034,.,"Riess et al. 2022, public matrices, row 3208","y = -5.9034, sigma 0.0250; Table 4: MWH,1,Gaia =−5.903, σGaia = 0.024"
+0.0250,.,"Riess et al. 2022, public matrices, row 3208","y = -5.9034, sigma 0.0250; Table 4: MWH,1,Gaia =−5.903, σGaia = 0.024"
+5.903,not,"Riess et al. 2022, public matrices, row 3208","y = -5.9034, sigma 0.0250; Table 4: MWH,1,Gaia =−5.903, σGaia = 0.024"
+3.299,.,"Riess et al. 2022, sect. 5","b =−3.299± 0.015 mag/dex, ZW =−0.217± 0.046 mag/dex"
+0.217,.,"Riess et al. 2022, sect. 5","b =−3.299± 0.015 mag/dex, ZW =−0.217± 0.046 mag/dex"
+10,of 10 days|to 10 and|6 and 10,definition or date,"period of 10 days, G=9 to 10 and 10.5 to 11, G between 6 and 10"
+9,G=9,definition or date,"period of 10 days, G=9 to 10 and 10.5 to 11, G between 6 and 10"
+10.5,to 11,definition or date,"period of 10 days, G=9 to 10 and 10.5 to 11, G between 6 and 10"
+11,10.5 to,definition or date,"period of 10 days, G=9 to 10 and 10.5 to 11, G between 6 and 10"
+6,between 6,definition or date,"period of 10 days, G=9 to 10 and 10.5 to 11, G between 6 and 10"
+1.1,multiply,"Clementini et al. 2026, sect. 3.5.4; rule 1","inflated by 10% to account for its known underestimation, that is a factor 1.1"
+69,of the,gaia_source_differs.csv and make_tables.py output,HST Cepheids with a DR4 row 69
+3,pipeline,"Hernandez et al. 2026, sect. 4.4","the original AGIS solution is always available in the ASA table, using the selection astro_pipeline=3"
+10,varpi = 10,definition or date,"unit factors of the distance modulus: 6, 0.2, 5, log P - 1, base 10"
+6,varpi = 10,definition or date,"unit factors of the distance modulus: 6, 0.2, 5, log P - 1, base 10"
+0.2,m_H,definition or date,"unit factors of the distance modulus: 6, 0.2, 5, log P - 1, base 10"
+1,log P-1,definition or date,"unit factors of the distance modulus: 6, 0.2, 5, log P - 1, base 10"
+5,Fe/H,definition or date,"unit factors of the distance modulus: 6, 0.2, 5, log P - 1, base 10"
+0,delta>0,definition or date,"unit factors of the distance modulus: 6, 0.2, 5, log P - 1, base 10"
+0.06,.,rule 1,"scatter 0.06 mag, parallax errors x 1.1"
+3.5,theta,rule 2,V(theta) = (3.5 uas)^2 exp(-theta/0.5 deg) + (4 uas)^2 exp(-theta/10 deg) (from Table 12 of arXiv 2612.03167
+0.5,theta,rule 2,V(theta) = (3.5 uas)^2 exp(-theta/0.5 deg) + (4 uas)^2 exp(-theta/10 deg) (from Table 12 of arXiv 2612.03167
+4,theta,rule 2,V(theta) = (3.5 uas)^2 exp(-theta/0.5 deg) + (4 uas)^2 exp(-theta/10 deg) (from Table 12 of arXiv 2612.03167
+10,theta,rule 2,V(theta) = (3.5 uas)^2 exp(-theta/0.5 deg) + (4 uas)^2 exp(-theta/10 deg) (from Table 12 of arXiv 2612.03167
+12,Table~12,rule 2,V(theta) = (3.5 uas)^2 exp(-theta/0.5 deg) + (4 uas)^2 exp(-theta/10 deg) (from Table 12 of arXiv 2612.03167
+0.02,not traced,"this work, output of fin.py","DR3 reference M -5.923 against the published -5.903: 0.02 mag, times 0.148 per 0.01 mag = 0.3 km/s/Mpc"
+0.3,lower,"this work, output of fin.py","DR3 reference M -5.923 against the published -5.903: 0.02 mag, times 0.148 per 0.01 mag = 0.3 km/s/Mpc"
+0.010,.,rule 1,its error = the DR4 fit error and 0.010 mag in quadrature
+5,.,"Clementini et al. 2026, sect. 3.5.4 and app. A",the value of 5 µas was adopted for the uncertainty on the parallax zero-point (Lindegren et al. 2026)
+3,first program used|systematic error|cause is|3~|With 3|``3|or 5|of 3,rule 1,plus 3 uas systematic in quadrature
+0.2,agreed,rule 2,H0 within 0.2 km/s/Mpc (all anchors) and 0.4 (Milky Way alone)
+0.4,anchors,rule 2,H0 within 0.2 km/s/Mpc (all anchors) and 0.4 (Milky Way alone)
+0.007,.,"this work, program1_h0.txt",leave one out: M moves by at most 0.007 (R-MUS)
+6,le,rule 2,"Bright box 6 <= G < 10.8, 1.0 <= BP-RP <= 2.2"
+10.8,.,rule 2,"Bright box 6 <= G < 10.8, 1.0 <= BP-RP <= 2.2"
+1.0,le G,rule 2,"Bright box 6 <= G < 10.8, 1.0 <= BP-RP <= 2.2"
+2.2,.,rule 2,"Bright box 6 <= G < 10.8, 1.0 <= BP-RP <= 2.2"
+13.5,.,rule 2,Faint: 13.5 < G < 17
+17,G<17,rule 2,Faint: 13.5 < G < 17
+10,\|b\|<10,definition or date,"limits of galactic latitude and magnitude of quasars_by_latitude.csv: 5, 10, 30 degrees, G 20"
+5,\|b\|<5|below \$5,definition or date,"limits of galactic latitude and magnitude of quasars_by_latitude.csv: 5, 10, 30 degrees, G 20"
+30,.,definition or date,"limits of galactic latitude and magnitude of quasars_by_latitude.csv: 5, 10, 30 degrees, G 20"
+20,G<20,definition or date,"limits of galactic latitude and magnitude of quasars_by_latitude.csv: 5, 10, 30 degrees, G 20"
+"125\,000",.,"Fabricius et al. 2026, sect. 4.2","We used a sample of 2043 open clusters including 125 000 members; discontinuities at the bright end, G<10.5, (of the order of 0.015 mas, 15 µas) for very red sources at BP−RP ∼2-2.5"
+2043,.,"Fabricius et al. 2026, sect. 4.2","We used a sample of 2043 open clusters including 125 000 members; discontinuities at the bright end, G<10.5, (of the order of 0.015 mas, 15 µas) for very red sources at BP−RP ∼2-2.5"
+15,order,"Fabricius et al. 2026, sect. 4.2","We used a sample of 2043 open clusters including 125 000 members; discontinuities at the bright end, G<10.5, (of the order of 0.015 mas, 15 µas) for very red sources at BP−RP ∼2-2.5"
+10.5,G<10.5,"Fabricius et al. 2026, sect. 4.2","We used a sample of 2043 open clusters including 125 000 members; discontinuities at the bright end, G<10.5, (of the order of 0.015 mas, 15 µas) for very red sources at BP−RP ∼2-2.5"
+2,of 2 to,"Fabricius et al. 2026, sect. 4.2","We used a sample of 2043 open clusters including 125 000 members; discontinuities at the bright end, G<10.5, (of the order of 0.015 mas, 15 µas) for very red sources at BP−RP ∼2-2.5"
+2.5,2 to,"Fabricius et al. 2026, sect. 4.2","We used a sample of 2043 open clusters including 125 000 members; discontinuities at the bright end, G<10.5, (of the order of 0.015 mas, 15 µas) for very red sources at BP−RP ∼2-2.5"
+1.0,Between,"this work, after.py",colour range BP-RP 1.0-1.6
+1.6,.,"this work, after.py",colour range BP-RP 1.0-1.6
+34,Cepheids in,"Cruz Reyes & Anderson 2023, abstract",Our Gold sample consists of 34 Cepheids residing in 28 open clusters
+28,clusters,"Cruz Reyes & Anderson 2023, abstract",Our Gold sample consists of 34 Cepheids residing in 28 open clusters
+6,find a mean,"Clementini et al. 2026, sect. 3.5.2",a mean residual of 0.006±0.021 mas in DR4: 6 and 21 µas
+21,scatter of,"Clementini et al. 2026, sect. 3.5.2",a mean residual of 0.006±0.021 mas in DR4: 6 and 21 µas
+2,by about,"this work, results.csv and data/outputs","15.3 +- 6.0 against 0.1 +- 5.1: 1.9, about 2 sigma"
+3,asked for,rule 2,"only if 14 lies more than 3 sigma (total, with 5 uas)"
+138,.,"Ding et al. 2026, table 1",Orbital binaries All 138: +45.05±6.78; good subset 40: +26.67±9.90; G<8 32: +34.32±13.04; VLBI 89: −13.20±7.13; HST 63: +0.39±13.13
+45.05,.,"Ding et al. 2026, table 1",Orbital binaries All 138: +45.05±6.78; good subset 40: +26.67±9.90; G<8 32: +34.32±13.04; VLBI 89: −13.20±7.13; HST 63: +0.39±13.13
+6.78,.,"Ding et al. 2026, table 1",Orbital binaries All 138: +45.05±6.78; good subset 40: +26.67±9.90; G<8 32: +34.32±13.04; VLBI 89: −13.20±7.13; HST 63: +0.39±13.13
+40,binaries,"Ding et al. 2026, table 1",Orbital binaries All 138: +45.05±6.78; good subset 40: +26.67±9.90; G<8 32: +34.32±13.04; VLBI 89: −13.20±7.13; HST 63: +0.39±13.13
+26.67,.,"Ding et al. 2026, table 1",Orbital binaries All 138: +45.05±6.78; good subset 40: +26.67±9.90; G<8 32: +34.32±13.04; VLBI 89: −13.20±7.13; HST 63: +0.39±13.13
+9.90,.,"Ding et al. 2026, table 1",Orbital binaries All 138: +45.05±6.78; good subset 40: +26.67±9.90; G<8 32: +34.32±13.04; VLBI 89: −13.20±7.13; HST 63: +0.39±13.13
+32,of these,"Ding et al. 2026, table 1",Orbital binaries All 138: +45.05±6.78; good subset 40: +26.67±9.90; G<8 32: +34.32±13.04; VLBI 89: −13.20±7.13; HST 63: +0.39±13.13
+8,G<8,"Ding et al. 2026, table 1",Orbital binaries All 138: +45.05±6.78; good subset 40: +26.67±9.90; G<8 32: +34.32±13.04; VLBI 89: −13.20±7.13; HST 63: +0.39±13.13
+34.32,.,"Ding et al. 2026, table 1",Orbital binaries All 138: +45.05±6.78; good subset 40: +26.67±9.90; G<8 32: +34.32±13.04; VLBI 89: −13.20±7.13; HST 63: +0.39±13.13
+13.04,.,"Ding et al. 2026, table 1",Orbital binaries All 138: +45.05±6.78; good subset 40: +26.67±9.90; G<8 32: +34.32±13.04; VLBI 89: −13.20±7.13; HST 63: +0.39±13.13
+89,.,"Ding et al. 2026, table 1",Orbital binaries All 138: +45.05±6.78; good subset 40: +26.67±9.90; G<8 32: +34.32±13.04; VLBI 89: −13.20±7.13; HST 63: +0.39±13.13
+13.20,.,"Ding et al. 2026, table 1",Orbital binaries All 138: +45.05±6.78; good subset 40: +26.67±9.90; G<8 32: +34.32±13.04; VLBI 89: −13.20±7.13; HST 63: +0.39±13.13
+7.13,.,"Ding et al. 2026, table 1",Orbital binaries All 138: +45.05±6.78; good subset 40: +26.67±9.90; G<8 32: +34.32±13.04; VLBI 89: −13.20±7.13; HST 63: +0.39±13.13
+63,.,"Ding et al. 2026, table 1",Orbital binaries All 138: +45.05±6.78; good subset 40: +26.67±9.90; G<8 32: +34.32±13.04; VLBI 89: −13.20±7.13; HST 63: +0.39±13.13
+0.39,.,"Ding et al. 2026, table 1",Orbital binaries All 138: +45.05±6.78; good subset 40: +26.67±9.90; G<8 32: +34.32±13.04; VLBI 89: −13.20±7.13; HST 63: +0.39±13.13
+13.13,.,"Ding et al. 2026, table 1",Orbital binaries All 138: +45.05±6.78; good subset 40: +26.67±9.90; G<8 32: +34.32±13.04; VLBI 89: −13.20±7.13; HST 63: +0.39±13.13
+26.7,.,"this work, fin.py","the values of Ding et al. 26.67, 34.32 and 45.05 entered as 26.7, 34.3 and 45.0 (45)"
+34.3,.,"this work, fin.py","the values of Ding et al. 26.67, 34.32 and 45.05 entered as 26.7, 34.3 and 45.0 (45)"
+45,.,"this work, fin.py","the values of Ding et al. 26.67, 34.32 and 45.05 entered as 26.7, 34.3 and 45.0 (45)"
+6,rms,"Jimenez Alba 2026, description",conditional 6.03 uas RMS parallax projection (6) across 52 HST Cepheid anchors
+52,.,"Jimenez Alba 2026, description",conditional 6.03 uas RMS parallax projection (6) across 52 HST Cepheid anchors
+0.003,.,"this work, program2_fin.txt",gof < 5: change of M +3 mmag = 0.003 mag
+4,mark was,rule 1,pass if delta(DR3) lies in +4 to +20 uas
+20,mark was|\+20,rule 1,pass if delta(DR3) lies in +4 to +20 uas
+2.1,.,rule 1,"C3 frozen mark FAILED (+2.1 +- 1.2, wanted +4 to +20)"
+1.2,hand,rule 1,"C3 frozen mark FAILED (+2.1 +- 1.2, wanted +4 to +20)"
+10,badly chosen,"Flynn et al. 2022, abstract",we find a median parallax offset of ≈ 10 µas between bright stars of different colour
+3.5,comparable,"Maiz Apellaniz 2022, table 2; mean in rule 1","Table 2, nu_eff < 1.5: +1.45, +0.31, +7.30; weighted +3.5 +- 1.9 uas"
+1.9,cells,"Maiz Apellaniz 2022, table 2; mean in rule 1","Table 2, nu_eff < 1.5: +1.45, +0.31, +7.30; weighted +3.5 +- 1.9 uas"
+2,Table~2,"Maiz Apellaniz 2022, table 2; mean in rule 1","Table 2, nu_eff < 1.5: +1.45, +0.31, +7.30; weighted +3.5 +- 1.9 uas"
+231,.,definition or date,names of the clusters UBC 231 and UBC 375
+375,.,definition or date,names of the clusters UBC 231 and UBC 375
+0.10,.,rule 2,PRIMARY sample = published Pmemb >= 0.10
+5,.,rule 2,both 3 and 5 will be quoted
+48,pieces,"retrieval script fetchq2.py",summed on the archive side in 48 pieces of the sky

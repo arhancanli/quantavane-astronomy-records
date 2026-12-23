@@ -1,0 +1,6 @@
+true    0  member cut   99 sigma: found [-0.3  0.2  0.7] mean 0.2 (new release), -0.5 (release used for the selection)
+true    0  member cut    3 sigma: found [-0.1 -0.1 -0.5] mean -0.2 (new release), -0.4 (release used for the selection)
+true    0  member cut    2 sigma: found [-0.3  0.1  0.1] mean -0.0 (new release), 0.3 (release used for the selection)
+true   14  member cut   99 sigma: found [13.4 14.1 13.9] mean 13.8 (new release), 13.6 (release used for the selection)
+true   14  member cut    3 sigma: found [13.7 14.1 13.7] mean 13.8 (new release), 13.8 (release used for the selection)
+true   14  member cut    2 sigma: found [13.8 13.7 13.8] mean 13.8 (new release), 12.3 (release used for the selection)
