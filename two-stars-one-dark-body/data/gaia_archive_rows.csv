@@ -1,0 +1,310 @@
+table,source_id,row,column,value,unit,description
+gaiadr4.gaia_source,743703484570197760,0,ra,151.09114013102848,deg,Right ascension
+gaiadr4.gaia_source,743703484570197760,0,dec,29.281083482985313,deg,Declination
+gaiadr4.gaia_source,743703484570197760,0,parallax,7.02447647758103,mas,Parallax
+gaiadr4.gaia_source,743703484570197760,0,parallax_error,0.009776033,mas,Standard error of parallax
+gaiadr4.gaia_source,743703484570197760,0,phot_g_mean_flux,170691.95365571335,electron'.s**-1,G-band mean flux
+gaiadr4.gaia_source,743703484570197760,0,phot_g_mean_mag,12.543182,mag,G-band mean magnitude
+gaiadr4.gaia_source,743703484570197760,0,bp_rp,1.401432,mag,BP - RP colour
+gaiadr4.gaia_source,743703484570197760,0,radial_velocity,-24.380985,km.s**-1,Radial velocity
+gaiadr4.gaia_source,743703484570197760,0,rvs_spec_sig_to_noise,36.975292,,Signal to noise ratio in the mean RVS spectrum
+gaiadr4.gaia_source,743703484570197760,0,phot_variable_flag,NON_VARIABLE,,Photometric variability flag
+gaiadr4.gaia_source,743703484570197760,0,mh,0.2557356,dex,Stellar metallicity
+gaiadr4.gaia_source,1990304238868416256,0,ra,345.244743782861,deg,Right ascension
+gaiadr4.gaia_source,1990304238868416256,0,dec,53.372172960009756,deg,Declination
+gaiadr4.gaia_source,1990304238868416256,0,parallax,6.922110894744035,mas,Parallax
+gaiadr4.gaia_source,1990304238868416256,0,parallax_error,0.0067421133,mas,Standard error of parallax
+gaiadr4.gaia_source,1990304238868416256,0,phot_g_mean_flux,277279.7194181967,electron'.s**-1,G-band mean flux
+gaiadr4.gaia_source,1990304238868416256,0,phot_g_mean_mag,12.01642,mag,G-band mean magnitude
+gaiadr4.gaia_source,1990304238868416256,0,bp_rp,1.2771015,mag,BP - RP colour
+gaiadr4.gaia_source,1990304238868416256,0,radial_velocity,-7.188023,km.s**-1,Radial velocity
+gaiadr4.gaia_source,1990304238868416256,0,rvs_spec_sig_to_noise,54.493702,,Signal to noise ratio in the mean RVS spectrum
+gaiadr4.gaia_source,1990304238868416256,0,phot_variable_flag,NON_VARIABLE,,Photometric variability flag
+gaiadr4.gaia_source,1990304238868416256,0,mh,0.38692293,dex,Stellar metallicity
+gaiadr4.nss_multiple_orbits,743703484570197760,0,solution_type,OrbitalAlternativeMultiple,,"NSS model adopted, see on-line documentation for details"
+gaiadr4.nss_multiple_orbits,743703484570197760,0,significance,9.158894,,The significance of the solution (i.e. how worth keeping a model is)
+gaiadr4.nss_multiple_orbits,743703484570197760,0,bic,-197.80713,,Bayesian Information Criterion
+gaiadr4.nss_multiple_orbits,743703484570197760,0,flags,0,,Quality flag for the achieved NSS solution
+gaiadr4.nss_multiple_orbits,743703484570197760,0,rv_used,3,,Availability and use of radial velocity
+gaiadr4.nss_multiple_orbits,743703484570197760,0,astrometric_jitter,0.0049856836,mas,Uncorrelated astrometric jitter term
+gaiadr4.nss_multiple_orbits,743703484570197760,0,astrometric_jitter_error,0.014961819,mas,Astrometric jitter standard error
+gaiadr4.nss_multiple_orbits,743703484570197760,0,astrometric_n_obs_al,608,,Total astrometric CCD observations in AL considered
+gaiadr4.nss_multiple_orbits,743703484570197760,0,astrometric_n_good_obs_al,562,,Total astrometric CCD observations in AL actually used
+gaiadr4.nss_multiple_orbits,743703484570197760,0,ra,151.09114013102845,deg,Right ascension
+gaiadr4.nss_multiple_orbits,743703484570197760,0,ra_error,0.026361832,mas,Standard error of right ascension
+gaiadr4.nss_multiple_orbits,743703484570197760,0,dec,29.281083482985306,deg,Declination
+gaiadr4.nss_multiple_orbits,743703484570197760,0,dec_error,0.03753416,mas,Standard error of declination
+gaiadr4.nss_multiple_orbits,743703484570197760,0,parallax,7.02447647758103,mas,Parallax
+gaiadr4.nss_multiple_orbits,743703484570197760,0,parallax_error,0.009776033,mas,Standard error of parallax
+gaiadr4.nss_multiple_orbits,743703484570197760,0,pmra,21.046488433622095,mas.yr**-1,Proper motion in right ascension direction
+gaiadr4.nss_multiple_orbits,743703484570197760,0,pmra_error,0.008644662,mas.yr**-1,Standard error of proper motion in right ascension direction
+gaiadr4.nss_multiple_orbits,743703484570197760,0,pmdec,-46.491758165220126,mas.yr**-1,Proper motion in declination direction
+gaiadr4.nss_multiple_orbits,743703484570197760,0,pmdec_error,0.019373309,mas.yr**-1,Standard error of proper motion in declination direction
+gaiadr4.nss_multiple_orbits,743703484570197760,0,a_thiele_innes,-0.05553746585084233,mas,Thiele-Innes element A for the first orbit
+gaiadr4.nss_multiple_orbits,743703484570197760,0,a_thiele_innes_error,0.061309323,mas,Standard error of Thiele-Innes element A for the first orbit
+gaiadr4.nss_multiple_orbits,743703484570197760,0,b_thiele_innes,0.05053843637071762,mas,Thiele-Innes element B for the first orbit
+gaiadr4.nss_multiple_orbits,743703484570197760,0,b_thiele_innes_error,0.050880756,mas,Standard error of Thiele-Innes element B for the first orbit
+gaiadr4.nss_multiple_orbits,743703484570197760,0,f_thiele_innes,-0.12440170144269741,mas,Thiele-Innes element F for the first orbit
+gaiadr4.nss_multiple_orbits,743703484570197760,0,f_thiele_innes_error,0.02754557,mas,Standard error of Thiele-Innes element F for the first orbit
+gaiadr4.nss_multiple_orbits,743703484570197760,0,g_thiele_innes,-0.10868572510462594,mas,Thiele-Innes element G for the first orbit
+gaiadr4.nss_multiple_orbits,743703484570197760,0,g_thiele_innes_error,0.036676947,mas,Standard error of Thiele-Innes element G for the first orbit
+gaiadr4.nss_multiple_orbits,743703484570197760,0,period,7.570668104174689,d,Orbital period for the first orbit.
+gaiadr4.nss_multiple_orbits,743703484570197760,0,period_error,0.0011506225,d,Standard error of Orbital period for the first orbit.
+gaiadr4.nss_multiple_orbits,743703484570197760,0,t_periastron,-0.682592424047761,d,Epoch of periastron passage for the first orbit.
+gaiadr4.nss_multiple_orbits,743703484570197760,0,t_periastron_error,0.55256623,d,Standard error of Epoch of periastron passage for the first orbit.
+gaiadr4.nss_multiple_orbits,743703484570197760,0,arg_periastron,93.72664164655475,deg,Argument of periastron
+gaiadr4.nss_multiple_orbits,743703484570197760,0,arg_periastron_error,25.78833,deg,Standard error of Argument of periastron
+gaiadr4.nss_multiple_orbits,743703484570197760,0,eccentricity,0.2766886053367261,,Orbital eccentricity for the first orbit.
+gaiadr4.nss_multiple_orbits,743703484570197760,0,eccentricity_error,0.13865104,,Standard error of Orbital eccentricity for the first orbit.
+gaiadr4.nss_multiple_orbits,743703484570197760,0,inclination,63.25181022433451,deg,Orbital inclination for the first orbit
+gaiadr4.nss_multiple_orbits,743703484570197760,0,inclination_error,6.175802,deg,Standard error of Orbital inclination for the first orbit
+gaiadr4.nss_multiple_orbits,743703484570197760,0,semi_major_axis,0.1654708725087704,mas,Angular semi-major axis of the photocentre for the first orbit
+gaiadr4.nss_multiple_orbits,743703484570197760,0,semi_major_axis_error,0.018066688,mas,Standard error of Angular semi-major axis of the photocentre for the first orbit
+gaiadr4.nss_multiple_orbits,743703484570197760,0,pos_ascending_node,39.46351768360657,deg,Position angle of the ascending node for the first orbit
+gaiadr4.nss_multiple_orbits,743703484570197760,0,pos_ascending_node_error,6.0753856,deg,Standard error of the ascending node for the first orbit
+gaiadr4.nss_multiple_orbits,743703484570197760,0,a_thiele_innes2,-0.19444656644852537,mas,Thiele-Innes element A for the second orbit.
+gaiadr4.nss_multiple_orbits,743703484570197760,0,a_thiele_innes2_error,0.031402964,mas,Standard error of Thiele-Innes element A for the second orbit.
+gaiadr4.nss_multiple_orbits,743703484570197760,0,b_thiele_innes2,-0.05534362361041429,mas,Thiele-Innes element B for the second orbit.
+gaiadr4.nss_multiple_orbits,743703484570197760,0,b_thiele_innes2_error,0.07115704,mas,Standard error of Thiele-Innes element B for the second orbit.
+gaiadr4.nss_multiple_orbits,743703484570197760,0,f_thiele_innes2,-0.022071792059875313,mas,Thiele-Innes element F for the second orbit.
+gaiadr4.nss_multiple_orbits,743703484570197760,0,f_thiele_innes2_error,0.10530976,mas,Standard error of Thiele-Innes element F for the second orbit.
+gaiadr4.nss_multiple_orbits,743703484570197760,0,g_thiele_innes2,-0.13002578730847247,mas,Thiele-Innes element G for the second orbit.
+gaiadr4.nss_multiple_orbits,743703484570197760,0,g_thiele_innes2_error,0.028682219,mas,Standard error of Thiele-Innes element G for the second orbit.
+gaiadr4.nss_multiple_orbits,743703484570197760,0,period2,1708.1292491689344,d,Orbital period for the second orbit.
+gaiadr4.nss_multiple_orbits,743703484570197760,0,period2_error,158.26843,d,Standard error of Orbital period for the second orbit.
+gaiadr4.nss_multiple_orbits,743703484570197760,0,t_periastron2,-370.982104065484,d,Epoch of periastron passage for the second orbit.
+gaiadr4.nss_multiple_orbits,743703484570197760,0,t_periastron2_error,258.55325,d,Standard error of Epoch of periastron passage for the second orbit.
+gaiadr4.nss_multiple_orbits,743703484570197760,0,arg_periastron2,157.81002859914966,km.s**-1,Argument of periastron of the outer system
+gaiadr4.nss_multiple_orbits,743703484570197760,0,arg_periastron2_error,33.313957,km.s**-1,Standard error of Argument of periastron of the outer system
+gaiadr4.nss_multiple_orbits,743703484570197760,0,eccentricity2,0.2134995385934356,,Orbital eccentricity for the second orbit.
+gaiadr4.nss_multiple_orbits,743703484570197760,0,eccentricity2_error,0.0999471,,Standard error of Orbital eccentricity for the first orbit.
+gaiadr4.nss_multiple_orbits,743703484570197760,0,inclination2,58.11946515102217,deg,Orbital inclination for the second orbit
+gaiadr4.nss_multiple_orbits,743703484570197760,0,inclination2_error,4.697272,deg,Standard error of Orbital inclination or the second orbit
+gaiadr4.nss_multiple_orbits,743703484570197760,0,semi_major_axis2,0.21344356725518207,mas,Angular semi-major axis of the photocentre for the second orbit
+gaiadr4.nss_multiple_orbits,743703484570197760,0,semi_major_axis2_error,0.016919684,mas,Standard error of Angular semi-major axis of the photocentre for the second orbit
+gaiadr4.nss_multiple_orbits,743703484570197760,0,pos_ascending_node2,28.04469464118407,deg,Position angle of the ascending node for the second orbit
+gaiadr4.nss_multiple_orbits,743703484570197760,0,pos_ascending_node2_error,8.366451,deg,Standard error of the ascending node for the second orbit
+gaiadr4.nss_multiple_orbits,1990304238868416256,0,solution_type,OrbitalAlternativeMultiple,,"NSS model adopted, see on-line documentation for details"
+gaiadr4.nss_multiple_orbits,1990304238868416256,0,significance,28.395018,,The significance of the solution (i.e. how worth keeping a model is)
+gaiadr4.nss_multiple_orbits,1990304238868416256,0,bic,-319.7785,,Bayesian Information Criterion
+gaiadr4.nss_multiple_orbits,1990304238868416256,0,flags,1099511627776,,Quality flag for the achieved NSS solution
+gaiadr4.nss_multiple_orbits,1990304238868416256,0,rv_used,3,,Availability and use of radial velocity
+gaiadr4.nss_multiple_orbits,1990304238868416256,0,astrometric_jitter,1.0E-6,mas,Uncorrelated astrometric jitter term
+gaiadr4.nss_multiple_orbits,1990304238868416256,0,astrometric_jitter_error,0.02501781,mas,Astrometric jitter standard error
+gaiadr4.nss_multiple_orbits,1990304238868416256,0,astrometric_n_obs_al,856,,Total astrometric CCD observations in AL considered
+gaiadr4.nss_multiple_orbits,1990304238868416256,0,astrometric_n_good_obs_al,785,,Total astrometric CCD observations in AL actually used
+gaiadr4.nss_multiple_orbits,1990304238868416256,0,ra,345.24474378286095,deg,Right ascension
+gaiadr4.nss_multiple_orbits,1990304238868416256,0,ra_error,0.013323485,mas,Standard error of right ascension
+gaiadr4.nss_multiple_orbits,1990304238868416256,0,dec,53.37217296000974,deg,Declination
+gaiadr4.nss_multiple_orbits,1990304238868416256,0,dec_error,0.015162078,mas,Standard error of declination
+gaiadr4.nss_multiple_orbits,1990304238868416256,0,parallax,6.922110894744035,mas,Parallax
+gaiadr4.nss_multiple_orbits,1990304238868416256,0,parallax_error,0.0067421133,mas,Standard error of parallax
+gaiadr4.nss_multiple_orbits,1990304238868416256,0,pmra,-7.820491671895725,mas.yr**-1,Proper motion in right ascension direction
+gaiadr4.nss_multiple_orbits,1990304238868416256,0,pmra_error,0.0028615845,mas.yr**-1,Standard error of proper motion in right ascension direction
+gaiadr4.nss_multiple_orbits,1990304238868416256,0,pmdec,-12.915413733020662,mas.yr**-1,Proper motion in declination direction
+gaiadr4.nss_multiple_orbits,1990304238868416256,0,pmdec_error,0.0031271395,mas.yr**-1,Standard error of proper motion in declination direction
+gaiadr4.nss_multiple_orbits,1990304238868416256,0,a_thiele_innes,0.22207011705731625,mas,Thiele-Innes element A for the first orbit
+gaiadr4.nss_multiple_orbits,1990304238868416256,0,a_thiele_innes_error,1.0E10,mas,Standard error of Thiele-Innes element A for the first orbit
+gaiadr4.nss_multiple_orbits,1990304238868416256,0,b_thiele_innes,0.14165435472226476,mas,Thiele-Innes element B for the first orbit
+gaiadr4.nss_multiple_orbits,1990304238868416256,0,b_thiele_innes_error,1.0E10,mas,Standard error of Thiele-Innes element B for the first orbit
+gaiadr4.nss_multiple_orbits,1990304238868416256,0,f_thiele_innes,0.016223126153732594,mas,Thiele-Innes element F for the first orbit
+gaiadr4.nss_multiple_orbits,1990304238868416256,0,f_thiele_innes_error,1.0E10,mas,Standard error of Thiele-Innes element F for the first orbit
+gaiadr4.nss_multiple_orbits,1990304238868416256,0,g_thiele_innes,0.08191283282279653,mas,Thiele-Innes element G for the first orbit
+gaiadr4.nss_multiple_orbits,1990304238868416256,0,g_thiele_innes_error,1.0E10,mas,Standard error of Thiele-Innes element G for the first orbit
+gaiadr4.nss_multiple_orbits,1990304238868416256,0,period,30.11720462095937,d,Orbital period for the first orbit.
+gaiadr4.nss_multiple_orbits,1990304238868416256,0,period_error,0.0063080527,d,Standard error of Orbital period for the first orbit.
+gaiadr4.nss_multiple_orbits,1990304238868416256,0,t_periastron,-0.7516861540888549,d,Epoch of periastron passage for the first orbit.
+gaiadr4.nss_multiple_orbits,1990304238868416256,0,t_periastron_error,1.0E10,d,Standard error of Epoch of periastron passage for the first orbit.
+gaiadr4.nss_multiple_orbits,1990304238868416256,0,arg_periastron,347.0098458436937,deg,Argument of periastron
+gaiadr4.nss_multiple_orbits,1990304238868416256,0,arg_periastron_error,5.7295779E11,deg,Standard error of Argument of periastron
+gaiadr4.nss_multiple_orbits,1990304238868416256,0,eccentricity,0.0,,Orbital eccentricity for the first orbit.
+gaiadr4.nss_multiple_orbits,1990304238868416256,0,eccentricity_error,1.0E10,,Standard error of Orbital eccentricity for the first orbit.
+gaiadr4.nss_multiple_orbits,1990304238868416256,0,inclination,77.40637035072349,deg,Orbital inclination for the first orbit
+gaiadr4.nss_multiple_orbits,1990304238868416256,0,inclination_error,1.8929709,deg,Standard error of Orbital inclination for the first orbit
+gaiadr4.nss_multiple_orbits,1990304238868416256,0,semi_major_axis,0.2699794774269508,mas,Angular semi-major axis of the photocentre for the first orbit
+gaiadr4.nss_multiple_orbits,1990304238868416256,0,semi_major_axis_error,0.006334683,mas,Standard error of Angular semi-major axis of the photocentre for the first orbit
+gaiadr4.nss_multiple_orbits,1990304238868416256,0,pos_ascending_node,35.412464392450815,deg,Position angle of the ascending node for the first orbit
+gaiadr4.nss_multiple_orbits,1990304238868416256,0,pos_ascending_node_error,2.0001404,deg,Standard error of the ascending node for the first orbit
+gaiadr4.nss_multiple_orbits,1990304238868416256,0,a_thiele_innes2,0.05507069415596689,mas,Thiele-Innes element A for the second orbit.
+gaiadr4.nss_multiple_orbits,1990304238868416256,0,a_thiele_innes2_error,0.02141172,mas,Standard error of Thiele-Innes element A for the second orbit.
+gaiadr4.nss_multiple_orbits,1990304238868416256,0,b_thiele_innes2,0.1242843671629296,mas,Thiele-Innes element B for the second orbit.
+gaiadr4.nss_multiple_orbits,1990304238868416256,0,b_thiele_innes2_error,0.011841932,mas,Standard error of Thiele-Innes element B for the second orbit.
+gaiadr4.nss_multiple_orbits,1990304238868416256,0,f_thiele_innes2,-0.19074906048856258,mas,Thiele-Innes element F for the second orbit.
+gaiadr4.nss_multiple_orbits,1990304238868416256,0,f_thiele_innes2_error,0.011036793,mas,Standard error of Thiele-Innes element F for the second orbit.
+gaiadr4.nss_multiple_orbits,1990304238868416256,0,g_thiele_innes2,-0.11425662670103327,mas,Thiele-Innes element G for the second orbit.
+gaiadr4.nss_multiple_orbits,1990304238868416256,0,g_thiele_innes2_error,0.015580619,mas,Standard error of Thiele-Innes element G for the second orbit.
+gaiadr4.nss_multiple_orbits,1990304238868416256,0,period2,688.4890073745086,d,Orbital period for the second orbit.
+gaiadr4.nss_multiple_orbits,1990304238868416256,0,period2_error,3.0395048,d,Standard error of Orbital period for the second orbit.
+gaiadr4.nss_multiple_orbits,1990304238868416256,0,t_periastron2,119.80903234475004,d,Epoch of periastron passage for the second orbit.
+gaiadr4.nss_multiple_orbits,1990304238868416256,0,t_periastron2_error,10.354981,d,Standard error of Epoch of periastron passage for the second orbit.
+gaiadr4.nss_multiple_orbits,1990304238868416256,0,arg_periastron2,61.03566858898396,km.s**-1,Argument of periastron of the outer system
+gaiadr4.nss_multiple_orbits,1990304238868416256,0,arg_periastron2_error,5.824988,km.s**-1,Standard error of Argument of periastron of the outer system
+gaiadr4.nss_multiple_orbits,1990304238868416256,0,eccentricity2,0.4345663693505518,,Orbital eccentricity for the second orbit.
+gaiadr4.nss_multiple_orbits,1990304238868416256,0,eccentricity2_error,0.051016413,,Standard error of Orbital eccentricity for the first orbit.
+gaiadr4.nss_multiple_orbits,1990304238868416256,0,inclination2,73.98263164741499,deg,Orbital inclination for the second orbit
+gaiadr4.nss_multiple_orbits,1990304238868416256,0,inclination2_error,2.1070547,deg,Standard error of Orbital inclination or the second orbit
+gaiadr4.nss_multiple_orbits,1990304238868416256,0,semi_major_axis2,0.2512247703589572,mas,Angular semi-major axis of the photocentre for the second orbit
+gaiadr4.nss_multiple_orbits,1990304238868416256,0,semi_major_axis2_error,0.008847495,mas,Standard error of Angular semi-major axis of the photocentre for the second orbit
+gaiadr4.nss_multiple_orbits,1990304238868416256,0,pos_ascending_node2,39.60457061216625,deg,Position angle of the ascending node for the second orbit
+gaiadr4.nss_multiple_orbits,1990304238868416256,0,pos_ascending_node2_error,2.4368536,deg,Standard error of the ascending node for the second orbit
+gaiadr4.nss_two_body_orbit,743703484570197760,0,solution_type,SB1,,NSS model adopted
+gaiadr4.nss_two_body_orbit,743703484570197760,0,subtype,Elliptical,,NSS model sub-type
+gaiadr4.nss_two_body_orbit,743703484570197760,0,obj_func_value,35.890232,,value of the objective function at the solution
+gaiadr4.nss_two_body_orbit,743703484570197760,0,gof,1.5880362,,goodness of fit in the Hipparcos sense
+gaiadr4.nss_two_body_orbit,743703484570197760,0,significance,43.99424,,The significance of the solution (i.e. how worth keeping a model is)
+gaiadr4.nss_two_body_orbit,743703484570197760,0,efficiency,0.36566335,,Efficiency of the solution
+gaiadr4.nss_two_body_orbit,743703484570197760,0,bic,0.0,,Bayesian Information Criterion
+gaiadr4.nss_two_body_orbit,743703484570197760,0,flags,0,,Quality flag for the achieved NSS solution
+gaiadr4.nss_two_body_orbit,743703484570197760,0,period,7.570781842607052,d,Orbital Period
+gaiadr4.nss_two_body_orbit,743703484570197760,0,period_error,6.6243E-4,d,Standard error of Orbital Period
+gaiadr4.nss_two_body_orbit,743703484570197760,0,t_periastron,-2.0404839002401856,d,Periastron epoch
+gaiadr4.nss_two_body_orbit,743703484570197760,0,t_periastron_error,0.51791507,d,Standard error of Periastron epoch
+gaiadr4.nss_two_body_orbit,743703484570197760,0,eccentricity,0.07472456848289442,,eccentricity
+gaiadr4.nss_two_body_orbit,743703484570197760,0,eccentricity_error,0.02811983,,Standard error of eccentricity
+gaiadr4.nss_two_body_orbit,743703484570197760,0,arg_periastron,12.226561543791535,deg,Argument of periastron
+gaiadr4.nss_two_body_orbit,743703484570197760,0,arg_periastron_error,25.102219,deg,Standard error of Argument of periastron
+gaiadr4.nss_two_body_orbit,743703484570197760,0,astrometric_jitter,0.0,mas,Astrometric jitter term
+gaiadr4.nss_two_body_orbit,743703484570197760,0,rv_n_obs_primary,30,,Total number of radial velocities considered for the primary
+gaiadr4.nss_two_body_orbit,743703484570197760,0,rv_n_good_obs_primary,30,,Total number of radial velocities actually used for the primary
+gaiadr4.nss_two_body_orbit,743703484570197760,0,rv_n_obs_secondary,0,,Total number of radial velocities considered for the secondary in the case of SB2
+gaiadr4.nss_two_body_orbit,743703484570197760,0,rv_n_good_obs_secondary,0,,Total number of radial velocities actually used for the secondary in the case of SB2
+gaiadr4.nss_two_body_orbit,743703484570197760,0,center_of_mass_velocity,-24.38098518439778,km.s**-1,The velocity of the centre of mass
+gaiadr4.nss_two_body_orbit,743703484570197760,0,center_of_mass_velocity_error,0.5653764,km.s**-1,Standard error of the velocity of the centre of mass
+gaiadr4.nss_two_body_orbit,743703484570197760,0,semi_amplitude_primary,24.422694005402604,km.s**-1,Semi-amplitude of the radial velocity curve for first component
+gaiadr4.nss_two_body_orbit,743703484570197760,0,semi_amplitude_primary_error,0.5551339,km.s**-1,Standard error of semi-amplitude of the primary
+gaiadr4.nss_two_body_orbit,743703484570197760,0,largest_gap_in_phase,0.1314416903123714,,The width of the largest gap in the phase
+gaiadr4.nss_two_body_orbit,743703484570197760,0,conf_spectro_period,1.0,,The probability of the period for not being due to (gaussian white) noise.
+gaiadr4.nss_two_body_orbit,743703484570197760,0,f_statistics,1.0,,An F-statistic between the solution chi-square and the variance of Vrads
+gaiadr4.nss_two_body_orbit,743703484570197760,0,mass_function,"(0.011328362, NaN)",solMass,The spectroscopic mass function of the SB1 solution
+gaiadr4.nss_two_body_orbit,743703484570197760,0,n_sucessive_empty_bins,5,,The number of empty bins when splitting RV into bins
+gaiadr4.nss_two_body_orbit,743703484570197760,0,n_edge_observations,0,,The number of observations at the edge
+gaiadr4.nss_two_body_orbit,743703484570197760,0,n_significant_periods,"(3, 0)",,The number of significant peaks in the peridogram
+gaiadr4.nss_two_body_orbit,743703484570197760,0,highest_peaks_ratio,"(38.97917, NaN)",,The ratio of two highest significant peaks in the peridogram
+gaiadr4.nss_two_body_orbit,1990304238868416256,0,solution_type,SB1,,NSS model adopted
+gaiadr4.nss_two_body_orbit,1990304238868416256,0,subtype,Elliptical,,NSS model sub-type
+gaiadr4.nss_two_body_orbit,1990304238868416256,0,obj_func_value,28.677021,,value of the objective function at the solution
+gaiadr4.nss_two_body_orbit,1990304238868416256,0,gof,0.3143671,,goodness of fit in the Hipparcos sense
+gaiadr4.nss_two_body_orbit,1990304238868416256,0,significance,41.89002,,The significance of the solution (i.e. how worth keeping a model is)
+gaiadr4.nss_two_body_orbit,1990304238868416256,0,efficiency,0.45454624,,Efficiency of the solution
+gaiadr4.nss_two_body_orbit,1990304238868416256,0,bic,0.0,,Bayesian Information Criterion
+gaiadr4.nss_two_body_orbit,1990304238868416256,0,flags,0,,Quality flag for the achieved NSS solution
+gaiadr4.nss_two_body_orbit,1990304238868416256,0,period,30.124882620848748,d,Orbital Period
+gaiadr4.nss_two_body_orbit,1990304238868416256,0,period_error,0.0064635794,d,Standard error of Orbital Period
+gaiadr4.nss_two_body_orbit,1990304238868416256,0,t_periastron,-9.87768411666883,d,Periastron epoch
+gaiadr4.nss_two_body_orbit,1990304238868416256,0,t_periastron_error,0.96084464,d,Standard error of Periastron epoch
+gaiadr4.nss_two_body_orbit,1990304238868416256,0,eccentricity,0.12155823907543169,,eccentricity
+gaiadr4.nss_two_body_orbit,1990304238868416256,0,eccentricity_error,0.02854327,,Standard error of eccentricity
+gaiadr4.nss_two_body_orbit,1990304238868416256,0,arg_periastron,239.6610608402569,deg,Argument of periastron
+gaiadr4.nss_two_body_orbit,1990304238868416256,0,arg_periastron_error,11.51688,deg,Standard error of Argument of periastron
+gaiadr4.nss_two_body_orbit,1990304238868416256,0,astrometric_jitter,0.0,mas,Astrometric jitter term
+gaiadr4.nss_two_body_orbit,1990304238868416256,0,rv_n_obs_primary,33,,Total number of radial velocities considered for the primary
+gaiadr4.nss_two_body_orbit,1990304238868416256,0,rv_n_good_obs_primary,33,,Total number of radial velocities actually used for the primary
+gaiadr4.nss_two_body_orbit,1990304238868416256,0,rv_n_obs_secondary,0,,Total number of radial velocities considered for the secondary in the case of SB2
+gaiadr4.nss_two_body_orbit,1990304238868416256,0,rv_n_good_obs_secondary,0,,Total number of radial velocities actually used for the secondary in the case of SB2
+gaiadr4.nss_two_body_orbit,1990304238868416256,0,center_of_mass_velocity,-7.188023079453495,km.s**-1,The velocity of the centre of mass
+gaiadr4.nss_two_body_orbit,1990304238868416256,0,center_of_mass_velocity_error,0.26739702,km.s**-1,Standard error of the velocity of the centre of mass
+gaiadr4.nss_two_body_orbit,1990304238868416256,0,semi_amplitude_primary,14.299607730198733,km.s**-1,Semi-amplitude of the radial velocity curve for first component
+gaiadr4.nss_two_body_orbit,1990304238868416256,0,semi_amplitude_primary_error,0.34136075,km.s**-1,Standard error of semi-amplitude of the primary
+gaiadr4.nss_two_body_orbit,1990304238868416256,0,largest_gap_in_phase,0.18679985022445322,,The width of the largest gap in the phase
+gaiadr4.nss_two_body_orbit,1990304238868416256,0,conf_spectro_period,1.0,,The probability of the period for not being due to (gaussian white) noise.
+gaiadr4.nss_two_body_orbit,1990304238868416256,0,f_statistics,1.0,,An F-statistic between the solution chi-square and the variance of Vrads
+gaiadr4.nss_two_body_orbit,1990304238868416256,0,mass_function,"(0.008922638, NaN)",solMass,The spectroscopic mass function of the SB1 solution
+gaiadr4.nss_two_body_orbit,1990304238868416256,0,n_sucessive_empty_bins,5,,The number of empty bins when splitting RV into bins
+gaiadr4.nss_two_body_orbit,1990304238868416256,0,n_edge_observations,0,,The number of observations at the edge
+gaiadr4.nss_two_body_orbit,1990304238868416256,0,n_significant_periods,"(3, 0)",,The number of significant peaks in the peridogram
+gaiadr4.nss_two_body_orbit,1990304238868416256,0,highest_peaks_ratio,"(34.04937, NaN)",,The ratio of two highest significant peaks in the peridogram
+gaiadr4.nss_masses,743703484570197760,0,m1,0.74951184,solMass,Primary mass
+gaiadr4.nss_masses,743703484570197760,0,m1_lower,0.7344529,solMass,Lower confidence level (16th percentile) of the primary mass
+gaiadr4.nss_masses,743703484570197760,0,m1_upper,0.76521647,solMass,Upper confidence level (84th percentile) of the primary mass
+gaiadr4.nss_masses,743703484570197760,0,m2,0.25154048,solMass,Secondary mass
+gaiadr4.nss_masses,743703484570197760,0,m2_lower,0.23601495,solMass,Lower confidence level (16th percentile) of the secondary mass
+gaiadr4.nss_masses,743703484570197760,0,m2_upper,0.2719314,solMass,Upper confidence level (84th percentile) of the secondary mass
+gaiadr4.nss_masses,743703484570197760,0,fluxratio,-0.055224147,,Flux ratio of the secondary to the primary in the G-band
+gaiadr4.nss_masses,743703484570197760,0,fluxratio_lower,-0.08924979,,Lower value of the flux ratio
+gaiadr4.nss_masses,743703484570197760,0,fluxratio_upper,-0.019201597,,Upper value of the flux ratio
+gaiadr4.nss_masses,743703484570197760,0,combination_method,ORBITAL_SB1_M1,,Combination of NSS solutions used
+gaiadr4.nss_masses,743703484570197760,0,m1_ref,IsocLum_A0map_MHphot,,Reference for the primary mass
+gaiadr4.nss_masses,743703484570197760,0,flag,A,,Flag
+gaiadr4.nss_masses,1990304238868416256,1,m1,0.8362898,solMass,Primary mass
+gaiadr4.nss_masses,1990304238868416256,1,m1_lower,0.8263074,solMass,Lower confidence level (16th percentile) of the primary mass
+gaiadr4.nss_masses,1990304238868416256,1,m1_upper,0.84562117,solMass,Upper confidence level (84th percentile) of the primary mass
+gaiadr4.nss_masses,1990304238868416256,1,m2,0.021292083,solMass,Secondary mass
+gaiadr4.nss_masses,1990304238868416256,1,m2_lower,0.020552179,solMass,Lower confidence level (16th percentile) of the secondary mass
+gaiadr4.nss_masses,1990304238868416256,1,m2_upper,0.02206371,solMass,Upper confidence level (84th percentile) of the secondary mass
+gaiadr4.nss_masses,1990304238868416256,1,fluxratio_lower,0.0,,Lower value of the flux ratio
+gaiadr4.nss_masses,1990304238868416256,1,fluxratio_upper,0.0,,Upper value of the flux ratio
+gaiadr4.nss_masses,1990304238868416256,1,combination_method,ORBITAL_M1,,Combination of NSS solutions used
+gaiadr4.nss_masses,1990304238868416256,1,m1_ref,IsocLum_A0map_MHspec,,Reference for the primary mass
+gaiadr4.nss_masses,1990304238868416256,1,flag,A,,Flag
+gaiadr4.nss_masses,1990304238868416256,1,exoplanet_candidate_hrd_proba,0.0028,,Exoplanet candidate mass range probability
+gaiadr4.nss_masses,1990304238868416256,1,lowmass_candidate_hrd_proba,1.0,,Brown dwarf candidate mass limit probability
+gaiadr4.nss_masses,743703484570197760,2,m1,1.0010524,solMass,Primary mass
+gaiadr4.nss_masses,743703484570197760,2,m1_lower,0.97732055,solMass,Lower confidence level (16th percentile) of the primary mass
+gaiadr4.nss_masses,743703484570197760,2,m1_upper,1.0300152,solMass,Upper confidence level (84th percentile) of the primary mass
+gaiadr4.nss_masses,743703484570197760,2,m2_lower,0.010322924,solMass,Lower confidence level (16th percentile) of the secondary mass
+gaiadr4.nss_masses,743703484570197760,2,m2_upper,0.011441465,solMass,Upper confidence level (84th percentile) of the secondary mass
+gaiadr4.nss_masses,743703484570197760,2,fluxratio_lower,0.0,,Lower value of the flux ratio
+gaiadr4.nss_masses,743703484570197760,2,combination_method,ORBITAL_M1,,Combination of NSS solutions used
+gaiadr4.nss_masses,743703484570197760,2,m1_ref,Multiple,,Reference for the primary mass
+gaiadr4.nss_masses,743703484570197760,2,flag,A,,Flag
+gaiadr4.gaia_exoplanet_candidates,743703484570197760,0,gaia_candidate_id,Gaia-ASOI-07791,,Gaia candidate ID
+gaiadr4.gaia_exoplanet_candidates,743703484570197760,0,origin,M2Upper,,Candidate selection criteria
+gaiadr4.gaia_exoplanet_candidates,743703484570197760,0,solution_type,OrbitalAlternativeMultiple,,Orbital solution type
+gaiadr4.nss_acceleration_astro,743703484570197760,0,solution_type,JerkColour,,
+gaiadr4.nss_acceleration_astro,743703484570197760,0,gof,21.038107,,
+gaiadr4.nss_acceleration_astro,743703484570197760,0,significance,12.138424,,
+gaiadr4.nss_acceleration_astro,743703484570197760,0,pmra,21.05168174262827,,
+gaiadr4.nss_acceleration_astro,743703484570197760,0,pmra_error,0.006297378,,
+gaiadr4.nss_acceleration_astro,743703484570197760,0,pmdec,-46.440672432270574,,
+gaiadr4.nss_acceleration_astro,743703484570197760,0,pmdec_error,0.005267503,,
+gaiadr4.nss_acceleration_astro,743703484570197760,0,ruwe,1.394143,,
+gaiadr4.nss_orbital_alternative_validation_criteria_k2_a0,743703484570197760,0,strict_sample,true,,Whether the target belongs to the strict sample
+gaiadr4.nss_orbital_alternative_validation_criteria_k2_a0,1990304238868416256,0,strict_sample,false,,Whether the target belongs to the strict sample
+gaiadr4.ap_xp,743703484570197760,0,teff_gspphot,4666.872,K,Effective temperature from GSP-Phot Aeneas best library using BP/RP spectra
+gaiadr4.ap_xp,743703484570197760,0,mh_gspphot,0.3139,dex,Global metallicity from GSP-Phot Aeneas best library using BP/RP spectra
+gaiadr4.ap_xp,743703484570197760,0,ag_gspphot,0.288,mag,Extinction in G band from GSP-Phot Aeneas best library using BP/RP spectra
+gaiadr4.ap_xp,743703484570197760,0,ebpminrp_gspphot,0.1407,mag,Reddening in BP minus RP colour from GSP-Phot Aeneas best library using BP/RP spectra
+gaiadr4.ap_xp,743703484570197760,0,mass_flame,0.7957776,solMass,"Mass of the star from FLAME using stellar models, the FLAME luminosity and GSP-Phot parameters"
+gaiadr4.ap_xp,1990304238868416256,0,teff_gspphot,4847.473,K,Effective temperature from GSP-Phot Aeneas best library using BP/RP spectra
+gaiadr4.ap_xp,1990304238868416256,0,mh_gspphot,0.5412,dex,Global metallicity from GSP-Phot Aeneas best library using BP/RP spectra
+gaiadr4.ap_xp,1990304238868416256,0,ag_gspphot,0.1858,mag,Extinction in G band from GSP-Phot Aeneas best library using BP/RP spectra
+gaiadr4.ap_xp,1990304238868416256,0,ebpminrp_gspphot,0.0902,mag,Reddening in BP minus RP colour from GSP-Phot Aeneas best library using BP/RP spectra
+gaiadr4.ap_xp,1990304238868416256,0,mass_flame,0.84486437,solMass,"Mass of the star from FLAME using stellar models, the FLAME luminosity and GSP-Phot parameters"
+gaiadr4.ap_rvs,743703484570197760,0,mh_gspspec_calib,0.056015942,dex,Calibrated global metallicity [M/H] from GSP-Spec MatisseGauguin using RVS spectra and Monte Carlo realisations
+gaiadr4.ap_rvs,743703484570197760,0,mh_gspspec,0.2557356,dex,Global metallicity [M/H] from GSP-Spec MatisseGauguin using RVS spectra and Monte Carlo realisations
+gaiadr4.ap_rvs,743703484570197760,0,mass_flame_spec,0.80564076,solMass,"Mass of the star from FLAME using stellar models, the FLAME luminosity and GSP-Spec parameters"
+gaiadr4.ap_rvs,743703484570197760,0,mh_gspspec_ann,-0.10865633,dex,Global metallicity from GSP-Spec ANN using RVS spectra and Monte Carlo realisations
+gaiadr4.ap_rvs,1990304238868416256,0,mh_gspspec_calib,0.32197344,dex,Calibrated global metallicity [M/H] from GSP-Spec MatisseGauguin using RVS spectra and Monte Carlo realisations
+gaiadr4.ap_rvs,1990304238868416256,0,mh_gspspec,0.38692293,dex,Global metallicity [M/H] from GSP-Spec MatisseGauguin using RVS spectra and Monte Carlo realisations
+gaiadr4.ap_rvs,1990304238868416256,0,mass_flame_spec,0.85481864,solMass,"Mass of the star from FLAME using stellar models, the FLAME luminosity and GSP-Spec parameters"
+gaiadr4.ap_rvs,1990304238868416256,0,mh_gspspec_ann,0.25536633,dex,Global metallicity from GSP-Spec ANN using RVS spectra and Monte Carlo realisations
+gaiadr3.gaia_source,743703484570197760,0,pmra,20.936508210738744,,
+gaiadr3.gaia_source,743703484570197760,0,pmra_error,0.024142036,,
+gaiadr3.gaia_source,743703484570197760,0,pmdec,-46.50325079464184,,
+gaiadr3.gaia_source,743703484570197760,0,pmdec_error,0.018220322,,
+gaiadr3.gaia_source,743703484570197760,0,ruwe,1.4701822,,
+gaiadr3.gaia_source,743703484570197760,0,phot_g_mean_mag,12.521717,,
+gaiadr3.gaia_source,743703484570197760,0,bp_rp,1.3957186,,
+gaiadr3.gaia_source,1990304238868416256,0,pmra,-7.805558587990785,,
+gaiadr3.gaia_source,1990304238868416256,0,pmra_error,0.020088749,,
+gaiadr3.gaia_source,1990304238868416256,0,pmdec,-12.984978719862976,,
+gaiadr3.gaia_source,1990304238868416256,0,pmdec_error,0.01943068,,
+gaiadr3.gaia_source,1990304238868416256,0,ruwe,1.714585,,
+gaiadr3.gaia_source,1990304238868416256,0,phot_g_mean_mag,11.996377,,
+gaiadr3.gaia_source,1990304238868416256,0,bp_rp,1.2715273,,
+gaiadr1.tmass_original_valid,1990304238868416256,0,designation,23005875+5322201,,
+gaiadr1.tmass_original_valid,1990304238868416256,0,j_m,10.423,,
+gaiadr1.tmass_original_valid,1990304238868416256,0,h_m,9.918,,
+gaiadr1.tmass_original_valid,1990304238868416256,0,ks_m,9.799,,
+gaiadr1.tmass_original_valid,1990304238868416256,0,ph_qual,AAA,,
+gaiadr1.tmass_original_valid,743703484570197760,0,designation,10042187+2916526,,
+gaiadr1.tmass_original_valid,743703484570197760,0,j_m,10.777,,
+gaiadr1.tmass_original_valid,743703484570197760,0,h_m,10.235,,
+gaiadr1.tmass_original_valid,743703484570197760,0,ks_m,10.131,,
+gaiadr1.tmass_original_valid,743703484570197760,0,ph_qual,AAA,,
+gaiadr1.allwise_original_valid,743703484570197760,0,designation,J100421.86+291652.2,,
+gaiadr1.allwise_original_valid,743703484570197760,0,w1mpro,10.071,,
+gaiadr1.allwise_original_valid,743703484570197760,0,w2mpro,10.104,,
+gaiadr1.allwise_original_valid,1990304238868416256,0,designation,J230058.74+532219.9,,
+gaiadr1.allwise_original_valid,1990304238868416256,0,w1mpro,9.745,,
+gaiadr1.allwise_original_valid,1990304238868416256,0,w2mpro,9.816,,

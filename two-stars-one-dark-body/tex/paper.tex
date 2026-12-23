@@ -1,0 +1,170 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}\usepackage{newtxtext,newtxmath}\usepackage[left=1.95cm,right=1.95cm,top=1.6cm,bottom=1.75cm]{geometry}\usepackage[compact]{titlesec}\usepackage{graphicx,booktabs,natbib,xcolor,microtype,array,multicol}
+\usepackage[colorlinks,allcolors=blue!50!black]{hyperref}
+\bibpunct{(}{)}{;}{a}{}{,}\setlength{\parskip}{2pt}\setlength{\bibsep}{0pt}\emergencystretch=3em
+\newcommand{\MJ}{\,M_{\rm Jup}}\newcommand{\kms}{\,km\,s$^{-1}$}\newcommand{\sa}{1990304238868416256}\newcommand{\sba}{743703484570197760}
+\title{\bfseries A brown dwarf candidate that circles two stars in Gaia DR4,\\ and a second dark candidate with an open period}
+\author{Arhan Canli\\[2pt]\normalsize Quantavane, Dubai, United Arab Emirates\\\normalsize\href{mailto:arhan@quantavane.com}{arhan@quantavane.com}}
+\date{24 December 2026. Preprint, not peer reviewed.}
+\begin{document}\sloppy
+\maketitle
+\begin{abstract}\noindent
+Gaia DR4 \sa{} is a pair of small stars circling each other every 30 days. A dark body of about 26 Jupiter masses (23 to 28), a brown dwarf candidate, circles both every 684 days. Gaia's own mass table already lists it at 22 Jupiter masses, computed as if there were one star. No velocity measurement has confirmed it yet: the body should swing the pair by 0.58\kms, and Gaia's velocities give $0.04\pm0.35$\kms, which neither shows nor excludes it. Gaia DR4 \sba, on Gaia's list of planet candidates as ASOI-07791, is a pair of stars circling every 7.6 days. We find that a dark body of 11 to 24 Jupiter masses goes around both, in an orbit longer than about 1,500 days. Whether it is a heavy planet or a light brown dwarf is open. Both outer orbits were published by Gaia. What we add is a fit of the single positions and velocities together, by a second program written separately from the one that chose the stars, masses that count both stars of each pair, and tests of whether the third body is a hidden star. The velocities, the brightness, the mean spectrum and 560 artificial triples speak against a star. We also report that the test we had relied on, the size of the inner orbit, proves nothing here, and why. A table gives the dates in 2027 on which one or two spectra can decide.
+\end{abstract}
+
+\section{Introduction}
+Most of the well measured bodies that go around both stars of a close pair were found because they pass in front of the stars, beginning with Kepler-16~b \citep{Doyle2011}. This way of searching prefers short periods and flat systems. Velocity surveys \citep{Martin2019,Standing2023,Baycroft2025} and the timing of eclipses \citep{Goldberg2023,Albrecht2026} have added a few. Nearly all of these bodies are lighter than three Jupiter masses ($M_{\rm Jup}$). Heavy ones are few: KIC~9028474~b with $10.5\MJ$ \citep{Albrecht2026}, HD~202206~c with $17.9\MJ$ \citep{Benedict2017}, and BEBOP-4~b with at least $20.9\MJ$ \citep{Triaud2025}.
+
+A heavy body on a wide orbit makes the light of the pair wobble on the sky. The fourth Gaia data release (DR4, 2 December 2026) publishes the single positions behind the catalogue, and also orbits with two periods for stars whose path needs them \citep{Sahlmann2026}. In this way the Gaia team found Gaia-14~b, a body of about $20\MJ$ around a pair of 34.5 days \citep{Segransan2026}. The same paper gives a warning: Gaia DR4 5067447679929532032 looked like a brown dwarf around a pair until the velocities showed that the third body is a star. The light of such a star follows its own motion and hides part of the wobble.
+
+We looked at the close pairs among Gaia's solutions with two periods and asked of each outer body whether it is dark. Here we present two. Neither outer orbit is new. What we add is the test of what the bodies are.
+
+\section{What Gaia already says}\label{sec:gaia}
+Both stars have a row in \texttt{nss\_multiple\_orbits}, the table of orbits for sources that agree with more than two bodies, and a velocity orbit of the inner pair in \texttt{nss\_two\_body\_orbit} \citep{Damerdji2026}. Table~\ref{tab:orbits} repeats these values.
+
+\textbf{\sa{}} ($G=12.02$, 144 pc). The table \texttt{nss\_masses}, ``masses derived from the non-single stars solutions with orbital parameters'', gives the companion $0.0213$ suns, or $22.3\MJ$, next to a primary of $0.84$ suns. We get the same number (22.5) when we put the outer orbit around one star of that mass, so the second star is not in it. The star is not in \texttt{gaia\_exoplanet\_candidates}, and the Gaia team's strict selection does not include it (\texttt{strict\_sample} is false). We see no sign of a bad orbit. The likely reason is formal: the inner orbit was published as a circle whose errors carry the placeholder value $10^{10}$, and the strict cut asks for valid errors of all fitted numbers \citep{Segransan2026}.
+
+\textbf{\sba{}} ($G=12.54$, 142 pc) is in the strict sample and on the candidate list as Gaia-ASOI-07791. \texttt{nss\_masses} gives the outer body 11 to $12\MJ$ around a pair of 1.00 suns. We found no text about it.
+
+\textbf{Other lists.} We searched arXiv, the DataCite register of deposits and GitHub on 23 December 2026, and matched the files of the closest records with both stars. The candidate papers of this month on bodies around pairs treat other systems: HD~97841 \citep{Paliwal2026a,Mathur2026}, TIC~401771671, TIC~37303864 and TIC~229872092 \citep{Paliwal2026b} and NSVS~5923209 \citep{Stinga2026}. Large lists of triple stars \citep{Kadlec2026,Roberts2026} do not contain our two. The public collection SkyDex has \sa{} in a list of 399 triples with Gaia's periods and tilts, without a mass \citep{skydex}, and our own study of the stability of triples used it as one of 580 systems \citep{Canli2026}. A public refit of Gaia's candidate list with one orbit per star \citep{wobble} finds another period for \sba{} (55.7 days), as can happen when a star has two motions and one is allowed. Some files could not be opened, so a list we did not see may exist.
+
+\section{The orbits}\label{sec:fit}
+\subsection{Data and two programs}
+We used three epoch products of DR4: the positions along the scan (\texttt{epoch\_astrometry}), the velocities (\texttt{rvs\_epoch\_parameters\_single}) and the mean spectra (\texttt{rvs\_mean\_spectrum}). From the positions we took \texttt{centroid\_pos\_al}, the place of the star along the scan for each CCD, its standard error, the position angle of the scan and the parallax factor, and only CCDs used by Gaia's own solution. \sa{} has 97 usable passages in 52 visits over 1{,}885 days and 33 velocities. \sba{} has 69 passages in 35 visits over 1{,}851 days and 30 velocities. The median error of a passage is 0.029 mas in both.
+
+The \textit{first program}, which served the search, uses positions only. It takes place, proper motion, parallax and two harmonics of the known inner period, and tries a fixed grid of outer periods, eccentricities and phases; the best grid point is then refined. The \textit{second program} was written separately. It fits both Kepler orbits to the positions and, in the same step, the inner orbit to the velocities, with common period, eccentricity and time of closest approach. It adds a Markov chain and a bootstrap over whole visits. Both read the same downloaded files. Table~\ref{tab:orbits} sets the results side by side.
+
+The mass of the dark body follows from the orbit of the light, the parallax and the mass of the pair. For the brighter stars we take $0.82\pm0.05$ and $0.76\pm0.05$ suns, close to Gaia's own values (0.84 to 0.85 and 0.75 to 0.81). The mass of the fainter star comes from the velocities and the tilt of the inner orbit. The first program used 0.75 and 0.71 suns, which makes its masses slightly lower.
+
+\begin{table}[t]\centering\scriptsize\setlength{\tabcolsep}{2.6pt}
+\caption{The two systems: Gaia's published orbits and our two programs. Ranges in brackets hold 95 per cent of the Markov chain. The size is that of the orbit of the common light, the distance is the one from the pair, the swing is that of the brighter star.}\label{tab:orbits}
+\begin{tabular}{l ccc ccc}\toprule
+ & \multicolumn{3}{c}{Gaia DR4 \sa} & \multicolumn{3}{c}{Gaia DR4 \sba}\\\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+ & Gaia & program 1 & program 2 & Gaia & program 1 & program 2\\\midrule
+\multicolumn{7}{l}{\textit{outer body}}\\
+period (days) & $688\pm3$ & 685 & 684 (678--691) & $1708\pm158$ & 1716 & $\gtrsim1500$, best 1838\\
+eccentricity & $0.43\pm0.05$ & 0.38 & 0.35 (0.26--0.45) & $0.21\pm0.10$ & 0.21 & 0.29, open\\
+size (mas) & $0.251\pm0.009$ & $0.249\pm0.006$ & 0.247 (0.232--0.263) & $0.213\pm0.017$ & $0.215\pm0.010$ & 0.226, open\\
+inclination (deg) & $74\pm2$ & 73 & 73 (68--78) & $58\pm5$ & 60 & 58 (50--73)\\
+mass ($M_{\rm Jup}$) & 22.3$^{\rm a}$ & 25.0 & \textbf{25.6} (23.3--28.2) & 11--12 & 11.2 & \textbf{11--24}\\
+distance (AU) & & & 1.55 & & & $\gtrsim2.6$\\\midrule
+\multicolumn{7}{l}{\textit{inner pair}}\\
+period (days) & 30.125 & fixed & 30.125 & 7.5708 & fixed & 7.5706\\
+eccentricity & $0.12\pm0.03$ & & 0.12 & $0.07\pm0.03$ & & 0.08\\
+swing (km s$^{-1}$) & $14.3\pm0.3$ & & 14.3 & $24.4\pm0.6$ & & 24.4\\
+size (mas) & $0.270\pm0.006$ & & 0.270 & $0.165\pm0.018$ & & 0.147\\
+mass of star 2 (suns) & & & 0.22 (0.20--0.24) & $0.25$ & & 0.25 (0.22--0.30)\\
+\bottomrule\end{tabular}\\[2pt]
+\parbox{\textwidth}{\footnotesize $^{\rm a}$ computed as if around one star of 0.84 suns.}
+\end{table}
+
+\begin{figure}[t]\centering\includegraphics[width=\textwidth]{fig_orbits.pdf}
+\caption{Left: the outer orbit of the common light after the motion of the inner pair is taken away. Each point is the mean of several passages, placed by the orbit and the leftover along the scan; the grey line is the fit and the cross the balance point. Middle: Gaia's velocities on the inner period. Right: how much worse the fit becomes when the outer period is held at a given value. The dotted line marks $\Delta\chi^2=9$. For the upper star the period is bounded on both sides, for the lower one only from below.}\label{fig:orbits}\end{figure}
+
+\subsection{Result and false alarms}
+\textbf{\sa{}.} The joint fit reaches $\chi^2=69.6$ for 97 positions and 28.7 for 33 velocities with no extra noise. Without the outer body the sum rises from 98 to 1{,}814. A curved path cannot replace the orbit: with a polynomial of degree four it is still 1{,}334. The inner orbit is seen in both kinds of data and agrees: with common period and shape, the positions put the closest approach at an angle of 238.9 degrees, the velocities at 239.1. The bootstrap gives 23.3 to $27.8\MJ$, as the chain does. The angle between the two orbits is 8 degrees (3 to 16) or 152, because positions alone do not tell which side of the outer orbit is nearer to us.
+
+\textbf{\sba{}.} The best fit has 1{,}838 days with $\chi^2=58.3$ for 69 positions. But the data cover 1{,}851 days, about one turn. Shorter periods are excluded ($\Delta\chi^2=9$ at 1{,}520 days), while 4,000 days are worse by only 5.0 and 40,000 days by 8.6. So the period is a lower limit. A straight path is excluded (sum of $\chi^2$ 797 against 94), and so are paths of degree two and three (419 and 147); a path of degree four (110) loses to the orbit by 11 in the Bayesian information criterion. DR4 also fits this star with an accelerated path (\texttt{nss\_acceleration\_astro}), but badly, as that model ignores the pair. The proper motions of DR3 and DR4 differ by $0.11\pm0.03$ mas a year, as a curved path should make them. The mass range holds over all periods that the chain visits; if the orbit is the best one, the mass is $12\MJ$.
+
+\textbf{False alarms.} We took the outer orbit out of the data, shuffled what was left 2,000 times and searched again (second program, inner orbit held). The largest chance gain in $\chi^2$ is 20 and 26, the real gains are 1{,}715 and 703. Shuffled data with the signal still in them, a harsher test, reach 471 and 301. Around each star we took 13 quiet stars of like brightness and colour, which Gaia scanned in nearly the same way: their largest gains are 28 and 66. When we add our two systems to the positions of these stars, the fit returns 25.1 to 26.5 for 25.6$\MJ$, and 11.3 to 12.5 for 11.7. Errors that follow the scan direction, a known source of false periods, gain 3.9 and 2.2 for two free numbers next to the orbits, which is nothing. For \sba{} the case is weaker than these numbers sound: on top of a path of degree three the orbit gains 60, against 29 by chance.
+
+\section{Is the third body dark?}\label{sec:dark}
+A wobble measures the motion of the common light. A dark body of $26\MJ$ makes the wobble we see in \sa, but so does a third star nearly as heavy as the brightest one, if its own light, moving the other way, cancels most of the effect (Fig.~\ref{fig:dark}a). Small stars are no danger. A star of 0.1 to 0.4 suns would make a wobble of 1.0 to 3.1 mas in \sa{} and 1.9 to 5.9 in \sba, where 0.25 and 0.23 mas are seen, and a white dwarf even more. The third star would need 0.75 to 0.78 and 0.70 to 0.71 suns and would give 39 to 43 and 38 to 40 per cent of all light. If all masses were equally common, 3.8 and 1.8 per cent of third stars would cancel well enough.
+
+\subsection{The test that failed us}
+Our first program had a test for this that looked strong. The light of a third star does not take part in the motion of the inner pair. It therefore shrinks the inner orbit seen in the positions, while, so we thought, the velocities keep their full size. The ratio $R$ of the two sizes should be 0.98 for a dark body and 0.58 for a hidden star in \sa, and 0.94 and 0.56 in \sba. We measured $0.98\pm0.03$ and $1.09\pm0.11$ and called both dark, at about four sigma.
+
+This was wrong. Gaia's spectrograph separates lines only if they lie about 26\kms{} apart (resolution 11,500; \citealt{Cropper2018}). The lines of two similar stars that differ by less melt into one, and the measured velocity lies between the two. It shrinks together with the positions. We repeated the calculation with real spectra: we built the composite spectrum for every date and measured its velocity by cross-correlation. A hidden star then gives $R$ of 0.75 to 0.81 and 0.72 to 0.76. The second program measures 0.97 (0.91 to 1.04) and 1.09 (0.87 to 1.31). This prefers a dark body, but it is no proof. The error would have been found earlier if we had sent artificial triples through the spectrograph as well as through the positions. The search gave other systems that rest on the same test; we do not name them.
+
+\begin{figure}[t]\centering\includegraphics[width=\textwidth]{fig_dark.pdf}
+\caption{Dark body or hidden star, for \sa{} (blue) and \sba{} (orange). (a) Wobble that a third body of a given mass would make at the observed period: dark up to 0.08 suns, shining like a normal star above. Dashed: the wobble seen. Besides the dark solution only stars of about 0.7 to 0.8 suns come down to it. (b) $\chi^2$ of the velocities for a dark body, for the four possible hidden stars, and for the same when six further numbers are freed in their favour. The grey band holds 95 per cent of chance values. (c) Brightness above a single star of the same colour; in $G$ also at the same metal content. Thick bars: range for other choices of reddening and metal content.}\label{fig:dark}\end{figure}
+
+\subsection{Four tests that remain}
+\textbf{Velocities.} A hidden star swings the brightest star by several\kms{} in the outer orbit and changes the melted line through each inner orbit. The dark model fits the velocities with $\chi^2=28.7$ and 36.1. The four possible hidden stars (nearer or farther side, heavier or lighter branch) give 192 to 288 and 148 to 208. We then freed the share of light, the speed, period, eccentricity, phase and direction of the outer orbit inside their errors, in favour of the star. The best case reaches 55 for \sa, the other three 115 or more, and 102 for \sba{} (Fig.~\ref{fig:dark}b).
+
+\textbf{Brightness.} The hidden star would make the system 0.53 to 0.62 and 0.53 to 0.57 mag brighter than the brightest star alone. We compared both with nearby stars of the same Gaia colour and metal content (\texttt{phot\_g\_mean\_mag}, \texttt{bp\_rp}, \texttt{mh}, all from \texttt{gaia\_source}). \sa{} is 0.19 mag above such a star (0.06 to 0.22 for other choices of reddening and metal content) and \sba{} 0.07 (0.03 to 0.13). Single stars scatter by 0.05 to 0.07 mag. Metals matter: \sa{} is rich in them ([M/H] $=0.39$; \citealt{Palicio2026}), and without that correction the excess would be 0.38. In the infrared, where we have no such correction, the excess is 0.31 to 0.33 and 0.09 to 0.14 mag (2MASS; scatter 0.14), and $K_s-W1=0.05$ and 0.06 shows no cool extra light.
+
+\textbf{Mean spectrum.} Quiet stars near each target served as templates. The hidden star fits the mean spectrum worse than a single set of lines, by 263 to 426 and 65 to 89 in $\chi^2$. The templates are not perfect ($\chi^2=2{,}071$ and 1{,}297 for 961 pixels), so we take this as support, not as proof.
+
+\textbf{Artificial triples.} We made systems with the dates, scan angles and errors of our two stars and sent them through the tests: mass from the wobble, velocities with melted lines, inner orbit and brightness (Table~\ref{tab:triples}). Of the systems with a red dwarf, a white dwarf or a cancelling star, 0 of 560 were called dark. Of the dark ones with 11, 25 and $60\MJ$, 79, 79 and 71 of 80 were. The velocities alone rejected the cancelling stars in 160 of 160 cases. The masses and light of the invented stars come from a rough table for normal stars, and other kinds of system, such as four stars, were not tried.
+
+\begin{table}[t]\centering\footnotesize
+\caption{Artificial triples, 40 of each kind per star, and which test struck. One system can fail several tests.}\label{tab:triples}
+\begin{tabular}{l rrrrr rrrrr}\toprule
+ & \multicolumn{5}{c}{\sa} & \multicolumn{5}{c}{\sba}\\\cmidrule(lr){2-6}\cmidrule(lr){7-11}
+third body & dark & mass & veloc. & inner & light & dark & mass & veloc. & inner & light\\\midrule
+dark body, 11 $M_{\rm Jup}$ & 40 & 0 & 0 & 0 & 0 & 39 & 0 & 1 & 0 & 0\\
+dark body, 25 $M_{\rm Jup}$ & 40 & 0 & 0 & 0 & 0 & 39 & 0 & 0 & 1 & 0\\
+dark body, 60 $M_{\rm Jup}$ & 32 & 0 & 8 & 0 & 0 & 39 & 0 & 1 & 0 & 0\\
+red dwarf, 0.1 suns & 0 & 40 & 33 & 0 & 0 & 0 & 40 & 2 & 0 & 0\\
+red dwarf, 0.2 suns & 0 & 40 & 40 & 0 & 0 & 0 & 40 & 27 & 0 & 0\\
+red dwarf, 0.3 suns & 0 & 40 & 40 & 0 & 0 & 0 & 40 & 39 & 1 & 0\\
+red dwarf, 0.4 suns & 0 & 40 & 40 & 0 & 0 & 0 & 40 & 40 & 0 & 0\\
+white dwarf, 0.6 suns & 0 & 40 & 40 & 0 & 0 & 0 & 40 & 40 & 0 & 0\\
+hidden twin, upper branch & 0 & 0 & 40 & 0 & 36 & 0 & 0 & 40 & 12 & 38\\
+hidden twin, lower branch & 0 & 0 & 40 & 1 & 40 & 0 & 1 & 40 & 10 & 37\\
+\bottomrule\end{tabular}\end{table}
+
+\section{Where the two stand}\label{sec:known}
+\begin{figure}[t]\centering\includegraphics[width=.56\textwidth]{fig_known.pdf}
+\caption{Bodies with measured masses that circle both stars of a normal pair, as far as we found them; sources are in \texttt{known\_objects.csv}, and the list is not complete. The arrow on BEBOP-4~b marks a lower limit, the one on \sba{} an open period.}\label{fig:known}\end{figure}
+Figure~\ref{fig:known} compares the two with other bodies around pairs; the list with its sources is in \texttt{known\_objects.csv}. The dark body of \sa{} falls among the few heavy ones, next to HD~202206~c, Gaia-14~b and BEBOP-4~b. With $26\MJ$ it is far above $13\MJ$, where planets are usually taken to end. Around single stars, bodies of 15 to $35\MJ$ on orbits of a few years are the rarest of all \citep{Segransan2026}. Whether pairs have the same gap cannot be said from so few. Velocities \citep{Martin2019} and transits \citep{Oddo2026} have given limits on how common bodies around pairs are, but for closer and mostly lighter ones. \sba{} lies where the heaviest planets and the lightest brown dwarfs overlap, near KIC~9028474~b and the candidates HD~97841 and TIC~401771671.
+
+\textbf{Room to live.} A body too close to a pair is thrown out. For flat, circular orbits \citet{Holman1999} give the smallest safe distance: 0.52 AU for \sa{} and 0.20 AU for \sba. Our bodies are at 1.55 AU, 3.0 times that limit, and at 3.0 AU in the best fit, 15 times. Even at closest approach the factors are 1.9 and 11. Both are safe, and the ratios of the periods, 23 and more than 200, say the same. Many planets found by transits sit close to the limit, a trend that Kepler-1647~b already broke \citep{Kostov2016}; transits prefer such orbits, positions do not. If the smaller of the two tilts of \sa{} is the true one, the three bodies move nearly in one plane, as they would if they formed from one disc.
+
+\section{The search behind, and why we give no rate}\label{sec:rate}
+The two stars come from a search among several thousand close pairs within 200 pc. One would like to know whether such bodies are rarer around pairs than around single stars. We have three numbers and none is fair. The ratio that we fixed before looking is 0.53 (33 found, 62.3 expected from single stars), but its comparison stars contain many pairs of nearly equal stars, which imitate light companions. The second, 2.05 (32 against 15.6), removes them by a cut in brightness on the comparison side only, so the pairs keep their bright cases. The third, 0.91 (11 against 12.15, from 4{,}672 pairs), has the same cut on both sides, as it should be, but we chose it after a look at the raw table. A repeat with a rule written in advance, on 94 pairs among fainter stars, expects 0.65 bodies and cannot decide. A fair number needs more pairs and a rule fixed beforehand.
+
+\section{Observations that decide}\label{sec:obs}
+\begin{table}[t]\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\caption{What to observe in 2027. Velocities of the outer orbit are for a dark body; their sign may be reversed. Expected values for every few days in 2027 and 2028 are in the files.}\label{tab:obs}
+\begin{tabular}{>{\raggedright\arraybackslash}p{3.9cm} >{\raggedright\arraybackslash}p{6.2cm} >{\raggedright\arraybackslash}p{5.9cm}}\toprule
+question & Gaia DR4 \sa{} (RA 23$^{\rm h}$01$^{\rm m}$, Dec $+53^\circ$) & Gaia DR4 \sba{} (RA 10$^{\rm h}$04$^{\rm m}$, Dec $+29^\circ$)\\\midrule
+Hidden star? One or two spectra, resolution 50,000 or more, near a velocity maximum of the pair: a second set of lines with about 40 per cent of the light, or none & 25 January, 24 February; 23 August, 23 September, 23 October, 22 November, 22 December (all $\pm0.5$ days)\newline highest velocity 6\kms, lowest $-22$\kms & 4, 11, 19, 26 January, 3, 10, 18, 26 February, 5, 13, 20, 28 March, 4, 12, 20, 27 April (all $\pm0.2$ days)\newline highest velocity 2\kms, lowest $-47$\kms\\\addlinespace
+Outer orbit & $\pm0.58$\kms, extremes near 24 January ($\pm14$ days) and 11 August ($\pm20$), 1.2\kms{} apart & 0.17\kms{} (0.15 to 0.27) over five years or more\\\addlinespace
+Precision and nights & 0.1\kms; about 8 nights in January and February and 8 from July to September, to take out the 14.3\kms{} of the pair & 0.02 to 0.03\kms; 6 to 8 nights in each season until 2030, or Gaia DR5\\\midrule
+\multicolumn{3}{l}{Outer velocity of \sa{} at the middle of each month of 2027 (km\,s$^{-1}$; range that holds 68 per cent):}\\
+\multicolumn{3}{l}{\begin{tabular}{@{}*{4}{l@{\hspace{14pt}}}@{}}Jan $+0.64$ ($+0.58$, $+0.68$) & Feb $+0.61$ ($+0.53$, $+0.67$) & Mar $+0.45$ ($+0.31$, $+0.55$) & Apr $+0.13$ ($-0.04$, $+0.29$)\\May $-0.19$ ($-0.32$, $-0.01$) & Jun $-0.41$ ($-0.48$, $-0.29$) & Jul $-0.50$ ($-0.54$, $-0.44$) & Aug $-0.52$ ($-0.54$, $-0.48$)\\Sep $-0.49$ ($-0.52$, $-0.46$) & Oct $-0.45$ ($-0.48$, $-0.42$) & Nov $-0.39$ ($-0.43$, $-0.36$) & Dec $-0.33$ ($-0.37$, $-0.29$)\end{tabular}}\\
+\bottomrule\end{tabular}\end{table}
+Table~\ref{tab:obs} gives the dates. The quickest test is a single good spectrum of each star near a maximum of the inner velocity, when the lines of a hidden star would stand apart from those of the brightest star. For \sa{} the outer orbit itself is within reach of a stable spectrograph on a mid-size telescope: the velocity of the pair should change by 1.2\kms{} between January and August 2027. A change of this size with the right timing would confirm the body and give the sense of the tilt. For \sba{} the expected swing is small and slow; the full Gaia data (DR5) or years of precise velocities are needed for its period.
+
+\section{Limits}
+No velocity confirms either body. Gaia's velocities give $0.04\pm0.35$ and $-0.25\pm0.47$\kms{} for the outer orbits, where 0.58 and 0.17 are expected. The proof that the bodies are dark is indirect and rests mostly on these velocities and on the brightness; both tests assume normal stars. The masses scale with those of the stars, for which we allow 0.05 suns. We did not search archives of ground-based spectra or the notes of observers on ExoFOP. The two programs use the same Gaia data, so an error in those would pass through both.
+
+\section*{Data and code}
+All data are public in the Gaia archive of ESA. The positions, velocities and spectra used here, the rows of the Gaia tables with ESA's column descriptions, both programs, all test results, the tables for observers and a script that checks every number of this text against the files are at \url{https://github.com/arhancanli/quantavane-astronomy-records} in the folder two-stars-one-dark-body. All magnitudes are catalogue means; no epoch fluxes were turned into magnitudes.
+
+\section*{Acknowledgements}
+{\small This work has made use of data from the European Space Agency (ESA) mission {\it Gaia} \citep{Gaia2016} (\url{https://www.cosmos.esa.int/gaia}), processed by the {\it Gaia} Data Processing and Analysis Consortium (DPAC, \url{https://www.cosmos.esa.int/web/gaia/dpac/consortium}). Funding for the DPAC has been provided by national institutions, in particular the institutions participating in the {\it Gaia} Multilateral Agreement. This publication makes use of data products from the Two Micron All Sky Survey, which is a joint project of the University of Massachusetts and the Infrared Processing and Analysis Center/California Institute of Technology, funded by the National Aeronautics and Space Administration and the National Science Foundation, and from the Wide-field Infrared Survey Explorer, which is a joint project of the University of California, Los Angeles, and the Jet Propulsion Laboratory/California Institute of Technology, funded by the National Aeronautics and Space Administration.
+
+The work was done with the help of Claude (Anthropic), an AI system, which carried out the search, wrote both programs, and made the figures and the draft of the text, under the author's direction. The author is responsible for the content.\par}
+
+\begin{multicols}{2}\begin{thebibliography}{}\footnotesize\raggedright
+\bibitem[Albrecht et~al.(2026)]{Albrecht2026} Albrecht, S. H., Dong, S., Winn, J. N., et~al. 2026, arXiv:2611.41553
+\bibitem[Baycroft et~al.(2025)]{Baycroft2025} Baycroft, T. A., Santerne, A., Triaud, A. H. M. J., et~al. 2025, arXiv:2506.14615
+\bibitem[Benedict \& Harrison(2017)]{Benedict2017} Benedict, G. F., \& Harrison, T. E. 2017, AJ, 153, 258 (arXiv:1705.00659)
+\bibitem[Canli(2026)]{Canli2026} Canli, A. 2026, Where triple stars stop, Zenodo, doi:10.5281/zenodo.25579030
+\bibitem[Cropper et~al.(2018)]{Cropper2018} Cropper, M., Katz, D., Sartoretti, P., et~al. 2018, A\&A, 616, A5
+\bibitem[Damerdji et~al.(2026)]{Damerdji2026} Damerdji, Y., Gosset, E., Delchambre, L., et~al. 2026, arXiv:2612.07386
+\bibitem[Doyle et~al.(2011)]{Doyle2011} Doyle, L. R., Carter, J. A., Fabrycky, D. C., et~al. 2011, Science, 333, 1602 (arXiv:1109.3432)
+\bibitem[Gaia Collaboration et~al.(2016)]{Gaia2016} Gaia Collaboration, Prusti, T., de Bruijne, J. H. J., et~al. 2016, A\&A, 595, A1
+\bibitem[Gaia Collaboration et~al.(2026)]{Segransan2026} Gaia Collaboration, S\'egransan, D., Delisle, J.-B., et~al. 2026, arXiv:2612.06171
+\bibitem[Goldberg et~al.(2023)]{Goldberg2023} Goldberg, M., Fabrycky, D., Martin, D. V., et~al. 2023, arXiv:2308.09255
+\bibitem[Holman \& Wiegert(1999)]{Holman1999} Holman, M. J., \& Wiegert, P. A. 1999, AJ, 117, 621
+\bibitem[Kadlec(2026)]{Kadlec2026} Kadlec, R. 2026, Zenodo, doi:10.5281/zenodo.25488115 and doi:10.5281/zenodo.25575125
+\bibitem[Kostov et~al.(2016)]{Kostov2016} Kostov, V. B., Orosz, J. A., Welsh, W. F., et~al. 2016, ApJ, 827, 86 (arXiv:1512.00189)
+\bibitem[macrogrants(2026)]{skydex} macrogrants 2026, SkyDex, GitHub, \url{https://github.com/macrogrants/skydex}, file triples\_399.json, read 23 December 2026
+\bibitem[Martin et~al.(2019)]{Martin2019} Martin, D. V., Triaud, A. H. M. J., Udry, S., et~al. 2019, A\&A, 624, A68 (arXiv:1901.01627)
+\bibitem[Mathur(2026)]{Mathur2026} Mathur, V. 2026, Zenodo, doi:10.5281/zenodo.25161714
+\bibitem[Oddo et~al.(2026)]{Oddo2026} Oddo, D., Dragomir, D., Martin, D. V., et~al. 2026, arXiv:2610.22625
+\bibitem[Palicio et~al.(2026)]{Palicio2026} Palicio, P. A., Recio-Blanco, A., de Laverny, P., et~al. 2026, arXiv:2612.03724
+\bibitem[Paliwal(2026a)]{Paliwal2026a} Paliwal, A. 2026a, Zenodo, doi:10.5281/zenodo.24764961
+\bibitem[Paliwal(2026b)]{Paliwal2026b} Paliwal, A. 2026b, Zenodo, doi:10.5281/zenodo.24772896
+\bibitem[Roberts(2026)]{Roberts2026} Roberts, A. 2026, Zenodo, doi:10.5281/zenodo.25149326
+\bibitem[Sahlmann et~al.(2026)]{Sahlmann2026} Sahlmann, J., Delisle, J.-B., Holl, B., et~al. 2026, arXiv:2612.02820
+\bibitem[Standing et~al.(2023)]{Standing2023} Standing, M. R., Sairam, L., Martin, D. V., et~al. 2023, Nature Astronomy, 7, 702 (arXiv:2301.10794)
+\bibitem[Stinga(2026)]{Stinga2026} Stinga, S. I. 2026, Zenodo, doi:10.5281/zenodo.24867803
+\bibitem[TheWingTheWong(2026)]{wobble} TheWingTheWong 2026, wobble, GitHub, \url{https://github.com/TheWingTheWong/wobble}, file results/fits.csv, read 23 December 2026
+\bibitem[Triaud et~al.(2025)]{Triaud2025} Triaud, A. H. M. J., Baycroft, T. A., Heidari, N., et~al. 2025, arXiv:2510.25329
+\end{thebibliography}\end{multicols}
+\end{document}

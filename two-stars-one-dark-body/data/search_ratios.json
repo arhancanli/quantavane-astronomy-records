@@ -1,0 +1,2 @@
+{"note": "Counts of the search from which the two stars come. The search itself is not part of this release; the ratios are quoted in the paper only to say why none of them is used.",
+"fixed_before": {"found": 33, "expected": 62.3}, "light_cut_one_side": {"found": 32, "expected": 15.6}, "same_cut": {"found": 11, "expected": 12.15, "pairs": 4672, "single": 323907}, "repeat": {"stars": 176251, "pairs": 94, "expected": 0.65}}

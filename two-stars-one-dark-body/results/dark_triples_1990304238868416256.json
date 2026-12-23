@@ -1,0 +1,148 @@
+{
+"kinds": [
+{
+"kind": "dark body, 11 Jupiter masses",
+"suns": 0.0105,
+"tried": 40,
+"called_dark": 40,
+"mass_seen": 11.352031713977059,
+"velocity_excess": 0.3549794757570477,
+"struck": {
+"mass": 0,
+"velocity": 0,
+"inner": 0,
+"light": 0
+}
+},
+{
+"kind": "dark body, 25 Jupiter masses",
+"suns": 0.0239,
+"tried": 40,
+"called_dark": 40,
+"mass_seen": 25.120921714432843,
+"velocity_excess": 0.5849317702081716,
+"struck": {
+"mass": 0,
+"velocity": 0,
+"inner": 0,
+"light": 0
+}
+},
+{
+"kind": "dark body, 60 Jupiter masses",
+"suns": 0.0573,
+"tried": 40,
+"called_dark": 32,
+"mass_seen": 59.844546789556546,
+"velocity_excess": 2.098639219697933,
+"struck": {
+"mass": 0,
+"velocity": 8,
+"inner": 0,
+"light": 0
+}
+},
+{
+"kind": "red dwarf, 0.1 suns",
+"suns": 0.1,
+"tried": 40,
+"called_dark": 0,
+"mass_seen": 104.9746842943172,
+"velocity_excess": 4.162696714695577,
+"struck": {
+"mass": 40,
+"velocity": 33,
+"inner": 0,
+"light": 0
+}
+},
+{
+"kind": "red dwarf, 0.2 suns",
+"suns": 0.2,
+"tried": 40,
+"called_dark": 0,
+"mass_seen": 208.66890278936404,
+"velocity_excess": 11.12989342857936,
+"struck": {
+"mass": 40,
+"velocity": 40,
+"inner": 0,
+"light": 0
+}
+},
+{
+"kind": "red dwarf, 0.3 suns",
+"suns": 0.3,
+"tried": 40,
+"called_dark": 0,
+"mass_seen": 307.04359819818245,
+"velocity_excess": 17.38470142448689,
+"struck": {
+"mass": 40,
+"velocity": 40,
+"inner": 0,
+"light": 0
+}
+},
+{
+"kind": "red dwarf, 0.4 suns",
+"suns": 0.4,
+"tried": 40,
+"called_dark": 0,
+"mass_seen": 381.7073510950597,
+"velocity_excess": 23.036727357408424,
+"struck": {
+"mass": 40,
+"velocity": 40,
+"inner": 0,
+"light": 0
+}
+},
+{
+"kind": "white dwarf, 0.6 suns",
+"suns": 0.6,
+"tried": 40,
+"called_dark": 0,
+"mass_seen": 606.0136856573652,
+"velocity_excess": 35.28631118478943,
+"struck": {
+"mass": 40,
+"velocity": 40,
+"inner": 0,
+"light": 0
+}
+},
+{
+"kind": "hidden twin, upper branch",
+"suns": 0.7496614011188361,
+"tried": 40,
+"called_dark": 0,
+"mass_seen": 51.412499719018264,
+"velocity_excess": 19.14899544213513,
+"struck": {
+"mass": 0,
+"velocity": 40,
+"inner": 0,
+"light": 36
+}
+},
+{
+"kind": "hidden twin, lower branch",
+"suns": 0.777032336063252,
+"tried": 40,
+"called_dark": 0,
+"mass_seen": 6.766956100171991,
+"velocity_excess": 16.919504730407823,
+"struck": {
+"mass": 0,
+"velocity": 40,
+"inner": 1,
+"light": 40
+}
+}
+],
+"real": [
+25.556024407969137,
+0.2967131062003876
+]
+}

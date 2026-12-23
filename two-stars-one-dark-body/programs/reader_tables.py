@@ -1,0 +1,17 @@
+"""Writes the tables for readers from the result files. usage: python reader_tables.py"""
+import sys, os; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from ts_core import *
+T = os.path.join(HERE, '..', 'tables', ''); G = {(r['table'].split('.')[1], r['source_id'], r['column']): r['value'] for r in rows('gaia_archive_rows.csv') if r['table'] in ('gaiadr4.nss_multiple_orbits', 'gaiadr4.nss_two_body_orbit')}; P1 = result('first_program.json'); N = lambda x: '' if x in ('', None) or abs(float(x)) >= 1e9 else '%.6g' % float(x)
+Q = [('outer period', 'days', 'P2', 'm', 'period2', 'P'), ('outer eccentricity', '', 'e2', 'm', 'eccentricity2', 'e'), ('outer orbit of the light', 'mas', 'a2', 'm', 'semi_major_axis2', 'a'), ('outer inclination', 'deg', 'i2', 'm', 'inclination2', 'i'), ('mass of the dark body', 'Jupiter masses', 'm3', '', '', 'm'), ('distance from the pair', 'AU', 'aAU', '', '', ''), ('expected outer velocity', 'km/s', 'Kdark', '', '', ''), ('inner period', 'days', 'P1', 't', 'period', ''), ('inner eccentricity', '', 'e1', 't', 'eccentricity', ''), ('velocity swing of the brighter star', 'km/s', 'K1', 't', 'semi_amplitude_primary', ''), ('inner orbit of the light', 'mas', 'a1', 'm', 'semi_major_axis', ''), ('inner inclination', 'deg', 'i1', 'm', 'inclination', ''), ('ratio R of the inner orbits', '', 'R', '', '', 'R'), ('mass of the fainter star', 'suns', 'M2', '', '', ''), ('mass of the pair', 'suns', 'Mb', '', '', ''), ('parallax', 'mas', 'plx', 'm', 'parallax', ''), ('angle between the orbits, one solution', 'deg', 'im1', '', '', ''), ('angle between the orbits, other solution', 'deg', 'im2', '', '', ''), ('smallest safe distance (flat, circular)', 'AU', 'ac', '', '', ''), ('distance over safe distance', '', 'ratio', '', '', ''), ('closest approach over safe distance', '', 'ratio_peri', '', '', '')]
+w = csv.writer(open(T+'orbits.csv', 'w', newline='')); w.writerow('star quantity unit gaia gaia_error program1 program2 low95 high95 boot_low95 boot_high95'.split())
+for s in (S1, S2):
+    F = result('fit_%s.json' % s)
+    for name, unit, k, t, c, one in Q: tab = {'m': 'nss_multiple_orbits', 't': 'nss_two_body_orbit'}.get(t); w.writerow([s, name, unit, N(G.get((tab, s, c), '')), N(G.get((tab, s, c+'_error'), '')), N(P1[s].get(one, '')), N(F['best'][k]), *[N(F[g][k][i]) for g in ('chain', 'boot') for i in (0, 4)]])
+w = csv.writer(open(T+'hidden_star_tests.csv', 'w', newline='')); w.writerow('star third_body mass_suns share_of_light_G R chi2_velocities chi2_velocities_freed chi2_mean_spectrum brighter_mag'.split())
+for s in (S1, S2):
+    D = result('dark_spectra_%s.json' % s); b = result('fit_%s.json' % s)['best']; w.writerow([s, 'dark body', N(b['m3']/MJ), 0, N(b['R']), N(D['dark_v']), '', N(D['dark_spec']), 0])
+    for c in D['cases']: w.writerow([s, 'hidden star']+[N(c[k]) for k in ('M3', 'light_G', 'R', 'chi_v', 'chi_v_freed', 'chi_spec', 'mag')])
+w = csv.writer(open(T+'artificial_triples.csv', 'w', newline='')); w.writerow('star third_body mass_suns tried called_dark median_mass_seen_jupiter median_velocity_excess_sigma struck_by_mass struck_by_velocity struck_by_inner_orbit struck_by_light'.split())
+for s in (S1, S2):
+    for k in result('dark_triples_%s.json' % s)['kinds']: w.writerow([s, k['kind'], N(k['suns']), k['tried'], k['called_dark'], N(k['mass_seen']), N(k['velocity_excess']), *[k['struck'][x] for x in ('mass', 'velocity', 'inner', 'light')]])
+print('RESULT reader_tables')
