@@ -1,0 +1,31 @@
+orthogonality 3.5497382810945055e-11 share of the cross matrix kept 1.0000
+smoothing 0.05 largest canonical correlations [3.12 2.04 1.37 0.29 0.2  0.15 0.11 0.06]
+  factor 0.0 clip 1.00 (check 0e+00): codes spa -3.12 desi -3.94 | real telescopes spa -3.79 desi -4.73
+  factor 0.5 clip 0.80 (check 9e-18): codes spa -3.68 desi -4.49 | real telescopes spa -4.06 desi -4.99
+  factor 0.7 clip 0.90 (check 1e-17): codes spa -4.18 desi -5.03 | real telescopes spa -4.35 desi -5.27
+  factor 1.0 clip 0.60 (check 8e-18): codes spa -3.54 desi -4.36 | real telescopes spa -3.99 desi -4.93
+  factor 1.0 clip 0.90 (check 1e-17): codes spa -4.19 desi -5.04 | real telescopes spa -4.35 desi -5.29
+  factor 1.0 clip 0.97 (check 1e-17): codes spa -4.12 desi -5.14 | real telescopes spa -4.35 desi -5.40
+orthogonality 7.491341186416367e-05 share of the cross matrix kept 1.0000
+smoothing 0.1 largest canonical correlations [2.94 1.7  0.93 0.13 0.07 0.02 0.01 0.01]
+  factor 0.0 clip 1.00 (check 0e+00): codes spa -3.12 desi -3.94 | real telescopes spa -3.79 desi -4.73
+  factor 0.5 clip 0.80 (check 1e-17): codes spa -3.51 desi -4.32 | real telescopes spa -3.99 desi -4.94
+  factor 0.7 clip 0.90 (check 1e-17): codes spa -3.84 desi -4.68 | real telescopes spa -4.20 desi -5.19
+  factor 1.0 clip 0.60 (check 7e-18): codes spa -3.56 desi -4.39 | real telescopes spa -3.99 desi -4.93
+  factor 1.0 clip 0.90 (check 1e-17): codes spa -4.26 desi -5.22 | real telescopes spa -4.41 desi -5.43
+  factor 1.0 clip 0.97 (check 1e-17): codes spa -4.63 desi -5.75 | real telescopes spa -4.77 desi -5.97
+Dovekie list, complete matrix, by code spa -3.10 desi -3.74 CfA joined spa -3.11 desi -3.76
+Dovekie list, no covariance between codes spa -3.11 desi -3.81
+Pantheon+ real telescopes, complete spa -3.02 desi -3.93 no covariance between telescopes spa -2.54 desi -3.40
+Pantheon+ no covariance DES-others: codes spa -0.73 desi -1.39 real spa -2.70 desi -3.60
+diagonal errors only: DES spa -3.37 desi -4.09 others by code spa +0.27 desi -0.32 others real spa -2.45 desi -3.33 PS1+Foundation spa -2.68 desi -3.46
+PS1+Foundation z<0.30 n 306 spa -1.61 desi -2.17
+PS1+Foundation z<0.45 n 413 spa -3.03 desi -3.72
+PS1+Foundation z<0.70 n 442 spa -2.92 desi -3.63
+SDSS z<0.30 n 288 spa -1.08 desi -1.40
+SDSS z<0.45 n 321 spa -1.42 desi -1.79
+SDSS z<0.70 n 321 spa -1.42 desi -1.79
+SNLS z<0.30 n 4 spa +0.02 desi +0.02
+SNLS z<0.45 n 34 spa -0.08 desi -0.11
+SNLS z<0.70 n 122 spa +0.27 desi +0.25
+RESULT r5 done 35 s

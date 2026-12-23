@@ -1,0 +1,30 @@
+posteriors 23 s
+S codes -3.115 telescopes -3.787
+Dovekie list with one free step near/far: S spa -3.12 desi -3.77 ; ln B of DESI+CMB alone spa -1.78 desi -0.21
+lists as published, desi prior: Dovekie -0.36 Pantheon+ -1.97
+selection corrections x 0.0 in DES, x 1.0 in Pantheon+: codes -0.66 telescopes -2.34
+selection corrections x 1.0 in DES, x 0.0 in Pantheon+: codes -2.01 telescopes -3.19
+selection corrections x 0.0 in DES, x 0.0 in Pantheon+: codes +1.28 telescopes -1.19
+selection corrections x 0.5 in DES, x 0.5 in Pantheon+: codes -1.46 telescopes -2.88
+CONTOUR desi_cmb                         mean w0 -0.516 wa -1.39 sd 0.216 0.61
+CONTOUR with_sn_codes                    mean w0 -0.890 wa -0.37 sd 0.077 0.26
+CONTOUR with_sn_telescopes               mean w0 -0.934 wa -0.24 sd 0.065 0.22
+CONTOUR with_dovekie_as_published        mean w0 -0.831 wa -0.56 sd 0.056 0.22
+CONTOUR with_pantheonplus_as_published   mean w0 -0.860 wa -0.46 sd 0.054 0.21
+POINT constant  supernova chi2 codes 2664.75 telescopes 2679.53
+POINT centre    supernova chi2 codes 2690.27 telescopes 2721.75
+POINT weak      supernova chi2 codes 2665.50 telescopes 2681.57
+RESID DES n 1623 chi2 against constant: centre +20.53 weak +1.25
+RESID Pan-STARRS n 442 chi2 against constant: centre +18.32 weak +0.94
+RESID SDSS n 321 chi2 against constant: centre +3.44 weak +0.26
+RESID SNLS n 160 chi2 against constant: centre -2.03 weak -0.32
+wrote binned_residuals.csv 27
+wrote binned_residual_curves.csv 548
+wrote compressed_likelihood_codes.csv 33
+compressed constant term c = 2664.2033297938397
+light curves 3010 distinct supernovae 2882 pairs inside Pantheon+ 145 pairs DES with Pantheon+ 4
+wrote light_curves.csv 3010
+wrote surveys.csv 20
+MOCK 20 codes         obs -3.12 | changing, weak -0.90 -0.34 median -1.99 P(S<=obs) 0.1443 P(S<=-2.3) 0.408 P(S<0) 0.852 P(S>=2.3) 0.030
+MOCK real telescopes  obs -3.79 | changing, weak -0.90 -0.34 median -1.95 P(S<=obs) 0.0227 P(S<=-2.3) 0.419 P(S<0) 0.826 P(S>=2.3) 0.039
+RESULT r7 done 64 s

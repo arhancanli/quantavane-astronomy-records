@@ -1,0 +1,5 @@
+   grid 227 edge weight 0.0000 w0 -0.539 wa -1.33 dchi2 without SN -5.23 with SN -8.39 theta scale KZ 0.99823 KR 0.99990
+dov program 1 S=0.34  program 2 S=0.44  (10 s)
+   grid 227 edge weight 0.0000 w0 -0.539 wa -1.33 dchi2 without SN -5.23 with SN -5.20 theta scale KZ 0.99823 KR 0.99990
+pp program 1 S=-1.17  program 2 S=-1.01  (16 s)
+RESULT check2 done

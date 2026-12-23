@@ -1,0 +1,34 @@
+PRIMARY all, telescope by telescope          n 3010 zero points 20  S(spa) -3.10  S(desi) -3.94
+b Hoyt correction                            n 3010 zero points 20  S(spa) -2.75  S(desi) -3.56
+c DES five-year, old                         n 3022 zero points 20  S(spa) -2.30  S(desi) -3.12
+d no space telescope                         n 2980 zero points 17  S(spa) -3.10  S(desi) -3.95
+e Pantheon+ alone, telescope by telescope    n 1590 zero points 20  S(spa) -1.20  S(desi) -1.89
+half: DES alone                              n 1623 zero points  1  S(spa) -3.14  S(desi) -3.87
+half: all others                             n 1387 zero points 19  S(spa) -1.31  S(desi) -1.92
+SDSS                                         n  321 zero points  1  S(spa) -1.41  S(desi) -1.79
+SNLS                                         n  160 zero points  1  S(spa) +0.97  S(desi) +0.97
+PS1                                          n  269 zero points  1  S(spa) -0.59  S(desi) -0.98
+DES 3-year in Pantheon+                      n  203 zero points  1  S(spa) +0.38  S(desi) +0.18
+published Dovekie                            n 1820 zero points  1  S(spa) +0.40  S(desi) -0.38
+published DES five-year                      n 1829 zero points  1  S(spa) +4.08  S(desi) +3.26
+published Pantheon+                          n 1590 zero points  1  S(spa) -1.10  S(desi) -1.99
+published Pantheon+ Hoyt                     n 1590 zero points  1  S(spa) +0.22  S(desi) -0.70
+published Union3                             n   22 zero points  1  S(spa) +2.24  S(desi) +1.76
+published Union3.1                           n   22 zero points  1  S(spa) +0.21  S(desi) -0.32
+Dovekie, telescope by telescope              n 1820 zero points  7  S(spa) -3.08  S(desi) -3.75
+DES five-year, telescope by telescope        n 1829 zero points  7  S(spa) -2.20  S(desi) -2.80
+f narrower priors S -2.92 (share of samples 0.83)
+mocks: truth constant P(S<=obs) 0.346 P(S>=obs) 0.6540 median -2.88 | truth changing P(S<=obs) 0.0155 median 14.68 | density ratio near obs (+-0.5): constant 1165 changing 65
+PRIMARY all, telescope by telescope      spa  DESI+CMB+SN dchi2 -1.97 = 0.89 sigma  w0 -0.898 wa -0.34
+PRIMARY all, telescope by telescope      desi DESI+CMB+SN dchi2 -3.27 = 1.30 sigma  w0 -0.877 wa -0.46
+half: DES alone                          spa  DESI+CMB+SN dchi2 -1.49 = 0.72 sigma  w0 -0.905 wa -0.33
+half: DES alone                          desi DESI+CMB+SN dchi2 -3.00 = 1.22 sigma  w0 -0.878 wa -0.47
+half: all others                         spa  DESI+CMB+SN dchi2 -4.55 = 1.63 sigma  w0 -0.778 wa -0.65
+half: all others                         desi DESI+CMB+SN dchi2 -6.28 = 2.02 sigma  w0 -0.749 wa -0.80
+published Dovekie                        spa  DESI+CMB+SN dchi2 -9.62 = 2.65 sigma  w0 -0.835 wa -0.54
+published Dovekie                        desi DESI+CMB+SN dchi2 -11.11 = 2.89 sigma  w0 -0.819 wa -0.65
+published Pantheon+                      spa  DESI+CMB+SN dchi2 -6.60 = 2.09 sigma  w0 -0.864 wa -0.43
+published Pantheon+                      desi DESI+CMB+SN dchi2 -7.86 = 2.33 sigma  w0 -0.851 wa -0.53
+published Union3.1                       spa  DESI+CMB+SN dchi2 -8.30 = 2.42 sigma  w0 -0.778 wa -0.68
+published Union3.1                       desi DESI+CMB+SN dchi2 -10.22 = 2.75 sigma  w0 -0.755 wa -0.82
+RESULT final1 done 19

@@ -1,0 +1,59 @@
+metadata rows 1820 matched 1820 of 1820 DES matched 1623 distinct 1820
+seasons {0: 348, 1: 374, 2: 322, 3: 310, 4: 269} fields {np.str_('C1'): 151, np.str_('C1+C3'): 11, np.str_('C2'): 157, np.str_('C2+C3'): 12, np.str_('C3'): 249, np.str_('E1'): 116, np.str_('E1+E2'): 19, np.str_('E2'): 148, np.str_('S1'): 94, np.str_('S2'): 146, np.str_('X1'): 127, np.str_('X1+X2'): 4, np.str_('X1+X3'): 1, np.str_('X2'): 127, np.str_('X3'): 261}
+n groups with fewer than 10: [(61, 8), (101, 6), (106, 8)]
+GROUP frozen split: 20 survey codes                                        zp 19  others alone spa -1.31 desi -1.91 | with DES spa -3.12 desi -3.94
+GROUP PS1 deep + Foundation joined (same telescope and camera)             zp 18  others alone spa -3.11 desi -3.92 | with DES spa -3.84 desi -4.78
+GROUP real telescopes (PS1 joined, CfA joined, KAIT joined, HST joined)    zp 10  others alone spa -3.00 desi -3.82 | with DES spa -3.79 desi -4.73
+GROUP all z<0.1 programmes one group, SDSS SNLS PS1 HST own                zp  5  others alone spa -0.83 desi -1.43 | with DES spa -2.89 desi -3.70
+GROUP near/far only in Pantheon+ (z<0.1 against rest)                      zp  2  others alone spa -2.75 desi -3.38 | with DES spa -3.63 desi -4.44
+GROUP Pantheon+ without DES one zero point                                 zp  1  others alone spa -2.55 desi -3.29 | with DES spa -3.29 desi -4.14
+DESCUT DES one                            zp  1  DES alone spa -3.16 desi -3.86 | with others spa -3.12 desi -3.94
+DESCUT DES by season                      zp  5  DES alone spa -3.07 desi -3.78 | with others spa -3.02 desi -3.84
+DESCUT DES by field letter                zp  4  DES alone spa -3.22 desi -3.90 | with others spa -3.22 desi -4.00
+DESCUT DES by field                       zp 15  DES alone spa -3.32 desi -4.02 | with others spa -3.35 desi -4.15
+DESCUT DES by season and field letter     zp 20  DES alone spa -3.15 desi -3.82 | with others spa -3.14 desi -3.92
+DESCUT DES z<0.5 / z>0.5 split            zp  2  DES alone spa -2.98 desi -3.66 | with others spa -3.03 desi -3.82
+DES season 0 348 spa -1.40 desi -1.71 | all without it spa -3.11 desi -3.91
+DES season 1 374 spa -2.65 desi -3.17 | all without it spa -2.18 desi -2.96
+DES season 2 322 spa -0.27 desi -0.63 | all without it spa -3.25 desi -3.95
+DES season 3 310 spa -1.64 desi -1.99 | all without it spa -2.81 desi -3.61
+DES season 4 269 spa -1.26 desi -1.55 | all without it spa -2.94 desi -3.77
+DES z 0.00-0.30 n 206 spa -1.57 desi -1.95
+DES z 0.00-0.50 n 761 spa -2.68 desi -3.26
+DES z 0.00-0.70 n 1366 spa -3.00 desi -3.56
+DES z 0.00-0.85 n 1541 spa -3.04 desi -3.60
+DES z 0.20-2.00 n 1575 spa -2.35 desi -2.92
+DES z 0.30-2.00 n 1417 spa -0.91 desi -1.27
+DES z 0.50-2.00 n 862 spa -0.47 desi -0.60
+ONE SDSS                     n  321 alone spa -1.42 desi -1.79 | all without it -2.87
+ONE SNLS                     n  160 alone spa +0.98 desi +0.97 | all without it -3.15
+ONE PS1 deep                 n  269 alone spa -0.59 desi -0.98 | all without it -3.10
+ONE Foundation               n  173 alone spa +0.12 desi +0.10 | all without it -3.24
+ONE PS1+Foundation           n  442 alone spa -2.92 desi -3.63 | all without it -3.29
+ONE z<0.1 programmes own zp  n  607 alone spa -0.09 desi -0.20 | all without it -3.19
+ONE HST                      n   30 alone spa -0.02 desi -0.01 | all without it -3.12
+all without DES spa -1.31 desi -1.91
+USUAL Dovekie    one zero point       zp  1 S +0.38  dchi2 with DESI+CMB 9.62 = 2.65 sigma
+USUAL Dovekie    near/far step free   zp  2 S -3.12  dchi2 with DESI+CMB 1.60 = 0.76 sigma
+USUAL Dovekie    survey codes free    zp  7 S -3.10  dchi2 with DESI+CMB 1.64 = 0.77 sigma
+USUAL Pantheon+  one zero point       zp  1 S -1.12  dchi2 with DESI+CMB 6.61 = 2.09 sigma
+USUAL Pantheon+  near/far step free   zp  2 S -1.89  dchi2 with DESI+CMB 4.07 = 1.51 sigma
+USUAL Pantheon+  survey codes free    zp 20 S -1.19  dchi2 with DESI+CMB 4.95 = 1.73 sigma
+Pantheon+ part: light curves 1387 names 1270 seen twice or more 97
+DES(Dovekie) x Pantheon+ others within 15 arcsec of the host: 4 and within 20 days: 4 [('580104', 15, '1261579', 0.3222, 0.3221, 0.2), ('580276', 15, '1262131', 0.3385, 0.338, -0.8), ('560121', 15, '1255735', 0.365, 0.3646, -1.1), ('580275', 15, '1262135', 0.3825, 0.3833, -0.8)]
+Pantheon+ internal pairs of the same event 145 correlation in the matrix: median 0.34 min -0.01; typical other pair 0.004
+distinct supernovae in the primary set 2882 S with each supernova once: spa -3.10 desi -3.92
+cross covariance x 0.0: S spa -3.12 desi -3.94
+cross covariance x 0.5 fails LinAlgError
+cross covariance x 1.0 fails LinAlgError
+typical cross covariance element (mag^2) 2.67e-04, DES own typical off-diagonal 6.23e-04
+DES correction by z [(0.2, -0.038), (0.4, -0.061), (0.6, -0.091), (0.8, -0.095), (1.0, -0.126)]
+DES selection correction uncertain by 0 percent (one common factor): S spa -3.12 desi -3.94
+DES selection correction uncertain by 10 percent (one common factor): S spa -3.04 desi -3.88
+DES selection correction uncertain by 20 percent (one common factor): S spa -3.04 desi -3.87
+DES selection correction uncertain by 40 percent (one common factor): S spa -3.03 desi -3.87
+free drift in DES of 0.02 mag per ln(1+z), Gaussian: S spa -3.06 desi -3.87
+free drift in DES of 0.05 mag per ln(1+z), Gaussian: S spa -2.91 desi -3.72
+free drift in DES of 0.10 mag per ln(1+z), Gaussian: S spa -2.79 desi -3.59
+changing (DESI+CMB best) minus constant, mag at z .1 .2 .4 .6 .8 1., zero at .2: [ 0.034  0.    -0.039 -0.057 -0.063 -0.065]
+RESULT r2 done 27 s

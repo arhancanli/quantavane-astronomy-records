@@ -1,0 +1,21 @@
+slope of the correction, mag per mag of faintness, deep n 534 ['0.2-0.5 -0.021', '0.4-0.7 0.023', '0.5-0.8 0.020', '0.7-1.1 -0.125']
+slope of the correction, mag per mag of faintness, shallow n 1089 ['0.2-0.5 -0.047', '0.4-0.7 -0.059', '0.5-0.8 -0.056', '0.7-1.1 -0.289']
+DES correction x 0.00: DES alone -0.50 all codes -0.66 all real telescopes -2.34
+DES correction x 0.25: DES alone -1.47 all codes -1.49 all real telescopes -2.86
+DES correction x 0.50: DES alone -2.23 all codes -2.17 all real telescopes -3.28
+DES correction x 0.75: DES alone -2.79 all codes -2.72 all real telescopes -3.59
+DES correction x 0.90: DES alone -3.03 all codes -2.97 all real telescopes -3.72
+DES correction x 1.00: DES alone -3.16 all codes -3.12 all real telescopes -3.79
+DES correction x 1.10: DES alone -3.25 all codes -3.24 all real telescopes -3.84
+DES correction x 1.25: DES alone -3.32 all codes -3.37 all real telescopes -3.87
+DES correction x 1.50: DES alone -3.30 all codes -3.49 all real telescopes -3.85
+Pantheon+ correction x 0.0: others codes +1.15 real telescopes -1.99 PS1+Foundation -1.92
+Pantheon+ correction x 0.5: others codes -0.19 real telescopes -2.55 PS1+Foundation -2.49
+Pantheon+ correction x 1.0: others codes -1.31 real telescopes -3.00 PS1+Foundation -2.92
+Pantheon+ correction x 1.5: others codes -2.19 real telescopes -3.35 PS1+Foundation -3.22
+assumed-cosmology effect s=0.00: codes -3.12 real telescopes -3.79
+assumed-cosmology effect s=0.03: codes -3.06 real telescopes -3.73
+assumed-cosmology effect s=0.05: codes -3.01 real telescopes -3.70
+assumed-cosmology effect s=0.10: codes -2.91 real telescopes -3.60
+assumed-cosmology effect s=0.20: codes -2.67 real telescopes -3.38
+RESULT r6 done 17 s

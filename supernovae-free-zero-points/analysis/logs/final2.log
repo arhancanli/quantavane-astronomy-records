@@ -1,0 +1,8 @@
+SNe 1623 1387 zero points 1 19
+   grid 619 edge weight 0.0000 w0 -0.539 wa -1.33 dchi2 without SN -5.28 with SN -1.76 theta scale KZ 0.99823 KR 0.99990
+spa PRIMARY program 2 S=-2.95
+   grid 619 edge weight 0.0000 w0 -0.445 wa -1.68 dchi2 without SN -8.25 with SN -3.10 theta scale KZ 0.99823 KR 0.99990
+desi PRIMARY program 2 S=-3.76
+DES alone S=-2.97
+others alone S=-1.20
+RESULT final2 done

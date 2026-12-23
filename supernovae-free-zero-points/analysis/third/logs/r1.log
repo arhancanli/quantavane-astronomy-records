@@ -1,0 +1,35 @@
+camb [0.0224, 0.141, 68.4, -1, 0] theta 1.042751/1.042751 rd 147.440/147.440 max rel DM 8.8e-08 H 1.6e-07
+camb [0.0222, 0.142, 63.7, -0.42, -1.75] theta 1.041397/1.041398 rd 147.345/147.345 max rel DM 8.3e-08 H 1.6e-07
+camb [0.0225, 0.1405, 66.9, -0.84, -0.54] theta 1.038914/1.038914 rd 147.489/147.489 max rel DM 8.9e-08 H 1.6e-07
+camb [0.0224, 0.1412, 60.0, 0.2, -2.9] theta 1.055625/1.055625 rd 147.387/147.387 max rel DM 6.8e-08 H 1.6e-07
+camb [0.0223, 0.1416, 72.0, -1.3, 0.6] theta 1.041625/1.041625 rd 147.366/147.366 max rel DM 9.4e-08 H 1.6e-07
+counts 1820 1623 1590 1387 groups [np.int64(1), np.int64(4), np.int64(5), np.int64(10), np.int64(15), np.int64(18), np.int64(50), np.int64(51), np.int64(56), np.int64(57), np.int64(61), np.int64(62), np.int64(63), np.int64(64), np.int64(65), np.int64(66), np.int64(100), np.int64(101), np.int64(106), np.int64(150)] {1: 321, 4: 160, 5: 76, 10: 203, 15: 269, 18: 11, 50: 28, 51: 38, 56: 36, 57: 88, 61: 8, 62: 20, 63: 29, 64: 53, 65: 36, 66: 11, 100: 16, 101: 6, 106: 8, 150: 173} {5: 8, 10: 1623, 63: 16, 64: 31, 65: 22, 66: 3, 150: 117}
+direct 1636.5884889601136 compressed 1636.5884889601139
+None  None   dchi2 4.66 = 1.66 sigma (published 4.7) LCDM chi2 10.3 | w0 -0.180 wa -2.71 Om 0.3862
+None  pp     dchi2 4.90 = 1.72 sigma (published 4.9) LCDM chi2 1416.2 | w0 -0.890 wa -0.21 Om 0.3048
+None  un3    dchi2 10.07 = 2.72 sigma (published 10.1) LCDM chi2 38.8 | w0 -0.696 wa -1.00 Om 0.3306
+None  des5   dchi2 13.57 = 3.26 sigma (published 13.6) LCDM chi2 1659.0 | w0 -0.782 wa -0.72 Om 0.3211
+None  dov    dchi2 7.20 = 2.21 sigma (published ) LCDM chi2 1645.3 | w0 -0.843 wa -0.53 Om 0.3138
+None  ppfix  dchi2 7.14 = 2.19 sigma (published ) LCDM chi2 1419.7 | w0 -0.863 wa -0.31 Om 0.3086
+desi  None   dchi2 8.46 = 2.44 sigma (published 8.0) LCDM chi2 15.6 | w0 -0.440 wa -1.66 Om 0.3514
+desi  pp     dchi2 7.87 = 2.33 sigma (published ) LCDM chi2 1421.4 | w0 -0.851 wa -0.53 Om 0.3110
+desi  un3    dchi2 14.16 = 3.34 sigma (published ) LCDM chi2 44.0 | w0 -0.684 wa -1.00 Om 0.3267
+desi  des5   dchi2 18.29 = 3.88 sigma (published ) LCDM chi2 1665.1 | w0 -0.764 wa -0.79 Om 0.3187
+desi  dov    dchi2 11.11 = 2.89 sigma (published ) LCDM chi2 1650.7 | w0 -0.819 wa -0.65 Om 0.3130
+desi  ppfix  dchi2 10.45 = 2.78 sigma (published ) LCDM chi2 1425.0 | w0 -0.826 wa -0.60 Om 0.3135
+spa   None   dchi2 5.58 = 1.87 sigma (published ) LCDM chi2 12.6 | w0 -0.552 wa -1.27 Om 0.3403
+spa   pp     dchi2 6.61 = 2.09 sigma (published ) LCDM chi2 1418.8 | w0 -0.864 wa -0.43 Om 0.3094
+spa   un3    dchi2 12.17 = 3.05 sigma (published ) LCDM chi2 41.4 | w0 -0.710 wa -0.86 Om 0.3241
+spa   des5   dchi2 16.94 = 3.71 sigma (published ) LCDM chi2 1662.8 | w0 -0.781 wa -0.67 Om 0.3169
+spa   dov    dchi2 9.62 = 2.65 sigma (published ) LCDM chi2 1648.2 | w0 -0.835 wa -0.54 Om 0.3112
+spa   ppfix  dchi2 9.23 = 2.58 sigma (published ) LCDM chi2 1422.5 | w0 -0.839 wa -0.50 Om 0.3120
+primary n 3010 zero points 20
+spa nodes 31843 BAO+CMB mean w0 wa [-0.516 -1.388] [0.216 0.613] ln B(w0wa:LCDM) BAO+CMB alone -1.78 edge weight wa<-2.9 0.0062 t 16
+  S -3.115 | dchi2 of the joint fit 1.97 (0.89 sigma), before 5.58 | best-fit part -1.81, width part -1.31 joint best [-0.898 -0.337] joint mean [-0.89 -0.37] [0.077 0.256]
+  SN chi2 at the BAO+CMB best fits: constant 2664.7 changing 2690.2 (dof 2990); smallest possible with free w0 wa Om 2661.5
+  S with prior flat in H0: -3.025 finer grid -3.115
+desi nodes 32731 BAO+CMB mean w0 wa [-0.425 -1.723] [0.214 0.622] ln B(w0wa:LCDM) BAO+CMB alone -0.21 edge weight wa<-2.9 0.0210 t 79
+  S -3.935 | dchi2 of the joint fit 3.28 (1.30 sigma), before 8.46 | best-fit part -2.59, width part -1.34 joint best [-0.877 -0.456] joint mean [-0.869 -0.491] [0.08  0.274]
+  SN chi2 at the BAO+CMB best fits: constant 2664.6 changing 2702.3 (dof 2990); smallest possible with free w0 wa Om 2661.5
+  S with prior flat in H0: -3.829 finer grid -3.935
+RESULT r1 done 136 s

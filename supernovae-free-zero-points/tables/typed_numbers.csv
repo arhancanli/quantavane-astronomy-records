@@ -1,0 +1,119 @@
+text,source,check
+DESI DR2,name,
+DR2,name,
+24 December 2026,date,
+22 December 2026,date on the three notes of Kamadan,
+"2,882 supernovae (3,010 light curves)","tables/light_curves.csv, counted by this script",V('n.distinct')==2882
+each of the 20 survey codes,"tables/surveys.csv, counted by this script",
+the result is $0.0$,"analysis/third/logs/r3.log, no phantom",abs(V('S3.noph'))<.05
+"$<F>=-0.90$, $<F>=-0.34$","best fit of everything, analysis/third/logs/r1.log (-0.898, -0.337)",
+"at 2.8, 3.8 or $4.2\sigma$","DESI Collaboration 2025, arXiv:2503.14738, Table VI",
+Union3.1,name,
+Union3,name,
+$3.2\sigma$ <R>,"Popovic et al. 2025b, abstract",
+$3.3\sigma$ or $3.1\sigma$ <R>,"Camilleri et al. 2026, abstract",
+supernovae ($z<0.1$),definition,
+all 17 Pantheon+ surveys,"Brownsberger et al. 2021, abstract",
+$w=-0.938\pm0.053$,"Jones et al. 2019, abstract",
+"about 0.04\,mag between near and distant","Efstathiou 2025, abstract",
+"($0.035\pm0.012$\,mag)","Kamadan 2026a, abstract",
+"$0.034\pm0.008$\,mag","Kamadan 2026b, abstract",
+$z=0.706$,"Karim et al. 2026, abstract",
+the 13 numbers of,"DESI DR2 likelihood file, 13 lines",
+"Planck PR4, ACT DR6 and SPT-3G",names,
+equations A1 and A2,"DESI Collaboration 2025, appendix A",
+"the 1,623 of the DES camera",analysis/logs/final1.log and tables/surveys.csv,
+"all 1,387 light curves",analysis/logs/final1.log and tables/surveys.csv,
+with $z>0.01$,rule,
+"IDSURVEY; 1 for DES, 19 in",analysis/logs/final2.log,
+"0.06\,eV and $N_{\rm eff}=3.044$",definition,
+(1-a),definition,
+"$-3<<F><1$, $-3<<F><2$, $<F>+<F><0$",rule; DESI Collaboration 2025,
+on 61 distance nodes,analysis/code/de1.py,
+to $10^{-7}$,"analysis/third/logs/r1.log, largest 9.4e-08",V('camb')==8
+$\chi^2$,symbol,
+DESI & 4.7 ($1.7\sigma$),"DESI Collaboration 2025, arXiv:2503.14738, Table VI",abs(V('P.0')-4.7)<.1
+DESI + DESI's prior & 8.0 ($2.4\sigma$),"DESI Collaboration 2025, arXiv:2503.14738, Table VI",abs(V('Ps.d0')-2.4)<.05
+DESI + new prior & 5.6 ($1.88\sigma$),"Lodha et al. 2026, Table III",abs(V('P.s0')-5.6)<.1
+Union3.1 & 8.4 ($2.43\sigma$),"Lodha et al. 2026, Table III",abs(V('P1.su')-8.4)<.15
+Pantheon+ & 4.9 ($1.7\sigma$),"DESI Collaboration 2025, arXiv:2503.14738, Table VI",abs(V('P.pp')-4.9)<.1
+Union3 & 10.1 ($2.7\sigma$),"DESI Collaboration 2025, arXiv:2503.14738, Table VI",abs(V('P.un3')-10.1)<.1
+year & 13.6 ($3.3\sigma$),"DESI Collaboration 2025, arXiv:2503.14738, Table VI",abs(V('P.des5')-13.6)<.1
+Pantheon+ & 10.7 ($2.8\sigma$),"DESI Collaboration 2025, arXiv:2503.14738, Table VI",
+Union3 & 17.4 ($3.8\sigma$),"DESI Collaboration 2025, arXiv:2503.14738, Table VI",
+year & 21.0 ($4.2\sigma$),"DESI Collaboration 2025, arXiv:2503.14738, Table VI",
+"for DESI's 2.8, 3.8 and $4.2\sigma$","DESI Collaboration 2025, arXiv:2503.14738, Table VI",
+"of 8.0 with this prior, 9.7 with the full CMB without lensing and 12.5 with lensing","DESI Collaboration 2025, arXiv:2503.14738, Table VI",
+CMB lensing is 2.8 of the 4.5 missing units,"12.5 - 9.7 = 2.8, 12.5 - 8.0 = 4.5",abs(12.5-9.7-2.8)<1e-9 and abs(12.5-8.0-4.5)<1e-9
+"against 12.5, 10.7, 17.4 and 21.0","DESI Collaboration 2025, arXiv:2503.14738, Table VI","max(abs(V('full.a')-12.5),abs(V('full.p')-10.7),abs(V('full.u')-17.4),abs(V('full.d')-21))<.35"
+"at $(-1,0)$",definition,
+at 00:11 local time,analysis/FROZEN_SHA256.txt,
+"$|\lnB|\ge2.30$, or 10 to 1",rule,abs(exp(2.30)-10)<.1
+agree to 0.3,rule,abs(V('S1.A')-V('S2.A'))<.3
+with $|\lnB|\ge1$,rule,"max(V(k) for k in ('S1d.A','S1.Hoyt','S1.old','S1.nohst','S1.ppcode','S1.narrow'))<=-1"
+"($+0.34$ for DES-Dovekie, $-1.17$ for Pantheon+","analysis/logs/check2.log, first program",
+$\lnB\le-2.3$ comes,rule,
+$\ge+2.3$ in <V>,rule,
+only 2.5\% of such cases,percentile 2.5 in analysis/logs/power1.log,
+near $-3$,"own words, no data",
+68 and 95\%,definition,
+"in 3,000 mock universes",analysis/third/code/r3.py,
+"and 3,000 with a change",analysis/third/code/r3.py,
+reaches 10 to 1,rule,
+"$(-0.55,-1.27)$","analysis/logs/check1.log, best fit without supernovae (-0.552, -1.266)",
+"for 2,990 degrees of freedom","3,010 - 20",V('chi.dof')==2990
+worse by 25.5,analysis/third/logs/r3.log,V('pt.centre.sn')==25.5 and abs(V('chi.change')-V('chi.const')-25.5)<.11
+within $\pm0.25$ of $-1$ and $|<F>|<1$,analysis/third/code/r3.py,
+with $\pm0.1$ and $0.4$,analysis/third/code/r3.py,
+$<F>\ge-1$ and $<F>+<F>\ge-1$,definition,
+"$(-0.90,-0.34)$",analysis/third/code/r3.py and r7.py,
+by 0.75 in $\chi^2$ for the supernovae and better by 2.0,analysis/third/logs/r3.log,V('pt.weak.sn')==.75 and V('pt.weak.all')==-2.0
+2.0 to 5.0 units,analysis/third/logs/r3.log,"(V('pt.pp.sn'),V('pt.dov.sn'),V('pt.des.sn'))==(2.0,2.3,5.0)"
+"22 to 1, made of 6 to 1 from the fits and 3.7 to 1 from the width",exp of the parts,"round(exp(-V('S1.A')))==22 and round(exp(-V('fitpart2')))==6 and round(exp(-V('widthpart2')),1)==3.7"
+Foundation ($z<0.1$),"tables/surveys.csv, largest 0.093",
+LOWZ/JRK07,name,
+there are 11 zero points,"tables/surveys.csv, counted by this script",
+"(20 survey codes, frozen",tables/surveys.csv,
+(442 light curves),"269 + 173, tables/surveys.csv",269+173==442
+A free step at $z=0.5$,analysis/third/code/r2.py,
+only 206 lie below $z=0.3$,"tables/light_curves.csv, counted by this script",V('D.nz3')==206
+"error of 5\,mmag",analysis/code/extra1.py,
+"and 20\,mmag",analysis/code/extra1.py,
+$-1.7-2.4=-4.1$,"Kamadan 2026c, Table I, column Dovekie, CPL+low and L+low",abs(-1.7-2.4+4.1)<1e-9
+"Gaussian prior of 0.05\,mag","Kamadan 2026c, section II",
+"at $z=0.2$ to <V>\,mag at $z=1.0$",analysis/third/logs/r2.log,
+$0.86\pm0.21$,"Holme and Appleby 2026, Table IV",
+strength of 0.75,analysis/third/code/r6.py,
+uncertainty of 40\%,analysis/third/code/r2.py,
+by 3 to 20\%,analysis/third/code/r6.py,
+"The 3,010 light curves belong to 2,882",tables/light_curves.csv,
+"shows 3,000 mock sets",analysis/third/code/r3.py,
+"with 2,000 sets",analysis/code/final1.py,
+"(third program, 3,000 each)",analysis/third/code/r3.py,
+change at 10 to 1,rule,
+{20 survey codes,tables/surveys.csv,
+{11 telescopes,tables/surveys.csv,
+$\ge+2.3$,rule,
+"$(-0.75,-0.86)$, published","DESI Collaboration 2025, equation 28",
+"$(-0.84,-0.62)$, published","DESI Collaboration 2025, equation 26",
+"$(-0.84,-0.54)$, our fit","analysis/logs/check1.log, BAO+spa+dov",
+"nearby supernovae 0.04\,mag too faint",analysis/third/code/r3.py,
+"universe are 0.04\,mag too faint",analysis/third/code/r3.py,
+at 10 to 1 in <V>,rule,
+score to $+2.3$,rule,abs(V('tilt')-2.3)<.1
+"of about 0.1\,mag per unit of $\ln(1+z)$",analysis/code/extra1.py,
+"Unite, 2,884 supernovae","Camilleri et al. 2026, abstract",
+"As long as 0.04\,mag",see above,
+``22 to 1'',see above,
+"The 3,010 are 2,882",tables/light_curves.csv,
+It is 2.8 of 4.5 units,see above,
+between 0.6 and 0.97,analysis/third/code/r5.py,
+gives 00:30 as the time,"analysis/RULE.md, first line",
+written at 00:11,analysis/FROZEN_SHA256.txt,
+"list of the 3,010 light curves",tables/light_curves.csv,
+on 33 distance nodes,analysis/third/code/refl.py,
+$
+$\chi^2=<V>$,symbol,
+their 20 free zero points,tables/surveys.csv,
+"leaving out 8 well-chosen supernovae, ordinary nearby ones, brings the preference with DES-Dovekie below $2\sigma$","Tiwari 2026, abstract",
+where both exist they agree to 0.02,"tables/scores.csv, columns lnB_program1 and lnB_program3"

@@ -1,0 +1,25 @@
+CAMB [67.5, -1, 0, 0.0224, 0.141] theta 1.040067/1.040068 rd 147.4403/147.4402 DM err 1.7e-06 H err 2.6e-06
+CAMB [63.6, -0.42, -1.75, 0.0222, 0.142] theta 1.041071/1.041072 rd 147.3450/147.3450 DM err 1.6e-06 H err 2.7e-06
+CAMB [67, -0.8, -0.7, 0.0225, 0.1405] theta 1.039162/1.039163 rd 147.4885/147.4887 DM err 1.7e-06 H err 2.7e-06
+BAO              dchi2 -4.66  1.66 sigma published 1.7 | LCDM chi2 10.3 Om 0.2972 H0 68.70 | w0 -0.180 wa -2.712
+BAO+desi         dchi2 -8.46  2.44 sigma published 2.4 | LCDM chi2 15.6 Om 0.3007 H0 68.32 | w0 -0.440 wa -1.664
+BAO+spa          dchi2 -5.58  1.87 sigma published 1.88 | LCDM chi2 12.6 Om 0.2990 H0 68.48 | w0 -0.552 wa -1.266
+BAO+pp           dchi2 -4.90  1.71 sigma published 1.7 | LCDM chi2 1416.2 Om 0.3040 H0 68.78 | w0 -0.890 wa -0.212
+BAO+desi+pp      dchi2 -7.86  2.33 sigma published - | LCDM chi2 1421.4 Om 0.3021 H0 68.22 | w0 -0.851 wa -0.533
+BAO+spa+pp       dchi2 -6.60  2.09 sigma published - | LCDM chi2 1418.8 Om 0.3003 H0 68.39 | w0 -0.864 wa -0.435
+BAO+un3          dchi2 -10.07  2.72 sigma published 2.7 | LCDM chi2 38.8 Om 0.3035 H0 68.78 | w0 -0.696 wa -1.004
+BAO+desi+un3     dchi2 -14.16  3.34 sigma published - | LCDM chi2 44.0 Om 0.3019 H0 68.23 | w0 -0.684 wa -1.004
+BAO+spa+un3      dchi2 -12.17  3.05 sigma published - | LCDM chi2 41.4 Om 0.3001 H0 68.40 | w0 -0.710 wa -0.857
+BAO+des5         dchi2 -13.57  3.26 sigma published 3.3 | LCDM chi2 1659.0 Om 0.3101 H0 68.85 | w0 -0.782 wa -0.724
+BAO+desi+des5    dchi2 -18.30  3.88 sigma published - | LCDM chi2 1665.1 Om 0.3035 H0 68.11 | w0 -0.765 wa -0.788
+BAO+spa+des5     dchi2 -16.94  3.71 sigma published - | LCDM chi2 1662.8 Om 0.3016 H0 68.29 | w0 -0.781 wa -0.671
+BAO+un31         dchi2 -6.31  2.03 sigma published - | LCDM chi2 40.7 Om 0.3018 H0 68.76 | w0 -0.778 wa -0.746
+BAO+desi+un31    dchi2 -10.22  2.75 sigma published - | LCDM chi2 45.8 Om 0.3016 H0 68.25 | w0 -0.755 wa -0.821
+BAO+spa+un31     dchi2 -8.30  2.42 sigma published 2.43 | LCDM chi2 43.0 Om 0.2998 H0 68.42 | w0 -0.778 wa -0.684
+BAO+dov          dchi2 -7.20  2.21 sigma published - | LCDM chi2 1645.3 Om 0.3058 H0 68.80 | w0 -0.843 wa -0.534
+BAO+desi+dov     dchi2 -11.11  2.89 sigma published - | LCDM chi2 1650.7 Om 0.3026 H0 68.18 | w0 -0.819 wa -0.653
+BAO+spa+dov      dchi2 -9.62  2.65 sigma published - | LCDM chi2 1648.2 Om 0.3008 H0 68.35 | w0 -0.835 wa -0.538
+BAO+ppfix        dchi2 -7.13  2.19 sigma published - | LCDM chi2 1419.7 Om 0.3058 H0 68.80 | w0 -0.863 wa -0.311
+BAO+desi+ppfix   dchi2 -10.44  2.78 sigma published - | LCDM chi2 1425.0 Om 0.3025 H0 68.19 | w0 -0.826 wa -0.598
+BAO+spa+ppfix    dchi2 -9.22  2.58 sigma published - | LCDM chi2 1422.5 Om 0.3007 H0 68.36 | w0 -0.839 wa -0.497
+RESULT check1 done

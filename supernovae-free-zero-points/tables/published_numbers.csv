@@ -1,0 +1,11 @@
+data,published_fall_of_chi2,published_sigma,program1_fall_of_chi2,program1_sigma,program3_fall_of_chi2
+DESI,4.7,1.7,4.66,1.66,4.66
+DESI + DESI's CMB prior,8.0,2.4,8.46,2.44,8.46
+DESI + CMB prior of Lodha et al.,5.6,1.88,5.58,1.87,5.58
+DESI + CMB prior of Lodha et al. + Union3.1,8.4,2.43,8.30,2.42,
+DESI + Pantheon+,4.9,1.7,4.90,1.71,4.90
+DESI + Union3,10.1,2.7,10.07,2.72,10.07
+DESI + DES five-year,13.6,3.3,13.57,3.26,13.57
+DESI + CMB + Pantheon+ (published with the full CMB),10.7,2.8,7.86,2.33,7.87
+DESI + CMB + Union3 (published with the full CMB),17.4,3.8,14.16,3.34,14.16
+DESI + CMB + DES five-year (published with the full CMB),21.0,4.2,18.30,3.88,18.29

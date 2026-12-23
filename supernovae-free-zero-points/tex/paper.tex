@@ -1,0 +1,204 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}\usepackage{newtxtext,newtxmath}\usepackage[margin=2.1cm]{geometry}\usepackage{graphicx,booktabs,natbib,xcolor,microtype}
+\usepackage{xurl}\usepackage[colorlinks,allcolors=blue!50!black]{hyperref}
+\bibpunct{(}{)}{;}{a}{}{,}
+\setlength{\parskip}{2pt}\setlength{\belowcaptionskip}{4pt}
+\input{numbers.tex}
+\newcommand{\V}[1]{\ensuremath{\csname v@#1\endcsname}}
+\newcommand{\lnB}{\ensuremath{\ln B}}\newcommand{\lcdm}{\ensuremath{\Lambda}CDM}\newcommand{\wwa}{\ensuremath{w_0w_a}CDM}
+\title{\bfseries Supernovae with a free zero point for each survey,\\ as predicted from DESI DR2 and the microwave background,\\ do not ask for a changing dark energy}
+\author{Arhan Canli\\[2pt]\normalsize Quantavane, Dubai, United Arab Emirates\\\normalsize\href{mailto:arhan@quantavane.com}{arhan@quantavane.com}}
+\date{24 December 2026. Preprint, not peer reviewed.}
+\begin{document}
+\maketitle
+\begin{abstract}\noindent
+Sound-wave distances from DESI, the microwave background (CMB) and type Ia supernovae together prefer a dark energy that changes with time. Part of this preference sits in one comparison, that of nearby supernovae from some surveys with distant ones from others. Several authors have shown this by freeing one step between the two groups. We ask a narrower question, with a rule fixed before the answer was computed. DESI DR2 and an acoustic CMB prior, without supernovae, fix a flat model with constant dark energy and one with $(w_0,w_a)$. Each model then predicts 2,882 supernovae (3,010 light curves) of Pantheon+ and DES-Dovekie, with a free zero point for each of the 20 survey codes. The supernovae favour the constant by $\lnB=\V{S1.A}$ (\V{S2.A} and \V{S3.A} in two other programs). This number has parts: \V{fitpart} comes from the best fits and \V{widthpart} from the width of the changing model's prediction. Predicting one supernova at a time gives $\V{loo}\pm\V{looe}$, and with phantom dark energy forbidden the result is $0.0$. A weak change, $w_0=-0.90$, $w_a=-0.34$, fits as well as a constant and would mostly give negative values too. What the supernovae disfavour is the centre of the region that DESI and the CMB prefer without them. The result depends on the simulated selection correction of DES: with it switched off, DES alone gives \V{C.des0}. Neither free zero points nor the direction of the answer are new. New are the predictive score with DESI DR2, its power known beforehand, and DES joined to Pantheon+ in this way. We do not claim that dark energy is constant.
+\end{abstract}
+
+\section{The question}
+Combined with the full CMB, DESI DR2 \citep{DESI2025} prefers a changing dark energy (\wwa) to a constant one (\lcdm) at 2.8, 3.8 or $4.2\sigma$, depending on whether Pantheon+, Union3 \citep{Rubin2025} or the five-year list of the Dark Energy Survey (DES) is added. With recalibrated or recombined supernovae the values are $3.2\sigma$ \citep[DES-Dovekie,][]{Popovic2025b} and $3.3\sigma$ or $3.1\sigma$ \citep[Unite,][]{Camilleri2026}. Nearby supernovae ($z<0.1$) mostly come from other surveys than the distant ones. An error of a few hundredths of a magnitude between the two groups looks much like a changing dark energy, so the comparison between surveys deserves its own test.
+
+Much has been done on this, and it comes first:
+\begin{itemize}\setlength{\itemsep}{0pt}
+\item \citet{Brownsberger2021} freed the zero points of all 17 Pantheon+ surveys together with the cosmology and found that the matter density and $w$ are not robust against them. \citet{Jones2019} avoided the comparison by using one telescope, Pan-STARRS, for near and distant supernovae, and found $w=-0.938\pm0.053$ with the CMB.
+\item \citet{Efstathiou2025} found an offset of about 0.04\,mag between near and distant supernovae common to the DES five-year list and Pantheon+. The DES team reproduced it and explained most of it by better modelling and by different selection \citep{Vincenzi2025}. \citet{Notari2024}, \citet{Huang2025}, \citet{Ormondroyd2025}, \citet{Gialamas2026}, \citet{Watkins2026} and \citet{Holme2026} freed or tested this step, or left out the near supernovae, and found the preference weakened. \citet{Zhong2025} found that distant supernovae alone lower the evidence for change in all their data combinations. \citet{Efstathiou2026} sees no compelling case for change at present.
+\item On 22 December 2026 \citet{Kamadan2026a,Kamadan2026b,Kamadan2026c} published three notes on the same step: its size in DES-Dovekie ($0.035\pm0.012$\,mag), a difference of $0.034\pm0.008$\,mag for the same supernovae in DES-Dovekie and Pantheon+, and a comparison of models with and without it. We come back to the last one in Section~\ref{sec:split}. \citet{Tiwari2026} showed that leaving out 8 well-chosen supernovae, ordinary nearby ones, brings the preference with DES-Dovekie below $2\sigma$.
+\item Predictive tests exist too. \citet{Karim2026} left out one block of redshift at a time: one DESI point at $z=0.706$ prefers change, while the scores of the supernova lists are consistent with zero. \citet{Kim2026} turned the DESI data into e-values. \citet{Dinda2025} compared DESI with supernovae without any calibration.
+\end{itemize}
+So neither the idea nor the direction of the answer is new. What we add is narrow: a single score in which DESI DR2 and the CMB predict all supernovae under both models, a rule and a power calculation written before the score was computed, DES joined to Pantheon+ survey by survey, and an account of the parts of the number, so that it is not read as more than it is.
+
+\section{Data and likelihood}\label{sec:data}
+\paragraph{Data.} The sound-wave distances are the 13 numbers of DESI DR2 with their covariance. The CMB enters as a Gaussian prior on the acoustic scale $\theta_*$ and the densities $\omega_{\rm b}$ and $\omega_{\rm bc}$ from Planck PR4, ACT DR6 and SPT-3G \citep{Lodha2026}; as a variant we use DESI's own prior on the same three numbers (their equations A1 and A2). The supernovae are the 1,623 of the DES camera in DES-Dovekie \citep{Popovic2025a,Popovic2025b} and all 1,387 light curves of Pantheon+ \citep{Scolnic2022,Brout2022} with $z>0.01$ that are not from DES. We use the published covariances with their statistical and systematic parts. No covariance between the two lists is published; we use none and test this in Section~\ref{sec:doubts}. Each survey code of the lists (IDSURVEY; 1 for DES, 19 in Pantheon+) has its own free zero point with a flat prior.
+
+\paragraph{Models.} Both are flat, with one neutrino of 0.06\,eV and $N_{\rm eff}=3.044$. Dark energy is constant, or follows $w(a)=w_0+w_a(1-a)$ \citep{Chevallier2001,Linder2003} with DESI's flat priors $-3<w_0<1$, $-3<w_a<2$, $w_0+w_a<0$.
+
+\paragraph{Programs.} Two programs were written before the score was computed. They share no code: one samples the posterior and compresses the supernovae on 61 distance nodes, the other uses a grid with a Laplace integral and no compression. A third program was written afterwards for a critical check, with its own distances and integrals and nothing taken from the first two. Its distances agree with CAMB \citep{Lewis2000} to $10^{-7}$.
+
+\begin{table}[t]\centering\small
+\caption{Published numbers recovered by the programs: fall of $\chi^2$ from \lcdm{} to \wwa{} and its significance for two parameters. Published values from \citet[their Table VI]{DESI2025} and \citet[their Table III]{Lodha2026}. ``Prior'' means the acoustic prior on three numbers, not the full CMB.}\label{tab:pub}
+\begin{tabular}{lcccc}\toprule
+Data & published & first program & third program & our significance\\\midrule
+DESI & 4.7 ($1.7\sigma$) & \V{P1.0} & \V{P.0} & \V{P1s.0}$\sigma$\\
+DESI + DESI's prior & 8.0 ($2.4\sigma$) & \V{P1.d0} & \V{P.d0} & \V{P1s.d0}$\sigma$\\
+DESI + new prior & 5.6 ($1.88\sigma$) & \V{P1.s0} & \V{P.s0} & \V{P1s.s0}$\sigma$\\
+DESI + new prior + Union3.1 & 8.4 ($2.43\sigma$) & \V{P1.su} & -- & \V{P1s.su}$\sigma$\\
+DESI + Pantheon+ & 4.9 ($1.7\sigma$) & \V{P1.pp} & \V{P.pp} & \V{P1s.pp}$\sigma$\\
+DESI + Union3 & 10.1 ($2.7\sigma$) & \V{P1.un3} & \V{P.un3} & \V{P1s.un3}$\sigma$\\
+DESI + DES five-year & 13.6 ($3.3\sigma$) & \V{P1.des5} & \V{P.des5} & \V{P1s.des5}$\sigma$\\\midrule
+\multicolumn{5}{l}{\emph{Not recovered: published with the full CMB, ours with DESI's prior only}}\\
+DESI + CMB + Pantheon+ & 10.7 ($2.8\sigma$) & \V{P1.dpp} & \V{P.dpp} & \V{P1s.dpp}$\sigma$\\
+DESI + CMB + Union3 & 17.4 ($3.8\sigma$) & \V{P1.dun3} & \V{P.dun3} & \V{P1s.dun3}$\sigma$\\
+DESI + CMB + DES five-year & 21.0 ($4.2\sigma$) & \V{P1.ddes5} & \V{P.ddes5} & \V{P1s.ddes5}$\sigma$\\\bottomrule
+\end{tabular}\end{table}
+
+\paragraph{What comes back and what does not.} Table~\ref{tab:pub} lists the published numbers that the programs recover. The three best-known significances do not come back: for DESI's 2.8, 3.8 and $4.2\sigma$ we find \V{P1s.dpp}, \V{P1s.dun3} and $\V{P1s.ddes5}\sigma$, because our CMB is a prior on three numbers and not the full likelihood. Without supernovae, DESI itself finds a fall of $\chi^2$ of 8.0 with this prior, 9.7 with the full CMB without lensing and 12.5 with lensing, so CMB lensing is 2.8 of the 4.5 missing units and the rest comes from the spectra. We can imitate the full CMB by a narrower prior on $\omega_{\rm bc}$ that returns the four falls of $\chi^2$ (\V{full.a}, \V{full.p}, \V{full.u} and \V{full.d} against 12.5, 10.7, 17.4 and 21.0). With it the score below becomes \V{fullS} instead of \V{S3.A}. This is an imitation, not the real likelihood; it only suggests that the sign is not made by the short form of the CMB.
+
+\section{The score, fixed beforehand}\label{sec:rule}
+The number is
+\begin{equation}
+\lnB=\ln\frac{p({\rm SN}\,|\,{\rm BAO,CMB};\,w_0w_a{\rm CDM})}{p({\rm SN}\,|\,{\rm BAO,CMB};\,\Lambda{\rm CDM})},\qquad p({\rm SN}\,|\,{\rm BAO,CMB};M)=\int\! \mathcal{L}_{\rm SN}(\theta)\,p(\theta\,|\,{\rm BAO,CMB},M)\,{\rm d}\theta .\label{eq:b}
+\end{equation}
+Negative values favour a constant. This is a partial Bayes factor \citep{OHagan1995}: DESI and the CMB set the parameters of both models, and the supernovae are the new data. Because \lcdm{} is one point of \wwa{}, $B$ is also the density of the posterior at $(-1,0)$ before the supernovae divided by the density after them \citep{Dickey1971}. The zero points have the same flat prior in both models, so their volume cancels.
+
+The rule was fixed on 24 December 2026 at 00:11 local time, before any \lnB{} with free zero points had been computed; its text and the hashes of the programs are in the release. (The time is our own record; nobody else holds it.) We speak of a verdict if $|\lnB|\ge2.30$, or 10 to 1. We call it firm if the two programs agree to 0.3 and if six variants keep the sign with $|\lnB|\ge1$: (a) DESI's CMB prior, (b) Pantheon+ with the corrected masses of nearby host galaxies of \citet{Hoyt2026}, (c) the superseded DES five-year distances \citep{DES2024} instead of Dovekie, (d) no space-telescope codes, (e) Pantheon+ alone with its own DES supernovae, (f) narrower priors.
+
+The test was not blind in every respect. We knew the scores of the lists as published ($+0.34$ for DES-Dovekie, $-1.17$ for Pantheon+, from an early comparison of the two programs; the final values are in Figure~\ref{fig:choices}) and the literature above, so a value on the constant side was to be expected for DES. The power was computed from the covariances only, with the magnitudes blanked out. If dark energy is constant, $\lnB\le-2.3$ comes in \V{pw.c.lo}\% of cases and $\ge+2.3$ in \V{pw.c.hi}\%. If it changes as DESI and the CMB prefer, these are \V{pw.w.lo}\% and \V{pw.w.hi}\%. The median for a constant is \V{pw.c.med}, and only 2.5\% of such cases lie below \V{pw.c.min}. A value near $-3$ is therefore about as much as a perfectly constant universe can give.
+
+\begin{figure}[t]\centering
+\begin{minipage}[t]{0.545\textwidth}\centering\includegraphics[width=\textwidth]{fig_plane.pdf}
+\caption{Regions of 68 and 95\% in the plane of $w_0$ and $w_a$. The supernovae with free zero points pull DESI + CMB towards the constant, but a weak change stays inside.}\label{fig:plane}\end{minipage}\hfill
+\begin{minipage}[t]{0.435\textwidth}\centering\includegraphics[width=\textwidth]{fig_mocks.pdf}
+\caption{The score in 3,000 mock universes with constant dark energy and 3,000 with a change drawn from DESI + CMB. Line: the real supernovae. Grey: no verdict.}\label{fig:mocks}\end{minipage}\end{figure}
+
+\section{The number and its parts}\label{sec:number}
+The first program gives $\lnB=\V{S1.A}$, the second \V{S2.A}, the third \V{S3.A}. The six variants give \V{S1d.A}, \V{S1.Hoyt}, \V{S1.old}, \V{S1.nohst}, \V{S1.ppcode} and \V{S1.narrow}; (c) just reaches 10 to 1, and (e) is weak. By the rule this is a firm verdict on the side of the constant. The number should never be quoted without its parts:
+
+\emph{Best fits, \V{fitpart}.} Half the change of the best-fit $\chi^2$ difference. Without supernovae \wwa{} is better by \V{dc3.0} (\V{Ps.s0}$\sigma$), with them by \V{dc3.A} (\V{sg3.A}$\sigma$). For the supernovae alone, the best \lcdm{} model of DESI + CMB has $\chi^2=\V{chi.const}$ and their best \wwa{} model, $(-0.55,-1.27)$, has \V{chi.change}, for 2,990 degrees of freedom; the smallest value that any \wwa{} model reaches is \V{chi.min}. In absolute terms both describe the supernovae acceptably. Relative to each other, the centre of what DESI and the CMB prefer is worse by 25.5 (Figures~\ref{fig:plane} and~\ref{fig:res}). Behind this is a simple agreement: for a constant dark energy the supernovae alone, with their 20 free zero points, give a matter density of $\V{om.sn}\pm\V{om.sne}$, and DESI + CMB predict \V{om.pri}.
+
+\emph{Width, \V{widthpart}.} The changing model spreads its prediction over a wide range of distances and pays for it. This is the usual price of freedom in a Bayes factor, and it depends on the priors. With DESI's wide priors even DESI + CMB alone, whose best fit prefers change at \V{Ps.s0}$\sigma$, have $\lnB=\V{lnB0}$; with the supernovae the sum is \V{lnBtot}.
+
+\emph{One at a time, $\V{loo}\pm\V{looe}$.} The sum over all light curves when each is predicted from DESI, the CMB and all other supernovae. The error is the scatter of the single terms. This version hardly feels the priors, and it is only a weak preference.
+
+\emph{Priors.} With $w_0$ within $\pm0.25$ of $-1$ and $|w_a|<1$ we get \V{S3.box2}; with $\pm0.1$ and $0.4$, \V{S3.box3}. If phantom dark energy is forbidden ($w_0\ge-1$ and $w_0+w_a\ge-1$) the score is \V{S3.noph}: the supernovae then say nothing either way.
+
+\emph{A weak change.} The best fit to everything together, $(-0.90,-0.34)$, is worse than the constant by 0.75 in $\chi^2$ for the supernovae and better by 2.0 when DESI and the CMB are counted. In mock universes with exactly this change the median score is \V{M.weak.med}, and \V{M.weak.neg}\% of the scores are negative. A negative \lnB{} is thus no argument against a weak change. The best fits that already include supernovae are also only 2.0 to 5.0 units of $\chi^2$ worse than the constant here.
+
+As odds, \V{S1.A} is 22 to 1, made of 6 to 1 from the fits and 3.7 to 1 from the width. None of these is the probability that dark energy is constant. With the supernovae included we find $w_0=\V{J.w0c}\pm\V{J.e0c}$ and $w_a=\V{J.wac}\pm\V{J.eac}$.
+
+\begin{figure}[t]\centering\includegraphics[width=0.93\textwidth]{fig_residuals.pdf}
+\caption{Four surveys, each compared only with itself: means of the supernovae in steps of redshift, relative to the best \lcdm{} model of DESI + CMB. In each panel every curve has its own best zero point. Errors are from the full covariance and are correlated. The two Pan-STARRS codes are joined here, which was decided after the opening (Section~\ref{sec:split}). SNLS leans the other way.}\label{fig:res}\end{figure}
+
+\section{What was split: survey codes, not telescopes}\label{sec:split}
+Our rule speaks of telescopes. What it splits are the survey codes of the lists, and we noticed the difference only after the opening. Foundation ($z<0.1$) and the Pan-STARRS deep fields were observed with the same telescope and camera \citep{Foley2018,Jones2019}. The CfA programmes carry six codes, KAIT two and Hubble three, while the code LOWZ/JRK07 is a collection. With codes joined by telescope there are 11 zero points and
+\[\lnB=\V{T3.A}\quad\mbox{(20 survey codes, frozen: \V{S3.A} in the same program).}\]
+The frozen number stays the main one. The second one matters for the reading. By code, DES alone gives \V{S1.des} and everything else only \V{S1.rest}, as if one camera made the result. By telescope everything else gives \V{T3.rest}, and Pan-STARRS alone, near and distant with one camera, \V{S3.PSF} (442 light curves). Two cameras say the same, though both lists share the kind of light-curve model and of selection simulation. The price is that a calibration step between Foundation and the deep fields counts again.
+
+Inside DES, a zero point for each of the five seasons brings the whole set to \V{D.season}, one for each field to \V{D.field}, one for each season and group of fields to \V{D.both}. A free step at $z=0.5$ gives \V{D.half}. Leaving out one season gives \V{no.season.lo} to \V{no.season.hi}. The strength of DES comes from its nearer supernovae: only 206 lie below $z=0.3$, and without them DES alone gives \V{D.z3}.
+
+\paragraph{Where the usual preference sits.} DES-Dovekie as published, with one zero point, gives $\lnB=\V{U.Dov.one}$. One free step between near and distant supernovae is enough to bring it to \V{U.Dov.step}, and freeing all codes changes nothing more (\V{U.Dov.code}). The corresponding values for Pantheon+ are \V{U.PP.one}, \V{U.PP.step} and \V{U.PP.code}. If dark energy is constant, the near supernovae of DES-Dovekie are too faint against the distant ones by $\V{step.dov.c}\pm\V{step.dov.ce}$ thousandths of a magnitude (mmag); in the changing model it is $\V{step.dov.w}\pm\V{step.dov.we}$. In Pantheon+ the constant needs $\V{step.pp.c}\pm\V{step.pp.ce}$. An additional error of 5\,mmag on this step is enough to turn the published DES-Dovekie score negative (\V{tie5}), and 20\,mmag bring it to \V{tie20}. We do not know which side is right, and our score does not judge it.
+
+For DES-Dovekie with one free step the answer was already in the literature. The evidences in Table~I of \citet{Kamadan2026c} differ by $-1.7-2.4=-4.1$ between \wwa{} and \lcdm{} when both have the step (with a Gaussian prior of 0.05\,mag on it). This counts DESI and the CMB as well. Our sum for the same case and a similar CMB prior is $\V{lnB0d}\V{S3d.step}=\V{kamsum}$.
+
+\begin{figure}[t]\centering\includegraphics[width=0.80\textwidth]{fig_choices.pdf}
+\caption{The score for all choices of data, split, prior and selection correction. Filled: named in the frozen rule. Open: made after the opening. Grey band: no verdict under the rule. The scores with one zero point per list were named in the rule as information, not as part of the test. Values are those of the first program where it computed them, otherwise those of the third; where both exist they agree to 0.02.}\label{fig:choices}\end{figure}
+
+\section{What could be wrong}\label{sec:doubts}
+\paragraph{The selection correction of DES is the main caveat.} Near the limit of a survey the fainter supernovae are missed. The lists correct for this with simulations. In DES the mean correction grows from \V{C.z2}\,mag at $z=0.2$ to \V{C.z10}\,mag at $z=1.0$. This is as large as the effect we look for: over the same range the best \wwa{} and \lcdm{} models of DESI + CMB differ by \V{sig.z10}\,mag. With the correction of DES switched off, DES alone gives \V{C.des0} and all supernovae \V{C.all0} (by telescope \V{C.tel0}). With half of it the values are \V{C.des5} and \V{C.all5}, with one and a half times \V{C.des15} and \V{C.all15}. With the corrections of both lists off, the score is \V{C.both} by code and \V{C.bothT} by telescope. No correction at all is not a realistic case, since the losses are real. \citet{Holme2026} fitted the strength of the correction to the DES-Dovekie data and found $0.86\pm0.21$ of the simulated one. For a strength of 0.75 our score is \V{C.all75}; if the strength is fitted with an uncertainty of 40\%, it is \V{C.fit}. The simulations also assume a cosmology. If this shrinks a real change by 3 to 20\%, the score lies between \V{C.cos.lo} and \V{C.cos.hi}.
+
+\paragraph{Supernovae counted twice.} The 3,010 light curves belong to 2,882 different supernovae. Within Pantheon+, \V{n.pairs} pairs of light curves are the same event seen by two surveys; its covariance links them (median correlation \V{n.rho}). Four more supernovae are in both lists. With each supernova used once the score is \V{S3.once}. If we borrow a covariance between the two lists from Pantheon+, which contains part of the DES supernovae, the score becomes \V{cov.lo} to \V{cov.hi}, so leaving it out does not make the sign.
+
+\paragraph{Mock universes.} Table~\ref{tab:mocks} shows 3,000 mock sets of supernovae for each of several truths; DESI and the CMB are kept as observed. A constant dark energy gives the observed score or less in \V{M.const.lo}\% of cases, so the real supernovae are ordinary for it. A change drawn from DESI + CMB does so in \V{M.spread.lo}\%. (The first program, with 2,000 sets, has \V{mock1.const}\% and \V{mock1.change}\%.) For the best fits that already include supernovae it is between \V{M.mDes.lo} and \V{M.mPP.lo}\%, for the weak change \V{M.weak.lo}\%.
+
+\begin{table}[t]\centering\small
+\caption{Mock universes (third program, 3,000 each): the median score, the share at or below the observed score, and the share that would have favoured change at 10 to 1. The split by telescope was made after the opening.}\label{tab:mocks}
+\begin{tabular}{lrrrrrr}\toprule
+ & \multicolumn{3}{c}{20 survey codes (observed \V{S3.A})} & \multicolumn{3}{c}{11 telescopes (observed \V{T3.A})}\\
+Truth $(w_0,w_a)$ & median & $\le$ obs. & $\ge+2.3$ & median & $\le$ obs. & $\ge+2.3$\\\midrule
+constant, spread of DESI + CMB & \V{M.const.med} & \V{M.const.lo}\% & \V{M.const.hi}\% & \V{MT.const.med} & \V{MT.const.lo}\% & \V{MT.const.hi}\%\\
+changing, spread of DESI + CMB & \V{M.spread.med} & \V{M.spread.lo}\% & \V{M.spread.hi}\% & \V{MT.spread.med} & \V{MT.spread.lo}\% & \V{MT.spread.hi}\%\\
+$(-0.55,-1.27)$, best fit of DESI + CMB & \V{M.centre.med} & \V{M.centre.lo}\% & \V{M.centre.hi}\% & \V{MT.centre.med} & \V{MT.centre.lo}\% & \V{MT.centre.hi}\%\\
+$(-0.75,-0.86)$, published with DES five-year & \V{M.mDes.med} & \V{M.mDes.lo}\% & \V{M.mDes.hi}\% & \V{MT.mDes.med} & \V{MT.mDes.lo}\% & \V{MT.mDes.hi}\%\\
+$(-0.84,-0.62)$, published with Pantheon+ & \V{M.mPP.med} & \V{M.mPP.lo}\% & \V{M.mPP.hi}\% & \V{MT.mPP.med} & \V{MT.mPP.lo}\% & \V{MT.mPP.hi}\%\\
+$(-0.84,-0.54)$, our fit with DES-Dovekie & \V{M.mDov.med} & \V{M.mDov.lo}\% & \V{M.mDov.hi}\% & \V{MT.mDov.med} & \V{MT.mDov.lo}\% & \V{MT.mDov.hi}\%\\
+$(-0.90,-0.34)$, weak change & \V{M.weak.med} & \V{M.weak.lo}\% & \V{M.weak.hi}\% & \V{MT.weak.med} & \V{MT.weak.lo}\% & \V{MT.weak.hi}\%\\\midrule
+\multicolumn{7}{l}{\emph{Constant, but nearby supernovae 0.04\,mag too faint}}\\
+free zero points & \V{Jm.code} & & \V{J.code}\% & \V{Jm.tel} & & \V{J.tel}\%\\
+DES-Dovekie list with one zero point & \V{Jm.usual} & & \V{J.usual}\% & & & \\\bottomrule
+\end{tabular}\end{table}
+
+\paragraph{Calibration.} The last lines of Table~\ref{tab:mocks} show what the split is for. If all nearby supernovae of a constant universe are 0.04\,mag too faint, the usual list with one zero point declares a changing dark energy at 10 to 1 in \V{J.usual}\% of cases, the list split by code in \V{J.code}\%, and the list split by telescope in \V{J.tel}\%, because there Foundation is tied to the deep fields. Free zero points do not protect against a drift inside a survey. To push the score to $+2.3$, the magnitudes of all surveys would have to hide a common drift of about 0.1\,mag per unit of $\ln(1+z)$.
+
+\section{What it means, and what will decide}
+Supernovae that are not compared across surveys give no reason to ask for a changing dark energy. They disfavour the strong change at the centre of what DESI and the CMB prefer without them.
+
+This does not mean that dark energy is constant. A weak change fits as well. It does not mean that the step in the published lists is wrong: if that step is right, the lists as published are close to neutral in this score (\V{S1.pubDov} for DES-Dovekie, \V{S1.pubUU} for Union3.1, \V{S1.pubPP} for Pantheon+; the older Union3 gives \V{S1.pubU} and the superseded DES five-year list \V{S1.pubDes}). It says nothing against the preference inside DESI and the CMB, which is the input here. The published fits that include supernovae have already left the centre that we disfavour, and against them the score decides nothing. Other forms of change were not tested.
+
+Three things can decide. The first is one camera for near and distant supernovae: the survey of the Rubin Observatory, and the DEBASS programme, which observes nearby supernovae with the camera of DES \citep{Sherman2025,Acevedo2025}. The second is Unite, 2,884 supernovae of Pantheon+ and DES in one analysis; its tables are announced for the time of acceptance, and the same score can then be computed with the rule unchanged. The third is a common calibration of independent near and distant samples, as in LEMAITRE \citep{Regnault2026}. As long as 0.04\,mag can decide between two pictures of the universe, a better tie between surveys may be worth more than additional supernovae.
+
+\section{What went wrong or changed on the way}
+\begin{itemize}\setlength{\itemsep}{0pt}
+\item We called the split ``telescope by telescope''. It is by survey code. The frozen rule still has the old words.
+\item Our first summary quoted ``22 to 1'' without its parts and said that DES carries the result. The first is true but misleading; the second is made by the split.
+\item Our first search found no earlier work with a free zero point for every survey. \citet{Brownsberger2021} did exactly that, and \citet{Jones2019} used a single telescope. Both were missed at first.
+\item We counted light curves as supernovae. The 3,010 are 2,882.
+\item We blamed CMB lensing alone for the three significances that do not come back. It is 2.8 of 4.5 units.
+\item A first test of the covariance between the lists failed, because the borrowed matrix is not a valid one. We had to cap its correlations, at values between 0.6 and 0.97; this gives the range quoted above.
+\item The title of the rule gives 00:30 as the time; the hash file, written at 00:11, is right.
+\item The three programs were written with the same AI system (see the acknowledgements). They share no code, but they are not independent in the way two research groups are. Nobody outside has checked this work yet.
+\end{itemize}
+The search for earlier work was repeated on 24 December 2026 in arXiv (titles and abstracts), in the descriptions of public data deposits (DataCite) and on GitHub. The papers in the closest deposits were opened and compared, not all of them read in full. We may still have missed something.
+
+\section*{Data and programs}
+All inputs are public: the DESI and supernova likelihood files of the Cobaya project (\url{https://github.com/CobayaSampler}), the DES release (\url{https://github.com/des-science/DES-SN5YR}), the host-mass correction by T.~Hoyt (\url{https://github.com/tjhoyt/panplus_CorrectedLowZ}) and Union3.1 (\url{https://github.com/rubind/union3}). The release that accompanies this paper contains the three programs, the frozen rule with its hashes, all outputs, tables of every score, a list of the 3,010 light curves with a number for each supernova, a script that fetches the inputs and a script that compares every number of this text with the outputs. It also contains the supernova likelihood with free zero points compressed on 33 distance nodes, with which any other model of dark energy can be tested in a few lines.
+
+\section*{Acknowledgements}
+\small
+This research used data obtained with the Dark Energy Spectroscopic Instrument (DESI). DESI construction and operations is managed by the Lawrence Berkeley National Laboratory. This material is based upon work supported by the U.S. Department of Energy, Office of Science, Office of High-Energy Physics, under Contract No. DE--AC02--05CH11231, and by the National Energy Research Scientific Computing Center, a DOE Office of Science User Facility under the same contract. Additional support for DESI was provided by the U.S. National Science Foundation (NSF), Division of Astronomical Sciences under Contract No. AST-0950945 to the NSF's National Optical-Infrared Astronomy Research Laboratory; the Science and Technology Facilities Council of the United Kingdom; the Gordon and Betty Moore Foundation; the Heising-Simons Foundation; the French Alternative Energies and Atomic Energy Commission (CEA); the National Council of Humanities, Science and Technology of Mexico (CONAHCYT); the Ministry of Science and Innovation of Spain (MICINN), and by the DESI Member Institutions: \url{https://www.desi.lbl.gov/collaborating-institutions}. The DESI collaboration is honored to be permitted to conduct scientific research on I'oligam Du'ag (Kitt Peak), a mountain with particular significance to the Tohono O'odham Nation. Any opinions, findings, and conclusions or recommendations expressed in this material are those of the author(s) and do not necessarily reflect the views of the U.S. National Science Foundation, the U.S. Department of Energy, or any of the listed funding agencies.
+
+This project used public archival data from the Dark Energy Survey (DES). Funding for the DES Projects has been provided by the U.S. Department of Energy, the U.S. National Science Foundation, the Ministry of Science and Education of Spain, the Science and Technology Facilities Council of the United Kingdom, the Higher Education Funding Council for England, the National Center for Supercomputing Applications at the University of Illinois at Urbana--Champaign, the Kavli Institute of Cosmological Physics at the University of Chicago, the Center for Cosmology and Astro-Particle Physics at the Ohio State University, the Mitchell Institute for Fundamental Physics and Astronomy at Texas A\&M University, Financiadora de Estudos e Projetos, Funda\c{c}\~ao Carlos Chagas Filho de Amparo \`a Pesquisa do Estado do Rio de Janeiro, Conselho Nacional de Desenvolvimento Cient\'ifico e Tecnol\'ogico and the Minist\'erio da Ci\^encia, Tecnologia e Inova\c{c}\~ao, the Deutsche Forschungsgemeinschaft and the Collaborating Institutions in the Dark Energy Survey. The Collaborating Institutions are Argonne National Laboratory, the University of California at Santa Cruz, the University of Cambridge, Centro de Investigaciones En\'ergeticas, Medioambientales y Tecnol\'ogicas--Madrid, the University of Chicago, University College London, the DES-Brazil Consortium, the University of Edinburgh, the Eidgen\"ossische Technische Hochschule (ETH) Z\"urich, Fermi National Accelerator Laboratory, the University of Illinois at Urbana-Champaign, the Institut de Ci\`encies de l'Espai (IEEC/CSIC), the Institut de F\'isica d'Altes Energies, Lawrence Berkeley National Laboratory, the Ludwig-Maximilians Universit\"at M\"unchen and the associated Excellence Cluster Universe, the University of Michigan, the National Optical Astronomy Observatory, the University of Nottingham, The Ohio State University, the OzDES Membership Consortium, the University of Pennsylvania, the University of Portsmouth, SLAC National Accelerator Laboratory, Stanford University, the University of Sussex, and Texas A\&M University. Based in part on observations at Cerro Tololo Inter-American Observatory, National Optical Astronomy Observatory, which is operated by the Association of Universities for Research in Astronomy (AURA) under a cooperative agreement with the National Science Foundation.
+
+This work uses the public data of Pantheon+ \citep{Scolnic2022,Brout2022} and of the surveys collected in it, and the Union3 and Union3.1 releases. We thank all teams for making their data public.
+
+The work was done with the help of Claude (Anthropic), an AI system, which carried out the literature searches, wrote the three programs, ran the checks, and made the figures and the draft of the text, under the author's direction. The author is responsible for the content.
+
+\begin{thebibliography}{}\setlength{\itemsep}{0pt}\small
+\bibitem[Acevedo et~al.(2025)]{Acevedo2025} Acevedo, M., Sherman, N. F., Brout, D., et~al. 2025, The Dark Energy Bedrock All-Sky Supernova Program: Cross Calibration, Simulations, and Cosmology Forecasts, arXiv:2508.10877
+\bibitem[Brout et~al.(2022)]{Brout2022} Brout, D., Scolnic, D., Popovic, B., et~al. 2022, ApJ, 938, 110 (arXiv:2202.04077)
+\bibitem[Brownsberger et~al.(2021)]{Brownsberger2021} Brownsberger, S., Brout, D., Scolnic, D., Stubbs, C. W., \& Riess, A. G. 2021, The Pantheon+ Analysis: Dependence of Cosmological Constraints on Photometric-Zeropoint Uncertainties of Supernova Surveys, arXiv:2110.03486
+\bibitem[Camilleri et~al.(2026)]{Camilleri2026} Camilleri, R., Lee, J., Davis, T. M., et~al. 2026, Supernovae Unite: Combining Pantheon+ and DES-SN5YR, arXiv:2609.05053
+\bibitem[Chevallier \& Polarski(2001)]{Chevallier2001} Chevallier, M., \& Polarski, D. 2001, Int. J. Mod. Phys. D, 10, 213
+\bibitem[DES Collaboration(2024)]{DES2024} DES Collaboration: Abbott, T. M. C., Acevedo, M., et~al. 2024, ApJL, 973, L14 (arXiv:2401.02929)
+\bibitem[DESI Collaboration(2025)]{DESI2025} DESI Collaboration: Abdul-Karim, M., Aguilar, J., et~al. 2025, DESI DR2 Results II: Measurements of Baryon Acoustic Oscillations and Cosmological Constraints, arXiv:2503.14738
+\bibitem[Dickey(1971)]{Dickey1971} Dickey, J. M. 1971, Ann. Math. Stat., 42, 204
+\bibitem[Dinda et~al.(2025)]{Dinda2025} Dinda, B. R., Maartens, R., \& Clarkson, C. 2025, Calibration-independent consistency test of DESI DR2 BAO and SNIa, arXiv:2509.19899
+\bibitem[Efstathiou(2025)]{Efstathiou2025} Efstathiou, G. 2025, MNRAS, 538, 875 (arXiv:2408.07175)
+\bibitem[Efstathiou(2026)]{Efstathiou2026} Efstathiou, G. 2026, A precise test of the \lcdm{} cosmology with baryon acoustic oscillations and supernovae, arXiv:2611.37391
+\bibitem[Foley et~al.(2018)]{Foley2018} Foley, R. J., Scolnic, D., Rest, A., et~al. 2018, MNRAS, 475, 193 (arXiv:1711.02474)
+\bibitem[Gialamas(2026)]{Gialamas2026} Gialamas, I. D. 2026, Evolving dark energy after DESI: Nearby supernovae and an AdS future, arXiv:2611.40843
+\bibitem[Holme \& Appleby(2026)]{Holme2026} Holme, S., \& Appleby, S. 2026, How Supernova Modeling Choices Project onto Cosmological Parameters, arXiv:2612.06929
+\bibitem[Hoyt et~al.(2026)]{Hoyt2026} Hoyt, T. J., Rubin, D., Aldering, G., et~al. 2026, Union3.1: Reducing Systematics in Supernova Cosmology with Self-consistent Measurements of Host Galaxy Properties for 2000 Type Ia Supernovae, arXiv:2601.19424
+\bibitem[Huang et~al.(2025)]{Huang2025} Huang, L., Cai, R.-G., \& Wang, S.-J. 2025, The DESI DR1/DR2 evidence for dynamical dark energy is biased by low-redshift supernovae, arXiv:2502.04212
+\bibitem[Jones et~al.(2019)]{Jones2019} Jones, D. O., Scolnic, D. M., Foley, R. J., et~al. 2019, ApJ, 881, 19 (arXiv:1811.09286)
+\bibitem[Kamadan(2026a)]{Kamadan2026a} Kamadan, M. 2026a, Tracing the DESI DR2 preference for evolving dark energy to its sources: one BAO bin and the low-redshift supernova anchor, Zenodo, doi:10.5281/zenodo.25531248
+\bibitem[Kamadan(2026b)]{Kamadan2026b} Kamadan, M. 2026b, Same supernovae, different distances: a 0.034 mag low-redshift calibration difference between DES-Dovekie and Pantheon+ carries the DES evidence for evolving dark energy, Zenodo, doi:10.5281/zenodo.25534584
+\bibitem[Kamadan(2026c)]{Kamadan2026c} Kamadan, M. 2026c, Near or far? The DES supernova tension with DESI lies in the low-redshift anchor, not at $z>0.5$, Zenodo, doi:10.5281/zenodo.25536798
+\bibitem[Karim et~al.(2026)]{Karim2026} Karim, T., Speagle, J. S., \& Hlo\v{z}ek, R. 2026, Model Predictive Scoring Shows Specific BAO Observations (not SNIa) Drives $w_0w_a$ Tension, arXiv:2609.04334
+\bibitem[Kim et~al.(2026)]{Kim2026} Kim, J., Mota, D. F., \& Tamosiunas, A. 2026, An E-value Reanalysis of DESI's Dynamical Dark Energy Signal, arXiv:2607.28918
+\bibitem[Lewis et~al.(2000)]{Lewis2000} Lewis, A., Challinor, A., \& Lasenby, A. 2000, ApJ, 538, 473
+\bibitem[Linder(2003)]{Linder2003} Linder, E. V. 2003, Phys. Rev. Lett., 90, 091301
+\bibitem[Lodha et~al.(2026)]{Lodha2026} Lodha, K., Jiang, J.-Q., Mukherjee, P., et~al. 2026, Acoustic Priors from the Latest Cosmic Microwave Background Data, arXiv:2611.33334
+\bibitem[Notari et~al.(2024)]{Notari2024} Notari, A., Redi, M., \& Tesi, A. 2024, BAO vs.\ SN evidence for evolving dark energy, arXiv:2411.11685
+\bibitem[O'Hagan(1995)]{OHagan1995} O'Hagan, A. 1995, J. R. Stat. Soc. B, 57, 99
+\bibitem[Ormondroyd et~al.(2025)]{Ormondroyd2025} Ormondroyd, A. N., Handley, W. J., Hobson, M. P., Lasenby, A. N., \& Yallup, D. 2025, Dynamic or Systematic? Bayesian model selection between dark energy and supernova biases, arXiv:2509.13220
+\bibitem[Popovic et~al.(2025a)]{Popovic2025a} Popovic, B., Kenworthy, W. D., Ginolin, M., et~al. 2025a, A Reassessment of the Pantheon+ and DES 5YR Calibration Uncertainties: Dovekie, arXiv:2506.05471
+\bibitem[Popovic et~al.(2025b)]{Popovic2025b} Popovic, B., Shah, P., Kenworthy, W. D., et~al. 2025b, The Dark Energy Survey Supernova Program: A Reanalysis Of Cosmology Results And Evidence For Evolving Dark Energy With An Updated Type Ia Supernova Calibration, arXiv:2511.07517
+\bibitem[Regnault(2026)]{Regnault2026} Regnault, N. 2026, The LEMAITRE project: An Independent Probe of the $w-w_a$ Tension, arXiv:2611.26192
+\bibitem[Rubin et~al.(2025)]{Rubin2025} Rubin, D., Aldering, G., Betoule, M., et~al. 2025, ApJ, 986, 231 (arXiv:2311.12098)
+\bibitem[Scolnic et~al.(2022)]{Scolnic2022} Scolnic, D., Brout, D., Carr, A., et~al. 2022, ApJ, 938, 113 (arXiv:2112.03863)
+\bibitem[Sherman et~al.(2025)]{Sherman2025} Sherman, N. F., Acevedo, M., Brout, D., et~al. 2025, The Dark Energy Bedrock All-Sky Supernova Program: Motivation, Design, Implementation, and Preliminary Data Release, arXiv:2508.10878
+\bibitem[Tiwari(2026)]{Tiwari2026} Tiwari, L. 2026, Finite-Sample Robustness of the Evidence for Dynamical Dark Energy: How Many Supernovae Carry the DESI DR2 Signal?, Zenodo, doi:10.5281/zenodo.24889341
+\bibitem[Vincenzi et~al.(2025)]{Vincenzi2025} Vincenzi, M., Kessler, R., Shah, P., et~al. 2025, Comparing the DES-SN5YR and Pantheon+ SN cosmology analyses, arXiv:2501.06664
+\bibitem[Watkins et~al.(2026)]{Watkins2026} Watkins, R., Trueax, C., \& Feldman, H. A. 2026, Consistency of DES and DESI distances and the Standard Cosmological Model, arXiv:2606.18374
+\bibitem[Zhong \& Jain(2025)]{Zhong2025} Zhong, K., \& Jain, B. 2025, Tests of Evolving Dark Energy with Geometric Probes of the Late-Time Universe, arXiv:2509.26480
+\end{thebibliography}
+\end{document}

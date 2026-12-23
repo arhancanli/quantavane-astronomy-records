@@ -1,0 +1,27 @@
+target, full CMB: DESI+CMB dchi2 12.5, +Pantheon+ 10.7, +Union3 17.4, +DES five-year 21.0; w0 -0.42+-0.21 wa -1.75+-0.58; constant: matter 0.3027+-0.0036
+omega_bc 0.14208 +- 0.00122: dchi2 alone 8.5 +PP 7.9 +Un3 14.2 +DES5 18.3 | matter(constant) 0.3007 | w0 -0.43+-0.21 wa -1.72+-0.62 | S codes -3.94 real telescopes -4.73
+omega_bc 0.14208 +- 0.00080: dchi2 alone 11.6 +PP 10.0 +Un3 16.7 +DES5 20.2 | matter(constant) 0.3037 | w0 -0.41+-0.21 wa -1.77+-0.59 | S codes -4.31 real telescopes -5.19
+omega_bc 0.14250 +- 0.00100: dchi2 alone 11.5 +PP 9.7 +Un3 16.5 +DES5 20.0 | matter(constant) 0.3029 | w0 -0.39+-0.21 wa -1.85+-0.59 | S codes -4.44 real telescopes -5.33
+omega_bc 0.14280 +- 0.00100: dchi2 alone 12.7 +PP 10.4 +Un3 17.4 +DES5 20.8 | matter(constant) 0.3035 | w0 -0.37+-0.20 wa -1.92+-0.58 | S codes -4.66 real telescopes -5.59
+omega_bc 0.14300 +- 0.00100: dchi2 alone 13.6 +PP 10.9 +Un3 18.0 +DES5 21.3 | matter(constant) 0.3039 | w0 -0.36+-0.20 wa -1.96+-0.58 | S codes -4.81 real telescopes -5.77
+omega_bc 0.14280 +- 0.00070: dchi2 alone 16.8 +PP 13.4 +Un3 20.7 +DES5 23.4 | matter(constant) 0.3067 | w0 -0.36+-0.20 wa -1.98+-0.56 | S codes -5.04 real telescopes -6.04
+   kept nodes 8248 mean deviance 2666.60
+   kept nodes 27 mean deviance 2664.73
+LOO codes            sum of ln p(changing)-ln p(constant) over single supernovae: -1.67 +- 1.01 (n 3010)
+   kept nodes 6699 mean deviance 2681.56
+   kept nodes 27 mean deviance 2679.52
+LOO real telescopes  sum of ln p(changing)-ln p(constant) over single supernovae: -1.65 +- 0.70 (n 3010)
+GROUP LOO telescope  10: -0.79
+GROUP LOO telescope   1: -0.02
+GROUP LOO telescope   4: -0.05
+GROUP LOO telescope   5: -0.13
+GROUP LOO telescope  15: -0.47
+GROUP LOO telescope  18: -0.01
+GROUP LOO telescope  50: -0.05
+GROUP LOO telescope  51: -0.14
+GROUP LOO telescope  56: +0.03
+GROUP LOO telescope  61: +0.11
+GROUP LOO telescope 100: -0.03
+sum -1.55
+ln B(changing:constant), DESI flat box: DESI+CMB -1.78, + supernovae by code -4.90, real telescopes -5.57
+RESULT r4 done 88 s

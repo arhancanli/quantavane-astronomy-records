@@ -1,0 +1,38 @@
+data,truth,median_lnB,observed_lnB,share_at_or_below_observed,share_below_minus_2.3,share_above_plus_2.3
+20 codes,constant,-2.92,-3.12,0.3707,0.737,0.003
+20 codes,"changing, DESI+CMB spread",+15.00,-3.12,0.0113,0.031,0.856
+20 codes,"changing, DESI+CMB best -0.55 -1.27",+12.77,-3.12,0.0000,0.000,0.993
+20 codes,"changing, DESI -0.42 -1.75",+18.84,-3.12,0.0000,0.000,1.000
+20 codes,"changing, with Pantheon+ -0.84 -0.62",-1.47,-3.12,0.0693,0.280,0.053
+20 codes,"changing, with DES -0.75 -0.86",+0.71,-3.12,0.0077,0.055,0.279
+20 codes,"changing, with Dovekie -0.84 -0.54",-0.66,-3.12,0.0380,0.168,0.126
+11 telescopes,constant,-3.23,-3.79,0.1187,0.825,0.001
+11 telescopes,"changing, DESI+CMB spread",+21.94,-3.79,0.0010,0.031,0.889
+11 telescopes,"changing, DESI+CMB best -0.55 -1.27",+19.20,-3.79,0.0000,0.000,1.000
+11 telescopes,"changing, DESI -0.42 -1.75",+28.59,-3.79,0.0000,0.000,1.000
+11 telescopes,"changing, with Pantheon+ -0.84 -0.62",-1.05,-3.79,0.0050,0.230,0.104
+11 telescopes,"changing, with DES -0.75 -0.86",+2.09,-3.79,0.0003,0.027,0.476
+11 telescopes,"changing, with Dovekie -0.84 -0.54",-0.09,-3.79,0.0047,0.132,0.202
+"all but DES, by code",constant,-2.31,-1.31,0.7887,0.502,0.005
+"all but DES, by code","changing, DESI+CMB spread",+5.02,-1.31,0.0767,0.033,0.699
+"all but DES, by code","changing, DESI+CMB best -0.55 -1.27",+4.67,-1.31,0.0080,0.002,0.788
+"all but DES, by code","changing, DESI -0.42 -1.75",+7.23,-1.31,0.0003,0.000,0.931
+"all but DES, by code","changing, with Pantheon+ -0.84 -0.62",-1.14,-1.31,0.4600,0.187,0.056
+"all but DES, by code","changing, with DES -0.75 -0.86",+0.05,-1.31,0.2300,0.062,0.160
+"all but DES, by code","changing, with Dovekie -0.84 -0.54",-0.79,-1.31,0.3810,0.148,0.077
+"all but DES, by telescope",constant,-2.97,-3.00,0.4817,0.740,0.003
+"all but DES, by telescope","changing, DESI+CMB spread",+12.35,-3.00,0.0170,0.039,0.822
+"all but DES, by telescope","changing, DESI+CMB best -0.55 -1.27",+10.88,-3.00,0.0000,0.000,0.986
+"all but DES, by telescope","changing, DESI -0.42 -1.75",+17.31,-3.00,0.0000,0.000,0.999
+"all but DES, by telescope","changing, with Pantheon+ -0.84 -0.62",-0.97,-3.00,0.0787,0.210,0.096
+"all but DES, by telescope","changing, with DES -0.75 -0.86",+1.18,-3.00,0.0070,0.043,0.348
+"all but DES, by telescope","changing, with Dovekie -0.84 -0.54",-0.56,-3.00,0.0567,0.159,0.146
+20 codes,"changing, weak -0.90 -0.34",-1.99,-3.12,0.1443,0.408,0.030
+11 telescopes,"changing, weak -0.90 -0.34",-1.95,-3.79,0.0227,0.419,0.039
+with an added error,"constant; nearby +0.04, usual Dovekie list",+1.68,,,,0.425
+with an added error,"constant; nearby +0.04, 20 codes",-2.63,,,,0.007
+with an added error,"constant; nearby +0.04, 11 telescopes (Foundation against PS1)",-1.22,,,,0.085
+with an added error,"constant; drift +0.04 from z 0 to 1 in all telescopes, 20 codes",-2.76,,,,0.002
+with an added error,"constant; drift -0.04, 20 codes",-1.16,,,,0.094
+with an added error,"constant; drift -0.04 in DES only, 20 codes",-1.92,,,,0.049
+with an added error,"constant; drift -0.04, 11 telescopes",-1.52,,,,0.084
