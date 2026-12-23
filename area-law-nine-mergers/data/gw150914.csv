@@ -1,0 +1,10 @@
+step,start_ms,seconds_of_data,y_p05,y_p50,y_p95,share_with_growth
+"settings of this note: 10 Mf after our peak, 0.1 s",3.76,0.1,-0.366,0.107,0.599,0.641
+"published start, 3 ms after their peak",3.0,0.1,-0.287,0.182,0.610,0.739
+0.4 s of data after the start,3.0,0.4,-0.229,0.233,0.639,0.799
+prior flat in amplitude and final mass,3.0,0.4,-0.251,0.201,0.609,0.769
+one amplitude and phase for both detectors,3.0,0.4,-0.203,0.259,0.650,0.825
+"spins before in random directions, as published",3.0,0.4,-0.111,0.360,0.775,0.897
+"start 2.5 ms, chosen afterwards",2.5,0.4,0.000,0.471,0.850,0.950
+start 2.0 ms,2.0,0.4,-0.013,0.452,0.833,0.946
+start 3.5 ms,3.5,0.4,-0.230,0.229,0.690,0.792

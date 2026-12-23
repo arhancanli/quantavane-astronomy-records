@@ -1,0 +1,13 @@
+START Thu Dec 24 01:59:16 2026
+== GW250114_082203 ring loudness measured 22.6, area before: ln width 0.123
+  relativity                             ring 22.6: X 4.05 +- 1.25, above 1.64/2.33/3/4: 0.975/0.929/0.818/0.504, highest 8.81, 4.4 would be 0.3 scatters above the mean | share of growth: median 1.000, at or above .95/.97/.99/.999: 0.974/0.956/0.901/0.693
+  no growth spin 0, same height at peak  ring 11.6: X 1.50 +- 0.68, above 1.64/2.33/3/4: 0.439/0.099/0.007/0.001, highest 4.95, 4.4 would be 4.3 scatters above the mean | share of growth: median 0.953, at or above .95/.97/.99/.999: 0.519/0.381/0.194/0.037
+  no growth spin 0, same ring loudness   ring 22.6: X 1.61 +- 0.90, above 1.64/2.33/3/4: 0.507/0.211/0.055/0.003, highest 4.15, 4.4 would be 3.1 scatters above the mean | share of growth: median 0.952, at or above .95/.97/.99/.999: 0.512/0.380/0.204/0.049
+  no growth spin 0.3, same loudness      ring 22.6: X 0.99 +- 0.93, above 1.64/2.33/3/4: 0.219/0.080/0.022/0.001, highest 4.11, 4.4 would be 3.7 scatters above the mean | share of growth: median 0.838, at or above .95/.97/.99/.999: 0.205/0.146/0.068/0.013
+  no growth usual spin, same loudness    ring 22.6: X 0.82 +- 1.05, above 1.64/2.33/3/4: 0.204/0.068/0.022/0.004, highest 4.78, 4.4 would be 3.4 scatters above the mean | share of growth: median 0.806, at or above .95/.97/.99/.999: 0.180/0.106/0.050/0.011
+== GW150914 ring loudness measured 7.8, area before: ln width 0.184
+  relativity                             ring 7.8: X 1.63 +- 0.82, above 1.64/2.33/3/4: 0.465/0.166/0.049/0.007, highest 4.96, 4.4 would be 3.4 scatters above the mean | share of growth: median 0.950, at or above .95/.97/.99/.999: 0.502/0.393/0.191/0.043
+  no growth spin 0, same height at peak  ring 4.2: X 0.85 +- 0.53, above 1.64/2.33/3/4: 0.098/0.007/0.000/0.000, highest 2.57, 4.4 would be 6.7 scatters above the mean | share of growth: median 0.864, at or above .95/.97/.99/.999: 0.264/0.186/0.059/0.006
+  no growth spin 0, same ring loudness   ring 7.8: X 1.30 +- 0.72, above 1.64/2.33/3/4: 0.319/0.070/0.010/0.001, highest 4.30, 4.4 would be 4.3 scatters above the mean | share of growth: median 0.917, at or above .95/.97/.99/.999: 0.393/0.297/0.138/0.030
+  no growth spin 0.3, same loudness      ring 7.8: X 0.83 +- 0.75, above 1.64/2.33/3/4: 0.144/0.020/0.001/0.000, highest 3.10, 4.4 would be 4.7 scatters above the mean | share of growth: median 0.809, at or above .95/.97/.99/.999: 0.171/0.120/0.031/0.004
+  no growth usual spin, same loudness    ring 7.8: X 0.20 +- 0.85, above 1.64/2.33/3/4: 0.054/0.007/0.005/0.000, highest 3.38, 4.4 would be 4.9 scatters above the mean | share of growth: median 0.567, at or above .95/.97/.99/.999: 0.045/0.021/0.006/0.000

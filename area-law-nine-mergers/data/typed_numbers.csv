@@ -1,0 +1,73 @@
+number,times,where from,test
+0,3,"symbols: y = 0, y < 0, lowest spin of the prior",
+0,1,"Isi et al. 2021, lower end of the published range","'published: +60% [0,' in open(R+'data/logs/gw150914_source.txt').read()"
+0.1,2,seconds of ring data,'dur=.1' in open(R+'code/first/area.py').read() and '0.1' in W['gw250114_x']
+0.4,1,"seconds of ring data, longer window",'0.4' in W['gw250114_x']
+0.28,2,final spin of an ending without growth,"""'N3t':(0.,.28,'twin')"" in open(R+'code/second/calibrate.py').read()"
+0.69,1,final spin of relativity in the simulated endings (0.686),"""'N7t':(0.,.686,'twin')"" in open(R+'code/second/calibrate.py').read()"
+0.8,1,mass ratio of the simulated signals,"'bank_at(.8,0.)' in open(R+'code/second/calibrate.py').read()"
+0.5,1,milliseconds between the last two rows of the GW150914 table,abs(W['gw150914']['rows'][5]['start_ms']-W['gw150914']['rows'][6]['start_ms']-.5)<1e-9
+0.7,1,usual count with the areas before of either program,abs(B['w0.1_own']['zB']-B['w0.1_first']['zB']-.7)<.05
+0.98,1,highest final spin of the prior,abs(np.load(R+'data/first_program.npz')['spin'].max()-.98)<1e-6
+00:02,1,rule/checksums.txt,'00:02:39' in sums
+00:06,1,rule/checksums.txt,'00:06:09' in sums
+00:20,1,rule/checksums.txt,'00:20:31' in sums
+00:29,1,rule/checksums.txt,'00:29:05' in sums
+00:52,1,"rule/checksums.txt, last line: time of the opening",sums.strip().endswith('Thu Dec 24 00:52:42 +04 2026')
+1,4,formulas (3) and numbering,
+1.6,3,"calibrated sigma, ending without spin","round(min(K['10 '+t]['sigma_'+w] for t in ('N0t','N0m') for w in ('first','second')),1)==1.6"
+1.7,2,"calibrated sigma, ending without spin","round(max(K['10 '+t]['sigma_'+w] for t in ('N0t','N0m') for w in ('first','second')),1)==1.7"
+1.64,1,one-sided 5 per cent of the normal curve,"round(M.sig(.05),2)==1.64"
+1.8,1,usual count of the first program calibrated at final spin 0.28,"all(round(K['10 '+t]['usual_first'],1)==1.8 for t in ('N3t','N3m'))"
+10,1,"false alarm rate 10^-3 per year, rule of the earlier note",
+10,5,start of the ring in final masses,'from 10 Mf after the peak' in rule['rule']
+12,1,"halved area recognised, no spin, per cent",'62 and 12 per cent' in rule['power']
+12,1,ring loudness of the second forecast,W['forecast']['rows'][1]['ring']==12
+13,2,later start,'13 G' in K
+142,1,Isi et al. 2021,'+142%]' in open(R+'data/logs/gw150914_source.txt').read()
+16,1,date of the data release,
+16,1,formula,
+18,1,events of the forecast,'18' in M.Z['more']
+2,10,formulas and numbering,
+2,1,sigma needed for SUPPORTED,'SUPPORTED: 2 to 3' in rule['rule']
+2026,3,dates,
+24,2,dates,
+24,1,"per cent, a hole of the old area with the usual spin (equal masses)",round(100*(1-(.5/((1+(1-.686**2)**.5)/2))**.5))==24
+29,1,"per cent, a hole of the old area without spin (equal masses)",round(100*(1-.5**.5))==29
+3,2,false alarm rate and numbering,
+3,1,sigma needed for HOLDS,'HOLDS: headline 3 sigma or more' in rule['rule']
+3,1,"milliseconds, Isi et al. 2021",W['gw150914']['rows'][1]['start_ms']==3
+3,2,3 sigma as a mark of the forecast,
+3,1,what one signal in 800 can show,2.7<M.sig(1.5/801)<3.3
+36,1,events of the forecast,'36' in M.Z['more']
+4.4,3,LVK 2025a,
+4.61,1,"Prasad 2026, abstract",
+40,1,"end of the data before, in total masses",'earlier than 40 M before the peak' in rule['rule']
+400,3,signals per event,all(K[k]['n']==400 for k in K if 'pure' not in k)
+5,2,earlier start,'5 G' in K
+5,1,per cent of the mass radiated in the simulated signals,round(100*(1-.9525))==5
+5,1,nominal rate of a usual count of 1.64,round(100*(1-.95))==5
+50,1,"per cent, growth expected by relativity",44<=float(H['RelLo'])<=50<=float(H['RelHi'])<=53
+50,1,contour,
+6,2,simulated signals per event of the first program,np.load(R+'data/first_program.npz')['sim_G'].shape[1]==6
+60,1,Isi et al. 2021,'published: +60%' in open(R+'data/logs/gw150914_source.txt').read()
+6000,1,simulated groups,'C=6000' in open(R+'code/second/calibrate.py').read()
+62,1,"halved area recognised, usual spin, per cent",'62 and 12 per cent' in rule['power']
+68,2,"central range, one standard deviation",
+7,2,earlier start,'7 G' in K
+71,2,"GW150914 in the first program, per cent",'my chance of growth is 71 per cent' in rule['amendment1']
+75,1,"nine stretches of noise, first program",'for nine noise stretches together it is 0.75' in rule['power']
+8,1,formula,
+8,1,"loudness limit, rule of the earlier note",
+8,1,ring loudness of the first forecast,W['forecast']['rows'][0]['ring']==8
+80,1,"mark of the rule, per cent",'at least 80 per cent of catalogues' in rule['rule']
+800,2,signals per ending,W['published']['GW250114_082203']['signals']==800
+90,7,"range or contour, per cent",
+90,2,mark of the rule for GW150914,'mine between 90 and 99.5' in rule['rule']
+92,1,"Vangstein and Moore 2026, abstract",
+95,5,Isi et al. 2021 and the level they give,
+95,1,name of the 1.64 level,
+95.4,1,"Correia and Capano 2023, abstract",
+97,2,"Isi et al. 2021, abstract",
+99.5,1,mark of the rule for GW150914,'mine between 90 and 99.5' in rule['rule']
+10.5,1,LVK 2025a: start of the single tone,"'10.5*p' in open(R+'code/second/gw250114_x.py').read()"

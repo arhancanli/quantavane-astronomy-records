@@ -1,0 +1,140 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}\usepackage{newtxtext,newtxmath}\usepackage[margin=1.95cm,top=1.6cm,bottom=1.75cm]{geometry}\usepackage[compact]{titlesec}\usepackage{multicol}\usepackage{graphicx,booktabs,natbib,xcolor,microtype}
+\usepackage[colorlinks,allcolors=blue!50!black]{hyperref}
+\bibpunct{(}{)}{;}{a}{}{,}
+\setlength{\parskip}{1.5pt}\setlength{\textfloatsep}{10pt plus 2pt minus 3pt}\setlength{\floatsep}{8pt}\setlength{\abovecaptionskip}{4pt}\titlespacing*{\section}{0pt}{7pt}{3pt}\newcommand{\Mf}{$M_{\rm f}$}
+\input{numbers.tex}
+\makeatletter\newcommand{\rawinput}[1]{\@@input #1 }\makeatother
+\title{\vspace{-1.1cm}\bfseries Do nine new black hole mergers together obey\\Hawking's area law? A test that does not decide}
+\author{Arhan Canli\\[2pt]\normalsize Quantavane, Dubai, United Arab Emirates\\\normalsize\href{mailto:arhan@quantavane.com}{arhan@quantavane.com}}
+\date{24 December 2026. Preprint, not peer reviewed.\vspace{-.35cm}}
+\begin{document}
+\maketitle
+\begin{abstract}\noindent
+Hawking's area law says that the total horizon area of black holes does not shrink when they merge. We tested it with nine mergers whose data were released on 16 December 2026, taken together. The area before comes only from data up to shortly before the merger, the area after only from the fading tone of the new black hole. With one common growth and one common final spin for all nine, the area is \nPlainA{} per cent larger after the merger (90\% range \nRangeA{}); a second, separately written program gives \nPlainB{} per cent (\nRangeB{}). Relativity expects about 50. Counted in the usual way, as the share of the posterior without growth, this disfavours ``no growth'' at \nUseA{} sigma. But about one in twenty simulated groups of mergers whose area does not grow, and whose final hole does not spin, looks as good as the data. Calibrated in this way the evidence is 1.6 to 1.7 sigma, and by our rule the answer is \textbf{undecided}. The rule was changed before the nine were opened: its original form did not allow the opening, because two of its six controls had failed, and would have given \nOldCal{} sigma, also undecided. The weakness belongs to this test of nine quiet events and is no statement about published results. With the same method 3 sigma would typically need rings with a total loudness of about \nNeedThree{}, against \nRingNine{} here: one merger a little louder than GW250114, or about \nNeedEvents{} like ours.
+\end{abstract}
+
+\section{The question}
+The horizon area of a black hole of mass $m$ and dimensionless spin $a$ is $A=8\pi (Gm/c^2)^2\,(1+\sqrt{1-a^2})$. In a merger the sum of the areas must not decrease \citep{Hawking1971}. For two similar black holes with small spins relativity predicts that it grows by about half. The law can be tested with gravitational waves by measuring the two areas before the merger and the area after it from separate parts of the signal \citep{Cabero2018}. \citet{Isi2021} did this for GW150914 and found growth with 95 or 97 per cent probability. The LIGO, Virgo and KAGRA collaborations (LVK) did it for the very loud GW250114 and give 4.4 sigma \citep{GW250114}. We ask what nine quieter mergers say when they are taken together. We write $y=\ln(A_{\rm after}/A_{\rm before})$, so that $y=0$ means no growth.
+
+\section{Data and method}
+\textit{Events.} We use the nine mergers of our earlier note on the damping time of the ringdown \citep{Canli2026}, with the same public strain of the two LIGO detectors \citep{OpenData}. They were chosen there from catalogue values alone \citep{GWTC6}: a false alarm rate of at most $10^{-3}$ per year, and a loudness (signal-to-noise ratio) of at least 8 both below and above the frequency of the last stable orbit of the final hole. None was dropped.
+
+\textit{First program.} The area before comes from data that end 40 $M$ before the peak ($M$ is the total mass in units of time), fitted with the main mode of IMRPhenomT \citep{Estelles2020}. Both holes get the smallest spin that the measured aligned spin allows. This gives the largest area before and is the hardest choice for the law. The area after comes from 0.1 s of data that begin 10 \Mf{} after the peak (\Mf{} is the final mass). They are fitted with one damped tone, whose frequency and damping time are turned into the area and spin of a Kerr hole \citep{Berti2006}. The prior is flat in $\ln A_{\rm after}$, in the final spin (0 to 0.98) and in the loudness of the tone. The cuts follow those of the LVK for GW250114, where the ring begins at 10.5 \Mf. A fit of the whole signal is used only to place the cuts. Redshift, distance and inclination drop out of the ratio.
+
+\textit{The nine together.} Each event gives a likelihood in the plane of $y$ and the final spin. The nine planes are multiplied, and the spin is integrated out once. This assumes one common growth and one common final spin, which relativity fulfils nearly, because the nine have similar mass ratios and small spins. We quote two measures of evidence. The \textit{usual count} is the share of the posterior with $y<0$, written as a one-sided sigma. The other is $z_L=\sqrt{2\ln(L_{\rm best}/L_{\rm best,\,no\ growth})}$, which compares the best ending of any kind with the best ending without growth. It contains no prior, but it is not a sigma until it has been calibrated.
+
+\textit{Second program.} It was written after the first result was known, to check it. It differs in the waveform \citep[SEOBNRv4,][]{Bohe2017}, the tones \citep[computed by the method of][]{Leaver1985}, the noise estimate, the sampling (grids instead of chains) and the prior of the amplitude. It uses the same strain files and event list. Both programs were written with the same AI system (see the acknowledgements), so they are separate but not independent, and the second was not blind.
+
+\textit{The reading named in the rule.} The rule had named another second reading, from the samples of our earlier note: masses and spins come from the whole wave, and only the ring is free. It gives \nThird{}, and in \nThirdAgree{} of the nine events the medians agree with the first program as the rule asked (it asked for seven). It uses the merger itself, so it does not test the ring alone. We give no sigma for it: only three signals per event without growth were simulated, after the opening.
+
+\section{The rule, and how it was changed}
+The rule was written, and its checksum stored, on 24 December 2026 at 00:02 local time. The nine events were opened at 00:52. These times come from our own computer, and nobody outside holds them. We were not blind to the ingredients: the area after follows from the frequency and the damping time of the tone, and we had published our values of both for these nine events the day before. No area had been computed.
+
+\textbf{In its original form the rule did not allow the opening.} It set six controls to be passed first, and two failed. GW150914 should have shown growth with a chance of at least 90 per cent and gave 71 (Section~\ref{sec:two}). And of simulated groups of nine whose area is cut in half, 80 per cent should have been recognised as shrinking; it was 62 per cent when the final hole has the usual spin and 12 per cent when it has none. These two controls count as failed. So the test can hardly prove a violation of the law; it can only support the law or fail to do so.
+
+Three amendments followed, at 00:06, 00:20 and 00:29, all before the opening and all based on simulated signals and on the controls. (1) The nine share one final spin. The original rule left the spin free in each event, and the product then takes the prior of the spin nine times, which feigns growth where there is none. (2) The strength of the evidence is $z_L$, calibrated with simulated groups without growth, or the usual count if that is smaller. The original measure compared the joint median with its distribution for such groups. (3) The events are opened although two controls had failed.
+
+\textbf{Scored by the original rule the nine give \nOldGrow{}, a usual count of \nOldUse{} sigma and a calibrated value of \nOldCal{} sigma: undecided.} The final form gives \nOwnCal{} sigma for the first program, also undecided (2 sigma were needed for ``supported'', 3 for ``holds''). The amendments thus raised the number but not the verdict. We think that the old measure is a poor one, since the median of groups without growth and without spin lies close to that of relativity. A reader who does not accept rules changed on the way should use \nOldCal{}.
+
+\begin{table}[t]\centering\footnotesize\setlength{\tabcolsep}{4.2pt}
+\caption{The nine events. Areas before the merger as median and 90\% range, in units of $16\pi(G M_\odot/c^2)^2$ in the detector frame (for holes without spin this is $m_1^2+m_2^2$). Loudness of the data before the cut and of the ring from 10 \Mf{} on (first program; the last line is the ring of the nine in the second program). Growth of the area as median and 90\% range.}\label{tab:events}\vspace{3pt}
+\renewcommand{\arraystretch}{1.12}\begin{tabular}{lcccccc}\toprule
+ & \multicolumn{2}{c}{area before} & \multicolumn{2}{c}{loudness} & \multicolumn{2}{c}{growth of the area, per cent}\\
+Event & first program & second program & before & ring & first program & second program\\\midrule
+\rawinput{tab_events.tex}\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]\centering\includegraphics[width=.98\textwidth]{fig_growth.pdf}
+\caption{(a) Growth of the horizon area in the nine events and in all of them together, with 90\% ranges. (b) The nine together in the plane of $y$ and the common final spin: 50\% (solid) and 90\% (dashed) of the likelihood. The star is relativity.}\label{fig:growth}\end{figure}
+
+\section{The growth}
+The nine together give a growth of \nGrowA{} per cent (90\% range \nRangeA{}) in the first program and \nGrowB{} per cent (\nRangeB{}) in the second (Table~\ref{tab:events}, Figure~\ref{fig:growth}). Simulated relativity signals come out slightly too high, by \nLeanA{} and \nLeanB{} in $y$. Corrected for this lean the values are \nCorrA{} and \nCorrB{}, here with one standard deviation. Relativity predicts \nRelLo{} to \nRelHi{} per cent for the nine. The usual count is \nUseA{} sigma (a share of \nShareA{} per cent without growth) and \nUseB{} sigma, and $z_L$ is \nLikA{} and \nLikB{}.
+
+\textit{What carries the result.} Mostly the average. If the area before of each event is combined with the ring of another one (\nShufN{} shuffles), the growth is still \nShuf{} per cent (\nShufR{} for the central 68 per cent), because the nine masses are similar. The true pairing fits better than every shuffle, and only \nShufHigh{} per cent of the shuffles reach its usual count. One event matters more than the others: without GW250331\_013448 $z_L$ falls to \nOutLik{} and \nOutLikB{}. GW250727\_180329 shows a decrease, which is not significant and depends on the start time.
+
+\textit{Priors.} For GW250727\_200148 the area before is not measured by the first program: the median \nBefA{} is set by its prior, while the second program finds \nBefB{} and the catalogue masses give \nBefC{}. With the first program's areas before, the second program gives \nAreasFirst{} instead, and its usual count (\nAreasOwnUse{} with its own prior of the amplitude) drops to \nAreasUse{}. The prior of the area before is therefore worth 0.7 sigma. With a prior flat in the amplitude and the final mass the second program gives \nPriorTwo{} (\nPriorTwoUse{} sigma), and with one flat in both parts of the amplitude the first gives \nPriorFlat{} (\nPriorFlatUse{} sigma). Noise alone returns the prior: with the rings replaced by noise the median is \nNoiseG{} per cent for the second program's own prior and \nNoiseA{} per cent for the one flat in amplitude and mass. In the first program nine stretches of noise together lean towards growth, with a mean chance of 75 per cent.
+
+\textit{Start time.} At 10 \Mf{} the merger wave leaves a loudness of \nLeftTen{} that one tone cannot describe, summed over the nine; at 5, 7 and 13 \Mf{} it is \nLeftFive{}, \nLeftSev{} and \nLeftTh{}. Calibrated as in the next section, a start at 13 \Mf{} gives \nStartThLo{} to \nStartThHi{} sigma and one at 7 \Mf{} \nStartSevLo{} to \nStartSevHi{}. An earlier start gives larger numbers, but the start had been fixed, and at 5 \Mf{} one tone is no longer a fair description.
+
+\begin{figure}[t]\centering\includegraphics[width=.98\textwidth]{fig_calibration.pdf}
+\caption{(a) $z_L$ in simulated groups of nine for relativity and for six endings without growth, with the share of groups at least as high as the first program's value for the real events (line). (b) What would decide: the evidence against endings without growth that a typical signal obeying relativity reaches, for one event (circles), for our nine (squares, at the measured value, which is typical) and for more events like ours (crosses, final hole without spin).}\label{fig:cal}\end{figure}
+
+\section{What the growth is worth}\label{sec:cal}
+How often does a merger whose area does \textit{not} grow look like this? We built such mergers. Up to the peak they are relativity signals (mass ratio 0.8, no spin before). At the peak the tone changes at once into that of a hole whose area equals the sum before. These endings are inventions. No theory predicts them, and such a hole would be lighter than the two before by 29 per cent without spin and 24 per cent with the usual spin, while only about 5 per cent is seen to be radiated. They test the method, not nature.
+
+For each event and each ending 400 signals were added to real noise from the same detectors, away from the event, and analysed like the data. A group is one signal of each of the nine events, drawn at random; 6000 groups were drawn. Table~\ref{tab:cal} gives the share of groups with a $z_L$ at least as high as measured. For a final hole without spin it is \nCalLo{} to \nCalHi{} per cent, or \textbf{1.6 to 1.7 sigma}. Over all endings that we tried the range is 1.6 to \nSpinHi{} sigma. We quote the values for no spin, the smallest, because the final spin of a hole that breaks the law is unknown. In groups that obey relativity \nRelHigh{} per cent are as high as measured, so the data are just what relativity predicts, and still not decisive.
+
+\begin{table}[t]\centering\small
+\caption{Calibration with simulated groups of nine mergers without growth. Shares of groups with $z_L$ at least as high as measured, and the same as sigma. Last columns: what the usual counts of \nUseA{} and \nUseB{} sigma are worth when calibrated in the same way.}\label{tab:cal}\vspace{3pt}
+\begin{tabular}{lccccccc}\toprule
+ & ring & \multicolumn{2}{c}{first program} & \multicolumn{2}{c}{second program} & \multicolumn{2}{c}{usual count, sigma}\\
+Final spin and ring & loudness & per cent & sigma & per cent & sigma & first & second\\\midrule
+\rawinput{tab_cal.tex}\bottomrule
+\end{tabular}
+\end{table}
+
+\textit{How stable is this number?} The first program had its own simulations, made before the opening, with only 6 signals per event. They gave \nOwnCal{} sigma. If only 6 of the 400 signals are used, the number scatters between \nSixLo{} and \nSixHi{} (central 68 per cent), so the good agreement is partly luck. With 400 signals it is stable: the mean $z_L$ of the two halves of the signals differs by at most \nHalfDiff{}.
+
+\textit{Two causes.} A final spin of zero lies at the edge of the allowed range, so any error of the measured spin points towards a spinning hole, and with it towards a larger area. Even a pure damped tone without spin, as loud as the measured ring, brings $z_L=\nLikA{}$ down to \nPureM{} sigma. The rest comes from the merger itself: 10 \Mf{} after the peak its last part still lies under the tone and pushes the area up. Where nothing grew, we measure on average a growth of \nGrowMatch{} to \nGrowTwin{} per cent. That such model errors ``may lead to overstating the confidence'' of area tests was found by \citet{Kastha2021} for GW150914 and GW170814.
+
+\textit{What this says about the usual count.} In our simulations a usual count of 1.64 sigma (``95 per cent'') is reached by \nNomZeroLo{} to \nNomZeroHi{} per cent of the groups without growth and without final spin, but by only \nNomSevLo{} to \nNomSevHi{} per cent of the groups without growth that have the usual final spin of 0.69, which is not far from the nominal 5. Our usual counts are worth \nUsZeroLo{} to \nUsZeroHi{} sigma in the first case and \nUsSevLo{} to \nUsSevHi{} in the second (first program). \textbf{The statement that the usual count overstates the evidence holds only against invented endings without spin}, or with little of it: at a final spin of 0.28 our \nUseA{} sigma are worth 1.8. It is not a statement about published results. \citet{Kastha2021} came first with the warning, \citet{Weinstein2021} argued that such data can refute the law but not confirm it, and \citet{Vangstein2026} showed that simulated boson stars, which have no horizon at all, can pass an area test at about 92 per cent.
+
+\begin{table}[t]\centering\small
+\caption{GW150914 in the second program, from the settings of this note to the published ones, one change per line. Published: growth of $+60$ per cent (0 to $+142$) with 95 per cent probability \citep{Isi2021}.}\label{tab:gw}\vspace{3pt}
+\begin{tabular}{lcc}\toprule
+Setting & growth, per cent (90\% range) & chance of growth, per cent\\\midrule
+\rawinput{tab_gw.tex}\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Two published events}\label{sec:two}
+\textit{GW150914} was a control and failed: 71 per cent, where our rule asked for 90 to 99.5 because \citet{Isi2021} found 95 with one tone from 3 ms after the peak. Table~\ref{tab:gw} shows why. At the published settings, as far as our program can follow them, the same data give \nPubFull{} per cent. With a start 0.5 ms earlier they give \nPubLate{} per cent and \nPubLateG{}, close to the published result. That last half millisecond was chosen by us afterwards, and it is more than our own error of the peak time, \nPeakLo{} ms. So the control is explained, but it was not passed. The mark was also badly set: relativity signals as loud as GW150914 reach 95 per cent in only \nIsiRel{} per cent of the cases.
+
+A probability of 95 per cent speaks about the posterior and not about false alarms. With the published settings it is reached by \nIsiZeroLo{} to \nIsiZeroHi{} per cent of our simulated signals without growth and without final spin, by \nIsiThree{} per cent with a final spin of 0.28, and by \nIsiSev{} per cent with the usual spin, which is about the nominal rate. We did not test the 97 per cent that \citet{Isi2021} found with an overtone, and we found no error in their work.
+
+\textit{GW250114.} The 4.4 sigma of the LVK are the difference of the mean areas divided by the root of the summed variances \citep[supplement, their equation 15]{GW250114}. The LVK chose this measure because the far tail of a posterior is hard to sample. It is not a share of a posterior. Our rule compared it with our own share, \nShareSig{} sigma, and these two numbers must not be compared. With the LVK's definition our second program gives \nXShort{} from 0.1 s and \nXLong{} from 0.4 s of data. We also simulated 800 signals as loud as GW250114 for each of four endings without growth: \nXReach{} of the 800 reach 4.4. \textbf{The conclusion of the LVK stands.} By counting so few signals we can confirm about 3 sigma of it.
+
+\section{What would decide}\label{sec:need}
+What counts is the loudness of the rings alone. From 10 \Mf{} on those of our nine events add up (in quadrature) to \nRingNine{}; GW250114 alone has \nRingLoud{}. Figure~\ref{fig:cal}b shows what a typical relativity signal, better than half of its kind, reaches after calibration. For one event with the masses and the noise of GW250114 it is \nEightS{} sigma at a ring loudness of 8, \nTwelveLo{} to \nTwelveHi{} at 12, and \nDecLo{} to \nDecHi{} at \nRingLoud{} (there with the LVK's measure). For events like our nine a rough estimate from the first program's own simulations gives \nMoreTwo{} sigma for 18 of them (ring loudness \nRingTwo{}) and \nMoreFour{} for 36 (\nRingFour{}). One loud event and many quiet ones thus fall on about the same line, and 3 sigma typically need a total ring loudness of about \nNeedThree{}. That is one merger like GW250114 with a loudness of the whole signal of about \nNeedThreeAll{} (GW250114 had \nLoudAll{} in our fit, \nRingShare{} per cent of it in this ring), or about \nNeedEvents{} events like ours. A later start or a second tone in the model would reduce the push from the end of the merger and could make the test sharper. These forecasts were made after the result, and they hold for the endings and priors used here.
+
+\section{Earlier work and limits}
+\citet{Cabero2018} worked out the test, and \citet{Isi2021}, \citet{Kastha2021} and \citet{Correia2023} applied it to GW150914; the last find 95.4 per cent from the tones. \citet{Tang2025} tested GW230814, the LVK \citep{GW250114,GW250114b} and \citet{Prasad2026} GW250114, the last with 4.61 sigma from linked parts of the signal. \citet{Chung2026} measure the area right after the merger. \citet{Tang2022} and \citet{Tang2026} compare black holes from earlier mergers with the holes that could have formed them, without using the ring. The LVK's tests of the remnants for GWTC-4.0 and tests of relativity for GWTC-5.0 \citep{GWTC4TGR,GWTC5TGR} contain no new area test. On 24 December 2026 we searched arXiv, the DataCite index (which includes Zenodo) by topic and by the name of each of the nine events, GitHub, and the web, and opened the closest records. \textbf{We found no other area test of these nine events.} The LVK's own tests for GWTC-6.0 had not appeared; they should replace this note.
+
+\textit{Limits.} Any such test assumes Kerr holes before and after. Our waveforms have no precession and no higher tones, and the LVK reports that two of the nine, GW250331\_013448 and GW250727\_180329, have spins that depend on the waveform \citep{GWTC6}; without these two the first program still gives \nOddGrow{} per cent. One growth and one spin for all nine is an assumption. The simulated endings have one mass ratio and no spin before the merger. In the simulations the error of the area before is drawn from its measured width and is not fitted again. The calibration belongs to the second program, and the first program's $z_L$ is read on it.
+
+\section*{Data and code}
+The likelihoods of both programs for the nine events, the simulated groups, the tables, the rule with its amendments and checksums, and the programs are published with this note. One script computes the joint values from these files, and another compares every number in the text with them.
+
+\section*{Acknowledgements}
+{\footnotesize This research has made use of data or software obtained from the Gravitational Wave Open Science Center (gwosc.org), a service of the LIGO Scientific Collaboration, the Virgo Collaboration, and KAGRA. This material is based upon work supported by NSF's LIGO Laboratory which is a major facility fully funded by the National Science Foundation, as well as the Science and Technology Facilities Council (STFC) of the United Kingdom, the Max-Planck-Society (MPS), and the State of Niedersachsen/Germany for support of the construction of Advanced LIGO and construction and operation of the GEO600 detector. Additional support for Advanced LIGO was provided by the Australian Research Council. Virgo is funded, through the European Gravitational Observatory (EGO), by the French Centre National de Recherche Scientifique (CNRS), the Italian Istituto Nazionale di Fisica Nucleare (INFN) and the Dutch Nikhef, with contributions by institutions from Belgium, Germany, Greece, Hungary, Ireland, Japan, Monaco, Poland, Portugal, Spain. KAGRA is supported by Ministry of Education, Culture, Sports, Science and Technology (MEXT), Japan Society for the Promotion of Science (JSPS) in Japan; National Research Foundation (NRF) and Ministry of Science and ICT (MSIT) in Korea; Academia Sinica (AS) and National Science and Technology Council (NSTC) in Taiwan.
+
+The work was done with the help of Claude (Anthropic), an AI system, which carried out the searches, wrote the analysis code including the second program, inspected the results, and made the figures and the draft of the text, under the author's direction. The author is responsible for the content.}
+
+\begin{multicols}{2}\begin{thebibliography}{}\setlength{\itemsep}{0pt}\setlength{\parsep}{0pt}\scriptsize\raggedright
+\bibitem[Berti et~al.(2006)]{Berti2006} Berti, E., Cardoso, V., \& Will, C. M. 2006, PhRvD, 73, 064030
+\bibitem[Boh\'e et~al.(2017)]{Bohe2017} Boh\'e, A., Shao, L., Taracchini, A., et~al. 2017, PhRvD, 95, 044028 (arXiv:1611.03703)
+\bibitem[Cabero et~al.(2018)]{Cabero2018} Cabero, M., Capano, C. D., Fischer-Birnholtz, O., et~al. 2018, PhRvD, 97, 124069 (arXiv:1711.09073)
+\bibitem[Canli(2026)]{Canli2026} Canli, A. 2026, The damping time of the main ringdown tone in nine new black hole mergers, Zenodo, doi:10.5281/zenodo.25578263
+\bibitem[Chung et~al.(2026)]{Chung2026} Chung, A. K.-W., Lam, K. K.-H., Liu, A., et~al. 2026, Measuring a Black Hole's Area Immediately after Merger: A Direct-Wave Test of Hawking's Area Law, arXiv:2606.06592
+\bibitem[Correia \& Capano(2023)]{Correia2023} Correia, A., \& Capano, C. D. 2023, Sky marginalization in black hole spectroscopy and tests of the area theorem, arXiv:2312.15146
+\bibitem[Estell\'es et~al.(2020)]{Estelles2020} Estell\'es, H., Ramos-Buades, A., Husa, S., et~al. 2020, arXiv:2004.08302
+\bibitem[Hawking(1971)]{Hawking1971} Hawking, S. W. 1971, PhRvL, 26, 1344
+\bibitem[Isi et~al.(2021)]{Isi2021} Isi, M., Farr, W. M., Giesler, M., Scheel, M. A., \& Teukolsky, S. A. 2021, PhRvL, 127, 011103 (arXiv:2012.04486)
+\bibitem[Kastha et~al.(2021)]{Kastha2021} Kastha, S., Capano, C. D., Westerweck, J., et~al. 2021, Model systematics in time domain tests of binary black hole evolution, arXiv:2111.13664
+\bibitem[Leaver(1985)]{Leaver1985} Leaver, E. W. 1985, RSPSA, 402, 285
+\bibitem[LVK(2025a)]{GW250114} LIGO Scientific Collaboration, Virgo Collaboration, \& KAGRA Collaboration (LVK) 2025a, GW250114: Testing Hawking's Area Law and the Kerr Nature of Black Holes, PhRvL, 135, 111403 (arXiv:2509.08054)
+\bibitem[LVK(2025b)]{GW250114b} LVK 2025b, Black Hole Spectroscopy and Tests of General Relativity with GW250114, arXiv:2509.08099
+\bibitem[LVK(2026a)]{GWTC4TGR} LVK 2026a, GWTC-4.0: Tests of General Relativity. III. Tests of the Remnants, arXiv:2603.19021
+\bibitem[LVK(2026b)]{GWTC5TGR} LVK 2026b, GWTC-5.0: Tests of General Relativity, arXiv:2607.19293
+\bibitem[LVK(2026c)]{GWTC6} LVK 2026c, GWTC-6.0: Observations Up to the End of the Fourth LIGO-Virgo-KAGRA Observing Run, arXiv:2612.23563
+\bibitem[LVK(2026d)]{OpenData} LVK 2026d, Open Data from LIGO, Virgo, and KAGRA through the End of the Fourth Observing Run, arXiv:2612.24172
+\bibitem[Prasad(2026)]{Prasad2026} Prasad, V. 2026, Multi-Segment Consistency Tests of General Relativity, arXiv:2603.05835
+\bibitem[Tang et~al.(2022)]{Tang2022} Tang, S.-P., Fan, Y.-Z., \& Wei, D.-M. 2022, Hierarchical triple mergers: testing Hawking's area theorem with the inspiral signals, arXiv:2209.03631
+\bibitem[Tang et~al.(2025)]{Tang2025} Tang, S.-P., Wang, H.-T., Li, Y.-J., et~al. 2025, Verification of the Black Hole Area Law with GW230814, arXiv:2509.03480
+\bibitem[Tang et~al.(2026)]{Tang2026} Tang, S.-P., Li, Y.-J., \& Fan, Y.-Z. 2026, Population-Level Verification of the Black-Hole Area Law with First- and Second-Generation Black Holes, arXiv:2608.16563
+\bibitem[Vangstein \& Moore(2026)]{Vangstein2026} Vangstein, S., \& Moore, C. J. 2026, On the Interpretation of Tests of the Horizon Area Law, arXiv:2610.36162
+\bibitem[Weinstein(2021)]{Weinstein2021} Weinstein, G. 2021, Do gravitational waves confirm Hawking's area law?, arXiv:2107.10680
+\end{thebibliography}\end{multicols}
+\end{document}
