@@ -1,0 +1,442 @@
+{
+ "table1": {
+  "rows": 260,
+  "stars": 256,
+  "lists": {
+   "KOI": 5,
+   "K2": 27,
+   "TOI": 137,
+   "CTOI": 91
+  },
+  "earlier": {
+   "known": 176,
+   "December 2026 list only": 54,
+   "nothing found": 12,
+   "half known": 16,
+   "DR3 orbit only": 2
+  },
+  "direction": {
+   "Gaia velocity orbit": 112,
+   "not known": 13,
+   "both": 129,
+   "own fit": 6
+  },
+  "spectra": {
+   "none": 226,
+   "in phase": 34
+  },
+  "spectra_stars": 33,
+  "ambiguous": 65,
+  "dr3_same_period": 101,
+  "notes_with_dr4": 10,
+  "tarrants": 11,
+  "other_star": 73,
+  "within4": 22,
+  "very_shallow": 32,
+  "no_depth": 10,
+  "light": {
+   "": 260
+  },
+  "verdicts": {
+   "STAR": 260
+  },
+  "own_fit_positive": 135
+ },
+ "table2": {
+  "rows": 31,
+  "stars": 31,
+  "lists": {
+   "TOI": 23,
+   "CTOI": 8
+  },
+  "earlier": {
+   "known": 11,
+   "December 2026 list only": 16,
+   "half known": 3,
+   "nothing found": 1
+  },
+  "direction": {
+   "both": 19,
+   "Gaia velocity orbit": 10,
+   "not known": 2
+  },
+  "spectra": {
+   "none": 27,
+   "in phase": 4
+  },
+  "spectra_stars": 4,
+  "ambiguous": 4,
+  "dr3_same_period": 5,
+  "notes_with_dr4": 0,
+  "tarrants": 0,
+  "other_star": 15,
+  "within4": 3,
+  "very_shallow": 0,
+  "no_depth": 0,
+  "light": {
+   "": 31
+  },
+  "verdicts": {
+   "SUBSTELLAR": 31
+  },
+  "own_fit_positive": 19
+ },
+ "table3": {
+  "rows": 46,
+  "stars": 46,
+  "lists": {
+   "K2": 3,
+   "TOI": 35,
+   "CTOI": 8
+  },
+  "earlier": {
+   "known": 36,
+   "December 2026 list only": 7,
+   "half known": 1,
+   "DR3 orbit only": 1,
+   "nothing found": 1
+  },
+  "direction": {
+   "": 46
+  },
+  "spectra": {
+   "none": 26,
+   "out of phase": 20
+  },
+  "spectra_stars": 20,
+  "ambiguous": 18,
+  "dr3_same_period": 19,
+  "notes_with_dr4": 0,
+  "tarrants": 1,
+  "other_star": 13,
+  "within4": 2,
+  "very_shallow": 0,
+  "no_depth": 1,
+  "light": {
+   "passes": 41,
+   "fails": 4,
+   "": 1
+  },
+  "verdicts": {
+   "BACK": 22,
+   "STAR": 24
+  },
+  "own_fit_positive": 0
+ },
+ "table4": {
+  "rows": 23,
+  "stars": 23,
+  "lists": {
+   "KOI": 1,
+   "K2": 3,
+   "TOI": 6,
+   "CTOI": 13
+  },
+  "earlier": {
+   "December 2026 list only": 8,
+   "nothing found": 3,
+   "half known": 2,
+   "known": 9,
+   "DR3 orbit only": 1
+  },
+  "direction": {
+   "not known": 1,
+   "both": 1,
+   "": 21
+  },
+  "spectra": {
+   "none": 23
+  },
+  "spectra_stars": 0,
+  "ambiguous": 1,
+  "dr3_same_period": 8,
+  "notes_with_dr4": 0,
+  "tarrants": 0,
+  "other_star": 11,
+  "within4": 4,
+  "very_shallow": 1,
+  "no_depth": 1,
+  "light": {
+   "": 23
+  },
+  "verdicts": {
+   "STAR": 2,
+   "MAG": 1,
+   "T-DIFF": 6,
+   "PERIOD-ONLY": 7,
+   "P-DIFF": 5,
+   "NO-ORBIT": 2
+  },
+  "own_fit_positive": 1
+ },
+ "nothing_found": {
+  "rows": 12,
+  "stars": 12,
+  "lists": {
+   "KOI": 1,
+   "K2": 1,
+   "CTOI": 10
+  },
+  "direction": {
+   "not known": 2,
+   "Gaia velocity orbit": 6,
+   "both": 4
+  },
+  "other_star": 4,
+  "names": [
+   "K05850.01",
+   "EPIC 210626797.01",
+   "CTOI-48312914.01",
+   "CTOI-83839341.01",
+   "CTOI-219254268.01",
+   "CTOI-306667367.01",
+   "CTOI-310306283.01",
+   "CTOI-311242780.01",
+   "CTOI-335296995.01",
+   "CTOI-356632361.01",
+   "CTOI-389520593.01",
+   "CTOI-409883914.01"
+  ]
+ },
+ "not_known_direction": [
+  "K02677.01",
+  "K03787.01",
+  "K05850.01",
+  "EPIC 251380988.01",
+  "TOI-334.01",
+  "TOI-2137.01",
+  "TOI-3260.01",
+  "TOI-4404.01",
+  "TOI-4695.01",
+  "TOI-6160.01",
+  "TOI-6470.01",
+  "CTOI-201234926.01",
+  "CTOI-409883914.01"
+ ],
+ "others_say_behind": [
+  "K02677.01",
+  "TOI-334.01",
+  "TOI-3260.01",
+  "TOI-6470.01"
+ ],
+ "light_fails": [
+  "TOI-1139.01",
+  "TOI-1938.01",
+  "CTOI-198358825.01",
+  "CTOI-231945429.01"
+ ],
+ "pairs_same_star": [
+  [
+   "CTOI-296863792.01",
+   "TOI-5670.01"
+  ],
+  [
+   "CTOI-434133200.01",
+   "EPIC 210609658.01"
+  ],
+  [
+   "CTOI-441422220.01",
+   "CTOI-441422220.02"
+  ],
+  [
+   "EPIC 202126884.01",
+   "TOI-4615.01"
+  ],
+  [
+   "EPIC 211335816.01",
+   "TOI-5103.01"
+  ]
+ ],
+ "december": {
+  "1": {
+   "any": 155,
+   "by_list": {
+    "KOI": 3,
+    "K2": 22,
+    "CTOI": 80
+   },
+   "names": {
+    "Elbehidy 2026": 32,
+    "Ake 2026": 1,
+    "Stinga 2026": 138,
+    "Daniel 2026": 126,
+    "Semedo 2026": 119,
+    "Stinga 2026 (neighbour)": 2,
+    "Devine 2026": 1
+   },
+   "stinga_time": {
+    "not in his list": 122,
+    "transit": 104,
+    "uncertain": 30,
+    "occultation": 3,
+    "no SB orbit": 1
+   },
+   "stinga_or_daniel": 140,
+   "toi_not_in_either": []
+  },
+  "4": {
+   "any": 11,
+   "by_list": {
+    "K2": 3,
+    "CTOI": 9
+   },
+   "names": {
+    "Ake 2026": 1,
+    "Stinga 2026": 6,
+    "Daniel 2026": 8,
+    "Semedo 2026": 4,
+    "Elbehidy 2026": 2
+   },
+   "stinga_time": {
+    "not in his list": 17,
+    "neither": 1,
+    "uncertain": 3,
+    "no SB orbit": 1,
+    "transit": 1
+   },
+   "stinga_or_daniel": 8,
+   "toi_not_in_either": []
+  },
+  "3": {
+   "any": 36,
+   "by_list": {
+    "K2": 2,
+    "CTOI": 8
+   },
+   "names": {
+    "Elbehidy 2026": 1,
+    "Stinga 2026": 34,
+    "Daniel 2026": 32,
+    "Semedo 2026": 26,
+    "Russell 2026": 1
+   },
+   "stinga_time": {
+    "not in his list": 12,
+    "occultation": 32,
+    "no SB orbit": 1,
+    "neither": 1
+   },
+   "stinga_or_daniel": 35,
+   "toi_not_in_either": []
+  },
+  "2": {
+   "any": 23,
+   "by_list": {
+    "CTOI": 8
+   },
+   "names": {
+    "Stinga 2026": 20,
+    "Daniel 2026": 20,
+    "Semedo 2026": 19,
+    "Elbehidy 2026": 5
+   },
+   "stinga_time": {
+    "transit": 13,
+    "uncertain": 4,
+    "not in his list": 11,
+    "neither": 1,
+    "no SB orbit": 2
+   },
+   "stinga_or_daniel": 23,
+   "toi_not_in_either": []
+  }
+ },
+ "not_in_december_lists": {
+  "rows": 105,
+  "stars": 104,
+  "lists": {
+   "KOI": 3,
+   "K2": 22,
+   "CTOI": 80
+  },
+  "earlier": {
+   "known": 75,
+   "nothing found": 12,
+   "half known": 16,
+   "DR3 orbit only": 2
+  }
+ },
+ "earlier_by_list": {
+  "KOI": {
+   "known": 3,
+   "December 2026 list only": 1,
+   "nothing found": 1
+  },
+  "K2": {
+   "known": 22,
+   "December 2026 list only": 3,
+   "half known": 1,
+   "nothing found": 1
+  },
+  "TOI": {
+   "known": 93,
+   "December 2026 list only": 44
+  },
+  "CTOI": {
+   "known": 58,
+   "half known": 15,
+   "nothing found": 10,
+   "December 2026 list only": 6,
+   "DR3 orbit only": 2
+  }
+ },
+ "all": {
+  "rows": 360,
+  "stars": 355,
+  "other_star": 112,
+  "within4": 31,
+  "dr3_same_period": 133,
+  "tarrants": 12,
+  "notes_with_dr4": 10,
+  "frozen_rule": {
+   "STAR": 286,
+   "BACK": 22,
+   "MAG": 1,
+   "T-DIFF": 6,
+   "SUBSTELLAR": 31,
+   "PERIOD-ONLY": 7,
+   "P-DIFF": 5,
+   "NO-ORBIT": 2
+  },
+  "removed_by_velocity": 24
+ },
+ "blind": {
+  "candidate": {
+   "T-DIFF": 6,
+   "STAR": 286,
+   "BACK": 22,
+   "SUBSTELLAR": 31,
+   "PERIOD-ONLY": 7,
+   "P-DIFF": 5,
+   "MAG": 1,
+   "NO-ORBIT": 2
+  },
+  "period decoy": {
+   "P-DIFF": 356,
+   "NO-ORBIT": 2,
+   "T-DIFF": 1,
+   "MAG": 1
+  },
+  "time decoy": {
+   "T-DIFF": 290,
+   "PERIOD-ONLY": 7,
+   "BACK": 40,
+   "NO-ORBIT": 2,
+   "STAR": 14,
+   "P-DIFF": 5,
+   "SUBSTELLAR": 1,
+   "MAG": 1
+  },
+  "confirmed planet": {
+   "NO-ORBIT": 4661,
+   "SUBSTELLAR": 10,
+   "WEAK": 41,
+   "P-DIFF": 27,
+   "T-DIFF": 3,
+   "MAG": 1,
+   "PERIOD-ONLY": 1,
+   "BACK": 1,
+   "PLANET-MASS": 1
+  }
+ }
+}

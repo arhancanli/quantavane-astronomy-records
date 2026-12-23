@@ -1,0 +1,7 @@
+table1_pairs_of_stars.csv rows 260 agree in {'period': 260, 'time': 260, 'mass': 260, 'limit': 260, 'direction': 260} | largest difference in time offset 0.00000 cycles, in mass 2.2 percent
+table2_star_or_brown_dwarf.csv rows 31 agree in {'period': 31, 'time': 31, 'mass': 31, 'limit': 31, 'direction': 31} | largest difference in time offset 0.00000 cycles, in mass 2.6 percent
+period decoy accepted 0 of 360
+time decoy accepted 15 of 360
+time decoys expected to pass from the width of the windows: 11.3
+confirmed planets 4746 called a star 0 with any DR4 orbit 85 95 percent limit on the rate 3.5 percent
+RESULT all rows agree
