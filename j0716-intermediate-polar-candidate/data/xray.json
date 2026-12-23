@@ -1,0 +1,130 @@
+{
+ "eRASS1 main catalogue, 1eRASS J071657.2-372826 (VizieR J/A+A/682/A34/erass1-m)": {
+  "MLcts1": {
+   "value": "48.0981140",
+   "meaning": "Source net counts in 0.2-2.3keV band (ML_CTS_1)"
+  },
+  "DetLike0": {
+   "value": "150.7605743",
+   "meaning": "Detection likelihood in 0.2-2.3keV band (DET_LIKE_0)"
+  },
+  "posErr": {
+   "value": "2.07086277",
+   "meaning": "1-sigma positional uncertainty (POS_ERR)"
+  },
+  "RADEErr": {
+   "value": "2.313330173",
+   "meaning": "Combined positional error, raw output from PSF fitting (RADEC_ERR)"
+  },
+  "MLRate1": {
+   "value": "0.3284974098",
+   "meaning": "Source count rate in 0.2-2.3keV band (ML_RATE_1)"
+  },
+  "MLFlux1": {
+   "value": "3.05863516e-13",
+   "meaning": "Source flux in 0.2-2.3keV band (ML_FLUX_1)"
+  },
+  "s_MLFlux1": {
+   "value": "4.62582887e-14",
+   "meaning": "? 1-sigma combined error on flux in 0.2-2.3keV band (ML_FLUX_ERR_1)"
+  },
+  "MLExp1": {
+   "value": "146.4185486",
+   "meaning": "Vignetted exposure time at the source position in 0.2-2.3keV band (ML_EXP_1)"
+  },
+  "MLctsP1": {
+   "value": "9.2117113e-01",
+   "meaning": "Source net counts in 0.2-0.5keV band (ML_CTS_P1)"
+  },
+  "MLctsP2": {
+   "value": "14.77029705048",
+   "meaning": "Source net counts in 0.5-1.0keV band (ML_CTS_P2)"
+  },
+  "MLctsP3": {
+   "value": "2.978751e+01",
+   "meaning": "Source net counts in 1.0-2.0keV band (ML_CTS_P3)"
+  },
+  "MLctsP4": {
+   "value": "6.6281219e+00",
+   "meaning": "Source net counts in 2.0-5.0keV band (ML_CTS_P4)"
+  },
+  "MLctsP5": {
+   "value": "3.9356930e+00",
+   "meaning": "Source net counts in 5.0-8.0keV band (ML_CTS_P5)"
+  },
+  "MLctsP6": {
+   "value": "4.71346188e+00",
+   "meaning": "Source net counts in 4.0-10.0keV band (ML_CTS_P6)"
+  },
+  "MLctsP7": {
+   "value": "2.91261482239",
+   "meaning": "Source net counts in 5.1-6.1keV band (ML_CTS_P7)"
+  },
+  "MJD": {
+   "value": "58963.055",
+   "meaning": "Modified Julian Date of the observation of the source nearest to the optical axis of the telescope (MJD)"
+  },
+  "b_MJD": {
+   "value": "58962.555",
+   "meaning": "Modified Julian Date of the first observation of the source (MJD_MIN)"
+  },
+  "B_MJD": {
+   "value": "58963.723",
+   "meaning": "Modified Julian Date of the last observation of the source (MJD_MAX)"
+  }
+ },
+ "ROSAT Faint Source Catalogue (VizieR IX/29/rass_fsc)": {
+  "1RXS": {
+   "value": "J071657.0-372838",
+   "meaning": "ROSAT All-Sky Survey Catalogue source name (1)"
+  },
+  "RAJ2000": {
+   "value": "109.23750",
+   "meaning": "Right ascension (J2000), decimal degrees"
+  },
+  "DEJ2000": {
+   "value": "-37.47722",
+   "meaning": "Declination (J2000), decimal degrees"
+  },
+  "PosErr": {
+   "value": "35",
+   "meaning": "? Total positional error (including 6\" systematic error)"
+  },
+  "Count": {
+   "value": "3.07e-02",
+   "meaning": "? Source countrate (4)"
+  },
+  "e_Count": {
+   "value": "1.21e-02",
+   "meaning": "? Error on Count (4)"
+  },
+  "ExpTime": {
+   "value": "320",
+   "meaning": "? Exposure time"
+  },
+  "HR1": {
+   "value": "1.00",
+   "meaning": "[-1/1]? Hardness ratio 1 (5)"
+  },
+  "e_HR1": {
+   "value": "0.21",
+   "meaning": "? Error on HR1 (6)"
+  },
+  "HR2": {
+   "value": "0.46",
+   "meaning": "[-1/1]? hardness ratio 2 (5)"
+  },
+  "e_HR2": {
+   "value": "0.37",
+   "meaning": "? Error on HR2 (6)"
+  },
+  "ObsBeg": {
+   "value": "1990-10-12T01:12",
+   "meaning": "Beginning of observation (year, offset 1900)"
+  },
+  "ObsEnd": {
+   "value": "1990-10-15T15:36",
+   "meaning": "Beginning of observation (year, offset 1900)"
+  }
+ }
+}

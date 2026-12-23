@@ -1,0 +1,53 @@
+{
+ "Gaia G": {
+  "points": 74,
+  "means": 37,
+  "share": 0.40109907287021884,
+  "half_amplitude": 0.13933135936614793,
+  "error": 0.02797164508580199,
+  "phase": 0.9842001866772878,
+  "as_good": 0,
+  "of": 4000
+ },
+ "Gaia BP": {
+  "points": 68,
+  "means": 34,
+  "share": 0.1653240963087842,
+  "half_amplitude": 0.20977586696900616,
+  "error": 0.07667176297853881,
+  "phase": 0.050062517252291494,
+  "as_good": 114,
+  "of": 4000
+ },
+ "Gaia RP": {
+  "points": 64,
+  "means": 32,
+  "share": 0.12497934488332074,
+  "half_amplitude": 0.8619843977146415,
+  "error": 0.4233282353151522,
+  "phase": 0.2024140613215884,
+  "as_good": 906,
+  "of": 4000
+ },
+ "Gaia G, running median of 11 points": {
+  "points": 94,
+  "means": 1,
+  "share": 0.16315608995565856,
+  "half_amplitude": 0.08546277255811136,
+  "error": 0.0201538489720358,
+  "phase": 0.9315815121639185,
+  "as_good": 0,
+  "of": 4000
+ },
+ "DECam and SkyMapper": {
+  "points": 68,
+  "means": 25,
+  "share": 0.4296425516615793,
+  "half_amplitude": 0.16350088426118356,
+  "error": 0.030740357238343865,
+  "phase": 0.006105138433021417,
+  "as_good": 150,
+  "of": 4000,
+  "nights": 14
+ }
+}

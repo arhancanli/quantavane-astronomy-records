@@ -1,0 +1,856 @@
+{
+ "descriptions of the tables": [
+  {
+   "table_name": "gaiadr2.vari_short_timescale",
+   "description": "This table describes the short-timescale sources. For DR2, all sources\nin this table were selected according to their variogram analysis."
+  },
+  {
+   "table_name": "gaiadr3.vari_classifier_result",
+   "description": "Table with variability classification results of all classifiers, which are identified by the {\\tt classifierName} column. In DR3, multiple classifiers (depending on class) are combined into a single classifier with {\\tt classifierName}=`nTransits:5+, which is described in {\\tt VariClassifierDefinition} and identifies the classes defined in {\\tt VariClassifierClassDefinition}. \n\n"
+  },
+  {
+   "table_name": "gaiadr3.vari_short_timescale",
+   "description": "This table describes the short-timescale sources. "
+  },
+  {
+   "table_name": "gaiadr4.gaia_source",
+   "description": "This table has an entry for each source observed by Gaia which is considered to have both high-quality astrometry and high-quality photometry from at least one module of the Gaia Data Processing and Analysis Consortium (DPAC). "
+  },
+  {
+   "table_name": "gaiadr4.vari_classifier_result",
+   "description": "Table with supervised variability classification results of all classifiers."
+  },
+  {
+   "table_name": "gaiadr4.vari_short_timescale",
+   "description": "This table describes the short-timescale sources. "
+  },
+  {
+   "table_name": "gaiadr4.vari_summary",
+   "description": "Summary table that provides the information on where a source can be found in the different Variability tables and statistical parameters of time series, using only transits not rejected."
+  }
+ ],
+ "columns of gaiadr4.vari_classifier_result": [
+  {
+   "column_name": "classifier_name",
+   "unit": "",
+   "description": "Classifier name used to produce this result"
+  },
+  {
+   "column_name": "classifier_best_class_name",
+   "unit": "",
+   "description": "Name of the best class from this classifier"
+  },
+  {
+   "column_name": "solution_id",
+   "unit": "",
+   "description": "Solution Identifier"
+  },
+  {
+   "column_name": "prob_rrab",
+   "unit": "",
+   "description": "Classifier probability of source being an RR Lyrae star in fundamental-mode pulsation."
+  },
+  {
+   "column_name": "prob_gdor",
+   "unit": "",
+   "description": "Classifier probability of source being a Gamma Doradus-type star"
+  },
+  {
+   "column_name": "prob_rs",
+   "unit": "",
+   "description": "Classifier probability of source being an RS Canum Venaticorum-type star"
+  },
+  {
+   "column_name": "source_id",
+   "unit": "",
+   "description": "Unique source identifier"
+  },
+  {
+   "column_name": "prob_other",
+   "unit": "",
+   "description": "Classifier probability of source being some other type, possibly unknown; see documentation for classifier"
+  },
+  {
+   "column_name": "prob_l",
+   "unit": "",
+   "description": "Classifier probability of source being a slow, irregular or insufficiently studied variable star"
+  },
+  {
+   "column_name": "classifier_best_class_prob",
+   "unit": "",
+   "description": "Probability of the best class from this classifier"
+  },
+  {
+   "column_name": "prob_galaxy",
+   "unit": "",
+   "description": "Classifier probability of source being a galaxy"
+  },
+  {
+   "column_name": "prob_solarlike",
+   "unit": "",
+   "description": "Classifier probability of source being a star with solar-like variability due to flares, spots, or rotational modulation"
+  },
+  {
+   "column_name": "prob_acep",
+   "unit": "",
+   "description": "Classifier probability of source being an anomalous Cepheid"
+  },
+  {
+   "column_name": "prob_ell",
+   "unit": "",
+   "description": "Classifier probability of source being a rotating ellipsoidal star"
+  },
+  {
+   "column_name": "prob_acyg",
+   "unit": "",
+   "description": "Classifier probability of source being an Alpha Cygni-type star"
+  },
+  {
+   "column_name": "used_in_training",
+   "unit": "",
+   "description": "Whether this source was used as a training instance for this classifier"
+  },
+  {
+   "column_name": "prob_be_gcas",
+   "unit": "",
+   "description": "Classifier probability of source being a B-type emission line or Gamma Cassiopeiae-type star"
+  },
+  {
+   "column_name": "prob_cep",
+   "unit": "",
+   "description": "Classifier probability of source being a Cepheid"
+  },
+  {
+   "column_name": "prob_s",
+   "unit": "",
+   "description": "Classifier probability of source being a short timescale variable"
+  },
+  {
+   "column_name": "prob_ep",
+   "unit": "",
+   "description": "Classifier probability of source being a star with a transiting planet"
+  },
+  {
+   "column_name": "prob_sdb",
+   "unit": "",
+   "description": "Classifier probability of source being a subdwarf B-type variable star, such as V361 Hydrae or V1093 Herculis type"
+  },
+  {
+   "column_name": "prob_yso",
+   "unit": "",
+   "description": "Classifier probability of source being a Young Stellar Object"
+  },
+  {
+   "column_name": "prob_lpv",
+   "unit": "",
+   "description": "Classifier probability of source being a Long-Period Variable star of type semiregular, omicron Ceti (Mira), Small Amplitude Red Giant, or long secondary period"
+  },
+  {
+   "column_name": "prob_sn",
+   "unit": "",
+   "description": "Classifier probability of source being a supernova"
+  },
+  {
+   "column_name": "prob_ecl",
+   "unit": "",
+   "description": "Classifier probability of source being an eclipsing binary of type Beta Persei (Algol), Beta Lyrae, or W Ursae Majori"
+  },
+  {
+   "column_name": "prob_cp",
+   "unit": "",
+   "description": "Classifier probability of source being a chemically peculiar variable star"
+  },
+  {
+   "column_name": "prob_sdor",
+   "unit": "",
+   "description": "Classifier probability of source being an S Doradus-type star"
+  },
+  {
+   "column_name": "prob_rrd",
+   "unit": "",
+   "description": "Classifier probability of source being an RR Lyrae star in double-mode pulsation."
+  },
+  {
+   "column_name": "prob_cv",
+   "unit": "",
+   "description": "Classifier probability of source being a cataclysmic variable"
+  },
+  {
+   "column_name": "prob_t2cep",
+   "unit": "",
+   "description": "Classifier probability of source being a Type II Cepheid"
+  },
+  {
+   "column_name": "prob_rr",
+   "unit": "",
+   "description": "Classifier probability of source being an RR Lyrae star"
+  },
+  {
+   "column_name": "prob_syst",
+   "unit": "",
+   "description": "Classifier probability of source being a symbiotic variable star"
+  },
+  {
+   "column_name": "prob_rv",
+   "unit": "",
+   "description": "Classifier probability of source being an RV Tauri-type variable star"
+  },
+  {
+   "column_name": "prob_acv",
+   "unit": "",
+   "description": "Classifier probability of source being an Alpha2 Canum Venaticorum-type star"
+  },
+  {
+   "column_name": "prob_dsct_sxphe",
+   "unit": "",
+   "description": "Classifier probability of source being a Delta Scuti or SX Phoenicis-type star"
+  },
+  {
+   "column_name": "prob_blazar",
+   "unit": "",
+   "description": "Classifier probability of source being a blazar"
+  },
+  {
+   "column_name": "prob_ea_eb",
+   "unit": "",
+   "description": "Classifier probability of source being a Beta Persei (Algol) or Beta Lyrae-type eclipsing binary"
+  },
+  {
+   "column_name": "prob_dcep",
+   "unit": "",
+   "description": "Classifier probability of source being a Delta Cephei-type star (classical Cepheid)"
+  },
+  {
+   "column_name": "prob_blap",
+   "unit": "",
+   "description": "Classifier probability of source being a blue large-amplitude pulsator"
+  },
+  {
+   "column_name": "prob_rcb",
+   "unit": "",
+   "description": "Classifier probability of source being an R Coronae Borealis-type star"
+  },
+  {
+   "column_name": "prob_hb",
+   "unit": "",
+   "description": "Classifier probability of source being a heartbeat star"
+  },
+  {
+   "column_name": "prob_rrc",
+   "unit": "",
+   "description": "Classifier probability of source being an RR Lyrae star in first overtone pulsation."
+  },
+  {
+   "column_name": "prob_arrd",
+   "unit": "",
+   "description": "Classifier probability of source being an anomalous double-mode RR Lyrae star"
+  },
+  {
+   "column_name": "prob_sxari",
+   "unit": "",
+   "description": "Classifier probability of source being an SX Arietis-type star"
+  },
+  {
+   "column_name": "prob_spb",
+   "unit": "",
+   "description": "Classifier probability of source being a slowly pulsating B-type star"
+  },
+  {
+   "column_name": "prob_ew",
+   "unit": "",
+   "description": "Classifier probability of source being a W Ursae Majoris-type eclipsing binary"
+  },
+  {
+   "column_name": "prob_wd",
+   "unit": "",
+   "description": "Classifier probability of source being a White Dwarf of type ZZ Ceti (DAV, ZZA), V777 Herculis (DBV, ZZB), GW Virginis (DOV, ZZO), or non-pulsating"
+  },
+  {
+   "column_name": "prob_wr",
+   "unit": "",
+   "description": "Classifier probability of source being a Wolf-Rayet star"
+  },
+  {
+   "column_name": "prob_n",
+   "unit": "",
+   "description": "Classifier probability of source being a nova"
+  },
+  {
+   "column_name": "prob_agn",
+   "unit": "",
+   "description": "Classifier probability of source being an Active Galactic Nucleus (including Quasars and Blazars)."
+  },
+  {
+   "column_name": "prob_m",
+   "unit": "",
+   "description": "Classifier probability of source being an Omicron Ceti-type star (Mira)."
+  },
+  {
+   "column_name": "prob_bcep",
+   "unit": "",
+   "description": "Classifier probability of source being a Beta Cephei-type star"
+  },
+  {
+   "column_name": "prob_microlensing",
+   "unit": "",
+   "description": "Classifier probability of source being a star with a microlensing event"
+  },
+  {
+   "column_name": "prob_zzlep",
+   "unit": "",
+   "description": "Classifier probability of source being a ZZ Leporis-type star"
+  }
+ ],
+ "columns of gaiadr4.vari_short_timescale": [
+  {
+   "column_name": "variogram_char_timescales",
+   "unit": "d",
+   "description": "Characteristic timescale(s) of variability"
+  },
+  {
+   "column_name": "variogram_values",
+   "unit": "mag**2",
+   "description": "Variogram values associated with the characteristic timescale(s) of variability"
+  },
+  {
+   "column_name": "variogram_num_points",
+   "unit": "",
+   "description": "Number of selected timescale(s) derived from the variogram"
+  },
+  {
+   "column_name": "frequency",
+   "unit": "d**-1",
+   "description": "Frequency search result for either G CCD, G FoV, BP or RP photometry"
+  },
+  {
+   "column_name": "amplitude_estimate",
+   "unit": "mag",
+   "description": "Amplitude estimate of all per-CCD G-band photometry (95th quantile - 5th quantile)"
+  },
+  {
+   "column_name": "mean_of_fov_abbe_values",
+   "unit": "",
+   "description": "Mean of per-FoV Abbe values derived from per-CCD G-band photometry"
+  },
+  {
+   "column_name": "source_id",
+   "unit": "",
+   "description": "Unique source identifier"
+  },
+  {
+   "column_name": "number_of_fov_transits",
+   "unit": "",
+   "description": "Number of FoV transits with more than 7 CCD measurements after time series cleaning"
+  },
+  {
+   "column_name": "solution_id",
+   "unit": "",
+   "description": "Solution Identifier"
+  }
+ ],
+ "columns of gaiadr4.gaia_source used": [
+  {
+   "column_name": "ra",
+   "unit": "deg",
+   "description": "Right ascension"
+  },
+  {
+   "column_name": "bp_rp",
+   "unit": "mag",
+   "description": "BP - RP colour"
+  },
+  {
+   "column_name": "dec",
+   "unit": "deg",
+   "description": "Declination"
+  },
+  {
+   "column_name": "parallax",
+   "unit": "mas",
+   "description": "Parallax"
+  },
+  {
+   "column_name": "parallax_error",
+   "unit": "mas",
+   "description": "Standard error of parallax"
+  },
+  {
+   "column_name": "phot_g_mean_mag",
+   "unit": "mag",
+   "description": "G-band mean magnitude"
+  },
+  {
+   "column_name": "ruwe",
+   "unit": "",
+   "description": "Renormalised unit weight error"
+  },
+  {
+   "column_name": "source_id",
+   "unit": "",
+   "description": "Unique source identifier (unique within a particular Data Release)"
+  },
+  {
+   "column_name": "phot_variable_flag",
+   "unit": "",
+   "description": "Photometric variability flag"
+  },
+  {
+   "column_name": "ref_epoch",
+   "unit": "yr",
+   "description": "Reference epoch"
+  },
+  {
+   "column_name": "pmdec",
+   "unit": "mas.yr**-1",
+   "description": "Proper motion in declination direction"
+  },
+  {
+   "column_name": "pmra",
+   "unit": "mas.yr**-1",
+   "description": "Proper motion in right ascension direction"
+  },
+  {
+   "column_name": "phot_rp_mean_mag",
+   "unit": "mag",
+   "description": "Integrated RP mean magnitude"
+  },
+  {
+   "column_name": "phot_bp_mean_mag",
+   "unit": "mag",
+   "description": "Integrated BP mean magnitude"
+  }
+ ],
+ "columns of gaiadr2.vari_short_timescale": [
+  {
+   "column_name": "solution_id",
+   "unit": "",
+   "description": "Solution Identifier"
+  },
+  {
+   "column_name": "source_id",
+   "unit": "",
+   "description": "Unique source identifier"
+  },
+  {
+   "column_name": "amplitude_estimate",
+   "unit": "mag",
+   "description": "Amplitude estimate of all per CCD G-band photometry (quantile(95%)-quantile(5%))"
+  },
+  {
+   "column_name": "number_of_fov_transits",
+   "unit": "",
+   "description": "Number of FoV transits with more than 7 CCD measurements after time series cleaning"
+  },
+  {
+   "column_name": "mean_of_fov_abbe_values",
+   "unit": "",
+   "description": "Mean of per-FOV Abbe values derived from CCD G-band photometry"
+  },
+  {
+   "column_name": "variogram_num_points",
+   "unit": "",
+   "description": "Number of points in the variogram"
+  },
+  {
+   "column_name": "variogram_char_timescales",
+   "unit": "d",
+   "description": "Characteristic time scales of variability"
+  },
+  {
+   "column_name": "variogram_values",
+   "unit": "mag**2",
+   "description": "Variogram values associated with the variogramCharTimescales"
+  },
+  {
+   "column_name": "frequency",
+   "unit": "d**-1",
+   "description": "Frequency search result for either G CCD, G FoV, BP or RP photometry (Null if no periodicity detected)"
+  }
+ ],
+ "gaiadr4.gaia_source": [
+  {
+   "source_id": "5589261737965864832",
+   "ref_epoch": "2017.5",
+   "ra": "109.23863097772247",
+   "dec": "-37.47377514962939",
+   "parallax": "2.009893656434477",
+   "parallax_error": "0.06021736",
+   "pmra": "-4.031542059520988",
+   "pmdec": "2.0648232796053465",
+   "ruwe": "0.99182475",
+   "phot_g_mean_mag": "18.021938",
+   "phot_bp_mean_mag": "18.116722",
+   "phot_rp_mean_mag": "17.598433",
+   "bp_rp": "0.51828957",
+   "phot_variable_flag": "VARIABLE"
+  }
+ ],
+ "gaiadr4.vari_classifier_result": [
+  {
+   "solution_id": "375733909536726933",
+   "source_id": "5589261737965864832",
+   "classifier_name": "Ovr",
+   "classifier_best_class_name": "CV",
+   "classifier_best_class_prob": "0.6272494",
+   "used_in_training": "true",
+   "prob_acep": "1.4662743E-5",
+   "prob_acv": "5.00679E-6",
+   "prob_acyg": "2.6226044E-6",
+   "prob_agn": "6.3180923E-6",
+   "prob_arrd": "2.0861626E-5",
+   "prob_bcep": "2.2649765E-6",
+   "prob_be_gcas": "2.348423E-5",
+   "prob_blap": "3.2186508E-6",
+   "prob_blazar": "1.04904175E-5",
+   "prob_cep": "3.7312508E-5",
+   "prob_cp": "4.529953E-6",
+   "prob_cv": "0.6272494",
+   "prob_dcep": "5.4836273E-6",
+   "prob_dsct_sxphe": "1.6021729E-4",
+   "prob_ea_eb": "9.4771385E-5",
+   "prob_ecl": "0.004597664",
+   "prob_ell": "5.4478645E-5",
+   "prob_ep": "1.7881393E-6",
+   "prob_ew": "0.0010727048",
+   "prob_galaxy": "1.66893E-6",
+   "prob_gdor": "9.894371E-6",
+   "prob_hb": "7.987022E-6",
+   "prob_l": "7.748604E-6",
+   "prob_lpv": "4.6491623E-6",
+   "prob_m": "6.556511E-6",
+   "prob_microlensing": "1.1920929E-6",
+   "prob_n": "2.3841858E-6",
+   "prob_other": "6.3437223E-4",
+   "prob_rcb": "3.695488E-6",
+   "prob_rr": "1.4662743E-5",
+   "prob_rrab": "2.1797092E-5",
+   "prob_rrc": "1.3563206E-6",
+   "prob_rrd": "5.867177E-6",
+   "prob_rs": "6.813363E-6",
+   "prob_rv": "3.3262535E-5",
+   "prob_s": "0.935227",
+   "prob_sdb": "5.9058443E-6",
+   "prob_sdor": "4.4024227E-6",
+   "prob_sn": "3.72471E-6",
+   "prob_solarlike": "2.143979E-4",
+   "prob_spb": "2.0244656E-6",
+   "prob_sxari": "8.100317E-7",
+   "prob_syst": "1.1413373E-5",
+   "prob_t2cep": "2.0682412E-5",
+   "prob_wd": "2.2649765E-6",
+   "prob_wr": "2.6613416E-6",
+   "prob_yso": "0.0028831959",
+   "prob_zzlep": "2.7572808E-6"
+  },
+  {
+   "solution_id": "375733909536726933",
+   "source_id": "5589261737965864832",
+   "classifier_name": "OvrCv",
+   "classifier_best_class_name": "CV",
+   "classifier_best_class_prob": "0.6272494",
+   "used_in_training": "true",
+   "prob_acep": "1.4662743E-5",
+   "prob_acv": "5.00679E-6",
+   "prob_acyg": "2.6226044E-6",
+   "prob_agn": "6.3180923E-6",
+   "prob_arrd": "2.0861626E-5",
+   "prob_bcep": "2.2649765E-6",
+   "prob_be_gcas": "2.348423E-5",
+   "prob_blap": "3.2186508E-6",
+   "prob_blazar": "1.04904175E-5",
+   "prob_cep": "3.7312508E-5",
+   "prob_cp": "4.529953E-6",
+   "prob_cv": "0.6272494",
+   "prob_dcep": "5.4836273E-6",
+   "prob_dsct_sxphe": "1.6021729E-4",
+   "prob_ea_eb": "9.4771385E-5",
+   "prob_ecl": "0.004597664",
+   "prob_ell": "5.4478645E-5",
+   "prob_ep": "1.7881393E-6",
+   "prob_ew": "0.0010727048",
+   "prob_galaxy": "1.66893E-6",
+   "prob_gdor": "9.894371E-6",
+   "prob_hb": "7.987022E-6",
+   "prob_l": "7.748604E-6",
+   "prob_lpv": "1.1086464E-5",
+   "prob_m": "6.7949295E-6",
+   "prob_microlensing": "1.1920929E-6",
+   "prob_n": "2.3841858E-6",
+   "prob_other": "6.3437223E-4",
+   "prob_rcb": "3.695488E-6",
+   "prob_rr": "1.4662743E-5",
+   "prob_rrab": "2.1797092E-5",
+   "prob_rrc": "1.3563206E-6",
+   "prob_rrd": "5.867177E-6",
+   "prob_rs": "1.1906409E-5",
+   "prob_rv": "3.3262535E-5",
+   "prob_s": "0.54519325",
+   "prob_sdb": "5.9058443E-6",
+   "prob_sdor": "4.4024227E-6",
+   "prob_sn": "3.72471E-6",
+   "prob_solarlike": "2.143979E-4",
+   "prob_spb": "2.0244656E-6",
+   "prob_sxari": "8.100317E-7",
+   "prob_syst": "1.1413373E-5",
+   "prob_t2cep": "2.0682412E-5",
+   "prob_wd": "2.2649765E-6",
+   "prob_wr": "2.6613416E-6",
+   "prob_yso": "0.0028831959",
+   "prob_zzlep": "2.7572808E-6"
+  }
+ ],
+ "gaiadr4.vari_short_timescale": [
+  {
+   "solution_id": "375733909536726933",
+   "source_id": "5589261737965864832",
+   "amplitude_estimate": "0.9061873",
+   "number_of_fov_transits": "94",
+   "mean_of_fov_abbe_values": "0.5300271",
+   "variogram_num_points": "1",
+   "variogram_char_timescales": "(4.495E-4)",
+   "variogram_values": "(0.011117381398472062)",
+   "frequency": "67.26426696777344"
+  }
+ ],
+ "gaiadr3.vari_classifier_result": [
+  {
+   "solution_id": "375316653866487564",
+   "source_id": "5589261737965864832",
+   "classifier_name": "nTransits:5+",
+   "best_class_name": "S",
+   "best_class_score": "0.4871808"
+  }
+ ],
+ "gaiadr3.vari_short_timescale (no row)": [],
+ "gaiadr2.vari_short_timescale": [
+  {
+   "source_id": "5589261737965864832",
+   "amplitude_estimate": "0.5521218135645753",
+   "number_of_fov_transits": "28",
+   "mean_of_fov_abbe_values": "0.5279763129919753",
+   "frequency": "82.80773"
+  }
+ ],
+ "gaiadr4.gaia_source, stars within 45 arcsec": [
+  {
+   "source_id": "5589261737965864832",
+   "ra": "109.23863097772247",
+   "dec": "-37.47377514962939",
+   "phot_g_mean_mag": "18.021938",
+   "bp_rp": "0.51828957",
+   "parallax": "2.009893656434477",
+   "phot_variable_flag": "VARIABLE",
+   "sep": "5.424131037913809E-4"
+  },
+  {
+   "source_id": "5589261742264818304",
+   "ra": "109.2362585130555",
+   "dec": "-37.471966020178044",
+   "phot_g_mean_mag": "19.462473",
+   "bp_rp": "1.0577812",
+   "parallax": "-0.31524742911547465",
+   "phot_variable_flag": "NON_VARIABLE",
+   "sep": "9.399885974488722"
+  },
+  {
+   "source_id": "5589261737965875200",
+   "ra": "109.23738533324142",
+   "dec": "-37.47012280139552",
+   "phot_g_mean_mag": "17.892529",
+   "bp_rp": "1.2480297",
+   "parallax": "0.44875448150745867",
+   "phot_variable_flag": "NON_VARIABLE",
+   "sep": "13.621105157746603"
+  },
+  {
+   "source_id": "5589261737965862912",
+   "ra": "109.23374123016579",
+   "dec": "-37.47418863184692",
+   "phot_g_mean_mag": "18.215422",
+   "bp_rp": "1.0498867",
+   "parallax": "0.2331443718136706",
+   "phot_variable_flag": "NON_VARIABLE",
+   "sep": "14.049534113172278"
+  },
+  {
+   "source_id": "5589261742264826624",
+   "ra": "109.24331417096853",
+   "dec": "-37.475004298601306",
+   "phot_g_mean_mag": "16.013712",
+   "bp_rp": "0.8724575",
+   "parallax": "0.259435705306381",
+   "phot_variable_flag": "NON_VARIABLE",
+   "sep": "14.09293544620881"
+  },
+  {
+   "source_id": "5589261742261466496",
+   "ra": "109.24273098939061",
+   "dec": "-37.46928619373192",
+   "phot_g_mean_mag": "20.720865",
+   "bp_rp": "1.7386436",
+   "parallax": "0.9184512715041055",
+   "phot_variable_flag": "NON_VARIABLE",
+   "sep": "19.958994770578418"
+  },
+  {
+   "source_id": "5589261742261482496",
+   "ra": "109.24198279394417",
+   "dec": "-37.47875485047658",
+   "phot_g_mean_mag": "20.41115",
+   "bp_rp": "2.9743824",
+   "parallax": "1.0985248659092761",
+   "phot_variable_flag": "NON_VARIABLE",
+   "sep": "20.324708961243335"
+  },
+  {
+   "source_id": "5589261737965853056",
+   "ra": "109.23316255608871",
+   "dec": "-37.47797331003744",
+   "phot_g_mean_mag": "18.441957",
+   "bp_rp": "2.718481",
+   "parallax": "2.5722861962768415",
+   "phot_variable_flag": "NON_VARIABLE",
+   "sep": "21.737488802626476"
+  },
+  {
+   "source_id": "5589261742261463680",
+   "ra": "109.23263759776918",
+   "dec": "-37.47777866496393",
+   "phot_g_mean_mag": "20.237835",
+   "bp_rp": "",
+   "parallax": "0.2458387437299078",
+   "phot_variable_flag": "NON_VARIABLE",
+   "sep": "22.381735395532676"
+  },
+  {
+   "source_id": "5589261776624697984",
+   "ra": "109.24600593861152",
+   "dec": "-37.46824992661475",
+   "phot_g_mean_mag": "20.328442",
+   "bp_rp": "1.0411148",
+   "parallax": "-0.015817552343122397",
+   "phot_variable_flag": "NON_VARIABLE",
+   "sep": "28.976404083941517"
+  },
+  {
+   "source_id": "5589261669246370432",
+   "ra": "109.24457336822323",
+   "dec": "-37.48089962967256",
+   "phot_g_mean_mag": "16.158731",
+   "bp_rp": "1.5070238",
+   "parallax": "1.3103923159896005",
+   "phot_variable_flag": "NON_VARIABLE",
+   "sep": "30.758283531288697"
+  },
+  {
+   "source_id": "5589261634886641920",
+   "ra": "109.22819450776772",
+   "dec": "-37.476144807926836",
+   "phot_g_mean_mag": "19.975653",
+   "bp_rp": "1.5613976",
+   "parallax": "0.522316179503281",
+   "phot_variable_flag": "NON_VARIABLE",
+   "sep": "31.01384475544047"
+  },
+  {
+   "source_id": "5589264697202311808",
+   "ra": "109.23215565354181",
+   "dec": "-37.46608703200211",
+   "phot_g_mean_mag": "17.81267",
+   "bp_rp": "1.1232471",
+   "parallax": "0.3951910060020996",
+   "phot_variable_flag": "NON_VARIABLE",
+   "sep": "33.2912062141988"
+  },
+  {
+   "source_id": "5589261772325614848",
+   "ra": "109.24933144639536",
+   "dec": "-37.46905457122566",
+   "phot_g_mean_mag": "19.360064",
+   "bp_rp": "1.035099",
+   "parallax": "0.3193721415851988",
+   "phot_variable_flag": "NON_VARIABLE",
+   "sep": "34.97835424987824"
+  },
+  {
+   "source_id": "5589261669246374656",
+   "ra": "109.24942419600004",
+   "dec": "-37.478398439198195",
+   "phot_g_mean_mag": "18.974947",
+   "bp_rp": "1.1946545",
+   "parallax": "0.2231696518792273",
+   "phot_variable_flag": "NON_VARIABLE",
+   "sep": "35.041335936067306"
+  },
+  {
+   "source_id": "5589261772325633280",
+   "ra": "109.24102003234215",
+   "dec": "-37.46304517082189",
+   "phot_g_mean_mag": "18.316488",
+   "bp_rp": "1.2988014",
+   "parallax": "0.4882245817939034",
+   "phot_variable_flag": "NON_VARIABLE",
+   "sep": "39.22589681758275"
+  },
+  {
+   "source_id": "5589261634886632448",
+   "ra": "109.22744525825006",
+   "dec": "-37.48017845087759",
+   "phot_g_mean_mag": "20.51944",
+   "bp_rp": "0.97673225",
+   "parallax": "-0.5179502169048457",
+   "phot_variable_flag": "NON_VARIABLE",
+   "sep": "39.40396549430634"
+  },
+  {
+   "source_id": "5589261634886623360",
+   "ra": "109.2319959992761",
+   "dec": "-37.48346215331031",
+   "phot_g_mean_mag": "20.146158",
+   "bp_rp": "1.1929798",
+   "parallax": "-0.2306710402735259",
+   "phot_variable_flag": "NON_VARIABLE",
+   "sep": "39.692420202109396"
+  },
+  {
+   "source_id": "5589264594123711104",
+   "ra": "109.22385612630539",
+   "dec": "-37.474411461921875",
+   "phot_g_mean_mag": "21.108955",
+   "bp_rp": "2.9866562",
+   "parallax": "",
+   "phot_variable_flag": "NON_VARIABLE",
+   "sep": "42.27487777950406"
+  },
+  {
+   "source_id": "5589264692903396224",
+   "ra": "109.23229018231818",
+   "dec": "-37.46262299973868",
+   "phot_g_mean_mag": "19.71247",
+   "bp_rp": "1.0674591",
+   "parallax": "0.06415728370486883",
+   "phot_variable_flag": "NON_VARIABLE",
+   "sep": "44.045920008516774"
+  },
+  {
+   "source_id": "5589261772325635840",
+   "ra": "109.24343514543328",
+   "dec": "-37.462027576830906",
+   "phot_g_mean_mag": "19.560732",
+   "bp_rp": "2.252903",
+   "parallax": "0.7215963980112254",
+   "phot_variable_flag": "NON_VARIABLE",
+   "sep": "44.462709795507664"
+  },
+  {
+   "source_id": "5589261707901759104",
+   "ra": "109.25403269718099",
+   "dec": "-37.47560953092866",
+   "phot_g_mean_mag": "20.820318",
+   "bp_rp": "2.2225037",
+   "parallax": "0.057984019019544614",
+   "phot_variable_flag": "NON_VARIABLE",
+   "sep": "44.496111265252495"
+  }
+ ]
+}

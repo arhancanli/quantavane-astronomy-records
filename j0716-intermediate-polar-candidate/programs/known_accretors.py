@@ -1,0 +1,13 @@
+"""The star beside known accreting white dwarfs: X-rays (eRASS1 main catalogue, Merloni et al. 2024), optical colour and brightness (Gaia DR4), spin and orbit (Ritter and Kolb, final edition 7.24).
+Classes from the four type columns of Ritter and Kolb: IP = intermediate polar, AM = polar, else DN = dwarf nova. Objects with ? types are left out.
+log fx/fo = log10(flux 0.2-2.3 keV) + G/2.5 + 5.37; hardness = (P2+P3-P1)/(P1+P2+P3) with the net counts in 0.2-0.5, 0.5-1.0 and 1.0-2.0 keV.
+Reads tables/known_accretors.csv, writes results/known_accretors.json. usage: python known_accretors.py"""
+import csv,json,os,numpy as np
+H=os.path.dirname(os.path.abspath(__file__)); P=list(csv.DictReader(open(os.path.join(H,'..','tables','known_accretors.csv')))); O={}; num=lambda r,k: float(r[k]) if r[k] not in('','nan') else np.nan
+S=[r for r in P if r['name']=='J0716-3728'][0]; me=dict(fxfo=num(S,'log_fx_fo'),hard=num(S,'hardness'),MG=num(S,'abs_mag_g'),col=num(S,'bp_rp')); O['star']=me; print('star',me)
+for k,n in (('IP','intermediate polars'),('polar','polars'),('DN','dwarf novae')):
+    R=[r for r in P if r['class']==k and r is not S]; f=np.array([num(r,'log_fx_fo') for r in R]); h=np.array([num(r,'hardness') for r in R]); m=np.array([num(r,'abs_mag_g') for r in R]); c=np.array([num(r,'bp_rp') for r in R]); q=lambda v:[round(float(x),2) for x in np.nanpercentile(v,[16,50,84])]
+    i=np.isfinite(f); j=np.isfinite(m); O[k]=dict(all=len(R),detected=int(i.sum()),fxfo=q(f[i]),hard=q(h[i]),share_above=float((f[i]>me['fxfo']).mean()),share_harder=float((h[i]>=me['hard']).mean()),with_parallax=int(j.sum()),MG=q(m[j]),bp_rp=q(c[j]),share_fainter=float((m[j]>me['MG']).mean())); print(n,O[k])
+R=[r for r in P if r['class']=='IP' and r['spin_min'] and r['orbit_min']]; ra=np.array([num(r,'spin_min')/num(r,'orbit_min') for r in R]); sh=np.array([num(r,'orbit_min')<180 for r in R]); O['ip_spins']=dict(n=len(R),ratio_median=float(np.median(ra)),short=int(sh.sum()),short_above_0p3=[[r['name'],num(r,'spin_min'),num(r,'orbit_min'),round(float(x),2)] for r,x,s in zip(R,ra,sh) if s and x>.3]); print(O['ip_spins'])
+sl=[r for r in P if r['class']=='IP' and r['orbit_min'] and num(r,'orbit_min')<120 and r['abs_mag_g']]; O['ip_short']=[[r['name'],num(r,'orbit_min'),num(r,'spin_min'),num(r,'abs_mag_g'),num(r,'bp_rp'),num(r,'log_fx_fo'),num(r,'hardness')] for r in sl]; O['ip_long_orbit']=[sum(num(r,'orbit_min')>180 for r in P if r['class']=='IP' and r['orbit_min']),sum(1 for r in P if r['class']=='IP' and r['orbit_min'])]; [print(x) for x in O['ip_short']]
+json.dump(O,open(os.path.join(H,'..','results','known_accretors.json'),'w'),indent=1); print('RESULT known_accretors')

@@ -1,0 +1,157 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}\usepackage{newtxtext,newtxmath}\usepackage[hmargin=1.9cm,vmargin=1.7cm]{geometry}\usepackage{graphicx,booktabs,natbib,xcolor,microtype,titlesec,caption,enumitem,multicol}
+\titlespacing*{\section}{0pt}{8pt plus 2pt}{3pt}\titlespacing*{\subsection}{0pt}{6pt plus 2pt}{2pt}\titleformat*{\section}{\large\bfseries}\titleformat*{\subsection}{\normalsize\bfseries}
+\captionsetup{skip=4pt,font=small}\setlist{itemsep=1pt,topsep=2pt,parsep=0pt}
+\usepackage[colorlinks,allcolors=blue!50!black]{hyperref}
+\bibpunct{(}{)}{;}{a}{}{,}
+\setlength{\parskip}{1pt}\setlength{\bibsep}{0pt}\setlength{\textfloatsep}{8pt plus 2pt}\setlength{\floatsep}{8pt plus 2pt}
+\makeatletter\newcommand{\rawinput}[1]{\@@input #1 }\makeatother
+\newcommand{\Gaia}{\textit{Gaia}}
+\title{\vspace{-1.2cm}\Large\bfseries A steady 47.9-minute clock in the X-ray source 1eRASS J071657.2$-$372826: an intermediate polar candidate}
+\author{\normalsize Arhan Canli\\[1pt]\small Quantavane, Dubai, United Arab Emirates\\\small\href{mailto:arhan@quantavane.com}{arhan@quantavane.com}}
+\date{\small 24 December 2026. Preprint, not peer reviewed.}
+\begin{document}
+\maketitle
+\begin{abstract}\noindent
+\Gaia{} DR4 5589261737965864832 is a blue star of magnitude $G=18.0$ about 500\,pc away in Puppis. That it is unusual was known before: \Gaia{} DR4 classes it as a cataclysmic variable, a white dwarf fed by a companion, with probability 0.63, and there is an X-ray source at its place in the ROSAT and eROSITA lists. \Gaia{} DR2 and DR4 also give a period for it, 17.4 and 21.4 minutes; TESS shows no trace of either. We find a different one. In all eight TESS sectors from 2019 to 2026 the light rises and falls every 47.89907 minutes, and one unbroken count of cycles fits all of them; no change of the period is seen. Two separate programs agree, the short periods with which TESS could confuse this one are excluded, and photometry of \Gaia, DECam and SkyMapper shows the same clock at the phase that TESS predicts. A weaker period of 109.07 minutes is present too, together with lines at the differences of the two. Two clocks in one X-ray source are the mark of an intermediate polar, a magnetic white dwarf that turns faster than its companion goes round it. The star is a \emph{candidate}: no X-ray pulse and no spectrum have been seen, and we list five ways to read the two periods. We give an ephemeris and the times of maximum light for January to March 2027, when the star is well placed for the southern observatories.
+\end{abstract}
+
+\section{Why this kind of star matters}
+In a cataclysmic variable a white dwarf pulls gas from a small companion star. If the white dwarf has a strong magnetic field, the gas falls along the field lines onto the magnetic poles and shines there in X-rays. In a polar the field is so strong that the white dwarf always shows the same side to its companion. In an intermediate polar it is weaker and the white dwarf turns faster than the orbit, so that the light carries two clocks, the spin and the orbit, and often their difference, the beat \citep{Patterson1994,Mukai2017}. Most known intermediate polars (49 of 66 in the catalogue of \citealt{RK2003}) have orbits longer than three hours, and typically the spin is a tenth of the orbit or less. A small group with orbits below two hours turns slowly, with a spin of about 0.4 to 0.7 of the orbit: EX Hya, SDSS J2333+1522 (V598 Peg), DW Cnc and V1025 Cen \citep{Southworth2007}. How they reach such a state is part of the question how magnetic systems evolve \citep{Norton2008}. The star described here may belong to them.
+
+\section{What was known about the star}\label{sec:known}
+The star is at right ascension 07$^{\rm h}$16$^{\rm m}$57.27$^{\rm s}$, declination $-37^\circ$28$'$25.6$''$ (ICRS, epoch 2017.5). \Gaia{} DR4 \citep{Gaia2016,GaiaDR4} gives $G=18.02$, BP$-$RP $=0.52$ and a parallax of $2.010\pm0.060$ mas, hence a distance of $498\pm15$ pc and an absolute magnitude of 9.5 (not corrected for dust).
+
+\textbf{Class.} The table \texttt{vari\_classifier\_result} of DR4 names ``CV'', cataclysmic variable, as the best class, with probability 0.627 in both classifiers listed for the star, and says that the star was used to train the classifier. This suggests that it had a label before DR4; we did not find where it came from. The more general class ``short timescale variable'' has a probability of 0.94 in one classifier and 0.55 in the other. \Gaia{} DR3 had listed the star as a short timescale variable, and so does the Variable Star Index, without a period.
+
+\textbf{Periods.} The tables \texttt{vari\_short\_timescale} give a frequency of 67.264 cycles a day (21.41 min) in DR4 and of 82.808 a day (17.39 min) in DR2 \citep{Roelens2018}. Both are wrong. In the five TESS sectors with pictures every 200\,s no wave at either frequency is larger than 0.18 electrons per second, while the clock of Section~\ref{sec:clock} has 1 to 4. The reason is probably the sampling: \Gaia{} saw the star 94 times in five and a half years, for about 40\,s each time, too few points for a blind search between minutes and hours.
+
+\textbf{X-rays.} The star coincides with the eROSITA source 1eRASS J071657.2$-$372826 \citep{Merloni2024} and with the ROSAT source 1RXS J071657.0$-$372838 \citep{Voges2000}; Section~\ref{sec:nature} gives the numbers.
+
+The star is not in the catalogue of \citet{RK2003}, not among the cataclysmic variables newly identified from eRASS1 by \citet{Schwope2026}, and not named in the papers of \citet{Schwope2024}, \citet{Rodriguez2024} and \citet{Brink2026} on such systems seen by eROSITA. We found no earlier mention of a period of 47.9 or 109 minutes, but the search has gaps (Section~\ref{sec:open}), so we do not say that this is the first one.
+
+\section{The clock}\label{sec:clock}
+\subsection{Eight sectors, two programs}
+TESS \citep{Ricker2015} saw the star in sectors 7, 33, 34, 61, 87, 88, 109 and 110. We used the full-frame images, taken every 30 min (sector 7), 10 min (33, 34) and 200\,s (the others), and measured them with two programs that share no code. Program A cuts out $7\times7$ pixels, takes the running mean of one hour out of every pixel, adds the pixels with weights, and finds one frequency for all sectors from the sum of the waves with a common phase. Program B cuts out $13\times13$ pixels, fits the star and a constant background, takes out a running median of half a day, and finds the period from the eight times of maximum. Table~\ref{tab:clock} and Figure~\ref{fig:clock} show the results side by side.
+
+\begin{table}[t]\centering\small
+\caption{The clock in each TESS sector, by programs A and B. Amplitudes are half amplitudes, corrected for the length of the exposure and the filter. The last columns say how early ($-$) or late the maximum came against the steady period of the same program.}\label{tab:clock}
+\begin{tabular}{@{}lllrrrrrr@{}}\toprule
+sector & middle & step & \multicolumn{2}{c}{frequency (per day)} & \multicolumn{2}{c}{half amplitude (e/s)} & \multicolumn{2}{c}{early or late (s)}\\
+ & & & \multicolumn{1}{c}{A} & \multicolumn{1}{c}{B} & \multicolumn{1}{c}{A} & \multicolumn{1}{c}{B} & \multicolumn{1}{c}{A} & \multicolumn{1}{c}{B}\\\midrule
+\rawinput{tab1.tex}
+\bottomrule\end{tabular}\end{table}
+
+\begin{figure}[t]\centering\includegraphics[width=\textwidth]{fig1.pdf}
+\caption{(a) The light of the star in each TESS sector, folded with the one period and phase of the ephemeris (program B; two turns are shown; curves are the fitted wave, and the wave of sector 7 looks small because each of its pictures lasts 30 minutes). (b) Times of maximum against a strictly steady period. (c) Photometry of other telescopes at the phase that TESS predicts, about the mean of each visit; period and phase are not fitted.}\label{fig:clock}\end{figure}
+
+Program A finds $30.063215\pm0.000001$ cycles a day, program B $30.063216\pm0.000001$: a period of 47.89907 min. Their times of maximum differ by 3\,s. One count of cycles fits all eight sectors, 86,553 cycles in 2,879 days, with $\chi^2=6.2$ for 6 degrees of freedom; the next possible count has $\chi^2=11{,}560$. The maximum of light falls at
+\begin{equation}
+\mathrm{BJD_{TDB}} = 2460618.94788(3) + 0.033263242(1)\,E .\label{eq:eph}
+\end{equation}
+The numbers in brackets are the errors of the last digit. A changing period does not fit better: $\dot P=(2.5\pm4.4)\times10^{-12}$. At half the frequency the light is below 0.15 electrons per second in every sector, so odd and even turns are alike.
+
+The clock is strict, but its strength changes: 4 electrons per second in 2024 to 2026, 3 around the start of 2021, 2 in 2019 and only 1.2 in January 2023. A star of $G=18.02$ gives about 12 electrons per second in TESS, so the half amplitude is of the order of a third of the light when it is strong. Better than that it is not known, because the mean light of the star is lost in that of its neighbours, and because program A finds amplitudes a quarter smaller than program B; plain sums of $5\times5$ pixels give 3.9 to 4.3 for the last four sectors, as program B does.
+
+\subsection{Why not a period of three and a half minutes}\label{sec:alias}
+TESS takes 432 of the 200\,s pictures a day. Within one sector it cannot tell a wave of 30.06 cycles a day from one of $432-30.06$ (215\,s) or $432+30.06$ (187\,s). The motion of the Earth decides. The pictures are evenly spaced on the clock of the spacecraft, but the Earth moves towards the star or away from it, so that at the barycentre of the solar system the spacing changes through the year. A false frequency therefore moves from sector to sector, by up to about 0.02 a day for this star, and a true one stays. The frequency near 30.06 stays ($\chi^2=11.3$ for 7 degrees of freedom); the other two move with the Earth ($\chi^2=6{,}080$ and $6{,}194$; Figure~\ref{fig:alias}a). The sectors with 10 and 30 minute pictures have other mirror periods and give the same 47.90 min.
+
+\subsection{Which star it is}
+TESS pixels are 21$''$ wide and the field is crowded: a star of $G=19.4$ lies 9.4$''$ away and one of $G=16.0$ lies 14$''$ away. We measured the 47.90 min wave in every pixel and located its centre. In each of the eight sectors it lies within 0.14 pixel (3$''$) of the X-ray star. The star at 9.4$''$ is excluded by 7 to 21 standard errors in every sector alone, the one at 14$''$ by 9 to 32. The Variable Star Index has 101 stars with periods below 0.16\,d within two degrees; none of them has this period, half of it or twice it. Three different detectors in eight years also rule out a fault of the instrument.
+
+\subsection{Other telescopes}\label{sec:other}
+If the clock is right, other telescopes must see the light high when TESS says so. We took frequency and phase from equation~(\ref{eq:eph}), changed nothing, and gave every visit its own mean, because the star has bright and faint states. \Gaia{} (74 points in $G$ between 2014 and 2020 with a neighbour in time) shows the wave with a half amplitude of $14\pm3$ per cent and its maximum at phase 0.98; none of 4,000 random frequencies does as well. The other way we tried to remove the states gave a smaller amplitude, 9 per cent, at phase 0.93. The BP magnitudes agree (phase 0.05, 3 per cent of random frequencies do as well); RP is too noisy to tell. DECam in the NOIRLab Source Catalog \citep{Nidever2021} and SkyMapper \citep{Onken2024} (68 points in 14 nights) give $0.16\pm0.03$ mag at phase 0.01; 4 per cent of random frequencies do as well.
+
+\section{The second period}\label{sec:second}
+With the clock taken out, the highest peak in the sum of seven sectors is at $f_2=13.2024\pm0.0015$ cycles a day, $109.07\pm0.01$ min (Figure~\ref{fig:alias}b). Its power is 297; the largest false peak in 24 shuffled data sets was 27, or 37 when pieces of 72 min were kept together. It is also the highest peak in sector 7, which was not part of the sum. With $f_1$ for the clock, there is light at $f_1-f_2$ (16.856), $2f_2$ (26.408) and $2(f_1-f_2)$ (33.715); at $f_1+f_2$ there is only a hint. One new number, $f_2$, explains all of these lines. The half amplitude is 0.2 to 0.7 electrons per second. This second wave is less strict than the clock: in single sectors its phase is up to a quarter of a turn away from the best steady period ($\chi^2=142$ for 6). We therefore give no ephemeris for it.
+
+\begin{figure}[t]\centering\includegraphics[width=\textwidth]{fig2.pdf}
+\caption{(a) The frequency of the clock and of its two mirror images, measured in each sector in barycentric time. Only 47.90 min stays the same. (b) The spectrum of what is left when the clock $f_1$ and its double are taken out, summed over seven sectors. The dotted line is the largest false peak in 24 data sets shuffled in pieces of 72 min.}\label{fig:alias}\end{figure}
+
+We do not call $f_2$ the orbit, because the same lines can be read in several ways:
+\begin{center}\small\begin{tabular}{@{}clrrr@{}}\toprule
+ & reading & spin (min) & orbit (min) & ratio\\\midrule
+A & clock = spin, second period = orbit & 47.90 & 109.07 & 0.44\\
+B & clock = spin, second period = beat & 47.90 & 85.41 & 0.56\\
+C & clock = beat, second period = orbit & 33.28 & 109.07 & 0.31\\
+D & as A, with two equal magnetic poles & 95.80 & 109.07 & 0.88\\
+E & as C, with two equal magnetic poles & 66.57 & 109.07 & 0.61\\\bottomrule
+\end{tabular}\end{center}
+We prefer A as the simplest. C and E need a line at $f_1+f_2$, the spin or its double, that is almost absent in our data. D would make the star an asynchronous polar, a polar whose white dwarf has slipped out of step, like Paloma \citep{Littlefield2023}; one would then expect odd and even turns to differ a little, and we see no difference. How easily one is led astray here is shown by Swift J0503.7$-$2819: the 975\,s long taken for its spin is not in the X-rays, which show instead a spin 12 or 24 per cent faster than the orbit \citep{Halpern2022}.
+
+\section{Colour, brightness and X-rays beside known systems}\label{sec:nature}
+Figure~\ref{fig:known} sets the star beside the accretors of \citet{RK2003}, with magnitudes and parallaxes from \Gaia{} DR4 and X-rays from eRASS1.
+
+\begin{figure}[t]\centering\includegraphics[width=\textwidth]{fig3.pdf}
+\caption{The star (black star symbol) beside the known accretors of Ritter and Kolb. (a) \Gaia{} DR4 colour and absolute magnitude. (b) eRASS1: ratio of X-rays to visible light, and hardness (1 = no photons below 0.5 keV). (c) Spin and orbit of intermediate polars; letters mark the five readings of Section~\ref{sec:second}.}\label{fig:known}\end{figure}
+
+\textbf{X-rays.} eROSITA counted $48\pm7$ photons on 23 and 24 April 2020, a flux of $(3.1\pm0.5)\times10^{-13}$ erg\,s$^{-1}$\,cm$^{-2}$ (0.2 to 2.3 keV) and, at 498\,pc, a luminosity of $9\times10^{30}$ erg\,s$^{-1}$. The source is 0.8$''$ from the star in the corrected eROSITA position (2.0$''$ in the raw one); an unrelated star this bright lies within 2$''$ of a random place here in 1 per cent of cases. ROSAT saw $0.031\pm0.012$ counts per second in October 1990, 13$''$ from the star with a position error of 35$''$. The X-rays are hard: only one of the 48 photons is below 0.5 keV. The ratio of X-rays to visible light is $\log(f_{\rm X}/f_{\rm opt})=0.06$. The median of this number is 0.04 for 26 intermediate polars in the same catalogue (middle two thirds: $-0.40$ to 0.34), 0.20 for 36 polars ($-0.35$ to 0.75) and $-0.11$ for 163 dwarf novae ($-0.70$ to 0.31), so it fits all three kinds. The hardness, 0.96, is reached by 8 per cent of the intermediate polars, 6 per cent of the polars and 23 per cent of the dwarf novae. This speaks against a polar with strong soft X-rays, but the X-rays alone do not choose between the other two.
+
+\textbf{Colour and brightness.} Most intermediate polars are much brighter: the median of their absolute magnitudes is 5.4, and only 3 of 58 are fainter than our star. Those with short orbits and slow spins, however, are as faint and as blue: EX Hya (9.5, colour 0.43), DW Cnc (9.4, 0.34) and V1025 Cen (10.3, 0.25), beside 9.5 and 0.52 here. Polars (median 10.0) and dwarf novae (9.6) are found at the same place. Colour and brightness fit an accretor with a short orbit, of any kind.
+
+\textbf{States.} \Gaia{} saw the star near $G=17.9$ in 2014 and 2015, near 18.4 from the middle of 2016 to the end of 2017, and near 17.8 again from 2018 on. Such states are common in magnetic systems. No outburst like that of a dwarf nova appears in the data of \Gaia, DECam, SkyMapper or NEOWISE, but these look only now and then.
+
+\textbf{What it is not.} The star is 5 magnitudes too faint for a pulsating star of the $\delta$ Scuti or SX Phoenicis type with such a period, and too faint for a hot subdwarf. The pulsations of most white dwarfs are shorter than half an hour, have smaller amplitudes and make no X-rays. A synchronous polar has one clock, not two. A plain dwarf nova may look the same in Figure~\ref{fig:known}a and b, but its strict clock is the orbit, and orbits with an ordinary companion are not shorter than about 80 minutes \citep{Gaensicke2009}. A white dwarf with a helium-rich companion (AM CVn type) can have an orbit of 48 minutes, but then the 109 minutes have no explanation; a spectrum without hydrogen would betray it.
+
+\section{What would prove it, and when to look}
+\emph{X-rays.} An X-ray period equal to 47.90 min would prove that this is an intermediate polar (reading A or B); 33.28 min would mean C, 95.80 min D and 66.57 min E. About 20 to 30 ks with XMM-Newton should do, seven to ten turns. The sky survey of eROSITA cannot help: it passes over a star every four hours, which is 5.01 turns of this clock, so that all passes of one survey see almost the same phase. \emph{A spectrum.} Emission lines of hydrogen, with He\,\textsc{ii} at 4686\,\AA{} strong, would show the accretion onto a magnetic white dwarf; velocities over four hours would choose between orbits of 109.07 and 85.41 min. \emph{Fast photometry} for four hours on a telescope of one metre would confirm the clock, but not the class.
+
+Table~\ref{tab:max} gives maxima from equation~(\ref{eq:eph}); the file \texttt{maxima\_2027.csv} has all 2,706 between 1 January and 31 March 2027, with the height of the star at the three sites. Allow 40\,s: in the sector with the weakest wave the maximum came 42 to 52\,s early. The next maximum follows after 47 min 53.9 s.
+
+\begin{table}[t]\centering\small
+\caption{When to look in early 2027. For each evening: the time during which the star is more than 30$^\circ$ high and the Sun more than 18$^\circ$ below the horizon, and the first maximum of light in it. All times are UTC at the centre of the Earth (right within 0.02\,s elsewhere); in Chile the night falls on the next UTC date.}\label{tab:max}
+\begin{tabular}{@{}lllllll@{}}\toprule
+evening & \multicolumn{2}{c}{Chile (La Silla)} & \multicolumn{2}{c}{South Africa (Sutherland)} & \multicolumn{2}{c}{Australia (Siding Spring)}\\
+ & star up & first max. & star up & first max. & star up & first max.\\\midrule
+\rawinput{tab2.tex}
+\bottomrule\end{tabular}\end{table}
+
+\section{Errors of our first version}
+A first account of this star, written on 23 December 2026 and not published, contained errors. It argued against the 187 and 215\,s periods from the smearing of the light within one picture, and used 158\,s for the length of a picture. That is the live time; the picture spans the full 200\,s, with short gaps spread over it by the cosmic-ray filter. The waves would be weakened by factors of 15.5 and 13.5, not 5.7 and 3.1. The conclusion becomes stronger: the true half amplitude would have to be four to five times the whole light of the star. The argument of Section~\ref{sec:alias} does not need it. The first version also said that \Gaia{} gives no period, and it spoke of a new accretor, although \Gaia{} DR4 lists a class and a period. And it called \Gaia's photometry only a hint, because it had searched for the period instead of testing the one that TESS gives.
+
+\section{What is open}\label{sec:open}
+\begin{itemize}
+\item There is no spectrum and no X-ray pulse. The closest other reading is an asynchronous polar.
+\item The SIMBAD database has been offline at its home in Strasbourg this month. Its two mirrors gave no answer for this star on 24 December, although one of them did answer for EX Hya. We do not know what it holds on this star.
+\item The newer eROSITA catalogue of three surveys \citep{RamosCeja2026} could not be reached; it may have more photons.
+\item The online tables of \citet{Kepler2026}, TESS periods of 1,362 cataclysmic variables, were not seen.
+\item ASAS-SN (closed to programs) and ATLAS (needs an account) were not used; they might show outbursts.
+\item Many results on \Gaia{} DR4 stars are posted as files on Zenodo. We looked through the files of 140 records made since 20 November 2026 on accreting white dwarfs, short periods, eROSITA and \Gaia{} variables; the star is in none of them. 50 more records whose titles might fit were not read, and large files were left out.
+\item Programs A and B were both written with the same AI system, so they are separate but not fully independent.
+\end{itemize}
+
+\section*{Data and code}
+The light curves, tables and programs are published with this text, with a script that checks its numbers. TESS full-frame images are public at MAST (\href{https://doi.org/10.17909/0cp4-2j79}{doi:10.17909/0cp4-2j79}).
+
+\section*{Acknowledgements}
+{\footnotesize This work has made use of data from the European Space Agency (ESA) mission {\it Gaia} (\url{https://www.cosmos.esa.int/gaia}), processed by the {\it Gaia} Data Processing and Analysis Consortium (DPAC, \url{https://www.cosmos.esa.int/web/gaia/dpac/consortium}). Funding for the DPAC has been provided by national institutions, in particular the institutions participating in the {\it Gaia} Multilateral Agreement. This paper includes data collected with the TESS mission, obtained from the MAST data archive at the Space Telescope Science Institute (STScI). Funding for the TESS mission is provided by the NASA Explorer Program. STScI is operated by the Association of Universities for Research in Astronomy, Inc., under NASA contract NAS 5--26555. This work is based on data from eROSITA, the soft X-ray instrument aboard SRG, a joint Russian-German science mission supported by the Russian Space Agency (Roskosmos), in the interests of the Russian Academy of Sciences represented by its Space Research Institute (IKI), and the Deutsches Zentrum f\"ur Luft- und Raumfahrt (DLR). It uses services and data of the Astro Data Lab at NSF's NOIRLab, data of the SkyMapper Southern Survey (owned and operated by The Australian National University's Research School of Astronomy and Astrophysics), of NEOWISE (JPL/Caltech, funded by NASA) through the NASA/IPAC Infrared Science Archive, the VizieR catalogue access tool, CDS, Strasbourg, France, and the International Variable Star Index (VSX), operated at AAVSO, Cambridge, Massachusetts, USA.\par}
+
+The work was done with the help of Claude (Anthropic), an AI system, which carried out the searches, wrote both analysis programs, inspected the light curves, and made the figures and the draft of the text, under the author's direction. The author is responsible for the content.
+
+\section*{References}\vspace{-14pt}
+\begin{multicols}{2}\setlength{\multicolsep}{0pt}\renewcommand{\section}[2]{}
+\begin{thebibliography}{}\setlength{\itemsep}{0pt}\footnotesize\raggedright
+\bibitem[Brink et~al.(2026)]{Brink2026} Brink, J., Schwope, A. D., Pradeep, K. G., et~al. 2026, arXiv:2607.27960
+\bibitem[G\"ansicke et~al.(2009)]{Gaensicke2009} G\"ansicke, B. T., Dillon, M., et~al. 2009, MNRAS, 397, 2170
+\bibitem[Gaia Collaboration et~al.(2016)]{Gaia2016} Gaia Collaboration, Prusti, T., et~al. 2016, A\&A, 595, A1
+\bibitem[Gaia Collaboration et~al.(2026)]{GaiaDR4} Gaia Collaboration, Brown, A. G. A., et~al. 2026, arXiv:2612.06191
+\bibitem[Halpern(2022)]{Halpern2022} Halpern, J. P. 2022, ApJ, 934, 123
+\bibitem[Kepler et~al.(2026)]{Kepler2026} Kepler, S. O., Romero, A. D., et~al. 2026, arXiv:2607.08727
+\bibitem[Littlefield et~al.(2023)]{Littlefield2023} Littlefield, C., Hoard, D. W., Garnavich, P., et~al. 2023, AJ, 165, 43
+\bibitem[Merloni et~al.(2024)]{Merloni2024} Merloni, A., Lamer, G., Liu, T., et~al. 2024, A\&A, 682, A34
+\bibitem[Mukai(2017)]{Mukai2017} Mukai, K. 2017, PASP, 129, 062001
+\bibitem[Nidever et~al.(2021)]{Nidever2021} Nidever, D. L., Dey, A., Fasbender, K., et~al. 2021, AJ, 161, 192
+\bibitem[Norton et~al.(2008)]{Norton2008} Norton, A. J., Butters, O. W., Parker, T. L., et~al. 2008, ApJ, 672, 524
+\bibitem[Onken et~al.(2024)]{Onken2024} Onken, C. A., Wolf, C., Bessell, M. S., et~al. 2024, PASA, 41, e061
+\bibitem[Patterson(1994)]{Patterson1994} Patterson, J. 1994, PASP, 106, 209
+\bibitem[Ramos-Ceja et~al.(2026)]{RamosCeja2026} Ramos-Ceja, M. E., Lamer, G., Salvato, M., et~al. 2026, arXiv:2607.27772
+\bibitem[Ricker et~al.(2015)]{Ricker2015} Ricker, G. R., Winn, J. N., Vanderspek, R., et~al. 2015, JATIS, 1, 014003
+\bibitem[Ritter \& Kolb(2003)]{RK2003} Ritter, H., \& Kolb, U. 2003, A\&A, 404, 301 (VizieR B/cb)
+\bibitem[Rodriguez et~al.(2024)]{Rodriguez2024} Rodriguez, A. C., El-Badry, K., et~al. 2024, arXiv:2408.16053
+\bibitem[Roelens et~al.(2018)]{Roelens2018} Roelens, M., Eyer, L., Mowlavi, N., et~al. 2018, A\&A, 620, A197
+\bibitem[Schwope et~al.(2024)]{Schwope2024} Schwope, A. D., Knauff, K., Kurpas, J., et~al. 2024, A\&A, 690, A243
+\bibitem[Schwope et~al.(2026)]{Schwope2026} Schwope, A. D., Brink, J., et~al. 2026, arXiv:2607.28066
+\bibitem[Southworth et~al.(2007)]{Southworth2007} Southworth, J., G\"ansicke, B. T., et~al. 2007, MNRAS, 378, 635
+\bibitem[Voges et~al.(2000)]{Voges2000} Voges, W., Aschenbach, B., Boller, T., et~al. 2000, IAUC 7432
+\end{thebibliography}\end{multicols}
+\end{document}

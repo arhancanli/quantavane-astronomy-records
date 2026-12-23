@@ -1,0 +1,25 @@
+1. clock: f 30.063216 +- 0.000001 a day, P 0.033263242 +- 0.000000001 d = 47.89907 min, T0 BJD_TDB 2460618.94788 +- 0.00003; chi2 6.2 for 6; next count of cycles chi2 11560 (f 30.064500); period change 2.5e-12 +- 4.4e-12
+   S7 {'tmax': np.float64(2458503.63822), 'e_tmax_s': np.float64(31.93), 'amp': np.float64(2.04), 'e_amp': np.float64(0.14), 'amp2': np.float64(0.54), 'e_amp2': np.float64(0.37), 'omc_s': -29.38, 'frames': 1087}
+   S33 {'tmax': np.float64(2459214.57387), 'e_tmax_s': np.float64(10.19), 'amp': np.float64(2.82), 'e_amp': np.float64(0.06), 'amp2': np.float64(0.5), 'e_amp2': np.float64(0.08), 'omc_s': 4.56, 'frames': 3493}
+   S34 {'tmax': np.float64(2459241.68343), 'e_tmax_s': np.float64(8.82), 'amp': np.float64(3.18), 'e_amp': np.float64(0.06), 'amp2': np.float64(0.62), 'e_amp2': np.float64(0.08), 'omc_s': 6.17, 'frames': 3485}
+   S61 {'tmax': np.float64(2459975.96893), 'e_tmax_s': np.float64(20.86), 'amp': np.float64(1.16), 'e_amp': np.float64(0.05), 'amp2': np.float64(0.44), 'e_amp2': np.float64(0.05), 'omc_s': -42.3, 'frames': 10704}
+   S87 {'tmax': np.float64(2460676.95895), 'e_tmax_s': np.float64(6.52), 'amp': np.float64(4.01), 'e_amp': np.float64(0.06), 'amp2': np.float64(0.58), 'e_amp2': np.float64(0.06), 'omc_s': -1.82, 'frames': 11350}
+   S88 {'tmax': np.float64(2460704.10176), 'e_tmax_s': np.float64(6.17), 'amp': np.float64(3.84), 'e_amp': np.float64(0.05), 'amp2': np.float64(0.59), 'e_amp2': np.float64(0.05), 'omc_s': -1.08, 'frames': 11729}
+   S109 {'tmax': np.float64(2461332.24488), 'e_tmax_s': np.float64(6.84), 'amp': np.float64(4.3), 'e_amp': np.float64(0.06), 'amp2': np.float64(0.64), 'e_amp2': np.float64(0.07), 'omc_s': 4.32, 'frames': 11270}
+   S110 {'tmax': np.float64(2461358.15688), 'e_tmax_s': np.float64(6.81), 'amp': np.float64(4.04), 'e_amp': np.float64(0.06), 'amp2': np.float64(0.61), 'e_amp2': np.float64(0.06), 'omc_s': -0.85, 'frames': 10599}
+2. alias true mean 30.0633, chi2 of one constant frequency 11.3 for 7 deviations [0.0015, -0.0004, -0.0009, 0.0001, 0.0003, 0.0003, 0.0002, -0.0005]
+2. alias 215 mean 401.9283, chi2 of one constant frequency 6080.4 for 7 deviations [0.0066, 0.001, 0.0118, 0.0122, 0.0008, 0.0113, -0.0137, -0.0117]
+2. alias 187 mean 462.0549, chi2 of one constant frequency 6193.9 for 7 deviations [0.0096, 0.0003, 0.01, 0.0125, 0.0013, 0.012, -0.0132, -0.0126]
+3. half amplitude at f/2, 3f/2, error (e/s): {7: [0.12, 0.08, 0.07], 33: [0.05, 0.08, 0.06], 34: [0.07, 0.08, 0.06], 61: [0.03, 0.05, 0.05], 87: [0.07, 0.09, 0.06], 88: [0.06, 0.04, 0.05], 109: [0.1, 0.04, 0.06], 110: [0.13, 0.08, 0.06]}
+4. rest, sum of seven sectors (mean 5.8): [(13.204, 296.9), (33.716, 141.4), (16.856, 119.7), (90.188, 112.8), (26.408, 76.1), (6.332, 32.0), (43.26, 27.3), (11.32, 24.6), (10.08, 23.5)] sector 7 alone near 13.2: 43.7
+   highest peak of the rest in each sector {7: 13.20400000000001, 33: 16.85200000000001, 34: 16.856000000000012, 61: 26.40400000000002, 87: 33.71600000000003, 88: 13.20000000000001, 109: 13.196000000000009, 110: 13.20400000000001}
+   largest peak in 24 shuffled sets: single points 27.0, blocks of 72 min 36.9
+   line second 13.2024 +- 0.0015 (chi2 per degree of freedom 4.0)
+   line difference 16.8562 +- 0.0024 (chi2 per degree of freedom 2.8)
+   line double 26.4081 +- 0.0038 (chi2 per degree of freedom 5.4)
+   line double difference 33.7147 +- 0.0015 (chi2 per degree of freedom 1.5)
+   line sum nan +- nan (chi2 per degree of freedom nan)
+   second period 109.071 +- 0.013 min
+   half amplitude of the second wave (e/s) {7: (0.71, 0.07), 33: (0.4, 0.06), 34: (0.35, 0.06), 61: (0.19, 0.05), 87: (0.46, 0.06), 88: (0.64, 0.05), 109: (0.72, 0.06), 110: (0.74, 0.06)}
+5. readings (spin, orbit, ratio): {'A': (np.float64(47.9), 109.07, np.float64(0.44)), 'B': (np.float64(47.9), np.float64(85.41), np.float64(0.56)), 'C': (np.float64(33.28), 109.07, np.float64(0.31)), 'D': (np.float64(95.8), 109.07, np.float64(0.88))}
+RESULT b_clock 27
