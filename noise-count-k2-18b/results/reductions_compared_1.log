@@ -1,0 +1,26 @@
+K2-18b JExoRES-JexoPipe            n 29 errors 198 254 ppm | rms of difference/sqrt2  87 ppm = 0.44, 0.34 of the errors | chi2r diff 0.16 | lag-1 +0.28 (white -0.04 +- 0.17, p 0.033)
+TOI-270d JExoRES-JexoPipe          n 26 errors  94  92 ppm | rms of difference/sqrt2  32 ppm = 0.34, 0.35 of the errors | chi2r diff 0.08 | lag-1 +0.01 (white -0.04 +- 0.18, p 0.406)
+TOI-732c JExoRES-JexoPipe          n 29 errors 202 225 ppm | rms of difference/sqrt2 105 ppm = 0.52, 0.47 of the errors | chi2r diff 0.28 | lag-1 +0.04 (white -0.03 +- 0.17, p 0.336)
+K2-18b SPARTA-exoTEDRF             n 27 errors 138 163 ppm | rms of difference/sqrt2 103 ppm = 0.75, 0.63 of the errors | chi2r diff 0.67 | lag-1 +0.06 (white -0.04 +- 0.18, p 0.315)
+K2-18b SPARTA-Eureka               n 27 errors 138 159 ppm | rms of difference/sqrt2 123 ppm = 0.89, 0.77 of the errors | chi2r diff 0.85 | lag-1 +0.16 (white -0.04 +- 0.18, p 0.140)
+K2-18b exoTEDRF-Eureka             n 27 errors 163 159 ppm | rms of difference/sqrt2 101 ppm = 0.62, 0.64 of the errors | chi2r diff 0.55 | lag-1 -0.30 (white -0.04 +- 0.18, p 0.923)
+K2-18b JExoRES-SPARTA(rebinned)    n 29 errors 198 115 ppm | rms of difference/sqrt2 137 ppm = 0.69, 1.20 of the errors | chi2r diff 1.03 | lag-1 +0.28 (white -0.04 +- 0.17, p 0.033)
+K2-18b JExoRES-exoTEDRF(rebinned)  n 29 errors 198 135 ppm | rms of difference/sqrt2 124 ppm = 0.63, 0.92 of the errors | chi2r diff 0.65 | lag-1 +0.15 (white -0.04 +- 0.18, p 0.151)
+K2-18b JExoRES-Eureka(rebinned)    n 29 errors 198 135 ppm | rms of difference/sqrt2  97 ppm = 0.49, 0.72 of the errors | chi2r diff 0.33 | lag-1 -0.11 (white -0.03 +- 0.18, p 0.659)
+K2-18b JexoPipe-SPARTA(rebinned)   n 29 errors 254 115 ppm | rms of difference/sqrt2 165 ppm = 0.65, 1.44 of the errors | chi2r diff 1.16 | lag-1 +0.35 (white -0.04 +- 0.18, p 0.014)
+K2-18b JexoPipe-exoTEDRF(rebinned) n 29 errors 254 135 ppm | rms of difference/sqrt2 142 ppm = 0.56, 1.05 of the errors | chi2r diff 0.80 | lag-1 +0.24 (white -0.04 +- 0.18, p 0.065)
+K2-18b JexoPipe-Eureka(rebinned)   n 29 errors 254 135 ppm | rms of difference/sqrt2 113 ppm = 0.44, 0.84 of the errors | chi2r diff 0.57 | lag-1 +0.15 (white -0.04 +- 0.18, p 0.145)
+bin half widths: authors [0.134 0.109 0.1   0.107] Luque column 0.125 spacing 0.25
+--- scatter about a flat line, in ppm (weighted) and in units of the errors; lag-1 of the spectrum itself
+K2-18b JExoRES         n 29 error 198 scatter 159 ppm ratio 1.03 chi2 29.7 | lag-1 +0.25 p 0.050
+K2-18b JexoPipe        n 29 error 254 scatter 190 ppm ratio 1.08 chi2 32.4 | lag-1 +0.30 p 0.028
+TOI-270d JExoRES       n 26 error  94 scatter 116 ppm ratio 1.27 chi2 40.3 | lag-1 -0.12 p 0.658
+TOI-270d JexoPipe      n 26 error  92 scatter 144 ppm ratio 1.49 chi2 55.7 | lag-1 -0.13 p 0.693
+TOI-732c JExoRES       n 29 error 202 scatter 162 ppm ratio 1.26 chi2 44.3 | lag-1 -0.12 p 0.691
+TOI-732c JexoPipe      n 29 error 225 scatter 215 ppm ratio 1.39 chi2 54.4 | lag-1 +0.07 p 0.284
+K2-18b SPARTA          n 27 error 138 scatter 160 ppm ratio 1.66 chi2 71.3 | lag-1 +0.26 p 0.053
+K2-18b exoTEDRF        n 27 error 163 scatter 161 ppm ratio 1.43 chi2 53.2 | lag-1 +0.19 p 0.112
+K2-18b Eureka          n 27 error 159 scatter 165 ppm ratio 1.44 chi2 54.2 | lag-1 +0.22 p 0.085
+GJ1214b                n 14 error  87 scatter 128 ppm ratio 1.40 chi2 25.5 | lag-1 -0.08 p 0.526
+L168-9b                n 47 error  80 scatter  84 ppm ratio 1.28 chi2 75.3 | lag-1 -0.25 p 0.949
+GJ367b                 n 11 error  27 scatter  41 ppm ratio 1.32 chi2 17.3 | lag-1 -0.25 p 0.720

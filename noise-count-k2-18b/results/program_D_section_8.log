@@ -1,0 +1,27 @@
+START 10000 7 Thu Dec 24 01:59:57 2026
+CH4 lines 50642 mean sigma 5.06e-21
+CO2 lines 10585 mean sigma 1.65e-24
+H2O lines 8837 mean sigma 1.09e-20
+models {'none': True, 'Isobutene': True, 'Methacrylonitrile': True, 'Benzonitrile': True} kept 1.00
+first visit ln B ['Isobutene', 'Methacrylonitrile', 'Benzonitrile'] [[1.97, 1.07, 1.6], [3.87, 1.96, 2.71]] S 1.97
+shared part of the noise 0.917
+weights [0.58 0.14 0.27]
+quoted                 noise S>=2 0.0120  -0.2..2 0.654  S<-0.2 0.334 | one reduction >=2 0.0231 | median -0.01 99.73% 3.02
+quoted                 gas   S>=2 0.3302  -0.2..2 0.595  S<-0.2 0.075 | one reduction >=2 0.3514 | median 1.10 99.73% 12.90 | share with less than 1e-7 of the gas 0.09
+gas within near-infrared limits noise S>=2 0.0116  -0.2..2 0.653  S<-0.2 0.336 | one reduction >=2 0.0240 | median -0.02 99.73% 2.96
+gas within near-infrared limits gas   S>=2 0.2437  -0.2..2 0.605  S<-0.2 0.152 | one reduction >=2 0.2635 | median 0.63 99.73% 12.52 | share with less than 1e-7 of the gas 0.28
+from second reduction  noise S>=2 0.0125  -0.2..2 0.686  S<-0.2 0.302 | one reduction >=2 0.0248 | median 0.02 99.73% 3.05
+from second reduction  gas   S>=2 0.4598  -0.2..2 0.502  S<-0.2 0.038 | one reduction >=2 0.4824 | median 1.79 99.73% 14.88 | share with less than 1e-7 of the gas 0.03
+x1.2                   noise S>=2 0.0301  -0.2..2 0.598  S<-0.2 0.371 | one reduction >=2 0.0525 | median -0.03 99.73% 4.20
+x1.2                   gas   S>=2 0.3335  -0.2..2 0.554  S<-0.2 0.113 | one reduction >=2 0.3656 | median 1.02 99.73% 15.43 | share with less than 1e-7 of the gas 0.09
+corr0.15               noise S>=2 0.0158  -0.2..2 0.635  S<-0.2 0.349 | one reduction >=2 0.0280 | median -0.03 99.73% 3.38
+corr0.15               gas   S>=2 0.3251  -0.2..2 0.585  S<-0.2 0.090 | one reduction >=2 0.3540 | median 1.06 99.73% 14.61 | share with less than 1e-7 of the gas 0.08
+corr0.30               noise S>=2 0.0172  -0.2..2 0.613  S<-0.2 0.369 | one reduction >=2 0.0318 | median -0.04 99.73% 3.48
+corr0.30               gas   S>=2 0.3141  -0.2..2 0.575  S<-0.2 0.111 | one reduction >=2 0.3409 | median 0.96 99.73% 14.31 | share with less than 1e-7 of the gas 0.09
+slope                  noise S>=2 0.0096  -0.2..2 0.469  S<-0.2 0.522 | one reduction >=2 0.0171 | median -0.23 99.73% 2.70
+slope                  gas   S>=2 0.2428  -0.2..2 0.495  S<-0.2 0.262 | one reduction >=2 0.2650 | median 0.53 99.73% 12.34 | share with less than 1e-7 of the gas 0.09
+step                   noise S>=2 0.0128  -0.2..2 0.579  S<-0.2 0.408 | one reduction >=2 0.0221 | median -0.08 99.73% 3.20
+step                   gas   S>=2 0.3133  -0.2..2 0.552  S<-0.2 0.135 | one reduction >=2 0.3382 | median 0.95 99.73% 13.10 | share with less than 1e-7 of the gas 0.08
+errors x0.6            noise S>=2 0.0130  -0.2..2 0.476  S<-0.2 0.510 | one reduction >=2 0.0236 | median -0.21 99.73% 3.13
+errors x0.6            gas   S>=2 0.6129  -0.2..2 0.308  S<-0.2 0.079 | one reduction >=2 0.6271 | median 3.41 99.73% 31.96 | share with less than 1e-7 of the gas 0.09
+RESULT Thu Dec 24 02:01:43 2026

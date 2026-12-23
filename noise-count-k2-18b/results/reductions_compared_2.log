@@ -1,0 +1,7 @@
+JExoRES SPARTA team scatter^2 = 0.67 of quoted variance (half of the difference) lag-1 +0.28, white after rebinning +0.12 +- 0.18 | other team error / quoted, median 0.54 | (other error + team scatter) / quoted, median 0.98
+JExoRES exoTEDRF team scatter^2 = 0.47 of quoted variance (half of the difference) lag-1 +0.13, white after rebinning +0.14 +- 0.17 | other team error / quoted, median 0.63 | (other error + team scatter) / quoted, median 0.93
+JExoRES Eureka team scatter^2 = 0.24 of quoted variance (half of the difference) lag-1 -0.11, white after rebinning +0.14 +- 0.17 | other team error / quoted, median 0.67 | (other error + team scatter) / quoted, median 0.82
+JexoPipe SPARTA team scatter^2 = 0.73 of quoted variance (half of the difference) lag-1 +0.34, white after rebinning +0.10 +- 0.18 | other team error / quoted, median 0.48 | (other error + team scatter) / quoted, median 0.98
+JexoPipe exoTEDRF team scatter^2 = 0.54 of quoted variance (half of the difference) lag-1 +0.22, white after rebinning +0.12 +- 0.18 | other team error / quoted, median 0.56 | (other error + team scatter) / quoted, median 0.93
+JexoPipe Eureka team scatter^2 = 0.39 of quoted variance (half of the difference) lag-1 +0.13, white after rebinning +0.13 +- 0.18 | other team error / quoted, median 0.57 | (other error + team scatter) / quoted, median 0.85
+mean team scatter^2 0.51 -> if it comes ON TOP of the quoted errors they are too small by 1.23; extra lag-1 0.04

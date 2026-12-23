@@ -1,0 +1,2 @@
+# OPENING (after C1 to C6 and after all null runs A to D)
+C4 with the final library: L 168-9 b 3 molecules above 2 (quinoline 2.9, naphthalene 2.7, one at 2.0), GJ 1214 b 2 (naphthalene 2.4, ethylene 2.2), GJ 367 b none; published: none. MISSED for two of three planets: with only one reduction each and hot broad priors my library fires more easily than the published one. The hidden offset is now removed.

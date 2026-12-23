@@ -1,0 +1,1403 @@
+program,planet,molecule,lnB_JExoRES,lnB_JexoPipe
+A,K2-18b,Dimethyl sulfide,1.621,2.550
+A,K2-18b,Dimethyl disulfide,1.380,1.681
+A,K2-18b,Ethyl mercaptan,0.416,1.254
+A,K2-18b,1-Propanethiol,0.088,0.597
+A,K2-18b,2-Propanethiol,-0.156,-0.001
+A,K2-18b,2-Methyl-1-propanethiol,0.034,0.287
+A,K2-18b,tert-Butylmercaptan,-0.251,-0.211
+A,K2-18b,Diethyl sulfide,0.967,1.567
+A,K2-18b,Thiophene,0.083,0.110
+A,K2-18b,Cyclohexanethiol,-0.014,0.181
+A,K2-18b,Benzenethiol,-0.109,-0.076
+A,K2-18b,Dimethyl sulfoxide,-0.124,0.129
+A,K2-18b,Thioglycol,-0.161,-0.001
+A,K2-18b,Dimethyl sulfate,0.384,0.336
+A,K2-18b,Diethyl sulfate,0.201,0.252
+A,K2-18b,Methyl isothiocyanate,0.129,0.279
+A,K2-18b,Allyl isothiocyanate,0.187,0.537
+A,K2-18b,Methanesulfonyl chloride,-0.030,0.052
+A,K2-18b,Allene,-0.115,-0.096
+A,K2-18b,Propyne,-0.091,0.055
+A,K2-18b,Cyclopropane,0.023,0.049
+A,K2-18b,Propene,0.685,0.264
+A,K2-18b,Propane,0.317,0.308
+A,K2-18b,Butane,1.482,1.442
+A,K2-18b,Isobutane,0.078,0.285
+A,K2-18b,1-Butyne,-0.023,0.449
+A,K2-18b,"1,3-Butadiene",0.142,0.087
+A,K2-18b,1-Butene,0.506,0.467
+A,K2-18b,2-Butene,1.901,1.075
+A,K2-18b,Isobutene,0.858,0.980
+A,K2-18b,1-Pentene,0.680,0.609
+A,K2-18b,2-Methyl-1-butene,0.390,0.412
+A,K2-18b,2-Methyl-2-butene,0.034,0.044
+A,K2-18b,cis-2-Pentene,1.342,1.502
+A,K2-18b,trans-2-Pentene,1.537,1.039
+A,K2-18b,3-Methyl-1-butene,0.273,0.633
+A,K2-18b,Cyclopentane,0.755,0.730
+A,K2-18b,Isopentane,0.401,0.683
+A,K2-18b,Pentane,0.430,0.795
+A,K2-18b,Cyclopentene,-0.193,-0.054
+A,K2-18b,Isoprene,0.420,0.309
+A,K2-18b,Cyclohexene,-0.102,0.014
+A,K2-18b,1-Hexene,0.603,0.745
+A,K2-18b,2-Methyl-1-pentene,0.892,1.034
+A,K2-18b,2-Methyl-2-pentene,0.169,0.256
+A,K2-18b,4-Methyl-1-pentene,0.330,0.478
+A,K2-18b,cis-4-Methyl-2-pentene,0.499,0.525
+A,K2-18b,Cyclohexane,-0.024,0.187
+A,K2-18b,"2,2-Dimethylbutane",0.298,0.312
+A,K2-18b,"2,3-Dimethylbutane",0.053,0.298
+A,K2-18b,3-Methylpentane,0.586,0.833
+A,K2-18b,Hexane,0.520,0.834
+A,K2-18b,Isohexane,0.139,0.282
+A,K2-18b,Benzene,0.441,0.097
+A,K2-18b,1-Heptene,0.219,0.321
+A,K2-18b,Cycloheptane,-0.012,0.036
+A,K2-18b,"2,4-Dimethylpentane",0.036,0.195
+A,K2-18b,3-Methylhexane,0.399,0.627
+A,K2-18b,Heptane,0.384,0.534
+A,K2-18b,Toluene,-0.013,-0.098
+A,K2-18b,Ethylbenzene,0.141,0.216
+A,K2-18b,m-Xylene,-0.073,-0.115
+A,K2-18b,o-Xylene,0.032,-0.023
+A,K2-18b,p-Xylene,-0.009,-0.043
+A,K2-18b,4-Vinyl-1-cyclohexene,-0.021,0.124
+A,K2-18b,1-Octene,0.371,0.293
+A,K2-18b,"2,4,4-Trimethyl-1-pentene",0.119,0.275
+A,K2-18b,"2,4,4-Trimethyl-2-pentene",0.044,0.034
+A,K2-18b,Cyclooctane,0.177,0.160
+A,K2-18b,Isooctane,0.076,0.134
+A,K2-18b,Octane,0.175,0.370
+A,K2-18b,Styrene,0.371,0.256
+A,K2-18b,Vinyl toluene,0.168,0.083
+A,K2-18b,"1,2,3-Trimethylbenzene",0.326,0.170
+A,K2-18b,2-Ethyltoluene,0.174,0.099
+A,K2-18b,3-Ethyltoluene,-0.034,-0.026
+A,K2-18b,4-Ethyltoluene,0.088,0.067
+A,K2-18b,Cumene,0.100,0.250
+A,K2-18b,Isocumene,0.111,0.171
+A,K2-18b,Mesitylene,0.084,-0.032
+A,K2-18b,1-Nonene,0.301,0.553
+A,K2-18b,n-Nonane,0.276,0.431
+A,K2-18b,Tetralin,0.072,0.095
+A,K2-18b,"1,2,3,4-Tetramethylbenzene",0.200,0.128
+A,K2-18b,"1,2,3,5-Tetramethylbenzene",0.234,0.068
+A,K2-18b,sec-Butylbenzene,0.326,0.431
+A,K2-18b,tert-Butylbenzene,0.163,0.267
+A,K2-18b,alpha-Pinene,0.060,0.148
+A,K2-18b,beta-Pinene,0.107,0.099
+A,K2-18b,D-Limonene,0.054,0.207
+A,K2-18b,DL-Limonene,0.112,0.257
+A,K2-18b,Myrcene,-0.037,0.078
+A,K2-18b,1-Decene,0.322,0.433
+A,K2-18b,Cyclodecane,0.194,0.340
+A,K2-18b,n-Decane,0.279,0.454
+A,K2-18b,Naphthalene,-0.082,-0.129
+A,K2-18b,1-Undecene,0.251,0.506
+A,K2-18b,n-Undecane,0.562,1.080
+A,K2-18b,n-Tridecane,0.235,0.529
+A,K2-18b,n-Tetradecane,0.202,0.468
+A,K2-18b,Pentadecane,0.281,0.605
+A,K2-18b,Hexadecane,0.215,0.499
+A,K2-18b,Chloroethane,2.295,3.623
+A,K2-18b,Allyl chloride,1.932,2.750
+A,K2-18b,Bromoethane,1.969,1.901
+A,K2-18b,Dichloromethane,0.108,0.479
+A,K2-18b,Iodomethane,0.966,0.975
+A,K2-18b,Vinyl chloride,-0.027,-0.021
+A,K2-18b,Chloroform,-0.072,-0.125
+A,K2-18b,"1,2-Dichloroethane",0.286,0.819
+A,K2-18b,Ethyl cyanide,-0.036,0.080
+A,K2-18b,Acrylonitrile,0.343,0.388
+A,K2-18b,Methacrylonitrile,1.207,1.574
+A,K2-18b,Benzonitrile,-0.044,-0.021
+A,K2-18b,Methylamine,-0.221,-0.270
+A,K2-18b,Dimethylamine,-0.266,-0.243
+A,K2-18b,Trimethylamine,-0.122,-0.027
+A,K2-18b,Ethylamine,-0.252,-0.150
+A,K2-18b,Allylamine,-0.060,0.035
+A,K2-18b,Aniline,-0.269,-0.248
+A,K2-18b,Pyridine,-0.166,-0.138
+A,K2-18b,4-Picoline,0.119,-0.027
+A,K2-18b,o-Toluidine,-0.146,-0.118
+A,K2-18b,"2,6-Diethylaniline",-0.001,0.075
+A,K2-18b,"N,N-Diethylaniline",-0.261,-0.177
+A,K2-18b,Quinoline,-0.065,-0.062
+A,K2-18b,tert-Amylamine,-0.143,-0.098
+A,K2-18b,Nitromethane,-0.210,-0.188
+A,K2-18b,"1,1-Dimethylhydrazine",-0.173,-0.084
+A,K2-18b,"N,N-Dimethylformamide",0.063,-0.004
+A,K2-18b,Ethanol,-0.218,-0.084
+A,K2-18b,Dimethyl ether,-0.384,-0.335
+A,K2-18b,Acetone,-0.049,-0.086
+A,K2-18b,Acetaldehyde,-0.074,-0.069
+A,K2-18b,Methyl formate,-0.319,-0.293
+A,K2-18b,Acetic acid,-0.205,-0.125
+A,K2-18b,Dimethyl carbonate,0.550,1.441
+A,K2-18b,Tetramethylsilane,0.467,1.337
+A,K2-18b,NH3,-0.075,-0.221
+A,K2-18b,C2H2,0.031,0.394
+A,K2-18b,HCN,0.603,0.749
+A,K2-18b,OCS,-0.070,-0.164
+A,K2-18b,H2CO,0.044,-0.065
+A,K2-18b,SO2,-0.340,-0.286
+A,K2-18b,Chloromethane,0.436,0.500
+A,K2-18b,PH3,-0.260,-0.264
+A,K2-18b,N2O,-0.103,0.042
+A,K2-18b,H2S,0.018,0.063
+A,K2-18b,SO3,0.530,0.677
+A,K2-18b,Ethane,0.744,0.491
+A,K2-18b,Ethylene,0.556,0.364
+A,K2-18b,Methanol,-0.095,-0.133
+A,K2-18b,Bromomethane,1.343,2.484
+A,K2-18b,Acetonitrile,0.064,0.049
+A,K2-18b,CS2,0.037,-0.153
+A,K2-18b,Formic acid,-0.393,-0.416
+A,TOI-270d,Dimethyl sulfide,0.883,1.402
+A,TOI-270d,Dimethyl disulfide,0.588,0.913
+A,TOI-270d,Ethyl mercaptan,-0.075,0.079
+A,TOI-270d,1-Propanethiol,0.030,0.245
+A,TOI-270d,2-Propanethiol,-0.088,0.119
+A,TOI-270d,2-Methyl-1-propanethiol,-0.119,0.187
+A,TOI-270d,tert-Butylmercaptan,-0.163,0.125
+A,TOI-270d,Diethyl sulfide,0.104,0.329
+A,TOI-270d,Thiophene,-0.142,-0.081
+A,TOI-270d,Cyclohexanethiol,-0.019,-0.001
+A,TOI-270d,Benzenethiol,0.233,0.668
+A,TOI-270d,Dimethyl sulfoxide,-0.380,-0.248
+A,TOI-270d,Thioglycol,-0.133,0.068
+A,TOI-270d,Dimethyl sulfate,0.033,0.152
+A,TOI-270d,Diethyl sulfate,-0.158,-0.083
+A,TOI-270d,Methyl isothiocyanate,0.217,0.810
+A,TOI-270d,Allyl isothiocyanate,0.010,0.081
+A,TOI-270d,Methanesulfonyl chloride,0.040,0.353
+A,TOI-270d,Allene,-0.068,0.222
+A,TOI-270d,Propyne,-0.322,-0.254
+A,TOI-270d,Cyclopropane,0.235,1.090
+A,TOI-270d,Propene,1.043,2.732
+A,TOI-270d,Propane,0.502,1.152
+A,TOI-270d,Butane,0.320,0.727
+A,TOI-270d,Isobutane,0.380,0.870
+A,TOI-270d,1-Butyne,0.018,0.312
+A,TOI-270d,"1,3-Butadiene",0.178,0.312
+A,TOI-270d,1-Butene,0.593,1.749
+A,TOI-270d,2-Butene,0.359,0.919
+A,TOI-270d,Isobutene,2.171,4.171
+A,TOI-270d,1-Pentene,0.862,2.125
+A,TOI-270d,2-Methyl-1-butene,0.806,2.240
+A,TOI-270d,2-Methyl-2-butene,-0.068,0.242
+A,TOI-270d,cis-2-Pentene,0.680,1.806
+A,TOI-270d,trans-2-Pentene,0.175,0.446
+A,TOI-270d,3-Methyl-1-butene,0.453,1.356
+A,TOI-270d,Cyclopentane,0.202,0.331
+A,TOI-270d,Isopentane,0.318,0.679
+A,TOI-270d,Pentane,0.377,0.792
+A,TOI-270d,Cyclopentene,1.235,2.114
+A,TOI-270d,Isoprene,1.135,1.877
+A,TOI-270d,Cyclohexene,0.027,0.507
+A,TOI-270d,1-Hexene,0.519,1.372
+A,TOI-270d,2-Methyl-1-pentene,1.175,2.480
+A,TOI-270d,2-Methyl-2-pentene,0.043,0.430
+A,TOI-270d,4-Methyl-1-pentene,0.243,0.860
+A,TOI-270d,cis-4-Methyl-2-pentene,0.214,0.967
+A,TOI-270d,Cyclohexane,0.493,1.066
+A,TOI-270d,"2,2-Dimethylbutane",0.161,0.442
+A,TOI-270d,"2,3-Dimethylbutane",-0.064,0.337
+A,TOI-270d,3-Methylpentane,0.107,0.508
+A,TOI-270d,Hexane,0.432,0.857
+A,TOI-270d,Isohexane,0.298,0.904
+A,TOI-270d,Benzene,0.389,0.597
+A,TOI-270d,1-Heptene,0.114,0.454
+A,TOI-270d,Cycloheptane,0.158,0.464
+A,TOI-270d,"2,4-Dimethylpentane",0.183,0.639
+A,TOI-270d,3-Methylhexane,0.421,0.809
+A,TOI-270d,Heptane,0.260,0.679
+A,TOI-270d,Toluene,0.641,1.483
+A,TOI-270d,Ethylbenzene,0.893,1.634
+A,TOI-270d,m-Xylene,0.420,1.242
+A,TOI-270d,o-Xylene,0.274,0.814
+A,TOI-270d,p-Xylene,-0.103,0.106
+A,TOI-270d,4-Vinyl-1-cyclohexene,0.152,0.666
+A,TOI-270d,1-Octene,0.017,0.249
+A,TOI-270d,"2,4,4-Trimethyl-1-pentene",1.068,1.997
+A,TOI-270d,"2,4,4-Trimethyl-2-pentene",0.391,1.181
+A,TOI-270d,Cyclooctane,-0.042,0.203
+A,TOI-270d,Isooctane,0.053,0.298
+A,TOI-270d,Octane,0.113,0.432
+A,TOI-270d,Styrene,0.672,1.550
+A,TOI-270d,Vinyl toluene,0.129,0.356
+A,TOI-270d,"1,2,3-Trimethylbenzene",0.421,1.138
+A,TOI-270d,2-Ethyltoluene,0.511,1.358
+A,TOI-270d,3-Ethyltoluene,1.030,2.457
+A,TOI-270d,4-Ethyltoluene,0.214,0.716
+A,TOI-270d,Cumene,0.781,1.508
+A,TOI-270d,Isocumene,0.756,1.602
+A,TOI-270d,Mesitylene,0.377,0.935
+A,TOI-270d,1-Nonene,0.540,1.246
+A,TOI-270d,n-Nonane,0.288,0.633
+A,TOI-270d,Tetralin,0.243,0.507
+A,TOI-270d,"1,2,3,4-Tetramethylbenzene",0.457,1.159
+A,TOI-270d,"1,2,3,5-Tetramethylbenzene",0.577,1.184
+A,TOI-270d,sec-Butylbenzene,0.373,0.661
+A,TOI-270d,tert-Butylbenzene,0.408,0.859
+A,TOI-270d,alpha-Pinene,0.016,0.412
+A,TOI-270d,beta-Pinene,0.282,1.391
+A,TOI-270d,D-Limonene,0.766,2.328
+A,TOI-270d,DL-Limonene,0.794,2.507
+A,TOI-270d,Myrcene,0.210,0.837
+A,TOI-270d,1-Decene,0.273,0.636
+A,TOI-270d,Cyclodecane,0.258,0.527
+A,TOI-270d,n-Decane,0.295,0.591
+A,TOI-270d,Naphthalene,-0.168,-0.054
+A,TOI-270d,1-Undecene,0.556,1.269
+A,TOI-270d,n-Undecane,0.731,0.970
+A,TOI-270d,n-Tridecane,0.195,0.411
+A,TOI-270d,n-Tetradecane,0.154,0.382
+A,TOI-270d,Pentadecane,0.244,0.502
+A,TOI-270d,Hexadecane,0.138,0.369
+A,TOI-270d,Chloroethane,0.380,0.515
+A,TOI-270d,Allyl chloride,0.761,1.571
+A,TOI-270d,Bromoethane,-0.053,0.075
+A,TOI-270d,Dichloromethane,-0.092,-0.048
+A,TOI-270d,Iodomethane,0.134,0.177
+A,TOI-270d,Vinyl chloride,0.240,0.348
+A,TOI-270d,Chloroform,-0.116,-0.058
+A,TOI-270d,"1,2-Dichloroethane",0.157,0.163
+A,TOI-270d,Ethyl cyanide,0.426,0.886
+A,TOI-270d,Acrylonitrile,0.199,1.221
+A,TOI-270d,Methacrylonitrile,1.352,2.330
+A,TOI-270d,Benzonitrile,1.624,2.611
+A,TOI-270d,Methylamine,0.224,1.594
+A,TOI-270d,Dimethylamine,-0.214,0.222
+A,TOI-270d,Trimethylamine,-0.037,0.311
+A,TOI-270d,Ethylamine,0.334,1.958
+A,TOI-270d,Allylamine,0.178,1.088
+A,TOI-270d,Aniline,0.494,1.052
+A,TOI-270d,Pyridine,0.623,1.854
+A,TOI-270d,4-Picoline,0.781,1.762
+A,TOI-270d,o-Toluidine,0.806,1.826
+A,TOI-270d,"2,6-Diethylaniline",0.718,2.362
+A,TOI-270d,"N,N-Diethylaniline",0.128,0.519
+A,TOI-270d,Quinoline,0.114,0.392
+A,TOI-270d,tert-Amylamine,0.302,0.967
+A,TOI-270d,Nitromethane,0.126,0.818
+A,TOI-270d,"1,1-Dimethylhydrazine",0.166,0.688
+A,TOI-270d,"N,N-Dimethylformamide",-0.140,0.077
+A,TOI-270d,Ethanol,-0.358,-0.240
+A,TOI-270d,Dimethyl ether,-0.401,-0.146
+A,TOI-270d,Acetone,-0.057,0.020
+A,TOI-270d,Acetaldehyde,-0.393,-0.297
+A,TOI-270d,Methyl formate,-0.351,-0.288
+A,TOI-270d,Acetic acid,-0.131,-0.089
+A,TOI-270d,Dimethyl carbonate,0.259,0.053
+A,TOI-270d,Tetramethylsilane,-0.180,-0.226
+A,TOI-270d,NH3,-0.166,-0.043
+A,TOI-270d,C2H2,0.056,-0.042
+A,TOI-270d,HCN,0.131,0.368
+A,TOI-270d,OCS,0.226,0.568
+A,TOI-270d,H2CO,-0.037,-0.067
+A,TOI-270d,SO2,-0.458,-0.413
+A,TOI-270d,Chloromethane,0.121,0.351
+A,TOI-270d,PH3,-0.365,-0.330
+A,TOI-270d,N2O,0.196,0.017
+A,TOI-270d,H2S,-0.047,-0.073
+A,TOI-270d,SO3,-0.077,0.047
+A,TOI-270d,Ethane,0.111,0.293
+A,TOI-270d,Ethylene,-0.180,-0.075
+A,TOI-270d,Methanol,-0.134,-0.010
+A,TOI-270d,Bromomethane,0.274,0.052
+A,TOI-270d,Acetonitrile,-0.116,-0.123
+A,TOI-270d,CS2,-0.237,-0.283
+A,TOI-270d,Formic acid,-0.680,-0.658
+A,TOI-732c,Dimethyl sulfide,0.933,2.564
+A,TOI-732c,Dimethyl disulfide,0.856,1.606
+A,TOI-732c,Ethyl mercaptan,0.523,1.095
+A,TOI-732c,1-Propanethiol,0.262,1.065
+A,TOI-732c,2-Propanethiol,0.065,0.592
+A,TOI-732c,2-Methyl-1-propanethiol,0.375,1.062
+A,TOI-732c,tert-Butylmercaptan,-0.020,0.398
+A,TOI-732c,Diethyl sulfide,1.296,2.632
+A,TOI-732c,Thiophene,-0.051,0.129
+A,TOI-732c,Cyclohexanethiol,-0.036,0.113
+A,TOI-732c,Benzenethiol,-0.156,0.159
+A,TOI-732c,Dimethyl sulfoxide,-0.150,-0.105
+A,TOI-732c,Thioglycol,0.047,0.336
+A,TOI-732c,Dimethyl sulfate,0.183,0.542
+A,TOI-732c,Diethyl sulfate,0.093,0.334
+A,TOI-732c,Methyl isothiocyanate,0.359,1.075
+A,TOI-732c,Allyl isothiocyanate,0.430,0.320
+A,TOI-732c,Methanesulfonyl chloride,0.177,0.124
+A,TOI-732c,Allene,0.078,0.194
+A,TOI-732c,Propyne,0.078,0.974
+A,TOI-732c,Cyclopropane,0.044,1.248
+A,TOI-732c,Propene,1.366,2.799
+A,TOI-732c,Propane,1.374,4.446
+A,TOI-732c,Butane,1.897,3.411
+A,TOI-732c,Isobutane,0.731,1.921
+A,TOI-732c,1-Butyne,0.450,1.035
+A,TOI-732c,"1,3-Butadiene",0.014,0.841
+A,TOI-732c,1-Butene,1.017,1.449
+A,TOI-732c,2-Butene,2.038,3.830
+A,TOI-732c,Isobutene,1.970,4.810
+A,TOI-732c,1-Pentene,1.381,2.466
+A,TOI-732c,2-Methyl-1-butene,0.784,2.582
+A,TOI-732c,2-Methyl-2-butene,0.052,0.600
+A,TOI-732c,cis-2-Pentene,1.778,3.202
+A,TOI-732c,trans-2-Pentene,1.183,2.486
+A,TOI-732c,3-Methyl-1-butene,0.645,0.823
+A,TOI-732c,Cyclopentane,0.614,3.207
+A,TOI-732c,Isopentane,1.053,2.557
+A,TOI-732c,Pentane,1.307,4.271
+A,TOI-732c,Cyclopentene,0.036,0.717
+A,TOI-732c,Isoprene,0.230,1.951
+A,TOI-732c,Cyclohexene,0.029,0.359
+A,TOI-732c,1-Hexene,1.183,1.996
+A,TOI-732c,2-Methyl-1-pentene,0.806,2.155
+A,TOI-732c,2-Methyl-2-pentene,0.464,1.351
+A,TOI-732c,4-Methyl-1-pentene,1.397,1.853
+A,TOI-732c,cis-4-Methyl-2-pentene,1.276,1.296
+A,TOI-732c,Cyclohexane,0.160,0.708
+A,TOI-732c,"2,2-Dimethylbutane",0.436,1.945
+A,TOI-732c,"2,3-Dimethylbutane",0.693,1.825
+A,TOI-732c,3-Methylpentane,2.114,3.381
+A,TOI-732c,Hexane,1.397,4.477
+A,TOI-732c,Isohexane,0.881,2.682
+A,TOI-732c,Benzene,0.949,4.205
+A,TOI-732c,1-Heptene,0.457,0.778
+A,TOI-732c,Cycloheptane,0.058,0.538
+A,TOI-732c,"2,4-Dimethylpentane",0.892,1.881
+A,TOI-732c,3-Methylhexane,1.146,2.610
+A,TOI-732c,Heptane,0.743,2.603
+A,TOI-732c,Toluene,-0.032,1.093
+A,TOI-732c,Ethylbenzene,0.048,1.490
+A,TOI-732c,m-Xylene,0.042,1.411
+A,TOI-732c,o-Xylene,0.186,1.918
+A,TOI-732c,p-Xylene,0.094,0.964
+A,TOI-732c,4-Vinyl-1-cyclohexene,0.138,0.220
+A,TOI-732c,1-Octene,0.363,0.729
+A,TOI-732c,"2,4,4-Trimethyl-1-pentene",0.725,2.403
+A,TOI-732c,"2,4,4-Trimethyl-2-pentene",0.585,2.281
+A,TOI-732c,Cyclooctane,0.282,1.867
+A,TOI-732c,Isooctane,0.384,1.344
+A,TOI-732c,Octane,0.433,1.678
+A,TOI-732c,Styrene,0.046,0.290
+A,TOI-732c,Vinyl toluene,0.219,0.631
+A,TOI-732c,"1,2,3-Trimethylbenzene",0.072,0.826
+A,TOI-732c,2-Ethyltoluene,0.464,3.587
+A,TOI-732c,3-Ethyltoluene,0.126,1.649
+A,TOI-732c,4-Ethyltoluene,0.334,1.191
+A,TOI-732c,Cumene,0.033,1.397
+A,TOI-732c,Isocumene,-0.039,0.913
+A,TOI-732c,Mesitylene,0.045,1.480
+A,TOI-732c,1-Nonene,0.826,1.473
+A,TOI-732c,n-Nonane,0.623,2.079
+A,TOI-732c,Tetralin,-0.004,0.833
+A,TOI-732c,"1,2,3,4-Tetramethylbenzene",0.432,3.040
+A,TOI-732c,"1,2,3,5-Tetramethylbenzene",0.143,1.857
+A,TOI-732c,sec-Butylbenzene,0.106,1.487
+A,TOI-732c,tert-Butylbenzene,-0.061,0.671
+A,TOI-732c,alpha-Pinene,0.014,0.339
+A,TOI-732c,beta-Pinene,0.318,1.124
+A,TOI-732c,D-Limonene,0.413,1.227
+A,TOI-732c,DL-Limonene,0.559,1.369
+A,TOI-732c,Myrcene,0.013,0.397
+A,TOI-732c,1-Decene,0.576,1.023
+A,TOI-732c,Cyclodecane,0.362,1.316
+A,TOI-732c,n-Decane,0.491,1.848
+A,TOI-732c,Naphthalene,0.018,0.201
+A,TOI-732c,1-Undecene,0.859,1.545
+A,TOI-732c,n-Undecane,0.935,2.816
+A,TOI-732c,n-Tridecane,0.483,1.627
+A,TOI-732c,n-Tetradecane,0.456,1.628
+A,TOI-732c,Pentadecane,0.634,1.945
+A,TOI-732c,Hexadecane,0.475,1.587
+A,TOI-732c,Chloroethane,2.566,2.944
+A,TOI-732c,Allyl chloride,1.710,1.778
+A,TOI-732c,Bromoethane,1.437,2.580
+A,TOI-732c,Dichloromethane,0.139,0.510
+A,TOI-732c,Iodomethane,0.945,3.332
+A,TOI-732c,Vinyl chloride,0.083,0.555
+A,TOI-732c,Chloroform,-0.076,0.040
+A,TOI-732c,"1,2-Dichloroethane",0.120,0.593
+A,TOI-732c,Ethyl cyanide,0.065,0.515
+A,TOI-732c,Acrylonitrile,0.114,0.160
+A,TOI-732c,Methacrylonitrile,1.022,2.703
+A,TOI-732c,Benzonitrile,-0.028,1.012
+A,TOI-732c,Methylamine,-0.033,0.393
+A,TOI-732c,Dimethylamine,0.040,0.609
+A,TOI-732c,Trimethylamine,0.126,0.604
+A,TOI-732c,Ethylamine,0.045,0.422
+A,TOI-732c,Allylamine,0.306,0.690
+A,TOI-732c,Aniline,-0.085,-0.011
+A,TOI-732c,Pyridine,-0.160,0.047
+A,TOI-732c,4-Picoline,0.044,1.096
+A,TOI-732c,o-Toluidine,0.131,0.444
+A,TOI-732c,"2,6-Diethylaniline",0.230,0.536
+A,TOI-732c,"N,N-Diethylaniline",-0.063,0.219
+A,TOI-732c,Quinoline,-0.139,-0.025
+A,TOI-732c,tert-Amylamine,0.120,0.627
+A,TOI-732c,Nitromethane,-0.080,0.546
+A,TOI-732c,"1,1-Dimethylhydrazine",-0.060,0.493
+A,TOI-732c,"N,N-Dimethylformamide",0.015,0.351
+A,TOI-732c,Ethanol,0.042,0.414
+A,TOI-732c,Dimethyl ether,-0.186,-0.008
+A,TOI-732c,Acetone,-0.176,-0.032
+A,TOI-732c,Acetaldehyde,-0.147,0.172
+A,TOI-732c,Methyl formate,-0.253,-0.208
+A,TOI-732c,Acetic acid,-0.089,-0.133
+A,TOI-732c,Dimethyl carbonate,0.094,0.179
+A,TOI-732c,Tetramethylsilane,0.524,1.484
+A,TOI-732c,NH3,-0.133,-0.090
+A,TOI-732c,C2H2,0.343,0.074
+A,TOI-732c,HCN,0.677,2.209
+A,TOI-732c,OCS,-0.031,0.059
+A,TOI-732c,H2CO,0.022,0.046
+A,TOI-732c,SO2,-0.217,-0.420
+A,TOI-732c,Chloromethane,0.824,1.745
+A,TOI-732c,PH3,-0.161,-0.266
+A,TOI-732c,N2O,0.022,-0.147
+A,TOI-732c,H2S,0.140,0.141
+A,TOI-732c,SO3,1.005,1.377
+A,TOI-732c,Ethane,0.623,3.668
+A,TOI-732c,Ethylene,0.930,2.986
+A,TOI-732c,Methanol,0.174,0.408
+A,TOI-732c,Bromomethane,1.511,2.055
+A,TOI-732c,Acetonitrile,0.023,0.207
+A,TOI-732c,CS2,0.313,0.811
+A,TOI-732c,Formic acid,-0.406,-0.590
+B,K2-18b,DMS,3.043,3.089
+B,K2-18b,NH3,-0.160,-0.361
+B,K2-18b,C2H2,-0.064,0.387
+B,K2-18b,HCN,0.809,1.211
+B,K2-18b,OCS,-0.186,-0.349
+B,K2-18b,H2CO,-0.084,-0.244
+B,K2-18b,SO2,-0.628,-0.669
+B,K2-18b,CH3Cl,0.380,0.542
+B,K2-18b,PH3,-0.438,-0.495
+B,K2-18b,N2O,-0.257,-0.016
+B,K2-18b,H2S,-0.020,0.076
+B,K2-18b,Ethane,0.963,0.654
+B,K2-18b,Ethylene,1.064,0.717
+B,K2-18b,Methanol,-0.307,-0.367
+B,K2-18b,Bromomethane,1.467,2.709
+B,K2-18b,CS2,-0.217,-0.522
+B,K2-18b,H2O,0.674,0.174
+B,K2-18b,DMDS,2.400,2.732
+B,K2-18b,Ethyl mercaptan,1.161,2.278
+B,K2-18b,1-Propanethiol,0.512,1.367
+B,K2-18b,2-Propanethiol,-0.106,0.022
+B,K2-18b,2-Methyl-1-propanethiol,0.373,0.789
+B,K2-18b,tert-Butylmercaptan,-0.400,-0.516
+B,K2-18b,Diethyl sulfide,2.122,2.715
+B,K2-18b,Thiophene,0.371,0.341
+B,K2-18b,Cyclohexanethiol,0.055,0.335
+B,K2-18b,Benzenethiol,-0.052,-0.120
+B,K2-18b,Dimethyl sulfoxide,-0.193,0.178
+B,K2-18b,Thioglycol,-0.171,-0.058
+B,K2-18b,Dimethyl sulfate,0.875,0.694
+B,K2-18b,Diethyl sulfate,0.580,0.510
+B,K2-18b,Methyl isothiocyanate,0.453,0.642
+B,K2-18b,Allyl isothiocyanate,0.638,1.115
+B,K2-18b,Methanesulfonyl chloride,0.046,0.028
+B,K2-18b,Allene,-0.065,-0.151
+B,K2-18b,Propyne,0.126,0.236
+B,K2-18b,Cyclopropane,0.367,0.281
+B,K2-18b,Propene,1.378,0.619
+B,K2-18b,Propane,1.008,0.874
+B,K2-18b,Butane,2.822,2.678
+B,K2-18b,Isobutane,0.428,0.756
+B,K2-18b,1-Butyne,0.213,1.098
+B,K2-18b,"1,3-Butadiene",0.443,0.104
+B,K2-18b,1-Butene,1.259,1.063
+B,K2-18b,2-Butene,3.490,2.320
+B,K2-18b,Isobutene,2.038,2.065
+B,K2-18b,1-Pentene,1.707,1.386
+B,K2-18b,2-Methyl-1-butene,1.234,1.050
+B,K2-18b,2-Methyl-2-butene,0.527,0.322
+B,K2-18b,cis-2-Pentene,2.625,2.743
+B,K2-18b,trans-2-Pentene,2.943,2.135
+B,K2-18b,3-Methyl-1-butene,0.805,1.306
+B,K2-18b,Cyclopentane,1.879,1.761
+B,K2-18b,Isopentane,1.120,1.629
+B,K2-18b,Pentane,1.218,1.720
+B,K2-18b,Cyclopentene,-0.215,-0.087
+B,K2-18b,Isoprene,1.433,0.910
+B,K2-18b,Cyclohexene,0.075,0.198
+B,K2-18b,1-Hexene,1.369,1.420
+B,K2-18b,2-Methyl-1-pentene,1.959,1.904
+B,K2-18b,2-Methyl-2-pentene,0.868,0.838
+B,K2-18b,4-Methyl-1-pentene,1.129,1.163
+B,K2-18b,cis-4-Methyl-2-pentene,1.518,1.382
+B,K2-18b,Cyclohexane,0.107,0.450
+B,K2-18b,"2,2-Dimethylbutane",0.832,0.756
+B,K2-18b,"2,3-Dimethylbutane",0.319,0.717
+B,K2-18b,3-Methylpentane,1.423,1.700
+B,K2-18b,Hexane,1.317,1.702
+B,K2-18b,Isohexane,0.604,0.779
+B,K2-18b,Benzene,1.103,0.306
+B,K2-18b,1-Heptene,0.934,0.868
+B,K2-18b,Cycloheptane,0.089,0.121
+B,K2-18b,"2,4-Dimethylpentane",0.304,0.546
+B,K2-18b,3-Methylhexane,1.190,1.503
+B,K2-18b,Heptane,1.019,1.216
+B,K2-18b,Toluene,0.135,-0.175
+B,K2-18b,Ethylbenzene,0.614,0.788
+B,K2-18b,m-Xylene,0.014,-0.205
+B,K2-18b,o-Xylene,0.064,-0.111
+B,K2-18b,p-Xylene,0.220,0.011
+B,K2-18b,4-Vinyl-1-cyclohexene,0.123,0.354
+B,K2-18b,1-Octene,1.337,0.953
+B,K2-18b,"2,4,4-Trimethyl-1-pentene",0.512,0.685
+B,K2-18b,"2,4,4-Trimethyl-2-pentene",0.286,0.086
+B,K2-18b,Cyclooctane,0.542,0.368
+B,K2-18b,Isooctane,0.370,0.381
+B,K2-18b,Octane,0.661,0.926
+B,K2-18b,Styrene,0.840,0.821
+B,K2-18b,Vinyl toluene,0.555,0.298
+B,K2-18b,"1,2,3-Trimethylbenzene",0.959,0.562
+B,K2-18b,2-Ethyltoluene,0.500,0.247
+B,K2-18b,3-Ethyltoluene,0.038,-0.024
+B,K2-18b,4-Ethyltoluene,0.451,0.270
+B,K2-18b,Cumene,0.374,0.770
+B,K2-18b,Isocumene,0.367,0.488
+B,K2-18b,Mesitylene,0.476,0.000
+B,K2-18b,1-Nonene,0.869,1.160
+B,K2-18b,n-Nonane,0.869,1.083
+B,K2-18b,Tetralin,0.128,0.140
+B,K2-18b,"1,2,3,4-Tetramethylbenzene",0.784,0.460
+B,K2-18b,"1,2,3,5-Tetramethylbenzene",0.893,0.307
+B,K2-18b,sec-Butylbenzene,1.014,1.330
+B,K2-18b,tert-Butylbenzene,0.354,0.478
+B,K2-18b,alpha-Pinene,0.521,0.526
+B,K2-18b,beta-Pinene,0.518,0.324
+B,K2-18b,D-Limonene,0.456,0.604
+B,K2-18b,DL-Limonene,0.531,0.699
+B,K2-18b,Myrcene,0.070,0.154
+B,K2-18b,1-Decene,1.128,1.135
+B,K2-18b,Cyclodecane,0.601,0.801
+B,K2-18b,n-Decane,0.902,1.180
+B,K2-18b,Naphthalene,-0.106,-0.409
+B,K2-18b,1-Undecene,0.761,1.068
+B,K2-18b,n-Undecane,1.136,1.985
+B,K2-18b,n-Tridecane,0.716,1.184
+B,K2-18b,n-Tetradecane,0.661,1.074
+B,K2-18b,Pentadecane,0.788,1.277
+B,K2-18b,Hexadecane,0.696,1.104
+B,K2-18b,Chloroethane,3.766,5.221
+B,K2-18b,Allyl chloride,3.482,4.118
+B,K2-18b,Bromoethane,3.226,3.070
+B,K2-18b,Dichloromethane,0.445,1.217
+B,K2-18b,Iodomethane,2.337,2.264
+B,K2-18b,Vinyl chloride,0.182,-0.063
+B,K2-18b,Chloroform,-0.108,-0.338
+B,K2-18b,"1,2-Dichloroethane",0.669,1.583
+B,K2-18b,Acetonitrile,2.069,2.138
+B,K2-18b,Ethyl cyanide,0.167,0.316
+B,K2-18b,Acrylonitrile,0.882,0.863
+B,K2-18b,Methacrylonitrile,2.207,2.436
+B,K2-18b,Benzonitrile,0.136,0.042
+B,K2-18b,Methylamine,-0.166,-0.428
+B,K2-18b,Dimethylamine,-0.360,-0.470
+B,K2-18b,Trimethylamine,-0.085,-0.076
+B,K2-18b,Ethylamine,-0.258,-0.279
+B,K2-18b,Allylamine,0.179,0.190
+B,K2-18b,Aniline,-0.390,-0.528
+B,K2-18b,Pyridine,-0.171,-0.249
+B,K2-18b,4-Picoline,0.485,-0.057
+B,K2-18b,o-Toluidine,-0.170,-0.283
+B,K2-18b,"2,6-Diethylaniline",0.104,0.142
+B,K2-18b,"N,N-Diethylaniline",-0.435,-0.472
+B,K2-18b,Quinoline,0.255,0.020
+B,K2-18b,tert-Amylamine,-0.006,-0.173
+B,K2-18b,Nitromethane,-0.267,-0.429
+B,K2-18b,"1,1-Dimethylhydrazine",-0.069,-0.077
+B,K2-18b,"N,N-Dimethylformamide",0.378,0.078
+B,K2-18b,Ethanol,-0.247,-0.241
+B,K2-18b,Dimethyl ether,-0.581,-0.716
+B,K2-18b,Acetone,0.111,-0.169
+B,K2-18b,Acetaldehyde,-0.036,-0.130
+B,K2-18b,Methyl formate,-0.499,-0.652
+B,K2-18b,Acetic acid,-0.231,-0.274
+B,K2-18b,Formic acid,-0.581,-0.691
+B,K2-18b,Dimethyl carbonate,1.493,2.760
+B,K2-18b,Tetramethylsilane,1.145,2.627
+B,TOI-270d,DMS,1.433,2.001
+B,TOI-270d,NH3,-0.336,-0.254
+B,TOI-270d,C2H2,-0.046,-0.149
+B,TOI-270d,HCN,0.198,0.513
+B,TOI-270d,OCS,0.019,0.356
+B,TOI-270d,H2CO,-0.407,-0.487
+B,TOI-270d,SO2,-0.721,-0.693
+B,TOI-270d,CH3Cl,-0.104,-0.045
+B,TOI-270d,PH3,-0.456,-0.416
+B,TOI-270d,N2O,-0.111,-0.297
+B,TOI-270d,H2S,-0.103,-0.121
+B,TOI-270d,Ethane,0.170,0.394
+B,TOI-270d,Ethylene,-0.370,-0.323
+B,TOI-270d,Methanol,-0.407,-0.331
+B,TOI-270d,Bromomethane,0.440,0.129
+B,TOI-270d,CS2,-0.539,-0.613
+B,TOI-270d,DMDS,0.313,0.523
+B,TOI-270d,Ethyl mercaptan,-0.477,-0.505
+B,TOI-270d,1-Propanethiol,-0.363,-0.316
+B,TOI-270d,2-Propanethiol,-0.593,-0.513
+B,TOI-270d,2-Methyl-1-propanethiol,-0.488,-0.362
+B,TOI-270d,tert-Butylmercaptan,-0.458,-0.210
+B,TOI-270d,Diethyl sulfide,-0.367,-0.377
+B,TOI-270d,Thiophene,-0.136,-0.061
+B,TOI-270d,Cyclohexanethiol,-0.337,-0.425
+B,TOI-270d,Benzenethiol,-0.249,-0.006
+B,TOI-270d,Dimethyl sulfoxide,-0.680,-0.631
+B,TOI-270d,Thioglycol,-0.303,0.003
+B,TOI-270d,Dimethyl sulfate,-0.170,-0.120
+B,TOI-270d,Diethyl sulfate,-0.373,-0.365
+B,TOI-270d,Methyl isothiocyanate,0.063,0.806
+B,TOI-270d,Allyl isothiocyanate,-0.314,-0.372
+B,TOI-270d,Methanesulfonyl chloride,-0.074,0.339
+B,TOI-270d,Allene,-0.455,-0.349
+B,TOI-270d,Propyne,-0.477,-0.455
+B,TOI-270d,Cyclopropane,-0.197,0.026
+B,TOI-270d,Propene,0.540,1.928
+B,TOI-270d,Propane,0.164,0.756
+B,TOI-270d,Butane,0.002,0.239
+B,TOI-270d,Isobutane,0.121,0.505
+B,TOI-270d,1-Butyne,-0.390,-0.394
+B,TOI-270d,"1,3-Butadiene",-0.299,-0.333
+B,TOI-270d,1-Butene,0.171,1.007
+B,TOI-270d,2-Butene,-0.146,0.129
+B,TOI-270d,Isobutene,1.632,3.337
+B,TOI-270d,1-Pentene,0.463,1.431
+B,TOI-270d,2-Methyl-1-butene,0.508,1.809
+B,TOI-270d,2-Methyl-2-butene,-0.505,-0.313
+B,TOI-270d,cis-2-Pentene,0.535,1.684
+B,TOI-270d,trans-2-Pentene,-0.197,-0.072
+B,TOI-270d,3-Methyl-1-butene,0.039,0.619
+B,TOI-270d,Cyclopentane,-0.115,-0.087
+B,TOI-270d,Isopentane,-0.053,0.193
+B,TOI-270d,Pentane,0.127,0.413
+B,TOI-270d,Cyclopentene,0.843,1.541
+B,TOI-270d,Isoprene,0.489,0.795
+B,TOI-270d,Cyclohexene,-0.360,-0.083
+B,TOI-270d,1-Hexene,0.084,0.572
+B,TOI-270d,2-Methyl-1-pentene,0.937,2.161
+B,TOI-270d,2-Methyl-2-pentene,-0.342,-0.092
+B,TOI-270d,4-Methyl-1-pentene,-0.065,0.338
+B,TOI-270d,cis-4-Methyl-2-pentene,-0.187,0.395
+B,TOI-270d,Cyclohexane,0.139,0.528
+B,TOI-270d,"2,2-Dimethylbutane",-0.283,-0.160
+B,TOI-270d,"2,3-Dimethylbutane",-0.432,-0.211
+B,TOI-270d,3-Methylpentane,-0.141,0.106
+B,TOI-270d,Hexane,0.197,0.525
+B,TOI-270d,Isohexane,-0.060,0.433
+B,TOI-270d,Benzene,-0.039,-0.051
+B,TOI-270d,1-Heptene,-0.178,0.004
+B,TOI-270d,Cycloheptane,-0.282,-0.076
+B,TOI-270d,"2,4-Dimethylpentane",-0.097,0.283
+B,TOI-270d,3-Methylhexane,0.050,0.304
+B,TOI-270d,Heptane,-0.031,0.296
+B,TOI-270d,Toluene,0.240,0.964
+B,TOI-270d,Ethylbenzene,0.469,1.141
+B,TOI-270d,m-Xylene,-0.063,0.519
+B,TOI-270d,o-Xylene,-0.273,0.098
+B,TOI-270d,p-Xylene,-0.492,-0.416
+B,TOI-270d,4-Vinyl-1-cyclohexene,-0.274,-0.025
+B,TOI-270d,1-Octene,-0.412,-0.323
+B,TOI-270d,"2,4,4-Trimethyl-1-pentene",0.459,1.086
+B,TOI-270d,"2,4,4-Trimethyl-2-pentene",0.097,0.873
+B,TOI-270d,Cyclooctane,-0.278,-0.112
+B,TOI-270d,Isooctane,-0.368,-0.247
+B,TOI-270d,Octane,-0.068,0.200
+B,TOI-270d,Styrene,1.433,1.142
+B,TOI-270d,Vinyl toluene,-0.403,-0.411
+B,TOI-270d,"1,2,3-Trimethylbenzene",0.054,0.622
+B,TOI-270d,2-Ethyltoluene,0.082,0.758
+B,TOI-270d,3-Ethyltoluene,0.464,1.613
+B,TOI-270d,4-Ethyltoluene,-0.226,0.065
+B,TOI-270d,Cumene,0.464,1.332
+B,TOI-270d,Isocumene,0.306,0.978
+B,TOI-270d,Mesitylene,-0.028,0.307
+B,TOI-270d,1-Nonene,0.159,0.541
+B,TOI-270d,n-Nonane,-0.042,0.209
+B,TOI-270d,Tetralin,-0.246,-0.132
+B,TOI-270d,"1,2,3,4-Tetramethylbenzene",0.186,0.794
+B,TOI-270d,"1,2,3,5-Tetramethylbenzene",0.202,0.599
+B,TOI-270d,sec-Butylbenzene,-0.005,0.174
+B,TOI-270d,tert-Butylbenzene,0.015,0.403
+B,TOI-270d,alpha-Pinene,-0.306,-0.023
+B,TOI-270d,beta-Pinene,-0.030,0.975
+B,TOI-270d,D-Limonene,0.389,1.770
+B,TOI-270d,DL-Limonene,0.425,1.984
+B,TOI-270d,Myrcene,-0.205,0.144
+B,TOI-270d,1-Decene,-0.060,0.091
+B,TOI-270d,Cyclodecane,0.003,0.175
+B,TOI-270d,n-Decane,-0.039,0.179
+B,TOI-270d,Naphthalene,-0.761,-0.808
+B,TOI-270d,1-Undecene,0.200,0.595
+B,TOI-270d,n-Undecane,0.309,0.422
+B,TOI-270d,n-Tridecane,-0.061,0.093
+B,TOI-270d,n-Tetradecane,-0.069,0.117
+B,TOI-270d,Pentadecane,0.012,0.199
+B,TOI-270d,Hexadecane,-0.075,0.080
+B,TOI-270d,Chloroethane,0.029,-0.127
+B,TOI-270d,Allyl chloride,-0.264,-0.329
+B,TOI-270d,Bromoethane,-0.562,-0.619
+B,TOI-270d,Dichloromethane,-0.492,-0.557
+B,TOI-270d,Iodomethane,-0.495,-0.590
+B,TOI-270d,Vinyl chloride,-0.276,-0.276
+B,TOI-270d,Chloroform,-0.366,-0.383
+B,TOI-270d,"1,2-Dichloroethane",-0.318,-0.443
+B,TOI-270d,Acetonitrile,0.291,0.736
+B,TOI-270d,Ethyl cyanide,0.207,0.728
+B,TOI-270d,Acrylonitrile,-0.383,-0.121
+B,TOI-270d,Methacrylonitrile,0.858,1.543
+B,TOI-270d,Benzonitrile,2.130,3.360
+B,TOI-270d,Methylamine,-0.059,1.207
+B,TOI-270d,Dimethylamine,-0.588,-0.392
+B,TOI-270d,Trimethylamine,-0.359,-0.089
+B,TOI-270d,Ethylamine,-0.209,1.218
+B,TOI-270d,Allylamine,-0.264,0.312
+B,TOI-270d,Aniline,0.166,0.541
+B,TOI-270d,Pyridine,0.259,1.102
+B,TOI-270d,4-Picoline,0.314,0.981
+B,TOI-270d,o-Toluidine,0.297,1.059
+B,TOI-270d,"2,6-Diethylaniline",0.334,1.732
+B,TOI-270d,"N,N-Diethylaniline",-0.305,-0.051
+B,TOI-270d,Quinoline,-0.371,-0.262
+B,TOI-270d,tert-Amylamine,0.012,0.540
+B,TOI-270d,Nitromethane,-0.243,0.118
+B,TOI-270d,"1,1-Dimethylhydrazine",-0.139,0.240
+B,TOI-270d,"N,N-Dimethylformamide",-0.505,-0.462
+B,TOI-270d,Ethanol,-0.584,-0.465
+B,TOI-270d,Dimethyl ether,-0.680,-0.582
+B,TOI-270d,Acetone,-0.544,-0.609
+B,TOI-270d,Acetaldehyde,-0.664,-0.676
+B,TOI-270d,Methyl formate,-0.654,-0.649
+B,TOI-270d,Acetic acid,-0.416,-0.457
+B,TOI-270d,Formic acid,-0.776,-0.775
+B,TOI-270d,Dimethyl carbonate,-0.068,-0.413
+B,TOI-270d,Tetramethylsilane,-0.518,-0.614
+B,TOI-732c,DMS,2.762,4.171
+B,TOI-732c,NH3,-0.487,-0.488
+B,TOI-732c,C2H2,0.225,-0.184
+B,TOI-732c,HCN,0.866,1.936
+B,TOI-732c,OCS,-0.215,0.091
+B,TOI-732c,H2CO,-0.503,-0.531
+B,TOI-732c,SO2,-0.643,-0.749
+B,TOI-732c,CH3Cl,0.818,1.364
+B,TOI-732c,PH3,-0.409,-0.406
+B,TOI-732c,N2O,0.119,-0.281
+B,TOI-732c,H2S,0.156,-0.005
+B,TOI-732c,Ethane,1.048,3.938
+B,TOI-732c,Ethylene,0.930,2.040
+B,TOI-732c,Methanol,0.271,0.545
+B,TOI-732c,Bromomethane,2.321,1.980
+B,TOI-732c,CS2,-0.134,-0.024
+B,TOI-732c,DMDS,1.882,1.899
+B,TOI-732c,Ethyl mercaptan,1.468,1.265
+B,TOI-732c,1-Propanethiol,0.538,1.094
+B,TOI-732c,2-Propanethiol,0.025,0.550
+B,TOI-732c,2-Methyl-1-propanethiol,0.856,1.132
+B,TOI-732c,tert-Butylmercaptan,-0.416,-0.234
+B,TOI-732c,Diethyl sulfide,2.758,3.214
+B,TOI-732c,Thiophene,-0.070,0.161
+B,TOI-732c,Cyclohexanethiol,-0.360,-0.365
+B,TOI-732c,Benzenethiol,-0.742,-0.519
+B,TOI-732c,Dimethyl sulfoxide,-0.725,-0.828
+B,TOI-732c,Thioglycol,0.354,0.504
+B,TOI-732c,Dimethyl sulfate,0.328,0.213
+B,TOI-732c,Diethyl sulfate,0.063,0.180
+B,TOI-732c,Methyl isothiocyanate,0.757,1.163
+B,TOI-732c,Allyl isothiocyanate,1.461,0.159
+B,TOI-732c,Methanesulfonyl chloride,0.355,-0.116
+B,TOI-732c,Allene,0.299,0.120
+B,TOI-732c,Propyne,-0.002,0.663
+B,TOI-732c,Cyclopropane,-0.004,1.462
+B,TOI-732c,Propene,2.322,2.853
+B,TOI-732c,Propane,2.650,5.109
+B,TOI-732c,Butane,3.312,3.784
+B,TOI-732c,Isobutane,1.515,2.281
+B,TOI-732c,1-Butyne,0.826,0.986
+B,TOI-732c,"1,3-Butadiene",-0.308,0.526
+B,TOI-732c,1-Butene,1.974,1.430
+B,TOI-732c,2-Butene,3.307,4.237
+B,TOI-732c,Isobutene,3.162,5.291
+B,TOI-732c,1-Pentene,2.703,2.846
+B,TOI-732c,2-Methyl-1-butene,1.715,2.740
+B,TOI-732c,2-Methyl-2-butene,-0.008,0.434
+B,TOI-732c,cis-2-Pentene,2.932,3.511
+B,TOI-732c,trans-2-Pentene,2.600,2.995
+B,TOI-732c,3-Methyl-1-butene,1.339,0.599
+B,TOI-732c,Cyclopentane,1.526,3.682
+B,TOI-732c,Isopentane,2.473,2.944
+B,TOI-732c,Pentane,2.750,4.804
+B,TOI-732c,Cyclopentene,-0.010,1.260
+B,TOI-732c,Isoprene,0.292,2.376
+B,TOI-732c,Cyclohexene,0.017,0.520
+B,TOI-732c,1-Hexene,2.014,1.968
+B,TOI-732c,2-Methyl-1-pentene,1.428,2.111
+B,TOI-732c,2-Methyl-2-pentene,1.250,1.521
+B,TOI-732c,4-Methyl-1-pentene,2.782,2.140
+B,TOI-732c,cis-4-Methyl-2-pentene,2.596,1.448
+B,TOI-732c,Cyclohexane,0.249,0.674
+B,TOI-732c,"2,2-Dimethylbutane",0.746,2.008
+B,TOI-732c,"2,3-Dimethylbutane",1.412,1.830
+B,TOI-732c,3-Methylpentane,3.704,3.643
+B,TOI-732c,Hexane,2.737,4.816
+B,TOI-732c,Isohexane,1.823,3.094
+B,TOI-732c,Benzene,1.683,4.818
+B,TOI-732c,1-Heptene,1.326,0.877
+B,TOI-732c,Cycloheptane,0.021,0.356
+B,TOI-732c,"2,4-Dimethylpentane",2.015,2.222
+B,TOI-732c,3-Methylhexane,2.615,3.070
+B,TOI-732c,Heptane,1.795,2.985
+B,TOI-732c,Toluene,-0.502,0.693
+B,TOI-732c,Ethylbenzene,-0.292,1.347
+B,TOI-732c,m-Xylene,-0.176,1.630
+B,TOI-732c,o-Xylene,0.120,1.724
+B,TOI-732c,p-Xylene,-0.078,0.803
+B,TOI-732c,4-Vinyl-1-cyclohexene,0.489,0.201
+B,TOI-732c,1-Octene,1.185,0.872
+B,TOI-732c,"2,4,4-Trimethyl-1-pentene",1.490,2.591
+B,TOI-732c,"2,4,4-Trimethyl-2-pentene",1.327,2.557
+B,TOI-732c,Cyclooctane,0.382,2.040
+B,TOI-732c,Isooctane,0.870,1.354
+B,TOI-732c,Octane,1.022,1.937
+B,TOI-732c,Styrene,-0.237,-0.277
+B,TOI-732c,Vinyl toluene,0.163,0.207
+B,TOI-732c,"1,2,3-Trimethylbenzene",-0.177,0.521
+B,TOI-732c,2-Ethyltoluene,0.821,3.632
+B,TOI-732c,3-Ethyltoluene,0.082,1.648
+B,TOI-732c,4-Ethyltoluene,0.568,1.088
+B,TOI-732c,Cumene,-0.299,1.403
+B,TOI-732c,Isocumene,-0.542,0.343
+B,TOI-732c,Mesitylene,-0.209,1.728
+B,TOI-732c,1-Nonene,1.704,1.599
+B,TOI-732c,n-Nonane,1.644,2.491
+B,TOI-732c,Tetralin,-0.446,0.401
+B,TOI-732c,"1,2,3,4-Tetramethylbenzene",0.994,3.574
+B,TOI-732c,"1,2,3,5-Tetramethylbenzene",0.122,2.241
+B,TOI-732c,sec-Butylbenzene,0.064,1.732
+B,TOI-732c,tert-Butylbenzene,-0.577,0.020
+B,TOI-732c,alpha-Pinene,-0.140,0.030
+B,TOI-732c,beta-Pinene,0.579,0.898
+B,TOI-732c,D-Limonene,1.023,1.407
+B,TOI-732c,DL-Limonene,1.388,1.623
+B,TOI-732c,Myrcene,-0.326,-0.025
+B,TOI-732c,1-Decene,1.628,1.267
+B,TOI-732c,Cyclodecane,0.658,1.352
+B,TOI-732c,n-Decane,1.350,2.307
+B,TOI-732c,Naphthalene,-0.344,-0.394
+B,TOI-732c,1-Undecene,1.715,1.730
+B,TOI-732c,n-Undecane,1.679,3.185
+B,TOI-732c,n-Tridecane,1.213,1.951
+B,TOI-732c,n-Tetradecane,1.126,1.915
+B,TOI-732c,Pentadecane,1.450,2.223
+B,TOI-732c,Hexadecane,1.105,1.792
+B,TOI-732c,Chloroethane,3.880,2.814
+B,TOI-732c,Allyl chloride,2.897,2.107
+B,TOI-732c,Bromoethane,1.941,2.355
+B,TOI-732c,Dichloromethane,0.385,0.820
+B,TOI-732c,Iodomethane,1.572,3.668
+B,TOI-732c,Vinyl chloride,-0.277,0.130
+B,TOI-732c,Chloroform,-0.526,-0.476
+B,TOI-732c,"1,2-Dichloroethane",0.097,0.404
+B,TOI-732c,Acetonitrile,1.605,4.196
+B,TOI-732c,Ethyl cyanide,-0.050,0.178
+B,TOI-732c,Acrylonitrile,0.018,-0.250
+B,TOI-732c,Methacrylonitrile,1.753,2.691
+B,TOI-732c,Benzonitrile,-0.380,1.039
+B,TOI-732c,Methylamine,-0.236,0.074
+B,TOI-732c,Dimethylamine,-0.179,0.092
+B,TOI-732c,Trimethylamine,-0.103,0.114
+B,TOI-732c,Ethylamine,-0.238,-0.145
+B,TOI-732c,Allylamine,0.654,0.625
+B,TOI-732c,Aniline,-0.493,-0.454
+B,TOI-732c,Pyridine,-0.662,-0.459
+B,TOI-732c,4-Picoline,-0.398,0.546
+B,TOI-732c,o-Toluidine,-0.080,-0.009
+B,TOI-732c,"2,6-Diethylaniline",0.143,0.067
+B,TOI-732c,"N,N-Diethylaniline",-0.515,-0.303
+B,TOI-732c,Quinoline,-0.677,-0.628
+B,TOI-732c,tert-Amylamine,0.020,0.246
+B,TOI-732c,Nitromethane,-0.600,-0.090
+B,TOI-732c,"1,1-Dimethylhydrazine",-0.357,0.333
+B,TOI-732c,"N,N-Dimethylformamide",-0.381,-0.188
+B,TOI-732c,Ethanol,0.040,0.321
+B,TOI-732c,Dimethyl ether,-0.779,-0.835
+B,TOI-732c,Acetone,-0.737,-0.704
+B,TOI-732c,Acetaldehyde,-0.700,-0.622
+B,TOI-732c,Methyl formate,-0.794,-0.829
+B,TOI-732c,Acetic acid,-0.279,-0.619
+B,TOI-732c,Formic acid,-0.865,-0.912
+B,TOI-732c,Dimethyl carbonate,0.279,-0.139
+B,TOI-732c,Tetramethylsilane,0.709,1.751
+B,GJ1214b,DMS,-0.499,-0.499
+B,GJ1214b,NH3,-0.228,-0.228
+B,GJ1214b,C2H2,-0.756,-0.756
+B,GJ1214b,HCN,-0.564,-0.564
+B,GJ1214b,OCS,-0.696,-0.696
+B,GJ1214b,H2CO,-0.856,-0.856
+B,GJ1214b,SO2,-1.076,-1.076
+B,GJ1214b,CH3Cl,-0.562,-0.562
+B,GJ1214b,PH3,-0.646,-0.646
+B,GJ1214b,N2O,-0.873,-0.873
+B,GJ1214b,H2S,-0.343,-0.343
+B,GJ1214b,Ethane,-0.373,-0.373
+B,GJ1214b,Ethylene,0.446,0.446
+B,GJ1214b,Methanol,-1.048,-1.048
+B,GJ1214b,Bromomethane,-0.622,-0.622
+B,GJ1214b,CS2,-0.232,-0.232
+B,GJ1214b,H2O,-0.417,-0.417
+B,GJ1214b,DMDS,-0.572,-0.572
+B,GJ1214b,Ethyl mercaptan,-0.963,-0.963
+B,GJ1214b,1-Propanethiol,-1.021,-1.021
+B,GJ1214b,2-Propanethiol,-0.998,-0.998
+B,GJ1214b,2-Methyl-1-propanethiol,-0.858,-0.858
+B,GJ1214b,tert-Butylmercaptan,-0.441,-0.441
+B,GJ1214b,Diethyl sulfide,-0.891,-0.891
+B,GJ1214b,Thiophene,-1.044,-1.044
+B,GJ1214b,Cyclohexanethiol,-0.318,-0.318
+B,GJ1214b,Benzenethiol,-0.940,-0.940
+B,GJ1214b,Dimethyl sulfoxide,-1.099,-1.099
+B,GJ1214b,Thioglycol,-1.177,-1.177
+B,GJ1214b,Dimethyl sulfate,-0.614,-0.614
+B,GJ1214b,Diethyl sulfate,-0.462,-0.462
+B,GJ1214b,Methyl isothiocyanate,-0.923,-0.923
+B,GJ1214b,Allyl isothiocyanate,-0.390,-0.390
+B,GJ1214b,Methanesulfonyl chloride,-0.815,-0.815
+B,GJ1214b,Allene,-0.739,-0.739
+B,GJ1214b,Propyne,-0.825,-0.825
+B,GJ1214b,Cyclopropane,-0.785,-0.785
+B,GJ1214b,Propene,0.666,0.666
+B,GJ1214b,Propane,-0.668,-0.668
+B,GJ1214b,Butane,-0.423,-0.423
+B,GJ1214b,Isobutane,-0.645,-0.645
+B,GJ1214b,1-Butyne,-1.048,-1.048
+B,GJ1214b,"1,3-Butadiene",-0.578,-0.578
+B,GJ1214b,1-Butene,0.228,0.228
+B,GJ1214b,2-Butene,0.054,0.054
+B,GJ1214b,Isobutene,-0.578,-0.578
+B,GJ1214b,1-Pentene,0.130,0.130
+B,GJ1214b,2-Methyl-1-butene,-0.574,-0.574
+B,GJ1214b,2-Methyl-2-butene,-0.895,-0.895
+B,GJ1214b,cis-2-Pentene,-1.019,-1.019
+B,GJ1214b,trans-2-Pentene,0.384,0.384
+B,GJ1214b,3-Methyl-1-butene,0.030,0.030
+B,GJ1214b,Cyclopentane,0.191,0.191
+B,GJ1214b,Isopentane,-0.537,-0.537
+B,GJ1214b,Pentane,-0.584,-0.584
+B,GJ1214b,Cyclopentene,-0.909,-0.909
+B,GJ1214b,Isoprene,-0.575,-0.575
+B,GJ1214b,Cyclohexene,-0.511,-0.511
+B,GJ1214b,1-Hexene,0.341,0.341
+B,GJ1214b,2-Methyl-1-pentene,-0.558,-0.558
+B,GJ1214b,2-Methyl-2-pentene,-0.831,-0.831
+B,GJ1214b,4-Methyl-1-pentene,0.335,0.335
+B,GJ1214b,cis-4-Methyl-2-pentene,-0.800,-0.800
+B,GJ1214b,Cyclohexane,-0.694,-0.694
+B,GJ1214b,"2,2-Dimethylbutane",-0.724,-0.724
+B,GJ1214b,"2,3-Dimethylbutane",-0.770,-0.770
+B,GJ1214b,3-Methylpentane,-0.429,-0.429
+B,GJ1214b,Hexane,-0.630,-0.630
+B,GJ1214b,Isohexane,-0.684,-0.684
+B,GJ1214b,Benzene,-0.532,-0.532
+B,GJ1214b,1-Heptene,0.389,0.389
+B,GJ1214b,Cycloheptane,-0.316,-0.316
+B,GJ1214b,"2,4-Dimethylpentane",-0.584,-0.584
+B,GJ1214b,3-Methylhexane,-0.607,-0.607
+B,GJ1214b,Heptane,-0.580,-0.580
+B,GJ1214b,Toluene,-0.937,-0.937
+B,GJ1214b,Ethylbenzene,-0.899,-0.899
+B,GJ1214b,m-Xylene,-0.995,-0.995
+B,GJ1214b,o-Xylene,-0.494,-0.494
+B,GJ1214b,p-Xylene,-0.603,-0.603
+B,GJ1214b,4-Vinyl-1-cyclohexene,-0.002,-0.002
+B,GJ1214b,1-Octene,-0.178,-0.178
+B,GJ1214b,"2,4,4-Trimethyl-1-pentene",-0.611,-0.611
+B,GJ1214b,"2,4,4-Trimethyl-2-pentene",-0.916,-0.916
+B,GJ1214b,Cyclooctane,-0.408,-0.408
+B,GJ1214b,Isooctane,-0.632,-0.632
+B,GJ1214b,Octane,-0.630,-0.630
+B,GJ1214b,Styrene,-0.263,-0.263
+B,GJ1214b,Vinyl toluene,0.117,0.117
+B,GJ1214b,"1,2,3-Trimethylbenzene",-0.760,-0.760
+B,GJ1214b,2-Ethyltoluene,-0.674,-0.674
+B,GJ1214b,3-Ethyltoluene,-0.973,-0.973
+B,GJ1214b,4-Ethyltoluene,-0.710,-0.710
+B,GJ1214b,Cumene,-1.014,-1.014
+B,GJ1214b,Isocumene,-0.882,-0.882
+B,GJ1214b,Mesitylene,-0.986,-0.986
+B,GJ1214b,1-Nonene,0.095,0.095
+B,GJ1214b,n-Nonane,-0.621,-0.621
+B,GJ1214b,Tetralin,-0.459,-0.459
+B,GJ1214b,"1,2,3,4-Tetramethylbenzene",-0.782,-0.782
+B,GJ1214b,"1,2,3,5-Tetramethylbenzene",-0.806,-0.806
+B,GJ1214b,sec-Butylbenzene,-0.938,-0.938
+B,GJ1214b,tert-Butylbenzene,-0.917,-0.917
+B,GJ1214b,alpha-Pinene,-0.746,-0.746
+B,GJ1214b,beta-Pinene,-0.700,-0.700
+B,GJ1214b,D-Limonene,-0.541,-0.541
+B,GJ1214b,DL-Limonene,-0.489,-0.489
+B,GJ1214b,Myrcene,-0.568,-0.568
+B,GJ1214b,1-Decene,0.195,0.195
+B,GJ1214b,Cyclodecane,-0.541,-0.541
+B,GJ1214b,n-Decane,-0.646,-0.646
+B,GJ1214b,Naphthalene,1.391,1.391
+B,GJ1214b,1-Undecene,-0.106,-0.106
+B,GJ1214b,n-Undecane,-0.677,-0.677
+B,GJ1214b,n-Tridecane,-0.643,-0.643
+B,GJ1214b,n-Tetradecane,-0.652,-0.652
+B,GJ1214b,Pentadecane,-0.680,-0.680
+B,GJ1214b,Hexadecane,-0.678,-0.678
+B,GJ1214b,Chloroethane,-0.873,-0.873
+B,GJ1214b,Allyl chloride,-0.358,-0.358
+B,GJ1214b,Bromoethane,-0.694,-0.694
+B,GJ1214b,Dichloromethane,-1.000,-1.000
+B,GJ1214b,Iodomethane,-0.805,-0.805
+B,GJ1214b,Vinyl chloride,-0.999,-0.999
+B,GJ1214b,Chloroform,-0.646,-0.646
+B,GJ1214b,"1,2-Dichloroethane",-0.640,-0.640
+B,GJ1214b,Acetonitrile,-0.939,-0.939
+B,GJ1214b,Ethyl cyanide,-0.929,-0.929
+B,GJ1214b,Acrylonitrile,0.214,0.214
+B,GJ1214b,Methacrylonitrile,-0.557,-0.557
+B,GJ1214b,Benzonitrile,-0.618,-0.618
+B,GJ1214b,Methylamine,-1.106,-1.106
+B,GJ1214b,Dimethylamine,0.129,0.129
+B,GJ1214b,Trimethylamine,-1.010,-1.010
+B,GJ1214b,Ethylamine,-1.309,-1.309
+B,GJ1214b,Allylamine,-0.770,-0.770
+B,GJ1214b,Aniline,-1.121,-1.121
+B,GJ1214b,Pyridine,-0.927,-0.927
+B,GJ1214b,4-Picoline,-1.075,-1.075
+B,GJ1214b,o-Toluidine,-1.050,-1.050
+B,GJ1214b,"2,6-Diethylaniline",-0.970,-0.970
+B,GJ1214b,"N,N-Diethylaniline",-1.061,-1.061
+B,GJ1214b,Quinoline,-0.834,-0.834
+B,GJ1214b,tert-Amylamine,-0.954,-0.954
+B,GJ1214b,Nitromethane,-1.164,-1.164
+B,GJ1214b,"1,1-Dimethylhydrazine",-0.650,-0.650
+B,GJ1214b,"N,N-Dimethylformamide",-1.046,-1.046
+B,GJ1214b,Ethanol,-1.167,-1.167
+B,GJ1214b,Dimethyl ether,-0.593,-0.593
+B,GJ1214b,Acetone,-0.980,-0.980
+B,GJ1214b,Acetaldehyde,-1.013,-1.013
+B,GJ1214b,Methyl formate,-0.728,-0.728
+B,GJ1214b,Acetic acid,-0.722,-0.722
+B,GJ1214b,Formic acid,-1.090,-1.090
+B,GJ1214b,Dimethyl carbonate,-0.978,-0.978
+B,GJ1214b,Tetramethylsilane,-0.595,-0.595
+B,L168-9b,DMS,-0.606,-0.606
+B,L168-9b,NH3,-0.418,-0.418
+B,L168-9b,C2H2,0.176,0.176
+B,L168-9b,HCN,-0.254,-0.254
+B,L168-9b,OCS,-0.407,-0.407
+B,L168-9b,H2CO,-0.271,-0.271
+B,L168-9b,SO2,0.349,0.349
+B,L168-9b,CH3Cl,-0.202,-0.202
+B,L168-9b,PH3,-0.027,-0.027
+B,L168-9b,N2O,-0.435,-0.435
+B,L168-9b,H2S,0.052,0.052
+B,L168-9b,Ethane,-0.431,-0.431
+B,L168-9b,Ethylene,-0.512,-0.512
+B,L168-9b,Methanol,-0.512,-0.512
+B,L168-9b,Bromomethane,-0.342,-0.342
+B,L168-9b,CS2,-0.369,-0.369
+B,L168-9b,H2O,-0.293,-0.293
+B,L168-9b,DMDS,-0.629,-0.629
+B,L168-9b,Ethyl mercaptan,-0.470,-0.470
+B,L168-9b,1-Propanethiol,-0.529,-0.529
+B,L168-9b,2-Propanethiol,-0.374,-0.374
+B,L168-9b,2-Methyl-1-propanethiol,-0.366,-0.366
+B,L168-9b,tert-Butylmercaptan,-0.361,-0.361
+B,L168-9b,Diethyl sulfide,-0.478,-0.478
+B,L168-9b,Thiophene,-0.325,-0.325
+B,L168-9b,Cyclohexanethiol,-0.401,-0.401
+B,L168-9b,Benzenethiol,-0.257,-0.257
+B,L168-9b,Dimethyl sulfoxide,-0.380,-0.380
+B,L168-9b,Thioglycol,-0.419,-0.419
+B,L168-9b,Dimethyl sulfate,-0.539,-0.539
+B,L168-9b,Diethyl sulfate,-0.574,-0.574
+B,L168-9b,Methyl isothiocyanate,-0.221,-0.221
+B,L168-9b,Allyl isothiocyanate,-0.159,-0.159
+B,L168-9b,Methanesulfonyl chloride,-0.557,-0.557
+B,L168-9b,Allene,-0.578,-0.578
+B,L168-9b,Propyne,-0.263,-0.263
+B,L168-9b,Cyclopropane,-0.600,-0.600
+B,L168-9b,Propene,-0.587,-0.587
+B,L168-9b,Propane,-0.397,-0.397
+B,L168-9b,Butane,-0.387,-0.387
+B,L168-9b,Isobutane,-0.305,-0.305
+B,L168-9b,1-Butyne,-0.325,-0.325
+B,L168-9b,"1,3-Butadiene",-0.495,-0.495
+B,L168-9b,1-Butene,-0.597,-0.597
+B,L168-9b,2-Butene,-0.512,-0.512
+B,L168-9b,Isobutene,-0.580,-0.580
+B,L168-9b,1-Pentene,-0.557,-0.557
+B,L168-9b,2-Methyl-1-butene,-0.569,-0.569
+B,L168-9b,2-Methyl-2-butene,-0.370,-0.370
+B,L168-9b,cis-2-Pentene,-0.603,-0.603
+B,L168-9b,trans-2-Pentene,-0.470,-0.470
+B,L168-9b,3-Methyl-1-butene,-0.506,-0.506
+B,L168-9b,Cyclopentane,-0.535,-0.535
+B,L168-9b,Isopentane,-0.334,-0.334
+B,L168-9b,Pentane,-0.433,-0.433
+B,L168-9b,Cyclopentene,-0.450,-0.450
+B,L168-9b,Isoprene,-0.555,-0.555
+B,L168-9b,Cyclohexene,-0.605,-0.605
+B,L168-9b,1-Hexene,-0.522,-0.522
+B,L168-9b,2-Methyl-1-pentene,-0.576,-0.576
+B,L168-9b,2-Methyl-2-pentene,-0.535,-0.535
+B,L168-9b,4-Methyl-1-pentene,-0.511,-0.511
+B,L168-9b,cis-4-Methyl-2-pentene,-0.499,-0.499
+B,L168-9b,Cyclohexane,-0.384,-0.384
+B,L168-9b,"2,2-Dimethylbutane",-0.371,-0.371
+B,L168-9b,"2,3-Dimethylbutane",-0.266,-0.266
+B,L168-9b,3-Methylpentane,-0.441,-0.441
+B,L168-9b,Hexane,-0.438,-0.438
+B,L168-9b,Isohexane,-0.332,-0.332
+B,L168-9b,Benzene,-0.104,-0.104
+B,L168-9b,1-Heptene,-0.503,-0.503
+B,L168-9b,Cycloheptane,-0.280,-0.280
+B,L168-9b,"2,4-Dimethylpentane",-0.365,-0.365
+B,L168-9b,3-Methylhexane,-0.367,-0.367
+B,L168-9b,Heptane,-0.426,-0.426
+B,L168-9b,Toluene,-0.128,-0.128
+B,L168-9b,Ethylbenzene,0.129,0.129
+B,L168-9b,m-Xylene,-0.447,-0.447
+B,L168-9b,o-Xylene,0.252,0.252
+B,L168-9b,p-Xylene,1.040,1.040
+B,L168-9b,4-Vinyl-1-cyclohexene,-0.602,-0.602
+B,L168-9b,1-Octene,-0.449,-0.449
+B,L168-9b,"2,4,4-Trimethyl-1-pentene",-0.424,-0.424
+B,L168-9b,"2,4,4-Trimethyl-2-pentene",-0.419,-0.419
+B,L168-9b,Cyclooctane,-0.212,-0.212
+B,L168-9b,Isooctane,-0.293,-0.293
+B,L168-9b,Octane,-0.427,-0.427
+B,L168-9b,Styrene,-0.169,-0.169
+B,L168-9b,Vinyl toluene,0.158,0.158
+B,L168-9b,"1,2,3-Trimethylbenzene",-0.473,-0.473
+B,L168-9b,2-Ethyltoluene,-0.026,-0.026
+B,L168-9b,3-Ethyltoluene,-0.460,-0.460
+B,L168-9b,4-Ethyltoluene,1.307,1.307
+B,L168-9b,Cumene,-0.203,-0.203
+B,L168-9b,Isocumene,0.033,0.033
+B,L168-9b,Mesitylene,-0.473,-0.473
+B,L168-9b,1-Nonene,-0.487,-0.487
+B,L168-9b,n-Nonane,-0.426,-0.426
+B,L168-9b,Tetralin,0.412,0.412
+B,L168-9b,"1,2,3,4-Tetramethylbenzene",-0.518,-0.518
+B,L168-9b,"1,2,3,5-Tetramethylbenzene",-0.533,-0.533
+B,L168-9b,sec-Butylbenzene,-0.327,-0.327
+B,L168-9b,tert-Butylbenzene,0.383,0.383
+B,L168-9b,alpha-Pinene,-0.532,-0.532
+B,L168-9b,beta-Pinene,-0.549,-0.549
+B,L168-9b,D-Limonene,-0.560,-0.560
+B,L168-9b,DL-Limonene,-0.590,-0.590
+B,L168-9b,Myrcene,-0.393,-0.393
+B,L168-9b,1-Decene,-0.504,-0.504
+B,L168-9b,Cyclodecane,-0.262,-0.262
+B,L168-9b,n-Decane,-0.412,-0.412
+B,L168-9b,Naphthalene,1.375,1.375
+B,L168-9b,1-Undecene,-0.430,-0.430
+B,L168-9b,n-Undecane,-0.436,-0.436
+B,L168-9b,n-Tridecane,-0.356,-0.356
+B,L168-9b,n-Tetradecane,-0.335,-0.335
+B,L168-9b,Pentadecane,-0.389,-0.389
+B,L168-9b,Hexadecane,-0.359,-0.359
+B,L168-9b,Chloroethane,-0.481,-0.481
+B,L168-9b,Allyl chloride,-0.586,-0.586
+B,L168-9b,Bromoethane,-0.416,-0.416
+B,L168-9b,Dichloromethane,-0.284,-0.284
+B,L168-9b,Iodomethane,-0.301,-0.301
+B,L168-9b,Vinyl chloride,-0.168,-0.168
+B,L168-9b,Chloroform,-0.279,-0.279
+B,L168-9b,"1,2-Dichloroethane",-0.465,-0.465
+B,L168-9b,Acetonitrile,-0.503,-0.503
+B,L168-9b,Ethyl cyanide,-0.493,-0.493
+B,L168-9b,Acrylonitrile,-0.512,-0.512
+B,L168-9b,Methacrylonitrile,-0.502,-0.502
+B,L168-9b,Benzonitrile,-0.294,-0.294
+B,L168-9b,Methylamine,-0.576,-0.576
+B,L168-9b,Dimethylamine,-0.450,-0.450
+B,L168-9b,Trimethylamine,-0.558,-0.558
+B,L168-9b,Ethylamine,-0.391,-0.391
+B,L168-9b,Allylamine,-0.476,-0.476
+B,L168-9b,Aniline,-0.184,-0.184
+B,L168-9b,Pyridine,-0.373,-0.373
+B,L168-9b,4-Picoline,-0.389,-0.389
+B,L168-9b,o-Toluidine,-0.240,-0.240
+B,L168-9b,"2,6-Diethylaniline",-0.255,-0.255
+B,L168-9b,"N,N-Diethylaniline",0.511,0.511
+B,L168-9b,Quinoline,1.602,1.602
+B,L168-9b,tert-Amylamine,-0.491,-0.491
+B,L168-9b,Nitromethane,-0.365,-0.365
+B,L168-9b,"1,1-Dimethylhydrazine",-0.580,-0.580
+B,L168-9b,"N,N-Dimethylformamide",-0.581,-0.581
+B,L168-9b,Ethanol,-0.361,-0.361
+B,L168-9b,Dimethyl ether,-0.431,-0.431
+B,L168-9b,Acetone,-0.483,-0.483
+B,L168-9b,Acetaldehyde,-0.343,-0.343
+B,L168-9b,Methyl formate,-0.454,-0.454
+B,L168-9b,Acetic acid,-0.216,-0.216
+B,L168-9b,Formic acid,0.218,0.218
+B,L168-9b,Dimethyl carbonate,-0.451,-0.451
+B,L168-9b,Tetramethylsilane,-0.555,-0.555
+B,GJ367b,DMS,-0.708,-0.708
+B,GJ367b,NH3,-0.555,-0.555
+B,GJ367b,C2H2,-0.443,-0.443
+B,GJ367b,HCN,-0.203,-0.203
+B,GJ367b,OCS,-0.085,-0.085
+B,GJ367b,H2CO,-0.122,-0.122
+B,GJ367b,SO2,-0.461,-0.461
+B,GJ367b,CH3Cl,-0.488,-0.488
+B,GJ367b,PH3,-0.466,-0.466
+B,GJ367b,N2O,-0.682,-0.682
+B,GJ367b,H2S,-0.254,-0.254
+B,GJ367b,Ethane,-0.169,-0.169
+B,GJ367b,Ethylene,-0.605,-0.605
+B,GJ367b,Methanol,-0.628,-0.628
+B,GJ367b,Bromomethane,-0.534,-0.534
+B,GJ367b,CS2,-0.398,-0.398
+B,GJ367b,H2O,-0.306,-0.306
+B,GJ367b,DMDS,-0.743,-0.743
+B,GJ367b,Ethyl mercaptan,-0.787,-0.787
+B,GJ367b,1-Propanethiol,-0.767,-0.767
+B,GJ367b,2-Propanethiol,-0.655,-0.655
+B,GJ367b,2-Methyl-1-propanethiol,-0.712,-0.712
+B,GJ367b,tert-Butylmercaptan,-0.105,-0.105
+B,GJ367b,Diethyl sulfide,-0.771,-0.771
+B,GJ367b,Thiophene,-0.126,-0.126
+B,GJ367b,Cyclohexanethiol,-0.599,-0.599
+B,GJ367b,Benzenethiol,-0.360,-0.360
+B,GJ367b,Dimethyl sulfoxide,-0.590,-0.590
+B,GJ367b,Thioglycol,-0.685,-0.685
+B,GJ367b,Dimethyl sulfate,-0.587,-0.587
+B,GJ367b,Diethyl sulfate,-0.606,-0.606
+B,GJ367b,Methyl isothiocyanate,-0.004,-0.004
+B,GJ367b,Allyl isothiocyanate,-0.722,-0.722
+B,GJ367b,Methanesulfonyl chloride,-0.456,-0.456
+B,GJ367b,Allene,-0.188,-0.188
+B,GJ367b,Propyne,-0.531,-0.531
+B,GJ367b,Cyclopropane,-0.216,-0.216
+B,GJ367b,Propene,-0.641,-0.641
+B,GJ367b,Propane,-0.507,-0.507
+B,GJ367b,Butane,-0.632,-0.632
+B,GJ367b,Isobutane,-0.476,-0.476
+B,GJ367b,1-Butyne,-0.772,-0.772
+B,GJ367b,"1,3-Butadiene",-0.623,-0.623
+B,GJ367b,1-Butene,-0.684,-0.684
+B,GJ367b,2-Butene,-0.774,-0.774
+B,GJ367b,Isobutene,-0.476,-0.476
+B,GJ367b,1-Pentene,-0.697,-0.697
+B,GJ367b,2-Methyl-1-butene,-0.517,-0.517
+B,GJ367b,2-Methyl-2-butene,-0.609,-0.609
+B,GJ367b,cis-2-Pentene,-0.733,-0.733
+B,GJ367b,trans-2-Pentene,-0.774,-0.774
+B,GJ367b,3-Methyl-1-butene,-0.675,-0.675
+B,GJ367b,Cyclopentane,-0.504,-0.504
+B,GJ367b,Isopentane,-0.565,-0.565
+B,GJ367b,Pentane,-0.561,-0.561
+B,GJ367b,Cyclopentene,-0.681,-0.681
+B,GJ367b,Isoprene,-0.578,-0.578
+B,GJ367b,Cyclohexene,-0.648,-0.648
+B,GJ367b,1-Hexene,-0.698,-0.698
+B,GJ367b,2-Methyl-1-pentene,-0.513,-0.513
+B,GJ367b,2-Methyl-2-pentene,-0.686,-0.686
+B,GJ367b,4-Methyl-1-pentene,-0.650,-0.650
+B,GJ367b,cis-4-Methyl-2-pentene,-0.726,-0.726
+B,GJ367b,Cyclohexane,-0.407,-0.407
+B,GJ367b,"2,2-Dimethylbutane",-0.570,-0.570
+B,GJ367b,"2,3-Dimethylbutane",-0.535,-0.535
+B,GJ367b,3-Methylpentane,-0.603,-0.603
+B,GJ367b,Hexane,-0.553,-0.553
+B,GJ367b,Isohexane,-0.546,-0.546
+B,GJ367b,Benzene,-0.119,-0.119
+B,GJ367b,1-Heptene,-0.674,-0.674
+B,GJ367b,Cycloheptane,-0.595,-0.595
+B,GJ367b,"2,4-Dimethylpentane",-0.511,-0.511
+B,GJ367b,3-Methylhexane,-0.569,-0.569
+B,GJ367b,Heptane,-0.576,-0.576
+B,GJ367b,Toluene,0.011,0.011
+B,GJ367b,Ethylbenzene,-0.495,-0.495
+B,GJ367b,m-Xylene,-0.368,-0.368
+B,GJ367b,o-Xylene,-0.386,-0.386
+B,GJ367b,p-Xylene,-0.331,-0.331
+B,GJ367b,4-Vinyl-1-cyclohexene,-0.695,-0.695
+B,GJ367b,1-Octene,-0.764,-0.764
+B,GJ367b,"2,4,4-Trimethyl-1-pentene",-0.543,-0.543
+B,GJ367b,"2,4,4-Trimethyl-2-pentene",-0.548,-0.548
+B,GJ367b,Cyclooctane,-0.517,-0.517
+B,GJ367b,Isooctane,-0.575,-0.575
+B,GJ367b,Octane,-0.552,-0.552
+B,GJ367b,Styrene,-0.293,-0.293
+B,GJ367b,Vinyl toluene,-0.567,-0.567
+B,GJ367b,"1,2,3-Trimethylbenzene",-0.493,-0.493
+B,GJ367b,2-Ethyltoluene,-0.514,-0.514
+B,GJ367b,3-Ethyltoluene,-0.478,-0.478
+B,GJ367b,4-Ethyltoluene,-0.449,-0.449
+B,GJ367b,Cumene,-0.588,-0.588
+B,GJ367b,Isocumene,-0.257,-0.257
+B,GJ367b,Mesitylene,-0.503,-0.503
+B,GJ367b,1-Nonene,-0.688,-0.688
+B,GJ367b,n-Nonane,-0.588,-0.588
+B,GJ367b,Tetralin,-0.523,-0.523
+B,GJ367b,"1,2,3,4-Tetramethylbenzene",-0.493,-0.493
+B,GJ367b,"1,2,3,5-Tetramethylbenzene",-0.507,-0.507
+B,GJ367b,sec-Butylbenzene,-0.666,-0.666
+B,GJ367b,tert-Butylbenzene,-0.382,-0.382
+B,GJ367b,alpha-Pinene,-0.620,-0.620
+B,GJ367b,beta-Pinene,-0.464,-0.464
+B,GJ367b,D-Limonene,-0.561,-0.561
+B,GJ367b,DL-Limonene,-0.557,-0.557
+B,GJ367b,Myrcene,-0.549,-0.549
+B,GJ367b,1-Decene,-0.669,-0.669
+B,GJ367b,Cyclodecane,-0.581,-0.581
+B,GJ367b,n-Decane,-0.589,-0.589
+B,GJ367b,Naphthalene,-0.459,-0.459
+B,GJ367b,1-Undecene,-0.687,-0.687
+B,GJ367b,n-Undecane,-0.539,-0.539
+B,GJ367b,n-Tridecane,-0.584,-0.584
+B,GJ367b,n-Tetradecane,-0.580,-0.580
+B,GJ367b,Pentadecane,-0.595,-0.595
+B,GJ367b,Hexadecane,-0.601,-0.601
+B,GJ367b,Chloroethane,-0.831,-0.831
+B,GJ367b,Allyl chloride,-0.791,-0.791
+B,GJ367b,Bromoethane,-0.763,-0.763
+B,GJ367b,Dichloromethane,-0.677,-0.677
+B,GJ367b,Iodomethane,-0.693,-0.693
+B,GJ367b,Vinyl chloride,-0.717,-0.717
+B,GJ367b,Chloroform,-0.283,-0.283
+B,GJ367b,"1,2-Dichloroethane",-0.732,-0.732
+B,GJ367b,Acetonitrile,-0.562,-0.562
+B,GJ367b,Ethyl cyanide,-0.500,-0.500
+B,GJ367b,Acrylonitrile,-0.741,-0.741
+B,GJ367b,Methacrylonitrile,-0.621,-0.621
+B,GJ367b,Benzonitrile,0.732,0.732
+B,GJ367b,Methylamine,-0.450,-0.450
+B,GJ367b,Dimethylamine,0.022,0.022
+B,GJ367b,Trimethylamine,-0.570,-0.570
+B,GJ367b,Ethylamine,-0.611,-0.611
+B,GJ367b,Allylamine,-0.712,-0.712
+B,GJ367b,Aniline,-0.654,-0.654
+B,GJ367b,Pyridine,-0.076,-0.076
+B,GJ367b,4-Picoline,-0.471,-0.471
+B,GJ367b,o-Toluidine,-0.678,-0.678
+B,GJ367b,"2,6-Diethylaniline",-0.642,-0.642
+B,GJ367b,"N,N-Diethylaniline",-0.595,-0.595
+B,GJ367b,Quinoline,-0.493,-0.493
+B,GJ367b,tert-Amylamine,-0.602,-0.602
+B,GJ367b,Nitromethane,-0.462,-0.462
+B,GJ367b,"1,1-Dimethylhydrazine",-0.646,-0.646
+B,GJ367b,"N,N-Dimethylformamide",-0.592,-0.592
+B,GJ367b,Ethanol,-0.649,-0.649
+B,GJ367b,Dimethyl ether,-0.387,-0.387
+B,GJ367b,Acetone,-0.449,-0.449
+B,GJ367b,Acetaldehyde,-0.082,-0.082
+B,GJ367b,Methyl formate,-0.184,-0.184
+B,GJ367b,Acetic acid,-0.253,-0.253
+B,GJ367b,Formic acid,-0.336,-0.336
+B,GJ367b,Dimethyl carbonate,-0.721,-0.721
+B,GJ367b,Tetramethylsilane,-0.539,-0.539

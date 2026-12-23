@@ -1,0 +1,78 @@
+=== DMS alone
+gas | DMS (own chart) | ln B real two reductions [3.04 3.09] | quoted 0.00040 (3.4) ; x1.2 0.00250 (2.8) ; team 0.00350 (2.7) ; corr0.15 0.00135 (3.0) ; corr0.3 0.00185 (2.9)
+gas | DMS (own chart) | chi2 gain real two reductions [8.61 8.38] | quoted 0.00030 (3.4) ; x1.2 0.00205 (2.9) ; team 0.00315 (2.7) ; corr0.15 0.00110 (3.1) ; corr0.3 0.00130 (3.0)
+gas | DMS (authors figure) | ln B real two reductions [3.04 3.89] | quoted 0.00035 (3.4) ; x1.2 0.00225 (2.8) ; team 0.00320 (2.7) ; corr0.15 0.00090 (3.1) ; corr0.3 0.00130 (3.0)
+gas | DMS (authors figure) | chi2 gain real two reductions [8.44 9.73] | quoted 0.00030 (3.4) ; x1.2 0.00215 (2.9) ; team 0.00275 (2.8) ; corr0.15 0.00075 (3.2) ; corr0.3 0.00105 (3.1)
+gas | DMDS | ln B real two reductions [2.4  2.73] | quoted 0.00110 (3.1) ; x1.2 0.00340 (2.7) ; team 0.00590 (2.5) ; corr0.15 0.00210 (2.9) ; corr0.3 0.00225 (2.8)
+gas | DMDS | chi2 gain real two reductions [8.3  7.03] | quoted 0.00060 (3.2) ; x1.2 0.00260 (2.8) ; team 0.00390 (2.7) ; corr0.15 0.00100 (3.1) ; corr0.3 0.00120 (3.0)
+flat | DMS (own chart) | ln B real two reductions [2.84 3.55] | quoted 0.00090 (3.1) ; team 0.00535 (2.6)
+flat | DMS (own chart) | chi2 gain real two reductions [ 9.15 11.16] | quoted 0.00165 (2.9) ; team 0.00960 (2.3)
+flat | DMS (authors figure) | ln B real two reductions [2.87 4.43] | quoted 0.00070 (3.2) ; team 0.00435 (2.6)
+flat | DMS (authors figure) | chi2 gain real two reductions [ 8.99 13.19] | quoted 0.00140 (3.0) ; team 0.00870 (2.4)
+flat | DMDS | ln B real two reductions [2.24 3.29] | quoted 0.00160 (2.9) ; team 0.01015 (2.3)
+flat | DMDS | chi2 gain real two reductions [ 8.87 10.89] | quoted 0.00085 (3.1) ; team 0.00965 (2.3)
+slope | DMS (own chart) | ln B real two reductions [2.95 3.6 ] | quoted 0.00085 (3.1) ; team 0.00465 (2.6)
+slope | DMS (own chart) | chi2 gain real two reductions [ 9.48 11.31] | quoted 0.00075 (3.2) ; team 0.00500 (2.6)
+slope | DMS (authors figure) | ln B real two reductions [3.15 4.6 ] | quoted 0.00050 (3.3) ; team 0.00280 (2.8)
+slope | DMS (authors figure) | chi2 gain real two reductions [ 9.64 13.58] | quoted 0.00050 (3.3) ; team 0.00320 (2.7)
+slope | DMDS | ln B real two reductions [2.66 3.64] | quoted 0.00075 (3.2) ; team 0.00610 (2.5)
+slope | DMDS | chi2 gain real two reductions [ 9.39 11.42] | quoted 0.00040 (3.4) ; team 0.00460 (2.6)
+=== gas K2-18b molecules 156 | best by ln B: [('Chloroethane', 3.77), ('Allyl chloride', 3.48), ('Bromoethane', 3.07), ('DMS (own chart)', 3.04)] number>=2: 14
+   quoted    best of all: ln B 0.0075 (2.4), chi2 0.0110 | any ln B>=2: 0.0940 | DMS alone 0.0005, any as good as DMS: all 0.0230 (2.0), the 16 gases of 2025 0.0030 (2.7), DMS or DMDS 0.0005
+   x1.2      best of all: ln B 0.0440 (1.7), chi2 0.0515 | any ln B>=2: 0.2510 | DMS alone 0.0025, any as good as DMS: all 0.0890 (1.3), the 16 gases of 2025 0.0170 (2.1), DMS or DMDS 0.0040
+   x1.3      best of all: ln B 0.0820 (1.4), chi2 0.1004 | any ln B>=2: 0.3740 | DMS alone 0.0045, any as good as DMS: all 0.1534 (1.0), the 16 gases of 2025 0.0290 (1.9), DMS or DMDS 0.0050
+   team      best of all: ln B 0.0650 (1.5), chi2 0.0710 | any ln B>=2: 0.3020 | DMS alone 0.0035, any as good as DMS: all 0.1174 (1.2), the 16 gases of 2025 0.0230 (2.0), DMS or DMDS 0.0040
+   corr0.15  best of all: ln B 0.0135 (2.2), chi2 0.0195 | any ln B>=2: 0.1430 | DMS alone 0.0015, any as good as DMS: all 0.0385 (1.8), the 16 gases of 2025 0.0080 (2.4), DMS or DMDS 0.0015
+   corr0.3   best of all: ln B 0.0355 (1.8), chi2 0.0365 | any ln B>=2: 0.1770 | DMS alone 0.0075, any as good as DMS: all 0.0640 (1.5), the 16 gases of 2025 0.0205 (2.0), DMS or DMDS 0.0075
+=== gas TOI-270d molecules 155 | best by ln B: [('Benzonitrile', 2.13), ('Isobutene', 1.63), ('DMS (own chart)', 1.43), ('Styrene', 1.14)] number>=2: 1
+   quoted    best of all: ln B 0.1009 (1.3), chi2 0.1609 | any ln B>=2: 0.1095 | DMS alone 0.0070, any as good as DMS: all 0.2129 (0.8), the 15 gases of 2025 0.0340 (1.8), DMS or DMDS 0.0085
+   x1.2      best of all: ln B 0.2554 (0.7), chi2 0.3533 | any ln B>=2: 0.2855 | DMS alone 0.0090, any as good as DMS: all 0.4258 (0.2), the 15 gases of 2025 0.1044 (1.3), DMS or DMDS 0.0175
+   x1.3      best of all: ln B 0.3503 (0.4), chi2 0.4673 | any ln B>=2: 0.3770 | DMS alone 0.0190, any as good as DMS: all 0.5232 (-0.1), the 15 gases of 2025 0.1389 (1.1), DMS or DMDS 0.0270
+   team      best of all: ln B 0.3083 (0.5), chi2 0.4098 | any ln B>=2: 0.3380 | DMS alone 0.0130, any as good as DMS: all 0.5122 (-0.0), the 15 gases of 2025 0.1174 (1.2), DMS or DMDS 0.0205
+   corr0.15  best of all: ln B 0.1184 (1.2), chi2 0.1909 | any ln B>=2: 0.1390 | DMS alone 0.0095, any as good as DMS: all 0.2659 (0.6), the 15 gases of 2025 0.0590 (1.6), DMS or DMDS 0.0135
+   corr0.3   best of all: ln B 0.1434 (1.1), chi2 0.2124 | any ln B>=2: 0.1665 | DMS alone 0.0100, any as good as DMS: all 0.2959 (0.5), the 15 gases of 2025 0.0920 (1.3), DMS or DMDS 0.0140
+=== gas TOI-732c molecules 155 | best by ln B: [('3-Methylpentane', 3.64), ('Butane', 3.31), ('2-Butene', 3.31), ('Isobutene', 3.16)] number>=2: 19
+   quoted    best of all: ln B 0.0110 (2.3), chi2 0.0095 | any ln B>=2: 0.0825 | DMS alone 0.0015, any as good as DMS: all 0.0325 (1.8), the 15 gases of 2025 0.0045 (2.6), DMS or DMDS 0.0015
+   x1.2      best of all: ln B 0.0450 (1.7), chi2 0.0475 | any ln B>=2: 0.2005 | DMS alone 0.0030, any as good as DMS: all 0.1084 (1.2), the 15 gases of 2025 0.0210 (2.0), DMS or DMDS 0.0060
+   x1.3      best of all: ln B 0.0720 (1.5), chi2 0.0735 | any ln B>=2: 0.2670 | DMS alone 0.0035, any as good as DMS: all 0.1404 (1.1), the 15 gases of 2025 0.0240 (2.0), DMS or DMDS 0.0050
+   team      best of all: ln B 0.0605 (1.6), chi2 0.0630 | any ln B>=2: 0.2665 | DMS alone 0.0055, any as good as DMS: all 0.1439 (1.1), the 15 gases of 2025 0.0240 (2.0), DMS or DMDS 0.0070
+   corr0.15  best of all: ln B 0.0115 (2.3), chi2 0.0155 | any ln B>=2: 0.1000 | DMS alone 0.0010, any as good as DMS: all 0.0430 (1.7), the 15 gases of 2025 0.0085 (2.4), DMS or DMDS 0.0025
+   corr0.3   best of all: ln B 0.0190 (2.1), chi2 0.0145 | any ln B>=2: 0.1255 | DMS alone 0.0020, any as good as DMS: all 0.0460 (1.7), the 15 gases of 2025 0.0125 (2.2), DMS or DMDS 0.0020
+=== gas GJ1214b molecules 156 | best by ln B: [('Naphthalene', 1.39), ('Propene', 0.67), ('Ethylene', 0.45), ('1-Heptene', 0.39)] number>=2: 0
+   quoted    best of all: ln B 0.1289 (1.1), chi2 0.1794 | any ln B>=2: 0.0675
+   x1.3      best of all: ln B 0.4203 (0.2), chi2 0.5082 | any ln B>=2: 0.3075
+=== gas L168-9b molecules 156 | best by ln B: [('Quinoline', 1.6), ('Naphthalene', 1.37), ('4-Ethyltoluene', 1.31), ('p-Xylene', 1.04)] number>=2: 0
+   quoted    best of all: ln B 0.3453 (0.4), chi2 0.3623 | any ln B>=2: 0.2255
+   x1.3      best of all: ln B 0.6787 (-0.5), chi2 0.7181 | any ln B>=2: 0.5780
+=== gas GJ367b molecules 156 | best by ln B: [('Benzonitrile', 0.73), ('Dimethylamine', 0.02), ('Toluene', 0.01), ('Methyl isothiocyanate', -0.0)] number>=2: 0
+   quoted    best of all: ln B 0.4183 (0.2), chi2 0.5052 | any ln B>=2: 0.0955
+   x1.3      best of all: ln B 0.7126 (-0.6), chi2 0.7771 | any ln B>=2: 0.3640
+=== flat K2-18b molecules 156 | best by ln B: [('Chloroethane', 3.6), ('Allyl chloride', 3.33), ('Bromoethane', 3.06), ('DMS (own chart)', 2.84)] number>=2: 11
+   quoted    best of all: ln B 0.0095 (2.3), chi2 0.0165 | any ln B>=2: 0.1085 | DMS alone 0.0015, any as good as DMS: all 0.0305 (1.9), the 16 gases of 2025 0.0035 (2.7), DMS or DMDS 0.0015
+=== flat TOI-270d molecules 156 | best by ln B: [('Benzonitrile', 2.19), ('Isobutene', 2.12), ('Styrene', 1.41), ('2-Methyl-1-pentene', 1.29)] number>=2: 2
+   quoted    best of all: ln B 0.0655 (1.5), chi2 0.0935 | any ln B>=2: 0.0800 | DMS alone 0.0090, any as good as DMS: all 0.2549 (0.7), the 16 gases of 2025 0.0735 (1.5), DMS or DMDS 0.0140
+=== flat TOI-732c molecules 156 | best by ln B: [('3-Methylpentane', 3.93), ('Butane', 3.84), ('2-Butene', 3.81), ('Isobutene', 3.78)] number>=2: 26
+   quoted    best of all: ln B 0.0055 (2.5), chi2 0.0065 | any ln B>=2: 0.0725 | DMS alone 0.0010, any as good as DMS: all 0.0100 (2.3), the 16 gases of 2025 0.0015 (3.0), DMS or DMDS 0.0010
+=== slope K2-18b molecules 156 | best by ln B: [('Allyl chloride', 4.64), ('Chloroethane', 3.9), ('Bromoethane', 3.54), ('trans-2-Pentene', 3.12)] number>=2: 13
+   quoted    best of all: ln B 0.0015 (3.0), chi2 0.0020 | any ln B>=2: 0.0975 | DMS alone 0.0015, any as good as DMS: all 0.0255 (2.0), the 16 gases of 2025 0.0045 (2.6), DMS or DMDS 0.0015
+=== slope TOI-270d molecules 156 | best by ln B: [('Cyclopentene', 3.02), ('DMS (own chart)', 2.97), ('1-Pentene', 2.12), ('1-Butene', 1.94)] number>=2: 3
+   quoted    best of all: ln B 0.0240 (2.0), chi2 0.0310 | any ln B>=2: 0.0825 | DMS alone 0.0020, any as good as DMS: all 0.0250 (2.0), the 16 gases of 2025 0.0050 (2.6), DMS or DMDS 0.0025
+=== slope TOI-732c molecules 156 | best by ln B: [('3-Methylpentane', 4.47), ('2-Butene', 4.02), ('Chloroethane', 3.95), ('trans-2-Pentene', 3.87)] number>=2: 42
+   quoted    best of all: ln B 0.0015 (3.0), chi2 0.0040 | any ln B>=2: 0.0730 | DMS alone 0.0010, any as good as DMS: all 0.0090 (2.4), the 16 gases of 2025 0.0015 (3.0), DMS or DMDS 0.0010
+=== joint
+gas quoted    ln B  three: [0.0075 0.1009 0.011 ] joint 0.00067 (3.2) | best three of ten 0.0183, of six 0.0054 | controls [0.1289 0.3453 0.4183] joint 0.2406, all six joint 0.00174, ten with four at p=0.5: 0.0120
+gas quoted    chi2  three: [0.011  0.1609 0.0095] joint 0.00122 (3.0) | best three of ten 0.0304, of six 0.0094 | controls [0.1794 0.3623 0.5052] joint 0.3367, all six joint 0.00419, ten with four at p=0.5: 0.0238
+gas team      ln B  three: [0.065  0.3083 0.0605] joint 0.03667 (1.8) | best three of ten 0.3740, of six 0.1686
+gas team      chi2  three: [0.071  0.4098 0.063 ] joint 0.04974 (1.6) | best three of ten 0.4439, of six 0.2126
+gas x1.2      ln B  three: [0.044  0.2554 0.045 ] joint 0.01889 (2.1) | best three of ten 0.2453, of six 0.0992
+gas x1.2      chi2  three: [0.0515 0.3533 0.0475] joint 0.02844 (1.9) | best three of ten 0.3205, of six 0.1379
+gas x1.3      ln B  three: [0.082  0.3503 0.072 ] joint 0.05432 (1.6) | best three of ten 0.4677, of six 0.2293
+gas x1.3      chi2  three: [0.1004 0.4673 0.0735] joint 0.07842 (1.4) | best three of ten 0.5669, of six 0.2998
+gas corr0.15  ln B  three: [0.0135 0.1184 0.0115] joint 0.00131 (3.0) | best three of ten 0.0318, of six 0.0098
+gas corr0.15  chi2  three: [0.0195 0.1909 0.0155] joint 0.00337 (2.7) | best three of ten 0.0693, of six 0.0223
+gas corr0.3   ln B  three: [0.0355 0.1434 0.019 ] joint 0.00512 (2.6) | best three of ten 0.0956, of six 0.0330
+gas corr0.3   chi2  three: [0.0365 0.2124 0.0145] joint 0.00578 (2.5) | best three of ten 0.1047, of six 0.0361
+flat quoted    ln B  three: [0.0095 0.0655 0.0055] joint 0.00032 (3.4) | best three of ten 0.0096, of six 0.0028
+flat quoted    chi2  three: [0.0165 0.0935 0.0065] joint 0.00079 (3.2) | best three of ten 0.0209, of six 0.0061
+slope quoted    ln B  three: [0.0015 0.024  0.0015] joint 0.00001 (4.3) | best three of ten 0.0003, of six 0.0001
+slope quoted    chi2  three: [0.002 0.031 0.004] joint 0.00003 (4.0) | best three of ten 0.0012, of six 0.0003

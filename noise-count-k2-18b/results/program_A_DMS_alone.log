@@ -1,0 +1,4 @@
+null A DMS real 1.62 | DMS alone 0.00051 (3.3 sigma one-sided, 50 hits) | any of 156 molecules as good as DMS 0.0247 (2.0 sigma) | factor 49
+null C DMS real 1.62 | DMS alone 0.00080 (3.2 sigma one-sided, 79 hits) | any of 156 molecules as good as DMS 0.0480 (1.7 sigma) | factor 60
+null D DMS real 1.62 | DMS alone 0.00191 (2.9 sigma one-sided, 190 hits) | any of 156 molecules as good as DMS 0.1104 (1.2 sigma) | factor 58
+null E12 DMS real 1.62 | DMS alone 0.00269 (2.8 sigma one-sided, 268 hits) | any of 156 molecules as good as DMS 0.1309 (1.1 sigma) | factor 49

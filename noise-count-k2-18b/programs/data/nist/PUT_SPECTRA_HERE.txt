@@ -1,0 +1,1 @@
+The programs A/life_nist.py and A/life_nist2.py fetch the vapour spectra from the NIST Chemistry WebBook (https://webbook.nist.gov), 5 seconds between requests. They are not part of this release, because they may not be passed on.

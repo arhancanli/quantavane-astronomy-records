@@ -1,0 +1,217 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}\usepackage{newtxtext,newtxmath}\usepackage[hmargin=1.9cm,vmargin=1.8cm]{geometry}\usepackage{graphicx,booktabs,natbib,xcolor,microtype,titlesec,caption,enumitem,array}
+\titlespacing*{\section}{0pt}{8pt plus 2pt}{3pt}\titlespacing*{\subsection}{0pt}{6pt plus 2pt}{2pt}\titleformat*{\section}{\large\bfseries}\titleformat*{\subsection}{\normalsize\bfseries}
+\captionsetup{skip=4pt,font=small}\setlist{itemsep=1pt,topsep=2pt,parsep=0pt}
+\usepackage[colorlinks,allcolors=blue!50!black]{hyperref}
+\bibpunct{(}{)}{;}{a}{}{,}
+\setlength{\parskip}{1pt}\setlength{\bibsep}{0pt}\setlength{\textfloatsep}{8pt plus 2pt}\setlength{\floatsep}{8pt plus 2pt}
+\newcommand{\lnB}{\ln B}
+\title{\vspace{-1.2cm}\Large\bfseries How often would noise alone pass? Counting false alarms behind the mid-infrared hints in K2-18\,b, TOI-270\,d and TOI-732\,c}
+\author{\normalsize Arhan Canli\\[1pt]\small Quantavane, Dubai, United Arab Emirates\\\small\href{mailto:arhan@quantavane.com}{arhan@quantavane.com}}
+\date{\small 24 December 2026. Preprint, not peer reviewed.}
+\begin{document}
+\maketitle\vspace{-6mm}
+\begin{abstract}\noindent
+Spectra of three cool planets taken with the James Webb Space Telescope show weak features between 5 and 12\,$\mu$m. One possible reading for K2-18\,b is dimethyl sulfide (DMS), a gas that on Earth is mostly made by living things. For all three planets, searches through 150 to 661 molecules found several that fit. We ask a narrow question: on planets that have only the undisputed gases, how often would noise alone pass the same search? We made thousands of artificial spectra per planet and searched each one with two separately written programs. For DMS the answer depends on how many gases one counts. Noise of the quoted size does as well as DMS did in K2-18\,b in 0.0004 to 0.0005 of the cases if DMS is chosen beforehand, as its authors did; in 0.003 if any of 16 gases of the 2025 paper may do it; in 0.023 to 0.025 for any of 156 molecules; and in 0.05 to 0.07 for the 661 molecules that have been tried (extrapolated). For the best molecule on all three planets together the chance is 0.0003 and 0.0007 in the two programs. It rises to 0.004 to 0.009 without K2-18\,b, to 0.01 to 0.03 if the three count as the best of ten planets, and to 0.019 and 0.054 to 0.059 if the error bars are 20 and 30 per cent too small. Noise of the quoted size alone is therefore an unlikely explanation. The test names no molecule, and it cannot tell a gas or a haze from a fault of the instrument or of the data reduction. We give the telescope time that would decide about DMS, and a frozen prediction for the second visit to TOI-270\,d.
+\end{abstract}
+
+\section{The claims and the debate}
+K2-18\,b, TOI-270\,d and TOI-732\,c are planets of 2.2 to 2.6 Earth radii with temperatures near 280 to 390\,K. All three were on an early list of planets that might have an ocean under hydrogen \citep{Madhusudhan2021}, and all three have been observed once with the MIRI instrument of the James Webb Space Telescope (JWST). Table~\ref{tab:claims} gives the main statements in the words of the teams. (A \textit{visit} is one passage of the planet in front of its star. A \textit{reduction} is the way from the raw camera data of a visit to a spectrum; different programs give slightly different spectra from the same light.)
+
+\begin{table}[b!]\centering\footnotesize\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.05}
+\caption{The debate in the words of the teams. MIRI: 5 to 12\,$\mu$m, near infrared: 0.6 to 5\,$\mu$m.}\label{tab:claims}
+\begin{tabular}{>{\raggedright\arraybackslash}p{3.45cm}>{\raggedright\arraybackslash}p{3.1cm}p{10.1cm}}\toprule
+team & light & result as stated \\\midrule
+\multicolumn{3}{l}{\textit{K2-18\,b}}\\
+\citet{Madhusudhan2023} & near infrared, one visit & methane $5\sigma$, carbon dioxide $3\sigma$, ``potential signs of dimethyl sulfide'': $2.4\sigma$ at best, about $1\sigma$ or none if the detectors may be shifted against each other\\
+\citet{Schmidt2025} & the same, 60 treatments & methane yes; ``no statistically significant or reliable evidence'' for CO$_2$ or DMS\\
+\citet{Hu2025} & near infrared, four new visits & methane and CO$_2$ ``robustly'' detected; ``only weak hints'' of complex molecules in some fits\\
+\citet{Madhusudhan2025} & MIRI, one visit & ``new independent evidence for DMS and/or DMDS in the atmosphere at 3-$\sigma$ significance''; 20 gases tried; ``more observations are needed''\\
+\citet{Taylor2025} & the same & ``no strong statistical evidence for spectral features''\\
+\citet{Welbanks2026} & the same & many other gases give ``equally good or better fits''; the significance depends on the models compared\\
+\citet{Luque2025} & all, three reductions & ``insufficient evidence for the presence of DMS and/or DMDS''\\
+\citet{Stevenson2025} & all, own reductions & MIRI spectrum ``highly susceptible to unresolved instrumental systematics''; 87.5\% of the fits with their preferred channels do not favour DMS or DMDS\\
+\citet{PicaCiamarra2026} & all, 661 molecules & among gases with a plausible source ``only DMS consistently results in Bayes factors $\lnB\ge2.0$ across the datasets considered independently''; in the near infrared this depends on detector offsets\\
+\multicolumn{3}{l}{\textit{TOI-270\,d and TOI-732\,c, and all planets with MIRI spectra}}\\
+\citet{Rigby2025} & TOI-732\,c, 250 species & ``moderate to strong evidence'' for ``one or more complex molecules''\\
+\citet{Holmberg2026} & TOI-270\,d, 203 species & ``random or systematic noise is unlikely to explain these observations''\\
+\citet{Binet2026} & ten planets, $>150$ species & 10, 3 and 10 candidates on these three planets, none like them on seven others; ``likely due to molecular absorption rather than instrument systematics or noise''\\\bottomrule
+\end{tabular}\end{table}
+
+Two facts matter for a fair count. First, DMS was not picked from a long list. It had been named as a possible sign of life years before \citep{Pilcher2003,Seager2013}, also for this kind of planet \citep{Madhusudhan2021}, it had a weak hint in the 2023 data, and the paper of 2025 set out to test it with another instrument. Second, the longer searches came later and had another aim: to see which other gases fit. \citet{PicaCiamarra2026} say themselves that a search through hundreds of molecules ``introduces the multiple comparisons problem'' and that future work should ``accurately quantify'' this and the opposite effect, that several data sets prefer the same gas. We do the first; the second is not tested here. We found no earlier count of this kind (search of arXiv, DataCite and GitHub on 24 December 2026).
+
+There is also no contradiction between \citet{Taylor2025} and the paper it answers. A flat line fits the spectrum of K2-18\,b well ($\chi^2=29.7$ for 28 degrees of freedom), and that is a test against every possible shape. A test against one chosen shape is sharper, so it can see something where the general test sees nothing.
+
+\section{Method}\label{sec:method}
+\subsection{The search that is tested}
+In the published searches each planet has a basic model with the undisputed gases: methane and CO$_2$ for K2-18\,b, also water for TOI-270\,d, also water and carbon monoxide for TOI-732\,c. Then one further molecule at a time is added. The number $\lnB$ is the gain: the logarithm of the ratio of the evidences with and without the molecule. A molecule counts as a candidate when $\lnB\ge2$ in both of two reductions of the same visit, JExoRES and JexoPipe \citep{PicaCiamarra2026,Binet2026}. We follow this, and use the smaller $\lnB$ of the two reductions throughout. (We avoid turning $\lnB$ into $\sigma$, which is known to overstate results; \citealt{Kipping2025,Thorngren2025}. Where we give $\sigma$, it is the one-sided value of a counted chance.)
+
+\subsection{Data}
+The authors' files lie on a server that is closed to programs, so we read the six spectra from the vector drawings in the arXiv papers. The $\chi^2$ of a flat line, worked out from our numbers, agrees with the published one to 0.1 in every case. The ranges and channels are those of \citet{Binet2026}: 29, 26 and 29 channels for K2-18\,b, TOI-270\,d and TOI-732\,c. The top row of Figure~\ref{fig:spec} shows them.
+
+\subsection{Two programs}
+\textbf{Program A} is a small copy of the published method: an atmosphere of hydrogen and helium with one temperature, evenly mixed gases, a grey cloud that may cover part of the planet, and the prior ranges of \citet{Binet2026}. The evidences are sums over 8192 models. \textbf{Program B} was written later, for a critical check, without using any code of A: other physics (a closed formula for the depth, the level and the temperature integrated exactly, 1024 models), other line sums and another reading of the laboratory charts. It starts from the same digitised spectra. Both use 155 or 156 molecules: line lists of HITRAN \citep{Gordon2026} and, for the larger molecules, vapour spectra of the NIST WebBook \citep{NIST}. For DMS, A uses the curve drawn in \citet{Madhusudhan2025}, B a laboratory chart from NIST. These are not the cross sections of the published searches, which has consequences (Section~\ref{sec:controls}).
+
+\subsection{Artificial spectra}
+For each artificial spectrum we draw a true spectrum from the fit of the basic model to the real data, without any further molecule, and add random noise of the quoted size. The noise is the same light seen through two reductions, so it must be shared: the scatter between the two real reductions says that they share 84, 92 and 72 per cent of it. Agreement of two reductions of one visit is thus weak support. Then the whole search runs on the artificial spectrum exactly as on the real one, with the same molecules. Program A made 4000 per planet and up to 2000 for each variant, B 2000 for each planet and variant, and for DMS alone 100,000 and 20,000. The chance is the share of artificial spectra that do at least as well as the real one, counted as $(k+1)/(n+1)$. For three planets together the chances are combined with Fisher's formula.
+
+\subsection{Rule and blinding}
+The question, the noise model, the variants, the controls and the reading of the main number were written down before any artificial spectrum was counted. The main number is the combined chance of the three planets for the best molecule of all: above 0.05, chance explains the hints; 0.05 to 0.0027, undecided; below 0.0027, noise of the quoted size does not explain them. The $\lnB$ of DMS for the real K2-18\,b was hidden by a random offset until all counts of the rule were done. The rule and its one amendment are part of the release (SHA-256 beginning \texttt{21434ef2} and \texttt{479e0953}). The amendment records the controls, before the counting.
+
+\subsection{Controls, also those that were missed}\label{sec:controls}
+\begin{itemize}
+\item \textit{Published $\lnB$ of TOI-270\,d, molecule by molecule.} The marks were a scatter of at most 0.8 and a correlation of at least 0.80. Program A: 80 common molecules, scatter 0.55, correlation 0.791. \textit{Missed by 0.01.} Program B: 0.60 and 0.81 for 77.
+\item \textit{Evidence of the basic model}: within 0.7 of the published values on all three planets. Passed. An added strong DMS signal is found in 100 per cent of cases, and an exact identity between the two sides of $\lnB$ holds to 0.01. Passed.
+\item \textit{Methane and CO$_2$ of K2-18\,b in the near infrared.} In the single visit A gets $\lnB$ 3.6 and 6.0 for methane and 0.7 and 1.4 for CO$_2$; the marks were 5 and 1.5. \textit{Missed}; \citet{Schmidt2025} find the same weakness of CO$_2$. With the five visits of \citet{Hu2025} CO$_2$ reaches 6.1 (published 4.9 to 7.3) and methane is far above the mark. Passed there.
+\item \textit{Three planets without a claim.} No candidate was expected. A finds two on GJ\,1214\,b and three on L\,168-9\,b, none on GJ\,367\,b. \textit{Missed for two of three.} There is only one reduction for each, and with one reduction noise passes more often. Read as chances for the best molecule, the three planets give 0.13, 0.35 and 0.42 in program B, which is nothing unusual.
+\item \textit{A gap in our library.} Cyclohexane, the best molecule of \citet{Binet2026} for TOI-732\,c ($\lnB$ 4.3 and 6.2), gets 0.2 and 0.7 in both programs, and benzonitrile on TOI-270\,d is also weaker than published. The vapour charts are not the cross sections of the authors. Real and artificial spectra go through the same library, so the chances are consistent; but they are the chances of \textit{our} search.
+\end{itemize}
+
+\begin{figure}[t!]\centering\includegraphics[width=\textwidth]{fig1.pdf}
+\caption{Above: the six spectra, each minus its mean, with the quoted errors. Below: how often artificial spectra with noise of the quoted size contain a molecule with at least the given $\lnB$ (smaller of the two reductions). The marks show the best molecule in the real spectra. The scales of $\lnB$ of the two programs differ, because their molecules and prior ranges differ; the chances can be compared.}\label{fig:spec}\end{figure}
+
+\section{One planet at a time}
+\subsection{DMS in K2-18\,b: a ladder, not one number}\label{sec:ladder}
+DMS has $\lnB$ 1.6 and 2.6 in program A and 3.0 and 3.1 in B (published: 2.2 and 2.8). How rare that is under noise depends on what one would have accepted as a success (Table~\ref{tab:ladder}, Figure~\ref{fig:ladder}).
+
+\begin{table}[h!]\centering\small\setlength{\tabcolsep}{5pt}
+\caption{Chance that noise of the quoted size does as well as DMS did in the MIRI spectrum of K2-18\,b.}\label{tab:ladder}
+\begin{tabular}{p{7.9cm}ccp{5.2cm}}\toprule
+what counts as a success & A & B & the question it answers\\\midrule
+DMS alone & 0.0005 & 0.0004 & is DMS, named beforehand, better than nothing?\\
+any of 16 of the 20 gases of the 2025 paper & -- & 0.003 & the search of that paper\\
+any of 156 molecules & 0.025 & 0.023 & is it surprising that \textit{some} gas fits?\\
+the 661 molecules of \citet{PicaCiamarra2026}, extrapolated & \multicolumn{2}{c}{0.05 to 0.07} & the longest search made\\\bottomrule
+\end{tabular}\end{table}
+
+DMS alone corresponds to $3.3\sigma$ and $3.4\sigma$, close to the 2.9 to 3.2$\sigma$ published for DMS, DMDS or both. With other baselines and another measure of fit program B gives 0.0003 to 0.0016. For the 2025 paper's own set, 16 of the 20 gases can be tested here (two belong to the basic model, two have no usable data in this range). The last line continues the curves of Figure~\ref{fig:ladder}. A straight line in the figure ends at 0.06 to 0.07, a curve that goes on bending at 0.05.
+
+None of these numbers corrects another one. Whoever finds the case for DMS made in advance convincing may use the first line. Whoever asks why several of 156 molecules fit so well should use the third. The factor of about 50 between them is the price of an open search, not an error of anybody. It is also true that several gases fit as well as DMS or better, chloroethane among them \citep[as found by][]{Welbanks2026,PicaCiamarra2026,Binet2026}, and that DMS is preferred in all five reductions of this visit used there \citep[$\lnB$ 2.2 to 5.6;][]{Binet2026}.
+
+\subsection{The best molecule on each planet}
+Table~\ref{tab:planets} answers the open question for each planet. On K2-18\,b and TOI-732\,c noise rarely does as well. On TOI-270\,d it does so in about one of ten cases: taken alone, this planet gives no case against noise. The mark ``$\lnB\ge2$ in both reductions'' is passed by noise in 1 to 12 per cent of the cases, depending on planet and program, and with one reduction only in 4 to 18 per cent in program A. Many molecules have similar bands, so the 156 molecules act like only 60 to 110 independent tries.
+
+\begin{table}[h!]\centering\small\setlength{\tabcolsep}{5pt}
+\caption{The best of all molecules on each planet, noise as quoted.}\label{tab:planets}
+\begin{tabular}{lcccccc}\toprule
+ & \multicolumn{2}{c}{K2-18\,b} & \multicolumn{2}{c}{TOI-270\,d} & \multicolumn{2}{c}{TOI-732\,c}\\
+ & A & B & A & B & A & B\\\midrule
+best molecule & \multicolumn{2}{c}{chloroethane} & isobutene & benzonitrile & chloroethane & 3-methylpentane\\
+its $\lnB$, smaller of two reductions & 2.3 & 3.8 & 2.2 & 2.1 & 2.6 & 3.6\\
+chance that noise does as well & 0.0080 & 0.0075 & 0.090 & 0.101 & 0.005 & 0.011\\
+chance of any molecule with $\lnB\ge2$ & 0.013 & 0.094 & 0.119 & 0.110 & 0.012 & 0.083\\
+chance to reach the best published $\lnB$ (3.2, 3.4, 4.3) & 0.002 & -- & 0.017 & -- & 0.0005 & --\\\bottomrule
+\end{tabular}\end{table}
+
+\begin{figure}[b!]\centering
+\begin{minipage}[t]{.485\textwidth}\centering\includegraphics[width=\textwidth]{fig2.pdf}\caption{The ladder of Table~\ref{tab:ladder}: chance that DMS or any of $n-1$ other molecules, chosen at random from the library, does as well in noise as DMS did. Dashed: continued as a straight line to 661 molecules.}\label{fig:ladder}\end{minipage}\hfill
+\begin{minipage}[t]{.485\textwidth}\centering\includegraphics[width=\textwidth]{fig4.pdf}\caption{The prediction for the second visit to TOI-270\,d (Section~\ref{sec:pred}). Dashed: mark above which noise of the quoted size is unlikely (1 in 75). Dotted: mark below which the three gases are disfavoured. Values above 10 are put into the last bin.}\label{fig:pred}\end{minipage}\end{figure}
+
+\section{The three planets together}\label{sec:three}
+For the three planets as one class the combined chance is 0.0003 in program A and 0.0007 in B. A third and much simpler search, a plain fit of 136 molecular curves without any atmosphere, gives 0.00001. (The numbers of artificial spectra leave an uncertainty of a quarter to a third in these values.) By the frozen rule, noise of the quoted size does not explain the hints. This supports what \citet{Holmberg2026} and \citet{Binet2026} concluded by other means.
+
+How the three were chosen must be said plainly (Figure~\ref{fig:joint}). They form a natural class, the three temperate sub-Neptunes among ten planets with MIRI spectra, and they were on a common list in 2021. But K2-18\,b is discussed because it gave the first hint, and the class was singled out by \citet{Binet2026} after the three papers on the single planets were out. Three other ways to count:
+\begin{itemize}
+\item without K2-18\,b, the two later planets alone give 0.004 (A) and 0.009 (B);
+\item as the best three of ten planets, chosen afterwards, they give 0.010 (A) and 0.018 (B), or 0.030 in B with another measure of fit, so 0.01 to 0.03;
+\item with the three planets without a claim added, all six give 0.002 (B).
+\end{itemize}
+A cleaner answer is possible. \citet{Binet2026} name three more temperate sub-Neptunes for MIRI. TOI-1468\,c and TOI-1231\,b were observed in 2024 and the raw data are public; we found no published MIRI spectrum of them and have not looked at the data. LP\,791-18\,c is planned for May 2027. The class is now fixed, and so is this count.
+
+One result outside the frozen rule: the three spectra resemble each other. Their mean correlation is 0.32, which noise reaches in 0.0025 of the cases (0.005 if neighbouring channels are correlated). \citet{Binet2026} report single chances of 0.02, 0.03 and 0.10. Larger error bars cannot make such a likeness. A common gas can, and so can a common fault.
+
+\begin{figure}[t!]\centering\includegraphics[width=\textwidth]{fig3.pdf}
+\caption{Combined chance for the three planets under different assumptions. Colours: the three zones of the frozen rule. The first group changes the choice of planets, the rest the noise. The scatter between teams was added after the rule was frozen, for program B only.}\label{fig:joint}\end{figure}
+
+\section{Everything rests on the error bars}\label{sec:errors}
+If the errors are larger than quoted, noise passes more often. With errors 20 per cent larger the combined chance is 0.019 in both programs, with 30 per cent 0.054 (B) and 0.059 (A). A fifth is thus enough to move the answer from ``does not explain'' to ``undecided'', and 30 per cent to move it to ``chance explains it''. How good are the bars?
+
+\textbf{Scatter between teams.} For K2-18\,b we could use five reductions of the same visit: two by the discovery team and three by \citet{Luque2025}. We brought them to the same channels and compared them. (The spectra of \citealt{Stevenson2025} are listed at the CDS, but could not be fetched there while this was written.) The scatter between the teams is 0.71 of the error bar quoted by the discovery team (0.49 to 0.85 for the six pairs). These error bars are wide: they are 1.5 to 2 times those of the other team, partly because they include noise that is correlated in time. The other team's error together with the scatter between the teams makes 0.82 to 0.98 of the quoted bar. For K2-18\,b, then, the quoted bars already have room for what the reductions show. If the scatter had to be added on top of them, they would be 1.23 times too small; the combined chance would be 0.037, undecided by our rule, and that of DMS alone 0.0035. Whether it comes on top is a question only the teams can answer.
+
+\textbf{Neighbouring channels.} Correlated noise in neighbouring channels imitates bands. With a correlation of 0.15 the combined chance is 0.0016 (A) and 0.0013 (B), with 0.3 it is 0.008 and 0.005. We looked for it in the five other planets of our sample and do not see it: the mean value is $-0.17$, where white noise gives $-0.04\pm0.09$, and a true value of 0.15 is excluded at the level of 0.002. K2-18\,b alone shows $+0.26$, which noise reaches in 0.05 of the cases; a real band would do the same. The cases 0.15 and 0.3 are therefore pessimistic, not measured.
+
+\textbf{What no such test can see} is a fault shared by all reductions. \citet{Stevenson2025} find that channels made of an odd number of pixel rows scatter more than others, and that the mean difference between neighbouring channels of K2-18\,b, eight rows wide, still varies from 74 to 153\,ppm with the row at which the first channel starts. They put the typical size of the features at about 250\,ppm, and one of the eight starting rows favours DMS or DMDS.
+
+\textbf{The weakest point} of the combined number is this: TOI-270\,d and TOI-732\,c have been reduced by one team only. If other teams found as much scatter there as on K2-18\,b, and if it came on top of the quoted errors, the answer would be ``undecided''. A second, independent reduction of these two visits would decide more than any further program of ours.
+
+\section{``Not noise'' is not ``DMS''}
+Suppose the features are more than noise of the quoted size. Then at least four explanations remain, and this count does not choose between them.
+\begin{itemize}
+\item \textit{Another gas.} Between 3 and 10 molecules pass on each planet; their bands overlap in this range. Chloroethane, not DMS, fits K2-18\,b best in our searches and in that of \citet{Binet2026}.
+\item \textit{DMS made without life.} It has been found in a comet \citep{Hanni2024} and between the stars \citep{SanzNovo2025}, and \citet{Hu2025} find that it may form without life in thick hydrogen atmospheres.
+\item \textit{Haze.} Small particles absorb in the same range \citep{Jaziri2025}.
+\item \textit{A fault of the instrument or of the reduction} \citep{Stevenson2025}.
+\end{itemize}
+The features in MIRI also look larger than the near-infrared spectrum of the same planet leads one to expect \citep{Luque2025,Stevenson2025}. Nor does our count speak against DMS. It says how surprising a good fit is, not whether the gas is present.
+
+\section{How much telescope time would decide about DMS?}\label{sec:time}
+We put DMS into artificial spectra of K2-18\,b and asked how many visits are needed until $\lnB\ge2$ in both reductions in nine of ten cases. We assumed 1 per cent methane, 0.05 per cent CO$_2$, 0.05 per cent DMS by volume, a cloud only below 0.1\,bar, and errors that shrink with the square root of the number of visits. One visit takes about 6 hours.
+\begin{itemize}
+\item At 250\,K, near the expected temperature: \textbf{8 to 12 visits}, 47 to 70 hours (B: 8 visits reach 0.90; A: 12 visits reach 0.94, 8 reach 0.76). One visit finds a real DMS signal of this strength in only 2 per cent (A) to 11 per cent (B) of the cases.
+\item At 350\,K 4 to 6 visits, and at 420\,K \textbf{3 to 4 visits}, 18 to 23 hours. A warmer atmosphere is more extended and its bands are stronger.
+\end{itemize}
+Two other estimates belong beside this. \citet{Madhusudhan2025} name 1 to 3 more visits (8 to 24 hours) for 4 to $5\sigma$; their fit has a temperature of $422^{+141}_{-133}$\,K, and at that temperature our numbers come close to theirs. \citet{Luque2025} find $26\pm13$ visits for a $3\sigma$ rejection of a flat line, a harder demand. The numbers differ because the temperature, the strength of the signal and the question differ. The planet offers only about four visits a year \citep{Luque2025}.
+
+\section{A test for anyone: the second visit to TOI-270\,d}\label{sec:pred}
+A second MIRI visit to TOI-270\,d is planned for 14 February 2027 (programme 12157, PI B.~Benneke; visit page of the Space Telescope Science Institute, 23 December 2026). It has not been taken, and its data belong to the observers for twelve months. Here is what our count predicts, if the errors are those of the first visit (45 to 212\,ppm, median 71\,ppm). Take the new visit alone. For the three gases that \citet{Holmberg2026} named, isobutene, methacrylonitrile and benzonitrile, take $\lnB$, the smaller value of two reductions. Let $S$ be the highest of the three. We made 20,000 artificial second visits for each case. In the first the planet has only methane, CO$_2$ and water. In the second it also has one of the three gases, with the abundance and temperature that the first visit allows. Near-infrared data set upper limits on these gases \citep{Holmberg2026}. If they are respected, a gas passes the upper mark less often, in 0.24 instead of 0.33 of the cases in a further program written for a check.
+
+\begin{center}\small\begin{tabular}{lccp{6.7cm}}\toprule
+second visit alone & only noise & a gas is there & how it will be read\\\midrule
+$S\ge2$ & 0.013 & 0.31 & speaks against noise of the quoted size (1 in 75)\\
+$-0.2\le S<2$ & 0.72 & 0.64 & undecided\\
+$S<-0.2$ & 0.27 & 0.05 & speaks weakly against these three gases\\\bottomrule
+\end{tabular}\end{center}
+
+\noindent With errors 20 per cent larger noise passes the upper mark in 0.031 of the cases. If only one reduction is published, noise passes it in 0.023, a real gas in 0.33. Program B, with other charts for the molecules, gives 0.010 and 0.37 for the upper mark and 0.49 and 0.09 for the lower one. For the full search through all molecules in the new visit alone, at least one molecule passes 2 in 0.11 of the cases with noise only and in 0.49 with a gas.
+
+By the rule of Section~2.5 a chance of 0.013 alone is still undecided. The level of 0.0027 needs $S$ of 3.1 or more, which a gas reaches in 0.18 of the cases. The stored file says ``rejected'' for $S$ of 2 or more; that word is too strong, and we leave the file as it was frozen.
+
+The table is sobering. The most likely outcome of one visit is ``undecided'', whichever case is true. But if the upper mark is passed, it was the gases named beforehand that passed it, and no search through hundreds of molecules has to be paid for. We also tried the plain correlation between the two visits. It is a poor test: $0.08\pm0.19$ for noise, $0.15\pm0.19$ for a gas. The prediction is stored as a file in the release (SHA-256 beginning \texttt{41dae12446efc2ad}). Its date is shown by the public record of this paper on Zenodo, not by our word; anyone can compare it with the date of the visit.
+
+\section{What went wrong or was changed on the way}\label{sec:wrong}
+\begin{itemize}
+\item The first try at the molecule-by-molecule control failed clearly (correlation 0.60). The cause was old digitised charts with a drifting zero line; most of them were replaced or corrected before any count. The mark was not moved, and the result still misses it by 0.01.
+\item The cases with errors 20 and 30 per cent larger, and with correlations of 0.15 and 0.45, are not in the frozen rule. They were added when the first counts were already known, with 1000 artificial spectra each. The case with the scatter between teams came with the critical check.
+\item An early text said that two planets thought to be bare rock scatter by 30 per cent more than their error bars. That does not hold: for L\,168-9\,b it is true in one of three public reductions, and GJ\,367\,b has only 11 channels. We withdrew it.
+\item The same text presented the step from 0.0005 to 0.025 for DMS as a loss of significance. The check showed that both numbers are right and answer different questions. The ladder of Section~\ref{sec:ladder} replaced it.
+\item We had expected the correlation between two visits of TOI-270\,d to be a good test, with values of 0.4 to 0.55 for a real gas. The simulation made for this paper gave 0.15.
+\item The check found the joint numbers of program A in no log file. They were computed again and are the same. The numbers of this text can now be checked with a script and with the printed results in the release.
+\item Both programs were written with the same AI system (see the acknowledgements) and start from the same digitised spectra. They are separate, but not independent in every respect. Program B was run without blinding.
+\end{itemize}
+
+\section{Summary}
+In artificial spectra with noise of the quoted size, DMS does as well as in the MIRI spectrum of K2-18\,b in about 1 of 2000 cases if it is chosen beforehand, any of the gases tested in the 2025 paper in about 1 of 300, and any of 156 molecules in about 1 of 40. For K2-18\,b, TOI-270\,d and TOI-732\,c as one class the chance is 0.0003 to 0.0007. It rises to 0.01 to 0.03 if they are counted as the best three of ten planets, and to 0.02 to 0.04 if the error bars are about a fifth too small. Noise of the quoted size alone is therefore an unlikely explanation. The test names no molecule and cannot tell a gas or a haze from a fault of instrument or reduction. More visits, and a second team's look at the visits that exist, can.
+
+\section*{Data and programs}
+The release holds the digitised spectra, all results for the real and the artificial spectra, the programs, the frozen rule, the prediction, and a script that checks the numbers of this paper. The laboratory spectra are not included, because we may not pass them on: line lists come from HITRAN (\url{https://hitran.org}), vapour spectra from the NIST Chemistry WebBook (\url{https://webbook.nist.gov}), and the programs that fetch them are included. The original spectra belong to the teams cited. The reductions of \citet{Luque2025} are in their Zenodo record 15685551.
+
+\section*{Acknowledgements}
+This work rests on observations made with the NASA/ESA/CSA James Webb Space Telescope (programmes 2722 and 3557 and those listed by \citealt{Binet2026}) and on the spectra published by the teams cited, whose openness about numbers and doubts made this count possible. It uses the HITRAN database and the NIST Chemistry WebBook.
+
+The work was done with the help of Claude (Anthropic), an AI system, which wrote the programs including the second one, ran the counts and the critical check, and made the figures and the draft of the text, under the author's direction. The author is responsible for the content.
+
+\begin{thebibliography}{}\footnotesize
+\bibitem[Binet et~al.(2026)]{Binet2026} Binet, M., Madhusudhan, N., Holmberg, M., \& Sarkar, S. 2026, arXiv:2609.05264
+\bibitem[Gordon et~al.(2026)]{Gordon2026} Gordon, I., Rothman, L., Hargreaves, R., et~al. 2026, JQSRT, 353, 109807
+\bibitem[H\"anni et~al.(2024)]{Hanni2024} H\"anni, N., Altwegg, K., Combi, M., et~al. 2024, ApJ, 976, 74
+\bibitem[Holmberg et~al.(2026)]{Holmberg2026} Holmberg, M., Madhusudhan, N., Binet, M., et~al. 2026, ApJL, 1005, L53 (arXiv:2607.00950)
+\bibitem[Hu et~al.(2025)]{Hu2025} Hu, R., Bello-Arufe, A., Tokadjian, A., et~al. 2025, arXiv:2507.12622
+\bibitem[Jaziri \& Drant(2025)]{Jaziri2025} Jaziri, A. Y., \& Drant, T. 2025, A\&A, accepted (arXiv:2509.13932)
+\bibitem[Kipping \& Benneke(2025)]{Kipping2025} Kipping, D., \& Benneke, B. 2025, arXiv:2506.05392
+\bibitem[Linstrom \& Mallard(2026)]{NIST} Linstrom, P. J., \& Mallard, W. G. (eds.) 2026, NIST Chemistry WebBook, NIST Standard Reference Database 69, doi:10.18434/T4D303
+\bibitem[Luque et~al.(2025)]{Luque2025} Luque, R., Piaulet-Ghorayeb, C., Radica, M., et~al. 2025, A\&A, 700, A284 (arXiv:2505.13407)
+\bibitem[Madhusudhan et~al.(2021)]{Madhusudhan2021} Madhusudhan, N., Piette, A. A. A., \& Constantinou, S. 2021, ApJ, 918, 1
+\bibitem[Madhusudhan et~al.(2023)]{Madhusudhan2023} Madhusudhan, N., Sarkar, S., Constantinou, S., et~al. 2023, ApJL, 956, L13 (arXiv:2309.05566)
+\bibitem[Madhusudhan et~al.(2025)]{Madhusudhan2025} Madhusudhan, N., Constantinou, S., Holmberg, M., et~al. 2025, ApJL, 983, L40 (arXiv:2504.12267)
+\bibitem[Pica-Ciamarra et~al.(2026)]{PicaCiamarra2026} Pica-Ciamarra, L., Madhusudhan, N., Cooke, G. J., Constantinou, S., \& Binet, M. 2026, ApJL, 1002, L34 (arXiv:2505.10539)
+\bibitem[Pilcher(2003)]{Pilcher2003} Pilcher, C. B. 2003, Astrobiology, 3, 471
+\bibitem[Rigby et~al.(2025)]{Rigby2025} Rigby, F. E., Madhusudhan, N., Sarkar, S., et~al. 2025, ApJL, 995, L70 (arXiv:2512.15844)
+\bibitem[Sanz-Novo et~al.(2025)]{SanzNovo2025} Sanz-Novo, M., Rivilla, V. M., Endres, C. P., et~al. 2025, ApJL, 980, L37
+\bibitem[Schmidt et~al.(2025)]{Schmidt2025} Schmidt, S. P., MacDonald, R. J., Tsai, S.-M., et~al. 2025, AJ, 170, 298 (arXiv:2501.18477)
+\bibitem[Seager et~al.(2013)]{Seager2013} Seager, S., Bains, W., \& Hu, R. 2013, ApJ, 777, 95
+\bibitem[Stevenson et~al.(2025)]{Stevenson2025} Stevenson, K. B., Lustig-Yaeger, J., May, E. M., et~al. 2025, AJ, 170, 257 (arXiv:2508.05961)
+\bibitem[Taylor(2025)]{Taylor2025} Taylor, J. 2025, RNAAS, 9, 118 (arXiv:2504.15916)
+\bibitem[Thorngren et~al.(2025)]{Thorngren2025} Thorngren, D. P., Sing, D. K., \& Mukherjee, S. 2025, arXiv:2510.00169
+\bibitem[Welbanks et~al.(2026)]{Welbanks2026} Welbanks, L., Nixon, M. C., McGill, P., et~al. 2026, Nature Astronomy, 10, 234 (arXiv:2504.21788)
+\end{thebibliography}
+\end{document}

@@ -1,0 +1,38 @@
+=== null A
+K2-18b    fakes 4000 | real M 2.30 (Chloroethane) K 1 | p_any 0.0127 p_M 0.0080 p_K 0.0130 p_pub(M>=3.2) 0.0022 p_pubK(>=10) 0.0002 | one molecule 0.0001 N_eff 105 | single reduction only: p_any 0.041 0.038 | DMS real 1.62 alone 0.0005, ln B>=2 alone 0.0000
+     half library even p_any 0.0077 p_M 0.0045     half library odd p_any 0.0075 p_M 0.0082
+TOI-270d  fakes 4000 | real M 2.17 (Isobutene) K 1 | p_any 0.1185 p_M 0.0900 p_K 0.1187 p_pub(M>=3.4) 0.0172 p_pubK(>=3) 0.0330 | one molecule 0.0022 N_eff 57 | single reduction only: p_any 0.182 0.181 | DMS real 0.88 alone 0.0200, ln B>=2 alone 0.0037
+     half library even p_any 0.0720 p_M 0.2017     half library odd p_any 0.0867 p_M 0.0667
+TOI-732c  fakes 4000 | real M 2.57 (Chloroethane) K 3 | p_any 0.0115 p_M 0.0047 p_K 0.0022 p_pub(M>=4.3) 0.0005 p_pubK(>=10) 0.0005 | one molecule 0.0001 N_eff 80 | single reduction only: p_any 0.044 0.043 | DMS real 0.93 alone 0.0020, ln B>=2 alone 0.0003
+     half library even p_any 0.0075 p_M 0.0022     half library odd p_any 0.0067 p_M 0.0077
+FISHER p_M over three planets: 0.00032 | product of p_any 0.000017 | Fisher of p_K 0.00032
+=== null B
+K2-18b    fakes 2000 | real M 2.30 (Chloroethane) K 1 | p_any 0.0135 p_M 0.0070 p_K 0.0140 p_pub(M>=3.2) 0.0005 p_pubK(>=10) 0.0005 | one molecule 0.0001 N_eff 128 | single reduction only: p_any 0.045 0.037 | DMS real 1.62 alone 0.0010, ln B>=2 alone 0.0005
+TOI-270d  fakes 2000 | real M 2.17 (Isobutene) K 1 | p_any 0.1760 p_M 0.1434 p_K 0.1764 p_pub(M>=3.4) 0.0210 p_pubK(>=3) 0.0560 | one molecule 0.0034 N_eff 58 | single reduction only: p_any 0.252 0.283 | DMS real 0.88 alone 0.0385, ln B>=2 alone 0.0035
+TOI-732c  fakes 2000 | real M 2.57 (Chloroethane) K 3 | p_any 0.0070 p_M 0.0020 p_K 0.0005 p_pub(M>=4.3) 0.0005 p_pubK(>=10) 0.0005 | one molecule 0.0001 N_eff 129 | single reduction only: p_any 0.047 0.039 | DMS real 0.93 alone 0.0015, ln B>=2 alone 0.0005
+FISHER p_M over three planets: 0.00020 | product of p_any 0.000017 | Fisher of p_K 0.00013
+=== null C
+K2-18b    fakes 2000 | real M 2.30 (Chloroethane) K 1 | p_any 0.0280 p_M 0.0200 p_K 0.0285 p_pub(M>=3.2) 0.0045 p_pubK(>=10) 0.0010 | one molecule 0.0003 N_eff 82 | single reduction only: p_any 0.086 0.053 | DMS real 1.62 alone 0.0015, ln B>=2 alone 0.0005
+TOI-270d  fakes 2000 | real M 2.17 (Isobutene) K 1 | p_any 0.3720 p_M 0.3278 p_K 0.3723 p_pub(M>=3.4) 0.1329 p_pubK(>=3) 0.1459 | one molecule 0.0114 N_eff 41 | single reduction only: p_any 0.416 0.628 | DMS real 0.88 alone 0.0450, ln B>=2 alone 0.0125
+TOI-732c  fakes 2000 | real M 2.57 (Chloroethane) K 3 | p_any 0.1200 p_M 0.0710 p_K 0.0255 p_pub(M>=4.3) 0.0120 p_pubK(>=10) 0.0065 | one molecule 0.0024 N_eff 53 | single reduction only: p_any 0.239 0.352 | DMS real 0.93 alone 0.0150, ln B>=2 alone 0.0055
+FISHER p_M over three planets: 0.01773 | product of p_any 0.001250 | Fisher of p_K 0.01161
+=== null D
+K2-18b    fakes 2000 | real M 2.30 (Chloroethane) K 1 | p_any 0.0720 p_M 0.0500 p_K 0.0725 p_pub(M>=3.2) 0.0185 p_pubK(>=10) 0.0035 | one molecule 0.0012 N_eff 62 | single reduction only: p_any 0.151 0.138 | DMS real 1.62 alone 0.0035, ln B>=2 alone 0.0020
+TOI-270d  fakes 2000 | real M 2.17 (Isobutene) K 1 | p_any 0.1840 p_M 0.1614 p_K 0.1844 p_pub(M>=3.4) 0.0525 p_pubK(>=3) 0.0660 | one molecule 0.0050 N_eff 41 | single reduction only: p_any 0.273 0.261 | DMS real 0.88 alone 0.0300, ln B>=2 alone 0.0035
+TOI-732c  fakes 2000 | real M 2.57 (Chloroethane) K 3 | p_any 0.0415 p_M 0.0205 p_K 0.0095 p_pub(M>=4.3) 0.0015 p_pubK(>=10) 0.0035 | one molecule 0.0008 N_eff 51 | single reduction only: p_any 0.141 0.128 | DMS real 0.93 alone 0.0100, ln B>=2 alone 0.0015
+FISHER p_M over three planets: 0.00787 | product of p_any 0.000550 | Fisher of p_K 0.00637
+=== null D15
+K2-18b    fakes 1000 | real M 2.30 (Chloroethane) K 1 | p_any 0.0380 p_M 0.0190 p_K 0.0390 p_pub(M>=3.2) 0.0080 p_pubK(>=10) 0.0020 | one molecule 0.0005 N_eff 77 | single reduction only: p_any 0.099 0.074 | DMS real 1.62 alone 0.0030, ln B>=2 alone 0.0020
+TOI-270d  fakes 1000 | real M 2.17 (Isobutene) K 1 | p_any 0.1410 p_M 0.1209 p_K 0.1419 p_pub(M>=3.4) 0.0330 p_pubK(>=3) 0.0579 | one molecule 0.0043 N_eff 36 | single reduction only: p_any 0.220 0.222 | DMS real 0.88 alone 0.0310, ln B>=2 alone 0.0040
+TOI-732c  fakes 1000 | real M 2.57 (Chloroethane) K 3 | p_any 0.0220 p_M 0.0100 p_K 0.0040 p_pub(M>=4.3) 0.0030 p_pubK(>=10) 0.0020 | one molecule 0.0003 N_eff 83 | single reduction only: p_any 0.090 0.073 | DMS real 0.93 alone 0.0040, ln B>=2 alone 0.0010
+FISHER p_M over three planets: 0.00158 | product of p_any 0.000118 | Fisher of p_K 0.00153
+=== null E12
+K2-18b    fakes 1000 | real M 2.30 (Chloroethane) K 1 | p_any 0.0860 p_M 0.0619 p_K 0.0869 p_pub(M>=3.2) 0.0210 p_pubK(>=10) 0.0030 | one molecule 0.0012 N_eff 73 | single reduction only: p_any 0.191 0.150 | DMS real 1.62 alone 0.0050, ln B>=2 alone 0.0030
+TOI-270d  fakes 1000 | real M 2.17 (Isobutene) K 1 | p_any 0.2620 p_M 0.2358 p_K 0.2627 p_pub(M>=3.4) 0.0749 p_pubK(>=3) 0.1099 | one molecule 0.0083 N_eff 36 | single reduction only: p_any 0.366 0.365 | DMS real 0.88 alone 0.0450, ln B>=2 alone 0.0120
+TOI-732c  fakes 1000 | real M 2.57 (Chloroethane) K 3 | p_any 0.0730 p_M 0.0350 p_K 0.0110 p_pub(M>=4.3) 0.0070 p_pubK(>=10) 0.0050 | one molecule 0.0010 N_eff 74 | single reduction only: p_any 0.185 0.173 | DMS real 0.93 alone 0.0100, ln B>=2 alone 0.0010
+FISHER p_M over three planets: 0.01905 | product of p_any 0.001645 | Fisher of p_K 0.01095
+=== null E13
+K2-18b    fakes 1000 | real M 2.30 (Chloroethane) K 1 | p_any 0.1350 p_M 0.1029 p_K 0.1359 p_pub(M>=3.2) 0.0490 p_pubK(>=10) 0.0080 | one molecule 0.0022 N_eff 65 | single reduction only: p_any 0.278 0.249 | DMS real 1.62 alone 0.0070, ln B>=2 alone 0.0040
+TOI-270d  fakes 1000 | real M 2.17 (Isobutene) K 1 | p_any 0.3440 p_M 0.3107 p_K 0.3447 p_pub(M>=3.4) 0.1259 p_pubK(>=3) 0.1518 | one molecule 0.0124 N_eff 34 | single reduction only: p_any 0.479 0.460 | DMS real 0.88 alone 0.0549, ln B>=2 alone 0.0180
+TOI-732c  fakes 1000 | real M 2.57 (Chloroethane) K 3 | p_any 0.1130 p_M 0.0729 p_K 0.0230 p_pub(M>=4.3) 0.0140 p_pubK(>=10) 0.0050 | one molecule 0.0020 N_eff 61 | single reduction only: p_any 0.296 0.270 | DMS real 0.93 alone 0.0160, ln B>=2 alone 0.0020
+FISHER p_M over three planets: 0.05929 | product of p_any 0.005248 | Fisher of p_K 0.03356

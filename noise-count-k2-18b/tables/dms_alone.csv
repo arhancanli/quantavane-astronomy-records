@@ -1,0 +1,23 @@
+program,case,real_value,hits,fakes
+A,quoted,1.62,50,100000
+A,scaled_to_fit,1.62,79,100000
+A,corr0.30,1.62,190,100000
+A,x1.2,1.62,268,100000
+B,quoted,3.043,7,20000
+B,x1.2,3.043,49,20000
+B,team,3.043,69,20000
+B,corr0.15,3.043,26,20000
+B,corr0.3,3.043,36,20000
+"B, chi2 gain",quoted,8.385,5,20000
+"B, chi2 gain",x1.2,8.385,40,20000
+"B, chi2 gain",team,8.385,62,20000
+"B, chi2 gain",corr0.15,8.385,21,20000
+"B, chi2 gain",corr0.3,8.385,25,20000
+B flat,quoted,2.839,17,20000
+B flat,team,2.839,106,20000
+"B flat, chi2 gain",quoted,9.152,32,20000
+"B flat, chi2 gain",team,9.152,191,20000
+B slope,quoted,2.948,16,20000
+B slope,team,2.948,92,20000
+"B slope, chi2 gain",quoted,9.479,14,20000
+"B slope, chi2 gain",team,9.479,99,20000

@@ -1,0 +1,7 @@
+K2-18b molecules 136 dof 27 chi2 after baseline 29.4 28.5 best Chloroethane gain 12.1 chance with search 0.0038 +- 0.0004 chance of that one molecule alone 0.0001 | DMS gain 8.6 alone 0.0007
+   any molecule as good as DMS: 0.0287   errors x1.1: chance 0.0140   errors x1.2: chance 0.0315   errors x1.3: chance 0.0600
+TOI-270d molecules 136 dof 23 chi2 after baseline 36.1 53.4 best Cyclopentene gain 8.2 chance with search 0.0407 +- 0.0014 chance of that one molecule alone 0.0011 | DMS gain 5.1 alone 0.0073
+   any molecule as good as DMS: 0.1900   errors x1.1: chance 0.0838   errors x1.2: chance 0.1429   errors x1.3: chance 0.2073
+TOI-732c molecules 136 dof 26 chi2 after baseline 41.4 52.4 best Chloroethane gain 15.9 chance with search 0.0002 +- 0.0001 chance of that one molecule alone 0.0000 | DMS gain 9.3 alone 0.0001
+   any molecule as good as DMS: 0.0106   errors x1.1: chance 0.0011   errors x1.2: chance 0.0040   errors x1.3: chance 0.0095
+Fisher over the three: 34.6, chance 0.00001

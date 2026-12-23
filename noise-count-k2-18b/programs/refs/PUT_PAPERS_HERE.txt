@@ -1,0 +1,1 @@
+A/life_spectra.py, A/life_neg.py, A/life_hu.py, A/life_fig3.py read the drawings in the arXiv papers 2504.12267, 2607.00950, 2512.15844, 2609.05264, 2507.12622. Save each one here as NUMBER.pdf. A/life_vec.py needs the package pymupdf.

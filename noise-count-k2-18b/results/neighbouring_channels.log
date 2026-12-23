@@ -1,0 +1,8 @@
+other five planets pooled lag-1 -0.17 | phi 0.00: expected -0.04 +- 0.09, chance of a value this low 0.060, this high 0.940 | phi 0.15: expected +0.10 +- 0.09, chance of a value this low 0.002, this high 0.999 | phi 0.30: expected +0.23 +- 0.09, chance of a value this low 0.000, this high 1.000
+K2-18 b (JExoRES) pooled lag-1 +0.26 | phi 0.00: expected -0.04 +- 0.17, chance of a value this low 0.951, this high 0.049 | phi 0.15: expected +0.10 +- 0.18, chance of a value this low 0.816, this high 0.184 | phi 0.30: expected +0.22 +- 0.17, chance of a value this low 0.568, this high 0.432
+all six pooled lag-1 -0.12 | phi 0.00: expected -0.04 +- 0.08, chance of a value this low 0.150, this high 0.850 | phi 0.15: expected +0.10 +- 0.08, chance of a value this low 0.003, this high 0.997 | phi 0.30: expected +0.23 +- 0.08, chance of a value this low 0.000, this high 1.000
+L 168-9 b Eureka                           scatter/error 1.28, chance 0.0041
+L 168-9 b CASCADE (errors x0.8 undone)     scatter/error 0.93, chance 0.7206
+L 168-9 b ExoTiC                           scatter/error 1.07, chance 0.2280
+GJ 367 b SPARTA                            scatter/error 1.32, chance 0.0680
+GJ 1214 b SPARTA                           scatter/error 1.40, chance 0.0198

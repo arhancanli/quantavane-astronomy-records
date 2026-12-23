@@ -1,0 +1,1 @@
+B/ref_life.py writes its results here. The DMS chart of NIST (CAS 75-18-3) is expected here as 75183_0.jdx.

@@ -1,0 +1,1 @@
+The script A/life_hitran.sh fetches the line lists from HITRAN (https://hitran.org). They are not part of this release. Cite HITRAN when you use them.
