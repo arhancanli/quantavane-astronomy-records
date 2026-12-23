@@ -198,6 +198,52 @@
    "CTOI-409883914.01"
   ]
  },
+ "star_mass": {
+  "1": {
+   "assumed, evolved star": 70,
+   "main-sequence table": 165,
+   "assumed, no good parallax or colour": 25
+  },
+  "2": {
+   "assumed, no good parallax or colour": 4,
+   "assumed, evolved star": 12,
+   "main-sequence table": 15
+  },
+  "3": {
+   "main-sequence table": 35,
+   "assumed, evolved star": 10,
+   "assumed, no good parallax or colour": 1
+  }
+ },
+ "error_not_listed": {
+  "1": {
+   "period": 49,
+   "epoch": 44
+  },
+  "2": {
+   "period": 3,
+   "epoch": 3
+  },
+  "3": {
+   "period": 5,
+   "epoch": 3
+  }
+ },
+ "several_solutions": 71,
+ "other_orbit": {
+  "EPIC 201160662.01": 1343.4610135446728,
+  "TOI-760.01": 303.54930338505085,
+  "TOI-2606.01": 91.06476977578889,
+  "TOI-4973.01": 13.265015749041652,
+  "TOI-6161.01": 339.9379747130037
+ },
+ "marginal": [
+  "EPIC 201299088.01",
+  "TOI-162.01",
+  "TOI-2038.01",
+  "TOI-2891.01",
+  "TOI-7093.01"
+ ],
  "not_known_direction": [
   "K02677.01",
   "K03787.01",
@@ -265,7 +311,7 @@
     "Devine 2026": 1
    },
    "stinga_time": {
-    "not in his list": 122,
+    "not in that list": 122,
     "transit": 104,
     "uncertain": 30,
     "occultation": 3,
@@ -288,7 +334,7 @@
     "Elbehidy 2026": 2
    },
    "stinga_time": {
-    "not in his list": 17,
+    "not in that list": 17,
     "neither": 1,
     "uncertain": 3,
     "no SB orbit": 1,
@@ -311,7 +357,7 @@
     "Russell 2026": 1
    },
    "stinga_time": {
-    "not in his list": 12,
+    "not in that list": 12,
     "occultation": 32,
     "no SB orbit": 1,
     "neither": 1
@@ -333,7 +379,7 @@
    "stinga_time": {
     "transit": 13,
     "uncertain": 4,
-    "not in his list": 11,
+    "not in that list": 11,
     "neither": 1,
     "no SB orbit": 2
    },

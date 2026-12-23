@@ -1,6 +1,6 @@
-"""Second look at tables 1 and 2 from the Gaia orbits: recomputes period agreement, time of conjunction, companion mass and direction, and counts the decoys.
+"""Second look at tables 1 and 2 from the Gaia orbits: recomputes period agreement, time of conjunction, companion mass and direction, counts the decoys, and tests what the assumed masses of the stars do.
 Reads input/*.csv and table*.csv. Run after make_tables.py: python3 check_tables.py   (Python 3, no other packages needed)"""
-import csv, math, os, collections
+import csv, math, os, collections, random
 H = os.path.dirname(os.path.abspath(__file__)); rd = lambda n: list(csv.DictReader(open(os.path.join(H, n)))); F = lambda x: float(x) if x not in ('', None) else 0.0
 T0GAIA = 2457936.875   # J2017.5, the zero of t_periastron in the DR4 orbits
 A = {r['candidate']: r for r in rd('input/candidates_360.csv')}; G = collections.defaultdict(list)
@@ -50,4 +50,15 @@ for r in A.values():
     x = [offset(r, o, q) for q in ((90, 270) if r['conjunctions_allowed'] == '2' else (90,))]; ex += sum(any(abs(wrap(v + 0.12 + 0.76 * (k + 0.5) / 1000)) < w for v in x) for k in range(1000)) / 1000
 print('time decoys expected to pass from the width of the windows: %.1f' % ex)
 C = [b for b in B if b['kind'] == 'confirmed planet']; w = sum(b['verdict'] != 'NO-ORBIT' for b in C); print('confirmed planets', len(C), 'called a star', sum(b['verdict'] == 'STAR' for b in C), 'with any DR4 orbit', w, '95 percent limit on the rate %.1f percent' % (100 * (1 - 0.05 ** (1 / w))))
+# the stars whose mass is assumed: what if all of them had 0.9 solar masses with an error of 20 percent?
+def low(r, o, m, s, n=4000):   # two-sigma lower limit of the companion mass
+    g = random.Random(1); L = []
+    for _ in range(n):
+        q = dict(o); q['semi_amplitude_primary'], q['semi_major_axis'] = (max(g.gauss(F(o[k]), F(o[k + '_error'])), 1e-6) if F(o[k]) else 0 for k in ('semi_amplitude_primary', 'semi_major_axis')); L.append(m2(dict(m1_sun=max(g.gauss(m, s), .08)), q))
+    return sorted(L)[int(.0228 * n)]
+S = [r for r in rd('table1_pairs_of_stars.csv') if r['m1_from'].startswith('assumed')]; moved = []
+for t in S:
+    r = A[t['candidate']]; o = min((o for o in G[r['gaia_dr4_id']] if o['solution_type'] == r['orbit_type']), key=lambda o: abs(F(o['period']) - F(r['gaia_period_d']))); v = low(r, o, .9, .18)
+    if v < 0.0764: moved.append((t['candidate'], round(v, 4)))
+print('stars of table 1 with an assumed mass:', len(S), '| if all had 0.9 +- 0.18 solar masses, companions below the limit of 80 Jupiter masses:', len(moved), moved)
 print('RESULT', 'all rows agree' if not bad else '%d rows differ' % bad)

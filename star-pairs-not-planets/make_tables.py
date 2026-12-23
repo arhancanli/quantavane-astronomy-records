@@ -1,8 +1,18 @@
-"""Makes tables 1 to 4 and numbers.json from input/candidates_360.csv and input/blind_test.csv.
+"""Makes tables 1 to 4 and numbers.json from input/candidates_360.csv, input/gaia_dr4_orbits.csv and input/blind_test.csv.
 Run: python3 make_tables.py   (Python 3, no other packages needed)"""
 import csv, json, os, collections
 H = os.path.dirname(os.path.abspath(__file__)); F = lambda x: float(x) if x not in ('', None) else None
 R = list(csv.DictReader(open(os.path.join(H, 'input', 'candidates_360.csv')))); assert len(R) == 360
+LIMIT = 0.0764   # 80 Jupiter masses in solar masses
+O = collections.defaultdict(list)
+for o in csv.DictReader(open(os.path.join(H, 'input', 'gaia_dr4_orbits.csv'))): O[o['source_id']].append(o)
+def m1_from(r):      # the program took exactly 1.3 +- 0.3 for evolved stars and 1.1 +- 0.3 without a good parallax or colour; all other masses are from the table
+    return {'1.3': 'assumed, evolved star', '1.1': 'assumed, no good parallax or colour'}.get(r['m1_sun'], 'main-sequence table')
+def other_orbit(r):  # period of another DR4 solution of the star, above five sigma and not the period of the dips, its half or its double
+    for o in O[r['gaia_dr4_id']]:
+        q = max([F(o[k]) / F(o[k + '_error']) for k in ('semi_amplitude_primary', 'semi_major_axis') if F(o[k]) and F(o[k + '_error'])] or [0]); x = F(o['period']) / F(r['period_d'])
+        if q >= 5 and min(abs(x - 1), abs(x - 2), abs(x - .5)) > .02: return F(o['period'])
+def marginal(r): return m1_from(r) != 'main-sequence table' and LIMIT < F(r['m2_low_sun']) < 1.03 * LIMIT
 ORDER = {'KOI': 0, 'K2': 1, 'TOI': 2, 'CTOI': 3}
 R.sort(key=lambda r: (ORDER[r['list']], float(''.join(ch for ch in r['candidate'] if ch.isdigit() or ch == '.'))))
 REASON = {'T-DIFF': 'period agrees, time does not: the dip is %s cycles (error %s) from the nearest allowed conjunction',
@@ -35,6 +45,8 @@ def remark(r, t):
         s = 'dip only %.1f percent of a full eclipse, so the companion can only graze the star' % (100 * ds / full)
         s += '; listed duration %.1f h, longest possible for such a grazing eclipse %.1f h' % (F(r['duration_h']), F(r['grazing_duration_h'])) if r['duration_h'] else '; no duration listed, not tested'
         m.append(s)
+    if t == 1 and marginal(r): m.append('lower limit of the companion mass less than 3 percent above 80 Jupiter masses, and the mass of the star is assumed: a brown dwarf is not safely excluded')
+    if other_orbit(r): m.append('another DR4 solution of this star has a period of %.4g d, not that of the dips' % other_orbit(r))
     if r['depth_ppm'] and F(r['depth_ppm']) > 850000: m.append('listed depth above 85 percent is an error in the list')
     if r['same_star_as']: m.append('same star as ' + r['same_star_as'])
     if t != 3 and r['others_say_behind']: m.append('companion behind the star at the dip according to ' + r['others_say_behind'])
@@ -44,10 +56,10 @@ def remark(r, t):
     return '; '.join(m)
 T = collections.defaultdict(list)
 for r in R:
-    r['light_test'] = ''
+    r['light_test'] = ''; r['m1_from'] = m1_from(r)
     if r['offset_counted_from'] == 'opposite' and r['companion_light_share']: r['light_test'] = 'passes' if F(r['depth_corrected_ppm']) / 1e6 < 1.3 * F(r['companion_light_share']) else 'fails'
     t = table(r); r['remark'] = remark(r, t); T[t].append(r)
-BASE = 'candidate list star tic same_star_as disposition ra_deg dec_deg gaia_dr4_id period_d epoch_bjd gaia_period_d gaia_period_error_d orbit_type time_offset_cycles time_offset_error_cycles m1_sun m2_sun m2_low_sun m2_high_sun'.split()
+BASE = 'candidate list star tic same_star_as disposition ra_deg dec_deg gaia_dr4_id period_d epoch_bjd gaia_period_d gaia_period_error_d orbit_type time_offset_cycles time_offset_error_cycles m1_sun m1_from m2_sun m2_low_sun m2_high_sun'.split()
 END = 'spectra_remark other_star_bright_enough star_within_4arcsec earlier_knowledge earlier_source gaia_dr3_orbit_same_period december_2026_lists remark'.split()
 COL = {1: BASE + 'direction_known_from depth_ppm depth_corrected_ppm full_eclipse_depth_ppm duration_h grazing_duration_h very_shallow'.split() + END,
        3: BASE + 'depth_ppm depth_corrected_ppm companion_light_share light_test'.split() + END, 4: ['candidate', 'list', 'star', 'disposition', 'ra_deg', 'dec_deg', 'gaia_dr4_id', 'period_d', 'gaia_period_d', 'orbit_type', 'time_offset_cycles', 'time_offset_error_cycles', 'earlier_knowledge', 'earlier_source', 'december_2026_lists', 'remark']}
@@ -60,8 +72,9 @@ for t in (1, 2, 3, 4):
         ambiguous=sum(r['disposition'] == 'APC' for r in L), dr3_same_period=sum(r['gaia_dr3_orbit_same_period'] == 'yes' for r in L), notes_with_dr4=sum(r['note_quotes_dr4'] == 'yes' for r in L), tarrants=sum('Tarrants & Mendes' in r['earlier_source'] for r in L), other_star=sum(r['other_star_bright_enough'] == 'yes' for r in L), within4=sum(r['star_within_4arcsec'] == 'yes' for r in L),
         very_shallow=sum(r['very_shallow'] == 'yes' for r in L), no_depth=sum(not r['depth_ppm'] for r in L), light=C(r['light_test'] for r in L), verdicts=C(r['rule_verdict'] for r in L), own_fit_positive=sum(r['direction_known_from'] in ('own fit', 'both') for r in L))
 L = [r for r in T[1] if r['earlier_knowledge'] == 'nothing found']; N['nothing_found'] = dict(rows=len(L), stars=stars(L), lists=C(r['list'] for r in L), direction=C(r['direction_known_from'] for r in L), other_star=sum(r['other_star_bright_enough'] == 'yes' for r in L), names=[r['candidate'] for r in L])
+N['star_mass'] = {t: C(m1_from(r) for r in T[t]) for t in (1, 2, 3)}; N['error_not_listed'] = {t: dict(period=sum(not r['period_error_d'] for r in T[t]), epoch=sum(not r['epoch_error_d'] for r in T[t])) for t in (1, 2, 3)}; N['several_solutions'] = sum(len(v) > 1 for v in O.values()); N['other_orbit'] = {r['candidate']: other_orbit(r) for r in T[1] if other_orbit(r)}; N['marginal'] = [r['candidate'] for r in T[1] if marginal(r)]
 N['not_known_direction'] = [r['candidate'] for r in T[1] if r['direction_known_from'] == 'not known']; N['others_say_behind'] = [r['candidate'] for r in T[1] if r['others_say_behind']]; N['light_fails'] = [r['candidate'] for r in T[3] if r['light_test'] == 'fails']; N['pairs_same_star'] = sorted({tuple(sorted((r['candidate'], r['same_star_as']))) for r in T[1] if r['same_star_as']})
-N['december'] = {t: dict(any=sum(bool(r['december_2026_lists']) for r in T[t]), by_list=C(r['list'] for r in T[t] if not r['december_2026_lists']), names=C(x for r in T[t] for x in r['december_2026_lists'].split('; ') if x), stinga_time=C(r['stinga_time'] or 'not in his list' for r in T[t]), stinga_or_daniel=sum('Stinga' in r['december_2026_lists'] or 'Daniel' in r['december_2026_lists'] for r in T[t]), toi_not_in_either=[r['candidate'] for r in T[t] if r['list'] == 'TOI' and 'Stinga' not in r['december_2026_lists'] and 'Daniel' not in r['december_2026_lists']]) for t in T}
+N['december'] = {t: dict(any=sum(bool(r['december_2026_lists']) for r in T[t]), by_list=C(r['list'] for r in T[t] if not r['december_2026_lists']), names=C(x for r in T[t] for x in r['december_2026_lists'].split('; ') if x), stinga_time=C(r['stinga_time'] or 'not in that list' for r in T[t]), stinga_or_daniel=sum('Stinga' in r['december_2026_lists'] or 'Daniel' in r['december_2026_lists'] for r in T[t]), toi_not_in_either=[r['candidate'] for r in T[t] if r['list'] == 'TOI' and 'Stinga' not in r['december_2026_lists'] and 'Daniel' not in r['december_2026_lists']]) for t in T}
 L = [r for r in T[1] if not r['december_2026_lists']]; N['not_in_december_lists'] = dict(rows=len(L), stars=stars(L), lists=C(r['list'] for r in L), earlier=C(r['earlier_knowledge'] for r in L))
 N['earlier_by_list'] = {l: C(r['earlier_knowledge'] for r in T[1] if r['list'] == l) for l in ORDER}
 N['all'] = dict(rows=360, stars=stars(R), other_star=sum(r['other_star_bright_enough'] == 'yes' for r in R), within4=sum(r['star_within_4arcsec'] == 'yes' for r in R), dr3_same_period=sum(r['gaia_dr3_orbit_same_period'] == 'yes' for r in R), tarrants=sum('Tarrants & Mendes' in r['earlier_source'] for r in R), notes_with_dr4=sum(r['note_quotes_dr4'] == 'yes' for r in R), frozen_rule=C(r['rule_verdict'] for r in R), removed_by_velocity=sum(r['conflict_velocity'] == 'yes' for r in R))

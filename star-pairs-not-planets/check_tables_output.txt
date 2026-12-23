@@ -4,4 +4,5 @@ period decoy accepted 0 of 360
 time decoy accepted 15 of 360
 time decoys expected to pass from the width of the windows: 11.3
 confirmed planets 4746 called a star 0 with any DR4 orbit 85 95 percent limit on the rate 3.5 percent
+stars of table 1 with an assumed mass: 95 | if all had 0.9 +- 0.18 solar masses, companions below the limit of 80 Jupiter masses: 8 [('EPIC 201299088.01', 0.0635), ('TOI-2038.01', 0.0634), ('TOI-2891.01', 0.0642), ('TOI-4289.01', 0.072), ('TOI-4645.01', 0.074), ('TOI-6437.01', 0.0697), ('TOI-6549.01', 0.0728), ('CTOI-234496405.01', 0.0704)]
 RESULT all rows agree

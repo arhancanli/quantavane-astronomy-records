@@ -12,7 +12,8 @@ Tables 1 to 4 are plain CSV files with one line per planet candidate. An empty c
 | period_d, epoch_bjd | listed period and mid-time of the dips |
 | gaia_period_d, gaia_period_error_d, orbit_type | period of the Gaia DR4 orbit, its error, type of solution |
 | time_offset_cycles, time_offset_error_cycles | dip minus nearest allowed conjunction in units of the period, and its error. In table 3 the conjunction with the companion behind |
-| m1_sun | assumed mass of the visible star (20 percent error), solar masses |
+| m1_sun | mass of the visible star used in the rule, solar masses |
+| m1_from | main-sequence table: from Gaia magnitude, colour and parallax, error 20 percent. assumed, evolved star: 1.3 with an error of 0.3. assumed, no good parallax or colour: 1.1 with an error of 0.3 |
 | m2_sun, m2_low_sun, m2_high_sun | companion mass: best value, lower and upper two-sigma limit, for a dark companion seen edge-on |
 | direction_known_from | how it is known that the companion is in front at the dip: Gaia velocity orbit, own fit (to the single Gaia velocities at the listed period and time, above five sigma), both, or not known |
 | depth_ppm, depth_corrected_ppm | listed depth, and depth after correction for other stars in the aperture |
