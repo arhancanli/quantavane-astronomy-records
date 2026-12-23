@@ -1,0 +1,3 @@
+strict without the two false systems;448;-0.0062
+strict without these and the backward star;447;-0.0131
+no flag without the two false systems;578;-0.0288

@@ -1,0 +1,8 @@
+violating the frequency rule 0
+all                          n 399 x0 -0.030 [-0.040 -0.030] (ratio 0.93) false 0.053 gain 28.3 | below -0.05: 6 vs 62.9, -0.05..0.05: 22 vs 17.7
+P_in<300                     n 396 x0 -0.031 [-0.041 -0.031] (ratio 0.93) false 0.055 gain 27.0 | below -0.05: 6 vs 60.7, -0.05..0.05: 22 vs 17.7
+P_in<300, e_out error<0.03   n 346 x0 -0.033 [-0.043 -0.033] (ratio 0.93) false 0.064 gain 23.0 | below -0.05: 4 vs 50.3, -0.05..0.05: 20 vs 15.4
+P_in 60-300                  n 109 x0 -0.045 [-0.135 -0.115] (ratio 0.90) false 0.145 gain 15.4 | below -0.05: 4 vs 16.2, -0.05..0.05: 18 vs 11.9
+P_in<60                      n 287 x0 0.041 [0.031 0.051] (ratio 1.10) false 0.049 gain 16.1 | below -0.05: 2 vs 22.5, -0.05..0.05: 4 vs 8.8
+no backwards star            n 398 x0 -0.031 [-0.041 -0.031] (ratio 0.93) false 0.035 gain 31.2 | below -0.05: 5 vs 62.5, -0.05..0.05: 22 vs 17.8
+strict but not gold (P_out<3300): n 254 below -0.05: 7 -0.05..0.05 12  0.05..0.3 67

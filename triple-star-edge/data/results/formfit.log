@@ -1,0 +1,28 @@
+n 399
+MA01 -lnL 170.6 x0 -0.030 false 0.055 gain over smooth fall 27.4
+V22 -lnL 165.7 x0 0.082 false 0.086 gain over smooth fall 22.7
+EK95 -lnL 166.2 x0 0.060 false 0.083 gain over smooth fall 19.7
+own law (1-e)^-0.0 -lnL 220.9  C=7.04 false 0.163
+own law (1-e)^-0.6 -lnL 200.6  C=5.41 false 0.029
+own law (1-e)^-1.0 -lnL 188.6  C=5.22 false 0.024
+own law (1-e)^-1.4 -lnL 182.2  C=4.86 false 0.023
+own law (1-e)^-1.8 -lnL 177.0  C=5.14 false 0.099
+own law (1-e)^-2.2 -lnL 169.8  C=4.57 false 0.055
+own law (1-e)^-2.6 -lnL 173.9  C=4.08 false 0.051
+own law (1-e)^-3.0 -lnL 188.4  C=3.72 false 0.116
+own law (1-e)^-3.5 -lnL 203.4  C=3.17 false 0.139
+own law (1-e)^-4.0 -lnL 225.1  C=2.63 false 0.171
+bootstrap x0 MA01 -0.025 +- 0.018  [-0.040 -0.010]
+half P_in low (median 30): x0 0.035 false 0.044
+half P_in high (median 30): x0 -0.118 false 0.000
+half signal low (median 16.8): x0 0.008 false 0.045
+half signal high (median 16.8): x0 -0.045 false 0.062
+half P_out low (median 1.14e+03): x0 -0.030 false 0.068
+half P_out high (median 1.14e+03): x0 -0.038 false 0.039
+half parallax low (median 6.32): x0 -0.017 false 0.065
+half parallax high (median 6.32): x0 -0.046 false 0.039
+control cut at None found x0 [-0.28   0.233 -1.137 -0.255 -0.155 -0.147] gain [ 0.9  0.4  0.7  1.4 -0.3  2.5]
+control cut at -0.15 found x0 [-0.145 -0.142 -0.159 -0.169 -0.16  -0.155] gain [15.4 25.1 20.2 15.6 16.9 19.6]
+control cut at 0.0 found x0 [ 0.021  0.025  0.015  0.004  0.018 -0.005] gain [20.6 19.6 24.  32.4 43.8 26.5]
+control cut at 0.15 found x0 [0.144 0.145 0.141 0.124 0.153 0.16 ] gain [22.1 24.8 31.2 16.3 21.2 22.5]
+RESULT done

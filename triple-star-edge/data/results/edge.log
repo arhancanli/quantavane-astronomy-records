@@ -1,0 +1,24 @@
+== 8 sig strict n 450
+  ma     gain 125.9  par [ 0.032 -1.113 -6.403] width 0.077 false 0.002
+  v22    gain 129.6  par [  0.166  -0.961 -12.517] width 0.109 false 0.000
+  ek     gain 122.2  par [  0.197  -0.848 -12.363] width 0.142 false 0.000
+  const  gain 81.6  par [  1.023  -0.811 -12.338] width 0.155 false 0.000
+  freq   gain 19.6  par [ -2.071  -0.85  -19.102] width 0.141 false 0.000
+  gen    gain 128.1  par [ 0.692 -1.172 -6.22   0.     2.298] width 0.067 false 0.002
+  gen2   gain 130.6  par [ 0.682 -1.12  -6.198  0.     2.111  0.728] width 0.076 false 0.002
+== 5 sig strict n 551
+  ma     gain 152.8  par [ 0.029 -1.157 -6.508] width 0.070 false 0.001
+  v22    gain 156.5  par [  0.14   -1.027 -12.377] width 0.094 false 0.000
+  ek     gain 146.0  par [  0.16   -0.893 -12.24 ] width 0.128 false 0.000
+  const  gain 92.5  par [  1.007  -0.833 -12.349] width 0.147 false 0.000
+  freq   gain 21.5  par [ -2.07   -0.843 -19.768] width 0.143 false 0.000
+  gen    gain 155.7  par [ 0.697 -1.209 -6.578  0.     2.236] width 0.062 false 0.001
+  gen2   gain 158.6  par [ 0.682 -1.204 -6.413  0.     2.079  0.559] width 0.062 false 0.002
+== 8 sig all, no strict flag n 580
+  ma     gain 168.2  par [ 0.029 -1.052 -5.955] width 0.089 false 0.003
+  v22    gain 171.2  par [ 0.171 -0.929 -6.518] width 0.118 false 0.001
+  ek     gain 157.3  par [ 0.216 -0.801 -6.711] width 0.158 false 0.001
+  const  gain 101.2  par [ 1.03  -0.762 -5.546] width 0.173 false 0.004
+  freq   gain 20.7  par [-2.153 -0.664 -6.225] width 0.217 false 0.002
+  gen    gain 176.1  par [ 0.652 -1.174 -5.857  0.     2.475] width 0.067 false 0.003
+  gen2   gain 178.0  par [ 0.647 -1.129 -5.956  0.     2.37   0.487] width 0.074 false 0.003

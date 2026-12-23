@@ -1,0 +1,14 @@
+8 sig strict n 450 ma -0.006 (-lnL 178.5, false 0.007) v22 0.097 (-lnL 176.6, false 0.009) ek 0.056 (-lnL 195.2, false 0.011)
+5 sig strict n 551 ma -0.002 (-lnL 239.2, false 0.006) v22 0.092 (-lnL 235.2, false 0.006) ek 0.038 (-lnL 260.2, false 0.009)
+8 sig strict Po<1500 n 264 ma -0.010 (-lnL 75.7, false 0.010) v22 0.085 (-lnL 76.5, false 0.011) ek 0.041 (-lnL 87.0, false 0.017)
+ck2_edge2.py:14: RuntimeWarning: overflow encountered in exp
+  return best.x[0],best.fun,1/(1+np.exp(-best.x[1]))
+8 sig strict Pi>30 n 234 ma -0.048 (-lnL -39.5, false 0.000) v22 0.073 (-lnL -38.6, false 0.000) ek 0.023 (-lnL -25.2, false 0.000)
+8 sig strict Pi<30 n 216 ma 0.048 (-lnL 16.9, false 0.033) v22 0.126 (-lnL 14.3, false 0.000) ek 0.262 (-lnL 12.7, false 0.220)
+8 sig all quality n 580 ma -0.032 (-lnL 259.3, false 0.007) v22 0.083 (-lnL 259.5, false 0.009) ek 0.040 (-lnL 287.6, false 0.017)
+tilt<40 possible n 379 ma -0.015 (-lnL 119.2, false 0.000) v22 0.095 (-lnL 118.4, false 0.003) ek 0.049 (-lnL 136.8, false 0.004)
+  eo 0.0-0.1 n 46 MA01 -0.100 V22 -0.014
+  eo 0.1-0.2 n 116 MA01 -0.022 V22 0.074
+  eo 0.2-0.3 n 129 MA01 -0.010 V22 0.106
+  eo 0.3-0.5 n 122 MA01 0.017 V22 0.101
+  eo 0.5-0.9 n 37 MA01 0.069 V22 0.192

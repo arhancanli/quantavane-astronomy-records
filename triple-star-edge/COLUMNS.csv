@@ -1,0 +1,76 @@
+file,column,meaning
+near_edge.csv,source_id,Gaia DR4 source number
+near_edge.csv,G,magnitude in the Gaia G band
+near_edge.csv,distance_pc,"1000 divided by the parallax of the two-orbit solution in mas, in parsec"
+near_edge.csv,strict_flag,1 if strict_sample is true in nss_orbital_alternative_validation_criteria_k2_a0
+near_edge.csv,in_first_sample,1 if the star is among the 399 of the first program
+near_edge.csv,P_in_d,"inner period in days (period or period2 of nss_multiple_orbits, the shorter one)"
+near_edge.csv,P_in_error,its error
+near_edge.csv,P_out_d,outer period in days
+near_edge.csv,P_out_error,its error
+near_edge.csv,e_in,inner eccentricity; 0 where Gaia fitted a circle
+near_edge.csv,e_out,outer eccentricity
+near_edge.csv,e_out_error,its error; 0 where Gaia fitted a circle
+near_edge.csv,period_ratio,outer period divided by inner period
+near_edge.csv,ratio_over_MA01,period ratio divided by the limit of Mardling and Aarseth (2001) for a flat triple that turns one way
+near_edge.csv,ratio_over_MA01_error,error from the errors of the periods and of e_out
+near_edge.csv,ratio_over_V22,the same for the limit of Vynatheya et al. (2022)
+near_edge.csv,tilt_A_deg,"angle between the two orbits for the nodes as listed by Gaia, in degrees"
+near_edge.csv,tilt_B_deg,the same with one node turned by 180 degrees
+near_edge.csv,mass_1,"mass of the primary (m1 of nss_masses; 0.7 where missing), solar masses"
+near_edge.csv,mass_2_dark,"smallest mass of the inner companion (dark body), solar masses"
+near_edge.csv,mass_3_dark,"smallest mass of the outer body (dark body), solar masses"
+near_edge.csv,hill_ratio,hill_ratio of Gaia's validation table
+near_edge.csv,inner_velocity_factor,height of the inner velocity curve in the Gaia velocities; +1 or -1 expected for a true orbit with one light source
+near_edge.csv,inner_velocity_factor_error,its error
+near_edge.csv,velocity_visits,number of velocities used
+near_edge.csv,velocity_tilt,"tilt chosen by the velocities, empty where they cannot choose"
+near_edge.csv,kept_first_tilt_A,"surviving runs / all runs for tilt A, first program, 10000 to 20000 outer orbits"
+near_edge.csv,kept_first_tilt_B,the same for tilt B
+near_edge.csv,kept_second_tilt_A,"the same for tilt A, second program, 10000 outer orbits (30000 for 5631957531114701056)"
+near_edge.csv,kept_second_tilt_B,the same for tilt B
+near_edge.csv,note,remark
+edge_sample.csv,source_id,Gaia DR4 source number
+edge_sample.csv,strict_flag,1 if strict_sample is true
+edge_sample.csv,in_first_sample,1 if the star is among the 399 of the first program
+edge_sample.csv,P_in_d,inner period in days
+edge_sample.csv,P_out_d,outer period in days
+edge_sample.csv,e_in,inner eccentricity
+edge_sample.csv,e_out,outer eccentricity
+edge_sample.csv,e_out_error,its error
+edge_sample.csv,period_ratio,outer period divided by inner period
+edge_sample.csv,mass_ratio_out,mass of the outer body divided by the mass of the pair (dark companions)
+edge_sample.csv,log10_ratio_over_MA01,log10 of the period ratio divided by the limit of 2001
+edge_sample.csv,log10_error,its error
+edge_sample.csv,log10_ratio_over_V22,the same for the limit of 2022
+edge_sample.csv,tilt_A_deg,"tilt for the nodes as listed, degrees"
+edge_sample.csv,tilt_B_deg,tilt with one node turned by 180 degrees
+impossible_solutions.csv,source_id,Gaia DR4 source number
+impossible_solutions.csv,type,solution_type in nss_multiple_orbits
+impossible_solutions.csv,group,"the same with the quality: strict flag for positions, height of the second velocity curve divided by its error (K2/err) for velocities"
+impossible_solutions.csv,Pin,shorter period in days
+impossible_solutions.csv,Pout,longer period in days
+impossible_solutions.csv,eout,eccentricity of the longer orbit
+impossible_solutions.csv,x_low,"log10 of the period ratio divided by the lowest limit of three formulas over all tilts, lower end (2.5 per cent)"
+impossible_solutions.csv,x,"the same, middle"
+impossible_solutions.csv,x_high,"the same, upper end (97.5 per cent); below 0 for every row"
+predicted_velocities.csv,date_0h_UT,"date, 0h UT"
+predicted_velocities.csv,jd,Julian date
+predicted_velocities.csv,v_tilt172_kms,"velocity of the brightest star against the centre of mass if the tilt is 172 degrees, three-body motion, km/s"
+predicted_velocities.csv,error_tilt172,its error
+predicted_velocities.csv,v_tilt116_kms,the same if the tilt is 116 degrees
+predicted_velocities.csv,error_tilt116,its error; large around 1 March because the time of the closest approach is uncertain
+predicted_velocities.csv,v_two_separate_ellipses_tilt172,"the same without mutual pull, tilt 172"
+predicted_velocities.csv,v_two_separate_ellipses_tilt116,"the same without mutual pull, tilt 116"
+predicted_velocities.csv,hours_LaSilla_above30,"hours per night with the Sun below -15 degrees and the star above 30 degrees, La Silla"
+predicted_velocities.csv,hours_LaPalma_above20,"the same for La Palma, above 20 degrees"
+predicted_velocities.csv,hours_LaPalma_above25,"the same for La Palma, above 25 degrees"
+integrations_flat.csv,ratio_over_MA01,period ratio at the start divided by the limit of 2001
+integrations_flat.csv,e_out,outer eccentricity at the start
+integrations_flat.csv,e_in,inner eccentricity at the start
+integrations_flat.csv,mass_ratio_outer,mass of the third body divided by that of the pair
+integrations_flat.csv,mass_ratio_inner,mass ratio of the pair
+integrations_flat.csv,end,how the run ended
+integrations_flat.csv,life_outer_orbits,length of the run in outer orbits
+integrations_flat.csv,first_10percent_change_outer_orbits,first time that one axis was off by more than 10 per cent; empty if never
+integrations_flat.csv,energy_error,largest relative error of the energy

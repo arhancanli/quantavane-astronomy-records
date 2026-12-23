@@ -1,0 +1,27 @@
+5-sigma stars with x<-0.03: strict 13 not strict 27
+reason of rejection (F frequency rule, p parallax error, z BIC, ? visits or covariance): Counter({'?': 8, 'z': 4, 'pz': 4, 'Fp': 3, 'F': 3, 'Fz': 2, 'p': 2, 'Fpz': 1})
+all 5 sigma, x>0.05 rejected by strict: 0.21 by the frequency rule: 0.00
+x<-0.03 rejected by strict: 0.68 by the frequency rule: 0.23
+not strict, x<-0.03, not by the frequency rule:
+2187174441516150016 P 90.2 114.1 eo 0.715+-0.096 ei 0.31+-0.13 x -1.699 sig 11 7 J 59 143 G 13.9 ruwe nan eplx 0.009 dbic1 10 h3 1.8e-09 why z
+3426973440773502848 P 25.2 74.1 eo 0.686+-0.037 ei 0.26+-0.12 x -1.259 sig 9 44 J 130 49 G 11.7 ruwe nan eplx 0.015 dbic1 nan h3 nan why z
+5442305175625553664 P 47.5 1552.5 eo 0.908+-0.069 ei 0.00+-0.00 x -1.195 sig 9 8 J 71 95 G 11.2 ruwe nan eplx 0.049 dbic1 nan h3 nan why pz
+5423968512829486208 P 90.8 713.2 eo 0.731+-0.012 ei 0.52+-0.18 x -0.952 sig 6 60 J 115 63 G 12.7 ruwe nan eplx 0.008 dbic1 4 h3 3.1e-07 why z
+5387214901427237760 P 42.1 77.3 eo 0.424+-0.144 ei 0.59+-0.18 x -0.943 sig 8 6 J 24 143 G 14.1 ruwe nan eplx 0.082 dbic1 12 h3 3.7e-05 why pz
+4820843096019379456 P 90.5 821.0 eo 0.428+-0.056 ei 0.59+-0.18 x -0.248 sig 6 21 J 129 84 G 16.0 ruwe nan eplx 0.051 dbic1 4 h3 1.5e-06 why pz
+2261871103975030528 P 91.8 763.4 eo 0.380+-0.019 ei 0.84+-0.08 x -0.217 sig 6 64 J 55 131 G 11.7 ruwe nan eplx 0.034 dbic1 12 h3 4.3e-06 why z
+5290612531367373056 P 90.1 558.8 eo 0.284+-0.100 ei 0.36+-0.13 x -0.213 sig 11 20 J 85 107 G 13.6 ruwe nan eplx 0.059 dbic1 2 h3 2.4e-06 why pz
+2812658908307694976 P 14.0 135.9 eo 0.368+-0.031 ei 0.33+-0.17 x -0.138 sig 9 28 J 33 74 G 12.2 ruwe nan eplx 0.011 dbic1 69 h3 1.8e-07 why ?
+1989256644804368640 P 53.0 265.8 eo 0.136+-0.026 ei 0.00+-0.00 x -0.127 sig 28 70 J 5 124 G 13.7 ruwe nan eplx 0.013 dbic1 221 h3 1.3e-06 why ?
+1765414975235338240 P 87.0 1618.5 eo 0.516+-0.121 ei 0.47+-0.21 x -0.080 sig 6 12 J 19 105 G 16.0 ruwe nan eplx 0.043 dbic1 25 h3 2.4e-05 why p
+1333393663859986944 P 288.6 1191.6 eo 0.000+-0.000 ei 0.31+-0.15 x -0.065 sig 22 56 J 5 62 G 13.5 ruwe nan eplx 0.010 dbic1 223 h3 1.7e-08 why ?
+6369481893479499776 P 15.4 128.4 eo 0.270+-0.042 ei 0.00+-10000000000.00 x -0.062 sig 14 38 J 17 83 G 8.3 ruwe nan eplx 0.011 dbic1 113 h3 2.7e-07 why ?
+2833475171682902528 P 350.2 1941.2 eo 0.095+-0.005 ei 0.07+-0.04 x -0.048 sig 25 200 J 1 153 G 12.4 ruwe nan eplx 0.049 dbic1 213 h3 1.8e-07 why p
+4558103660009905792 P 267.3 1963.7 eo 0.204+-0.048 ei 0.00+-10000000000.00 x -0.046 sig 14 20 J 15 62 G 14.1 ruwe nan eplx 0.015 dbic1 87 h3 1.0e-06 why ?
+661313023854578560 P 16.2 156.6 eo 0.301+-0.026 ei 0.16+-0.12 x -0.045 sig 18 35 J 4 63 G 12.3 ruwe nan eplx 0.012 dbic1 94 h3 1.4e-06 why ?
+6224937792798662784 P 395.8 1929.6 eo 0.042+-0.013 ei 0.00+-0.03 x -0.045 sig 39 120 J 76 12 G 13.8 ruwe nan eplx 0.036 dbic1 235 h3 3.7e-07 why ?
+1290885032501064192 P 138.4 1327.6 eo 0.294+-0.004 ei 0.00+-0.00 x -0.038 sig 76 370 J 1 106 G 10.4 ruwe nan eplx 0.007 dbic1 366 h3 1.1e-07 why ?
+strict 8 sigma n 450 : stars whose own wall lies within the frequency rule (rule > 0.8 wall): 13 | Po>1500: 186
+random pairs per 1 sample below 0.89 wall: all 72.6, passing the frequency rule 72.0 ; seen 7
+e_out swapped among 8 stars of like ratio, all n 450 : below -0.05 dex seen 7 expected 13.1 (min of 2000: 5)
+e_out swapped among 8 stars of like ratio, P_out<1500 (frequency rule harmless) n 264 : below -0.05 dex seen 4 expected 8.5 (min of 2000: 2)

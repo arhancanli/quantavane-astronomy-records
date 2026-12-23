@@ -1,0 +1,13 @@
+transits 103 median err 0.033 span -972.0 926.0
+published [149.09, 1077.656, 0.337, 0.257, 0.264, 3.437, 34.377, 148.403, 100.821, 90.968, 187.455, 187.531, -56.144, -146.585, 5.487]
+no orbit: jit 1.888
+first period 1123.6
+one orbit: jit 0.129 chi2 103 [(np.float64(1083.7129140991854), np.float64(0.2795078654930878), np.float64(3.3633923158100685), np.float64(151.19175354562276), np.float64(86.69321708005964), np.float64(180.40517539970944))]
+second-orbit peaks (period, gain): [(np.float64(149.0), np.float64(82.9)), (np.float64(67.8), np.float64(48.7)), (np.float64(8.7), np.float64(44.6)), (np.float64(58.7), np.float64(40.3)), (np.float64(6.0), np.float64(33.5)), (np.float64(10.7), np.float64(32.7)), (np.float64(26.4), np.float64(32.6)), (np.float64(3.2), np.float64(32.2))]
+two orbits: jit 0.003 chi2 68 n 103 lnL gain over one 154.6
+plx 5.493 [[1077.808, 0.259, 3.434, 148.743, 91.333, 187.444], [149.062, 0.303, 0.255, 32.957, 101.91, 184.319]]
+  rival 68.0 e 0.97 lnL below best 19.3
+  rival 8.7 e 0.22 lnL below best 22.9
+  rival 58.8 e 0.89 lnL below best 25.0
+  rival 10.7 e 0.95 lnL below best 26.1
+  rival 6.0 e 0.93 lnL below best 26.8
