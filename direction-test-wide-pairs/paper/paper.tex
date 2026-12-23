@@ -1,0 +1,228 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}\usepackage{newtxtext,newtxmath}\usepackage[margin=2.1cm]{geometry}\usepackage{graphicx,booktabs,natbib,xcolor,microtype}
+\usepackage[colorlinks,allcolors=blue!50!black]{hyperref}
+\bibpunct{(}{)}{;}{a}{}{,}
+\setlength{\parskip}{2pt}
+\input{numbers.tex}
+\makeatletter\newcommand{\rawinput}[1]{\@@input #1 }\makeatother
+\newcommand{\nn}[1]{\csname n:#1\endcsname}
+\title{\bfseries Does the motion of wide star pairs depend on the direction of the Milky Way's pull? A test of one form of MOND with Gaia DR4}
+\author{Arhan Canli\\[2pt]\normalsize Quantavane, Dubai, United Arab Emirates\\\normalsize\href{mailto:arhan@quantavane.com}{arhan@quantavane.com}}
+\date{23 December 2026. Preprint, not peer reviewed.}
+\begin{document}
+\maketitle
+\begin{abstract}\noindent
+In MOND theories that change the law of gravity, the Milky Way's own pull changes the force between the two stars of a wide pair, and it does so differently along and across the direction of that pull. Newton's law predicts nothing of the kind. The mass of the stars, hidden third stars and the shapes of the orbits are the main worries in other tests of gravity with wide pairs. None of them knows where the Galactic centre is, so they can weaken such a direction effect but hardly imitate it. We looked for it in \nn{N} pairs with separations of mostly \nn{loS} to \nn{hiS} AU and motions from Gaia DR4. We give the result as an amplitude $A$, with $A=0$ for Newton and $A=1$ for QUMOND, a common form of MOND, with the external field at the Sun. The rule was fixed, and amended three times, before the result was opened. Afterwards an internal check found an error in our orbit simulation, which we have repaired; the data and the estimator were not changed. The result is $A=\nn{MNb}$, and \nn{MPb} if a second effect, tied to the Galactic pole, is fitted at the same time. That is \nn{MNbQ} and \nn{MPbQ} standard errors from QUMOND and \nn{MNbN} and \nn{MPbN} from Newton; over the choices we think fair the distance from QUMOND runs from \nn{FNlo} to \nn{FPhi}. So the direction effect of QUMOND is disfavoured but not excluded, and Newton's law fits. The case is not a strong one: neither of our two channels, the speed and the direction of the relative velocity, decides alone; the plain speeds lean a little towards QUMOND; and the northern and southern halves of the sky do not agree well. The test does not reach MOND theories in which the external field acts differently or not at all, it rests on one catalogue of pairs, and nobody outside has checked it.
+\end{abstract}
+
+\section{The question}
+Galaxies rotate faster than their visible matter allows if gravity follows Newton. Dark matter is the usual answer. Modified Newtonian dynamics (MOND) is another: gravity itself changes when the acceleration falls below $a_0\simeq1.2\times10^{-10}$ m\,s$^{-2}$ \citep{Milgrom1983}. Two stars of one solar mass together that are more than about 7000 AU apart pull on each other with less than this. Such pairs contain no dark matter worth speaking of, so they are a clean place to look.
+
+The usual test asks whether wide pairs move too fast. The answers disagree \citep{Chae2023,Banik2024}, and the first results from Gaia DR4 differ in how sure they are (for example \citealt{Bayraktar2026}, consistent with Newton but formally inconclusive, and \citealt{Olivier2026}, undecided). The expected excess is small, and it can be hidden or imitated by wrong masses, by a third star too close to be seen, or by an unusual mix of orbit shapes.
+
+There is a second, more specific prediction. In the MOND theories that change the law of gravity (and not the law of inertia), the pull of the Milky Way does not cancel out inside a pair, as it does for Newton. This is the external field effect \citep{BekensteinMilgrom1984,BanikZhao2018}. It weakens the extra force, and it leaves the force different along and across the direction to the Galactic centre. Newton's law, and general relativity, have no such direction. The nuisances named above have none either. They can dilute the effect but they do not point anywhere.
+
+We ask one question: how large is this dependence on direction in the real pairs, in units of the QUMOND prediction?
+
+\subsection{Earlier work}
+The idea of testing the direction is not ours. \citet{Margetts2026} compared the speed with the direction for 1119 pairs from DR4 at 10 to 30 thousand AU. They found $-0.038\pm0.026$ for a predicted $+0.031$, and called it inconclusive because one of their controls failed. \citet{Albon2026} used 49\,750 pairs, 11\,443 of them at 9.4 to 50 thousand AU, and found a difference of $+0.063$ (95\% interval $-0.003$ to $+0.129$) where his record gives $+0.09$ for QUMOND: also inconclusive, and leaning towards QUMOND. We come back to it in Section~\ref{sec:albon}. \citet{Bakr2026} tested a prediction of his own model with 16\,657 pairs and DR3 motions and found equal velocities along and across, $0.996\pm0.035$. \citet{Suarez2026} added a small direction test to a study of excess speeds in 7853 pairs with DR3 motions and saw no difference ($-0.014$ in the scaled speed, 0.21 standard errors); we quote his record and have not read his files.
+
+\citet{Quatela2026} introduced the direction of the relative velocity as a test and showed, with the virial theorem, how it is tied to the directions of the separations. For 7345 pairs she finds $0.961\pm0.031$, $1.4$ standard errors below her Newtonian relation. Our second channel is her idea. \citet{Dindar2026a,Dindar2026b} looked at the positions alone in much larger samples. He finds no excess of pairs that point to the centre, far below the MOND prediction for pairs born with random directions, but he does find that the widest pairs avoid the direction of the Galactic pole. Both facts matter below.
+
+What is new here is the size of the sample with velocities, the use of speed and velocity direction together, and a blind estimate of the power before the result was opened.
+
+\section{What QUMOND predicts}\label{sec:theory}
+QUMOND \citep{Milgrom2010} computes the real field from the Newtonian one, $\boldsymbol g_{\rm N}$:
+\begin{equation}
+\nabla\cdot\boldsymbol g=\nabla\cdot\left[\nu\!\left(\frac{|\boldsymbol g_{\rm N}|}{a_0}\right)\boldsymbol g_{\rm N}\right],\qquad \nu(y)=\frac{1}{1-e^{-\sqrt y}} .
+\end{equation}
+The function $\nu$ is the one that describes the rotation of galaxies \citep{McGaugh2016}; we also used the older ``simple'' one. $\boldsymbol g_{\rm N}$ holds the pair and the Milky Way. For the Milky Way we take a field of $2.15\times10^{-10}$ m\,s$^{-2}=1.79\,a_0$ at the Sun, towards the centre, tilted a little by the pull of the disc.
+
+The natural length is $r_{\rm M}=\sqrt{GM/a_0}$, about 8400 AU for a pair of the median mass in our sample, 1.4 solar masses. We write $u=s/r_{\rm M}$ for a projected separation $s$. Far outside $r_{\rm M}$ the force falls as $1/r^2$ again, but with a different strength in each direction: 1.51 times Newton along the field and 1.30 times across it. Close to $r_{\rm M}$ the difference is smaller and changes sign between $u=1$ and 2; far inside, the law is Newton's.
+
+What we see is a snapshot of many orbits in projection. Let $\beta$ be the angle between the line of sight and the field, $\phi$ the angle on the sky between the separation and the projected field, and $\chi$ the same angle for the relative velocity. We use two numbers for each pair:
+\begin{itemize}\setlength{\itemsep}{0pt}
+\item the \emph{speed} $x=\ln(v/v_{\rm N})$, where $v$ is the relative velocity on the sky and $v_{\rm N}=\sqrt{GM/s}$. QUMOND predicts a shift
+\begin{equation}
+\Delta x = A\,d(u)\,\sin^2\!\beta\,(\cos^2\phi-\tfrac12)\,;
+\end{equation}
+\item the \emph{direction of the velocity}. The mean of $\cos2\chi-c\cos2\phi$ is $A\,e(u)\sin^2\!\beta$, where $c$ is the mean of $\cos2(\chi-\phi)$ in pairs of the same kind. Newton gives zero for any arrangement of the pairs on the sky.
+\end{itemize}
+The functions $d(u)$ and $e(u)$ come from a simulation of orbits (Section~\ref{sec:sim}). They are small: at $u=2.3$ the speed along the field differs from the speed across it by about 7\%.
+
+\section{Data}
+The pairs come from the catalogue of \citet{ElBadry2021}, which was built from Gaia EDR3. We took pairs of two main-sequence stars, both brighter than $G=18$, with parallaxes above 1.4 mas and a chance-alignment probability $R<0.1$. All positions, motions, parallaxes and radial velocities were then taken from Gaia DR4 \citep{GaiaDR4}, released on 2 December 2026.
+
+From \nn{fUse} pairs with $u>0.5$ whose expected errors are small enough, \nn{fBoth} have both stars under the same number in DR4. We kept a pair if both stars have RUWE below 1.4 (\nn{fRuwe} left), if neither is in the DR4 table of non-single stars (\nn{fNss}), if at most 2\% of the scans show a second peak (\nn{fIpd}), if the two parallaxes agree within four standard errors (\nn{fPlx}), if the error of the relative velocity is below $0.4\,v_{\rm N}$, and if $0.05<v/v_{\rm N}<2$. This gives the \nn{N} pairs of the test. Their median separation is \nn{medS} AU and their median distance \nn{medD} pc; \nn{nT} have $u>1.4$ and \nn{nTh} have $u>3$.
+
+The relative velocity is formed from the two velocity vectors in space, with the radial velocity where DR4 has one, so that the change of viewing angle across a wide pair is included. Masses follow from the absolute magnitude along the main sequence. Gaia's error of a relative motion is an ellipse, not a circle, and an ellipse could fake a preferred direction. We therefore add random noise along its short axis until it is round. This needs one random draw; the draw of the frozen analysis is kept here, and Section~\ref{sec:range} shows what other draws give.
+
+\section{The rule and how it was changed}\label{sec:rule}
+The question, cuts, statistic, controls, pass marks and allowed words were written down on 23 December 2026, before any DR4 velocity of a wide pair was computed. The file is part of the release, unchanged (SHA-256 \texttt{314a65b8\,\ldots}). It was not lodged with a third party, so for the order of events the reader has only our word.
+
+\textbf{Statistic.} In cells of separation and measurement error, the distribution of $x$ among the pairs themselves gives the weight function that is most sensitive to a small shift; this is regressed on the predicted pattern. The velocity direction uses plain least squares. In both channels the same pattern about the Galactic pole is fitted along with it, because the tide of the Galactic disc could make one. Errors come from turning each pair on the sky by a random angle, separation and velocity together, 2000 times. This keeps every star, companion and error as it is.
+
+\textbf{Calibration.} Hidden companions and errors dilute the effect. We made artificial skies with the real positions and errors, speeds and angles from the simulated orbits, 25\% hidden companions and 0.5\% chance pairs, and measured what the estimator returns for $A=1$ (400 skies for each of the main cases, 200 for the others). Each result is divided by this factor. The two channels are then averaged with weights $1/\sigma^2$.
+
+\textbf{Three amendments}, all before the opening:
+\begin{enumerate}\setlength{\itemsep}{0pt}
+\item Blind artificial skies showed that the first design could separate the two theories by only 2.4 standard errors, less than the 2.5 we had asked for. The limit on the velocity error was raised from 0.2 to $0.4\,v_{\rm N}$, and the velocity direction was added as second channel. No result on direction, wide or close, had been seen.
+\item The first Newtonian skies gave $+0.11\pm0.04$ in the second channel, not zero. The cause was noise in a finite simulation. With the exact symmetry of Newton's law put in, they gave zero. The calibration factors were then fixed.
+\item The first control had only 3479 close pairs, because the DR4 table of non-single stars lists most pairs closer than 1000 AU as such. For the close pairs only, this cut was dropped.
+\end{enumerate}
+
+\textbf{Blinding.} The amplitude for the true direction was written to a file, unread, with its SHA-256 (\texttt{1381aba4\,\ldots}). It was opened after the controls had passed. The sealed numbers belong to the first version of the simulation. They are the lines ``before the repair'' in Table~\ref{tab:main}.
+
+\section{The simulation and its repair}\label{sec:sim}
+\subsection{The error}
+Our first program followed the orbits with a leapfrog whose step changed with the distance as $r^{1.5}$. Such a step is not symmetric in time. For Newton's law it changed the energy of orbits with eccentricities above 0.9 by 29\% (median) during a run, and by 7\% between 0.8 and 0.9. These narrow orbits shrank although nothing pulled on them, and the mix of orbit shapes drifted. A second program, written separately to check the first one after the opening, found this. It mattered most for the velocity direction of the widest pairs, where the predicted effect was more than two times too large (Fig.~\ref{fig:tmpl}).
+
+\textbf{The repair was made after the result was known.} We changed the simulation and what follows from it, that is $d(u)$, $e(u)$ and the calibration factors. We did not change the pairs, the cuts, the statistic or the definition of the channels.
+
+\subsection{The new integration}
+The new program uses a regularised leapfrog (the logarithmic Hamiltonian of \citealt{Mikkola1999} and \citealt{Preto1999}) with the Newtonian part and the MOND part of the force treated apart. Steps are symmetric in time, and for Newton's law each step stays on the exact ellipse, for any eccentricity. For 8192 orbits with eccentricities up to 0.985, followed for 200 revolutions, the largest relative change is $3\times10^{-12}$ in energy and $2\times10^{-13}$ in angular momentum. In QUMOND, where the pull of the Galaxy can turn a round orbit into a very narrow one and back, the energy error at the sampled moments is 0.03\% (median) and below 0.3\% for 95\% of the orbits with 60 steps per revolution. It falls by a factor of four when the step is halved, as it should, and the template then stays the same within its noise.
+
+The first guesses of the orbits are as before: semi-major axes from 0.07 to 14 $r_{\rm M}$ with $dN/d\ln a\propto a^{-0.6}$, eccentricities with $f(e)=2e$, random directions, and speeds raised at birth to match the stronger pull. \nn{runs} runs of 32\,768 orbits were made, each orbit followed for 150 revolutions and sampled after the first 60.
+
+\begin{figure}[t]\centering\includegraphics[width=.86\textwidth]{fig_template.pdf}
+\caption{The predicted size of the direction effect as a function of separation. Left: speed. Right: direction of the velocity. The grey dashed line is the first version with the energy error, the red line the repaired one used here. Points are the same quantities in wide bins with a slightly different definition, from the repaired program (red) and from the second program, which has its own solution for the field and its own integrator (open squares). In the last bin the second program lies lower because its orbits reach out to 60\,$r_{\rm M}$ and ours only to 14 (see text). The blue dotted line uses the full force between two bodies of equal mass.}\label{fig:tmpl}\end{figure}
+
+\begin{table}[t]\centering\small
+\caption{The template before and after the repair, in the frozen definition.}\label{tab:tmpl}
+\begin{tabular}{lccccc}\toprule
+$u=s/r_{\rm M}$ & 1.0 & 1.6 & 2.3 & 4.4 & 9.0\\\midrule
+speed $d$, before & \nn{doa} & \nn{dob} & \nn{doc} & \nn{dod} & \nn{doe}\\
+speed $d$, after & \nn{dna} & \nn{dnb} & \nn{dnc} & \nn{dnd} & \nn{dne}\\
+velocity direction $e$, before & \nn{eoa} & \nn{eob} & \nn{eoc} & \nn{eod} & \nn{eoe}\\
+velocity direction $e$, after & \nn{ena} & \nn{enb} & \nn{enc} & \nn{end} & \nn{ene}\\\bottomrule
+\end{tabular}\end{table}
+
+\subsection{Against the second program}
+The second program was written without reading the first. It has its own solution for the field, another choice of integrator, and its own statistic. For the comparison both used the same recipe for the births; we gave our program the range of semi-major axes of the second, up to 60\,$r_{\rm M}$, and gave the second program \nn{secRuns} new runs to lower its noise. Over the five bins above $u=0.8$ the ratio of our template to the other is \nn{rtd} for the speed and \nn{rte} for the velocity direction. So the two agree within 10\%. Taken bin by bin, the first two of the five bins, at $u=1.0$ and 1.6, are 13 to 22\% lower in ours. The reason is known. The field of one star is not the same in front of it and behind it. The second program keeps this uneven part; between two equal stars it cancels, and we leave it out. When we put it in, the ratios in these two bins become 0.99 and 1.00 for the speed, and $1.31\pm0.22$ and $1.01\pm0.11$ for the velocity direction.
+
+\subsection{Two bodies instead of one}
+The template treats one star as a light body in the field of the other, which holds all the mass. MOND is not linear, so this is not exact. We therefore computed the full QUMOND force between two stars of equal mass, and of masses 2:1, for 26 separations and six to twelve angles, by integrating the source term of equation (1) in space. The halo of each star alone, which cannot push its own star, was taken out analytically. Checks: the forces on the two stars balance to 0.1\%, the force has no curl, and for a very light second star the one-body solution comes back, slowly, as the square root of its mass. The pull is 5\% weaker than in the one-body field up to $u=1$, at most 2.4\% weaker at $u=2$, and equal to it within 1\% beyond 3. What counts for this test is the difference between the pull along and across the field. At $u=2$ it is 0.085 of the Newtonian pull instead of 0.058, at $u=3$ 0.143 instead of 0.132, and from $u=5$ on it is the same to 2\%. So the one-body template is slightly too small in the transition, not too large. With orbits followed in the two-body force of equal masses the calibration factors become \nn{Wcal} and \nn{Wcald}, and the result \nn{WNb} without and \nn{WPb} with the pole term, \nn{WNbQ} and \nn{WPbQ} standard errors from QUMOND. \citet{Quatela2026} did the same calculation before us, and also found that it leaves the conclusions of her test as they are.
+
+\section{Result}\label{sec:result}
+Table~\ref{tab:main} and Figures~\ref{fig:data} and \ref{fig:sum} give the result. The calibration factors after the repair are \nn{calS} for the speed and \nn{calD} for the velocity direction (\nn{calSp} and \nn{calDp} with the pole term free; before the repair 0.66 and 0.73).
+
+\begin{table}[t]\centering\small
+\caption{Amplitude $A$ of the direction effect (0 for Newton, 1 for QUMOND), for thermal births and 25\% hidden companions. In brackets the distance from QUMOND in standard errors.}\label{tab:main}
+\begin{tabular}{llccc}\toprule
+ & & speed & velocity direction & both\\\midrule
+This work, repaired & no pole term & \nn{MNs} (\nn{MNsQ}) & \nn{MNd} (\nn{MNdQ}) & \nn{MNb} (\nn{MNbQ})\\
+ & pole term free & \nn{MPs} (\nn{MPsQ}) & \nn{MPd} (\nn{MPdQ}) & \nn{MPb} (\nn{MPbQ})\\\midrule
+Before the repair & no pole term & \nn{ONs} (\nn{ONsQ}) & \nn{ONd} (\nn{ONdQ}) & \nn{ONb} (\nn{ONbQ})\\
+ & pole term free (sealed) & \nn{OPs} (\nn{OPsQ}) & \nn{OPd} (\nn{OPdQ}) & \nn{OPb} (\nn{OPbQ})\\\midrule
+Mean of 20 noise draws & no pole term & \nn{VNs} (\nn{VNsQ}) & \nn{VNd} (\nn{VNdQ}) & \nn{VNb} (\nn{VNbQ})\\
+ & pole term free & \nn{VPs} (\nn{VPsQ}) & \nn{VPd} (\nn{VPdQ}) & \nn{VPb} (\nn{VPbQ})\\\midrule
+Second program & no pole term & \nn{SNs} (\nn{SNsQ}) & \nn{SNd} (\nn{SNdQ}) & \nn{SNb} (\nn{SNbQ})\\
+ & pole term free & \nn{SPs} (\nn{SPsQ}) & \nn{SPd} (\nn{SPdQ}) & \nn{SPb} (\nn{SPbQ})\\\bottomrule
+\end{tabular}\end{table}
+
+\begin{figure}[t]\centering\includegraphics[width=.92\textwidth]{fig_data.pdf}
+\caption{The measurement for pairs with $u>0.6$, scaled so that QUMOND has size one. Left: speed against the angle between the pair and the projected field. Without the pole term the points lean towards the QUMOND curve, though with a smaller size; the green dotted line shows that a pattern about the Galactic pole describes the same points. Right: the velocity-direction channel in the same bins, where QUMOND predicts one at every angle.}\label{fig:data}\end{figure}
+
+\textbf{The pole term.} Pairs that point to the Galactic pole move more slowly than others: the pole term is \nn{poleS} in the speed channel (\nn{poleSs} standard errors) and \nn{poleD} in the velocity direction. The frozen rule keeps this term free. But it was looked at among about ten other directions, so one term of this size is not unusual, and leaving it out changes the answer. We give both treatments the same weight and quote both. (In the words fixed by the rule, the result with the pole term free would read ``excluded at \nn{MPbQ} standard errors''. We do not use that word, because the other treatment and the scatter described in Section~\ref{sec:range} do not support it.)
+
+\textbf{Neither channel decides alone.} The repair cost the velocity direction much of its power: its error grew from \nn{errOd} to \nn{errMd} of the QUMOND effect. Without the pole term the speeds are \nn{MNsQ} standard errors from QUMOND and \nn{MNsN} from Newton, the velocity direction \nn{MNdQ} and \nn{MNdN}. Over the choices of Section~\ref{sec:range} the distance from QUMOND is \nn{Slo} to \nn{Shi} for the speeds and \nn{Dlo} to \nn{Dhi} for the velocity direction. The result rests on taking both together. In the second program the speeds weigh more (\nn{SNsQ} against \nn{SNdQ}).
+
+\textbf{How well does Newton fit?} For the four numbers together (two channels, two axes) $\chi^2=\nn{chiN}$ for Newton with four degrees of freedom ($p=\nn{pN}$) and \nn{chiQ} for QUMOND ($p=\nn{pQ}$). The difference of \nn{dchi} means that the data favour Newton over QUMOND by about \nn{odds} to 1 if both were equally likely before. This is a preference, not a proof. What misfit there is to Newton comes from the pole term.
+
+\begin{figure}[t]\centering\includegraphics[width=.66\textwidth]{fig_summary.pdf}
+\caption{Summary: the amplitude before and after the repair, from the second program, and for close pairs, where no theory predicts an effect.}\label{fig:sum}\end{figure}
+
+\section{Controls}
+\textbf{Close pairs.} Well inside $r_{\rm M}$ no theory predicts an effect. The main control is a new set of pairs with $0.12<u<0.42$, downloaded only after the opening: 40\,634, of which \nn{NC} pass the last cuts of our first program. In units of the mean effect in the wide sample they give \nn{CNs} (speed) and \nn{CNd} (velocity direction), together \nn{CNb}; with the pole term free, \nn{CPb}. The second program gives $0.00\pm0.22$ for the speed, before calibration.
+
+The original control, 14\,079 pairs at 200 to 1000 AU, had given $+0.80\pm0.50$ for the speed, before calibration and with the pole term free. That passed the rule but leaned to the side of an effect. With the repaired template and after calibration it is \nn{KPs} (\nn{KNs} without the pole term), so the lean is still there in this sample. It does not come back in the second program applied to the same pairs ($+0.1\pm0.4$, before calibration), nor in the new and larger set. We do not know its cause; chance is enough to explain it. All close pairs together give \nn{LNb}, and \nn{LPb} with the pole term free.
+
+\textbf{Other directions.} The same analysis about the three mixed directions of the Galactic axes and about the ecliptic pole, which governs the way Gaia scans the sky, gave values below \nn{nullmax} standard errors in both channels.
+
+\textbf{Artificial Newtonian skies} return \nn{nwS} for the speed and \nn{nwD} for the velocity direction without the pole term, \nn{nwSp} and \nn{nwDp} with it.
+
+\textbf{Sky.} Errors from leaving out one of 40 regions of the sky at a time are about the same as from the random turns, and give $A=\nn{JNb}$ and \nn{JPb}.
+
+\section{How much depends on our choices}\label{sec:range}
+Table~\ref{tab:range} repeats the calibration for other populations of orbits and other shares of hidden companions. We take 0 and 40\% as outer limits. The distance from QUMOND runs from \nn{FNlo} to \nn{FNhi} standard errors without the pole term and from \nn{FPlo} to \nn{FPhi} with it. The ``simple'' function and the two-body force change the prediction itself; they are listed below the line. Flat eccentricities are left out of the range because the mean of $\cos2(\chi-\phi)$ would then be \nn{flat}, and the pairs with small errors give \nn{psi}. Fully mixed orbits would put an excess of \nn{hmix} of pairs along the field, in the units of Section~\ref{sec:limits}, and there is \nn{hX}.
+
+\textbf{Do the errors hold?} We fitted the same pattern about twelve fixed axes spread evenly over the sky, some of them close to the Galactic pole. If the errors were right and nothing else were in the data, the values divided by their errors would scatter by 1. They scatter by \nn{axS} in the speed channel and \nn{axD} in the velocity direction. If the error of the speeds is raised by this factor, the distance from QUMOND becomes \nn{axQ} without the pole term and \nn{axQp} with it. Part of this scatter is the pole term itself, so this is a cautious reading.
+
+\begin{table}[t]\centering\small
+\caption{Calibration factors and results for other assumptions. ``From Q'' is the distance from QUMOND in standard errors. The range in the text uses the first four populations; flat and fully mixed orbits do not fit the pairs (see text), and the last lines change the prediction itself. A fully mixed population has no signal in the velocity direction; only its speed channel is used.}\label{tab:range}
+\begin{tabular}{lccccccc}\toprule
+ & hidden & \multicolumn{2}{c}{factor} & \multicolumn{2}{c}{no pole term} & \multicolumn{2}{c}{pole term free}\\
+population & (\%) & speed & direction & $A$ & from Q & $A$ & from Q\\\midrule
+\rawinput{tab_choices.tex}\bottomrule
+\end{tabular}\end{table}
+
+\textbf{The random draw.} The noise that makes the error ellipses round is random. We had not asked how much the answer depends on it. Twenty other draws scatter by \nn{drS} in the speed channel and \nn{drD} in the velocity direction. The frozen draw happens to be a low one for the velocity direction. The mean over 20 draws, a better number than any single draw, is $A=\nn{VNb}$ without the pole term, \nn{VNbQ} standard errors from QUMOND, and \nn{VPb} with it (\nn{VPbQ}).
+
+\textbf{Parts of the sample.} Table~\ref{tab:splits} shows ten splits, made after the opening. The halves of the sky north and south of the Galactic plane differ. Without the pole term they give \nn{norN} and \nn{souN}, \nn{nsN} standard errors apart (\nn{nsP} with the pole term free). Neither theory predicts this, and among ten splits one such difference is not rare. But the northern half alone would agree with QUMOND, and we have no explanation.
+
+\begin{table}[t]\centering\small
+\caption{Both channels together for parts of the sample.}\label{tab:splits}
+\begin{tabular}{lccc}\toprule part & pairs & $A$, no pole term & $A$, pole term free\\\midrule
+\rawinput{tab_splits.tex}\bottomrule
+\end{tabular}\end{table}
+
+\subsection{Comparison with Albon's result}\label{sec:albon}
+\citet{Albon2026} compared the median squared speed of pairs within $30^\circ$ of the field with that of pairs more than $60^\circ$ away, at 9.4 to 50 thousand AU. The same number from our \nn{Dn} pairs in this range is \nn{Dv}, against his $+0.063$ with an interval of $-0.003$ to $+0.129$. Our artificial QUMOND skies give \nn{Dq} for it and Newtonian ones \nn{Dnw}. With this simpler statistic our pairs lie \nn{Dsig} standard errors from Newton and \nn{DsigQ} from QUMOND, and agree with Albon's. It uses the speeds without weights and without the pole term, so it should be compared with our speed channel without the pole term, \nn{MNs}. The plain speeds of the wide pairs do lean in the direction QUMOND predicts. What brings our joint result close to Newton is the velocity direction, and the pole term where it is fitted. A reader who trusts neither should take the speed channel alone, which decides nothing.
+
+\section{What our own check found wrong}
+Before writing this paper we had the analysis attacked by a second program and a reading that looked for errors. The list may be useful to others.
+\begin{enumerate}\setlength{\itemsep}{0pt}
+\item The orbit integration did not conserve energy (Section~\ref{sec:sim}).
+\item We had written that the velocity direction carries the result. With the right template it does not.
+\item The first summary led with the more favourable of the two treatments of the pole term, 3.9 standard errors. The honest number is the range, and after the repair both ends of it are lower.
+\item The old control leaned, and we had called it clean. It is replaced by new pairs.
+\item We had claimed the first decisive power and a sample eight times larger than any other. We had missed the samples of Albon and Bakr.
+\item The dependence on one random draw (Section~\ref{sec:range}) was found only while writing this text.
+\end{enumerate}
+
+\section{What this does not say}\label{sec:limits}
+\begin{itemize}\setlength{\itemsep}{0pt}
+\item \textbf{One form of MOND.} We test QUMOND with the external field of the Milky Way in full strength and two common functions $\nu$. We did not simulate AQUAL, the older form; its force far from the pair differs by a similar amount along and across. Theories that change inertia instead of gravity, or in which the external field is weaker or absent, are not tested. If there is no direction effect there is also no answer to the question of whether wide pairs are too fast.
+\item \textbf{One-body field.} The calibration uses the one-body field. The two-body force is checked for two mass ratios only.
+\item \textbf{Births.} Our simulated pairs are born with random directions. In QUMOND such pairs soon show an excess along the field, on average \nn{hmain} for our sample in units of $\sin^2\beta$. The real positions show \nn{hX}, in agreement with \citet{Dindar2026a} and \citet{Quatela2026}. So this population is already unlikely from its positions, and pairs that look round in a QUMOND world would need special births. We did not simulate such births. By the relation of \citet{Quatela2026} the signal in the velocity direction would then be larger than ours; for the speeds we do not know.
+\item \textbf{The widest pairs avoid the pole.} The positions of the \nn{hZn} pairs wider than 10\,000 AU are not random: the excess along the pole is \nn{hZ} in the same units (\nn{hZs} standard errors), which confirms \citet{Dindar2026a,Dindar2026b}. The new close pairs show \nn{hZc}. The cause is unknown. The tide of the disc has the right sign, but in a simulation of its effect on the orbits it gives only about a quarter of the pole term in the speeds. Something that acts on the widest pairs along the Galactic axis is not understood, and our second treatment only absorbs it.
+\item \textbf{Hidden companions} are put in by a simple recipe, not measured.
+\item \textbf{One set of stars.} Both programs use the same catalogue of pairs and the same Gaia tables. They check the analysis, not the sky. They were also written with the same AI system (see the acknowledgements), so they are separate but not fully independent.
+\item \textbf{No outside check} has been made, and the rule was not registered publicly beforehand.
+\end{itemize}
+
+\section{Conclusion}
+In \nn{N} wide pairs with Gaia DR4 motions the direction effect that QUMOND predicts does not show at its full size. The amplitude is \nn{MNb}, or \nn{MPb} with a free pattern about the Galactic pole, where QUMOND asks for 1. We call this disfavoured, not excluded. The distance from QUMOND is \nn{MNbQ} or \nn{MPbQ} standard errors, and less if the errors are read cautiously. The speeds alone do not decide, the two halves of the sky differ, and something unexplained goes on along the Galactic axis in the widest pairs. The rule, the pairs and the programs are public so that others can repeat the test. What would help most is an independent list of pairs from DR4 itself, with fainter stars, and an explanation for the pole.
+
+\section*{Data and code}
+The release contains the table of all pairs used here (wide pairs, new close pairs, old close pairs) with their Gaia DR4 numbers, positions, separations, measured relative motions, error ellipses and the values of the frozen random draw; the frozen rule and the sealed result with their hashes; the simulation, the two-body calculation, the estimator, the artificial skies and the second program; all output files; and a script that compares the numbers in this text with those files. The programs run on a laptop.
+
+\section*{Acknowledgements}
+This work has made use of data from the European Space Agency (ESA) mission {\it Gaia} \citep{Gaia2016} (\url{https://www.cosmos.esa.int/gaia}), processed by the {\it Gaia} Data Processing and Analysis Consortium (DPAC, \url{https://www.cosmos.esa.int/web/gaia/dpac/consortium}). Funding for the DPAC has been provided by national institutions, in particular the institutions participating in the {\it Gaia} Multilateral Agreement.
+
+The work was done with the help of Claude (Anthropic), an AI system, which carried out the searches, wrote the analysis code including the second program, and made the figures and the draft of the text, under the author's direction. The author is responsible for the content.
+
+\begin{thebibliography}{}\setlength{\itemsep}{0pt}\small
+\bibitem[Albon(2026)]{Albon2026} Albon, S. 2026, Results report, round 3: wide-binary orientation test with a larger Gaia DR4 sample, version 3, Zenodo, doi:10.5281/zenodo.24876792
+\bibitem[Bakr(2026)]{Bakr2026} Bakr, A. A. M. 2026, Preregistered directional test of tensorial external-memory suppression in wide binaries, Zenodo, doi:10.5281/zenodo.25401482
+\bibitem[Banik \& Zhao(2018)]{BanikZhao2018} Banik, I., \& Zhao, H. 2018, MNRAS, 480, 2660
+\bibitem[Banik et~al.(2024)]{Banik2024} Banik, I., Pittordis, C., Sutherland, W., et~al. 2024, MNRAS, 527, 4573
+\bibitem[Bayraktar(2026)]{Bayraktar2026} Bayraktar, M. M. 2026, A blind, pre-registered wide-binary test of gravity with Gaia DR4, Zenodo, doi:10.5281/zenodo.25467061
+\bibitem[Bekenstein \& Milgrom(1984)]{BekensteinMilgrom1984} Bekenstein, J., \& Milgrom, M. 1984, ApJ, 286, 7
+\bibitem[Chae(2023)]{Chae2023} Chae, K.-H. 2023, ApJ, 952, 128
+\bibitem[Dindar(2026a)]{Dindar2026a} Dindar, B. 2026a, The widest Gaia binaries are aligned with the Galactic plane, without the centre-ward alignment predicted by the MOND external-field effect, v1.2, Zenodo, doi:10.5281/zenodo.24502304
+\bibitem[Dindar(2026b)]{Dindar2026b} Dindar, B. 2026b, Wide binary alignment with the Galactic plane in Gaia DR4: a preregistered test and four catalog selections, Zenodo, doi:10.5281/zenodo.25067373
+\bibitem[El-Badry et~al.(2021)]{ElBadry2021} El-Badry, K., Rix, H.-W., \& Heintz, T. M. 2021, MNRAS, 506, 2269 (catalogue: doi:10.5281/zenodo.4435257)
+\bibitem[Gaia Collaboration et~al.(2016)]{Gaia2016} Gaia Collaboration, Prusti, T., de Bruijne, J. H. J., et~al. 2016, A\&A, 595, A1
+\bibitem[Gaia Collaboration et~al.(2026)]{GaiaDR4} Gaia Collaboration, Brown, A. G. A., Vallenari, A., et~al. 2026, Gaia Data Release 4: Content and properties, arXiv:2612.06191
+\bibitem[Margetts \& Margetts(2026)]{Margetts2026} Margetts, D., \& Margetts, A. 2026, Gaia DR4 wide-binary orientation test (OSF 34wxc): unblinded result, Zenodo, doi:10.5281/zenodo.24863345
+\bibitem[McGaugh et~al.(2016)]{McGaugh2016} McGaugh, S. S., Lelli, F., \& Schombert, J. M. 2016, Phys. Rev. Lett., 117, 201101
+\bibitem[Mikkola \& Tanikawa(1999)]{Mikkola1999} Mikkola, S., \& Tanikawa, K. 1999, MNRAS, 310, 745
+\bibitem[Milgrom(1983)]{Milgrom1983} Milgrom, M. 1983, ApJ, 270, 365
+\bibitem[Milgrom(2010)]{Milgrom2010} Milgrom, M. 2010, MNRAS, 403, 886
+\bibitem[Olivier(2026)]{Olivier2026} Olivier, A. 2026, A pre-registered test of low-acceleration gravity on Gaia DR4 wide binaries: undecided result, Zenodo, doi:10.5281/zenodo.25432606
+\bibitem[Preto \& Tremaine(1999)]{Preto1999} Preto, M., \& Tremaine, S. 1999, AJ, 118, 2532
+\bibitem[Suarez(2026)]{Suarez2026} Suarez, C. R. D. 2026, Disentangling Astrometric Jitter from Low-Acceleration Gravity in Gaia DR3 Wide Binaries, Zenodo, doi:10.5281/zenodo.24798411
+\bibitem[Quatela(2026)]{Quatela2026} Quatela, N. 2026, The shapes of wide binaries fix their velocity anisotropy: data, code and pre-registration record (with manuscript), Zenodo, doi:10.5281/zenodo.25340259
+\end{thebibliography}
+\end{document}

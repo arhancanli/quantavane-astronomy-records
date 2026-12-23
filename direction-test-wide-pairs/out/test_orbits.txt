@@ -1,0 +1,7 @@
+NEWTON 200 orbits, 60 steps each: 13.3 s; worst |dE/E|, |dL/L| for all, and for e>0.9: 3.2059910282100645e-12 1.688649220454863e-13 3.2059910282100645e-12 1.688649220454863e-13
+ye 1.188200113015513 nu_e 1.5064802472182761 radial pull * r^2 along z .6,2,8 / across .6,2,8 / 300: [1.1928 1.4165 1.4987 1.221  1.3581 1.3027 1.5066 1.2985] -phi r [1.3562 1.4726 1.5039 1.3323 1.3198 1.2999 1.5069 1.299 ]
+force against numerical gradient 7.533591528385841e-10
+QUMOND leapfrog 30 steps: 13.6 s unbound 0 worst energy error at the snapshots pct 50,95,99.9,100 [0.00116392 0.0148338  0.10308559 0.15255306] e>.9 median 0.003178829615284706
+QUMOND leapfrog 60 steps: 30.4 s unbound 0 worst energy error at the snapshots pct 50,95,99.9,100 [0.00028421 0.0028584  0.02316382 0.19432511] e>.9 median 0.0007502586027474667
+QUMOND leapfrog 120 steps: 53.2 s unbound 0 worst energy error at the snapshots pct 50,95,99.9,100 [6.99178970e-05 6.18312387e-04 3.62876756e-03 5.33048824e-02] e>.9 median 0.00017314158015030445
+QUMOND 4th order 40 steps: 85.9 s unbound 0 worst energy error at the snapshots pct 50,95,99.9,100 [7.56673230e-07 1.31755010e-03 1.39880125e-02 2.30820000e-02] e>.9 median 6.350329287752032e-05
