@@ -1,0 +1,28 @@
+number;source
+139622;name of the star
+22462;Pietrukowicz et al. 2017, abstract: size of their sample
+-1.943;Pietrukowicz et al. 2017, abstract: published rate in 1e-4 days per year
+-1.94;Pietrukowicz et al. 2017, table 1
+0.28;Pietrukowicz et al. 2017, table 1: error of the rate
+56;Pietrukowicz et al. 2017: pairs with a shrinking period
+52;Pietrukowicz et al. 2017: pairs with a growing period
+55;56 minus this star
+2.817436;Pietrukowicz et al. 2017, table 1: period near 2005
+15.3;Pietrukowicz et al. 2017, table 1: magnitude 15.28
+17:51:33.33;Pietrukowicz et al. 2017, table 1
+29:54:38.7;Pietrukowicz et al. 2017, table 1
+1309;name of the star V1309 Sco
+2008;Tylenda et al. 2011: year of the outburst
+4056443091771935104;Gaia DR4 source number
+200;number of trials set in measure.py
+14;largest number of waves tried, measure.py
+1;smallest number of waves tried, measure.py
+2005;year for which the 2017 paper gives the period
+2001;first season of the data
+2009;last season of OGLE-III
+2010;first season of OGLE-IV
+2024;last season of the data
+2014;first year of the Gaia measurements
+2019;last year of the Gaia measurements
+2017;year of the earlier paper
+2026;year of this note and of the new OGLE collection

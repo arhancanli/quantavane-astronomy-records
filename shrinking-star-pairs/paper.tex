@@ -1,0 +1,122 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}\usepackage{newtxtext,newtxmath}\usepackage[margin=2.1cm]{geometry}\usepackage{graphicx,booktabs,natbib,xcolor,microtype}
+\usepackage[colorlinks,allcolors=blue!50!black]{hyperref}
+\bibpunct{(}{)}{;}{a}{}{,}
+\setlength{\parskip}{2pt}
+\input{numbers.tex}
+\newcommand{\ee}[1]{\times10^{#1}}
+\newcommand{\yr}{yr$^{-1}$}
+\title{\bfseries Fast shrinking orbits outnumber fast lengthening ones\\ almost three to one among close pairs of stars\\ with periods of 0.5 to 1.6 days}
+\author{Arhan Canli\\[2pt]\normalsize Quantavane, Dubai, United Arab Emirates\\\normalsize\href{mailto:arhan@quantavane.com}{arhan@quantavane.com}}
+\date{23 December 2026. Preprint, not peer reviewed.}
+\begin{document}
+\maketitle
+\begin{abstract}\noindent
+We compare the orbital periods of \xusable{} close pairs of stars in the Galactic bulge, measured by the OGLE survey in 2001 to 2009, with their periods in 2010 to 2024. Among pairs with periods of 0.5 to 1.6 days, \nallS{} orbits shrink and \nallL{} lengthen by more than three parts in a million per year, counting only stars confirmed on the raw light curves with one unbroken count of orbits. The ratio is $\nallQ\pm\nallE$. Before this confirmation the counts are \nscanlongThreeS{} and \nscanlongThreeL, while pairs with periods of 0.2 to 0.5 days, measured in the same way, are even: \nscanshortThreeS{} and \nscanshortThreeL. A random sample of \xSOnedrawn{} stars drawn and measured by a second program gives \nSOneThreeS{} against \nSOneThreeL{} ($p=\xpOne$). The excess is largest in close pairs of unequal stars and grows with the rate. A test in the Galactic disk with a rule fixed in advance gives \ndiskS{} against \ndiskL. An excess was noted by Pietrukowicz et al.\ in 2017 in a much smaller sample; its place in period and in type of pair is what we add. Gas that flows from the heavier to the lighter star is the likely cause. We find no sign that these stars as a class are on their way to a merger.
+\end{abstract}
+
+\section{Introduction}
+Most stars that orbit each other in less than a day or two touch or nearly touch. Their orbits change slowly. The period can grow or shrink because gas moves from one star to the other, because the stars lose spin through their magnetic wind, or only in appearance, because a third star pulls the pair towards us and away from us. In rare cases the orbit collapses. V1309~Sco did so and merged in 2008, after years in which its period fell faster and faster in the data of the OGLE survey \citep{Tylenda2011}.
+
+This made fast shrinking orbits interesting. \citet{Pietrukowicz2017} examined 22\,462 pairs of the OGLE survey and found 56 with a shrinking and 52 with a growing period. In their abstract they note ``an excess of systems with high negative period change rate over systems with positive rate'', and in the text that high negative rates belong to rather long periods. \citet{Hong2022} measured 14\,127 contact pairs with periods below one day and found the rates spread almost symmetrically around zero. \citet{Yang2026} deposited, on 2 December 2026, the frozen plan of a study with the same new OGLE data that we use. He reports from his earlier tests that a decrease lasts longer than an increase in pairs that nearly touch, that the reverse is true in contact pairs, and that the first effect appears only at periods above 0.5 days and is stronger when the two eclipses are less alike.
+
+We ask a simpler question: how many orbits shrink fast, how many lengthen as fast, and where in period and type do the two numbers differ?
+
+\section{Data and method}
+The OGLE collection of November 2026 \citep{Soszynski2026} lists 1.33 million eclipsing and ellipsoidal pairs with light curves up to 2024. The third phase of the survey covers 2001 to 2009 \citep{Udalski2003}, the fourth 2010 to 2024 \citep{Udalski2015}. The orbital period in the catalogue rests mostly on the fourth phase.
+
+\textit{First measurement.} For each of the \xscanned{} pairs in the bulge with an OGLE-III light curve and a period below 5 days we searched for the period in the OGLE-III data alone, within 0.4\% of the catalogue value, and refined it with the time of minimum light in each season. The rate is the change of the logarithm of the period between the two phases divided by the time between them, which is about 12 years. We write it as a fraction of the period per year. \xusable{} pairs have at least three good seasons, a unique period and no period error of the kind that a gap of one year produces. A change is called significant above five standard errors.
+
+\textit{Second measurement.} Every star with a period of 0.5 to 1.6 days and a significant rate above $3\ee{-6}$ \yr{} (\xlist{} stars) was measured again from the raw curves of both phases with a second program, which finds the period by another method and then follows the eclipses season by season from 2001 to 2024. A star counts as confirmed if both periods from the raw curves give the same sign and a significant rate, and if one count of orbits runs through all seasons with a scatter below 0.03 orbits.
+
+\textit{Random sample.} The second program also drew \xSOnedrawn{} stars at random from all bulge pairs of 0.5 to 1.6 days with data in both phases and measured them without use of the first program. The number of stars, the limits and the required probability (below 0.01) were written down before.
+
+\textit{Disk.} The Galactic disk was observed mainly by the fourth phase. There we fitted a parabola to the season times from 2013 to 2024. This uses neither the older camera nor the period of the catalogue. The rule was written down before any disk star was counted.
+
+\section{Result}
+Table~\ref{tab:p} gives the first measurement for all usable pairs. Above $3\ee{-6}$ \yr{} there are \nscanlongThreeS{} shrinking and \nscanlongThreeL{} lengthening orbits at 0.5 to 1.6 days, and \nscanshortThreeS{} and \nscanshortThreeL{} at 0.2 to 0.5 days. The short periods are a control inside the data: the same cameras, dates, programs and limits give an even count there. The excess belongs to high rates. Above $1\ee{-6}$ \yr{} the long periods are nearly even as well (\nscanlongOneS{} and \nscanlongOneL).
+
+\begin{table}[t]\centering\caption{First measurement: number of shrinking and lengthening orbits in the Galactic bulge, above different rates per year, with five standard errors.}\label{tab:p}\small
+\begin{tabular}{lrcccc}\toprule
+Period (d) & usable pairs & above $1\ee{-6}$ & above $2\ee{-6}$ & above $3\ee{-6}$ & above $5\ee{-6}$\\\midrule
+0.2--0.5 & \xnshort & \nscanshortOneS{} : \nscanshortOneL & \nscanshortTwoS{} : \nscanshortTwoL & \nscanshortThreeS{} : \nscanshortThreeL & \nscanshortFiveS{} : \nscanshortFiveL\\
+0.5--0.6 & \xnpOne & \nscanpOneOneS{} : \nscanpOneOneL & \nscanpOneTwoS{} : \nscanpOneTwoL & \nscanpOneThreeS{} : \nscanpOneThreeL & \nscanpOneFiveS{} : \nscanpOneFiveL\\
+0.6--0.85 & \xnpTwo & \nscanpTwoOneS{} : \nscanpTwoOneL & \nscanpTwoTwoS{} : \nscanpTwoTwoL & \nscanpTwoThreeS{} : \nscanpTwoThreeL & \nscanpTwoFiveS{} : \nscanpTwoFiveL\\
+0.85--1.6 & \xnpThree & \nscanpThreeOneS{} : \nscanpThreeOneL & \nscanpThreeTwoS{} : \nscanpThreeTwoL & \nscanpThreeThreeS{} : \nscanpThreeThreeL & \nscanpThreeFiveS{} : \nscanpThreeFiveL\\
+\bottomrule\end{tabular}\end{table}
+
+Of the \xlist{} fast stars, \xlistmeas{} could be measured with the second program. It confirms \xfs\% of the shrinking and \xfl\% of the lengthening ones. With one count of orbits, \nallS{} shrinking and \nallL{} lengthening pairs remain, a ratio of $\nallQ\pm\nallE$. This is the number we quote.
+
+The random sample agrees. Of \xSOnedrawn{} stars \xSOneusable{} are usable. \nSOneThreeS{} shrink and \nSOneThreeL{} lengthen by more than $3\ee{-6}$ \yr, a ratio of $\nSOneThreeQ\pm\nSOneThreeE$. If both were equally common, a split as uneven as this would have a probability of \xpOne. So about \xps\% of all usable pairs in this range of periods shrink fast and \xpl\% lengthen fast. Above $5\ee{-6}$ \yr{} the sample has \nSOneFiveS{} against \nSOneFiveL.
+
+In the disk, \xdiskusablelong{} pairs of 0.5 to 1.6 days are usable, but only \xdiskablelong{} are bright and well observed enough to show a rate of $3\ee{-6}$ \yr{} in these few years. The parabolas give \ndisklOneS{} fast shrinking and \ndisklOneL{} fast lengthening orbits, and at 0.2 to 0.5 days an even \ndiskshortS{} against \ndiskshortL. After a second measurement of the same light curves with the other program \ndiskS{} and \ndiskL{} remain ($p=\xpDisk$, ratio $\ndiskQ\pm\ndiskE$). The disk shows the same picture.
+
+\begin{figure}[t]\centering\includegraphics[width=\textwidth]{figure.pdf}
+\caption{(a) Pairs with a significant rate above $3\ee{-6}$ \yr{} in the first measurement, against period. (b) Rates of the confirmed pairs of 0.5 to 1.6 days. (c) Ratio of shrinking to lengthening pairs in parts of the confirmed sample, in the random sample, in the disk and in the control.}\label{fig}\end{figure}
+
+\section{Can it be a fault of the measurement?}
+\textit{Wrong periods.} The very fastest entries of the first measurement are mostly errors. Above $3\ee{-5}$ \yr{} the second program confirms only \xvOnec{} of \xvOnen{} stars, and between $1\ee{-5}$ and $3\ee{-5}$ \yr{} \xvTwoc{} of \xvTwon. Below $1\ee{-5}$ \yr{} it confirms \xvThreec{} of \xvThreen. We therefore quote no single rate above $1\ee{-5}$ \yr{} from the first measurement. These entries are few and do not carry the result.
+
+\textit{Clocks and catalogue.} A drift between the cameras or an error in the time stamps would act on all periods alike, and the control is even. Leap seconds and the choice of the time scale change the rates by $1\ee{-8}$ \yr{} at most. For 288 stars of the random sample we also measured the OGLE-IV period ourselves; no catalogue period is wrong by more than one part in ten thousand.
+
+\textit{Pulsating or spotted stars.} A single star that pulsates or carries spots can look like a contact pair. It cannot show two clearly different eclipses that alternate in the same way in both phases of the survey. Among the pairs that do, the excess is larger, not smaller (Table~\ref{tab:s}).
+
+\textit{Neighbours counted twice.} No two of the \xlist{} fast stars lie within 5 arcsec of each other.
+
+\textit{Third stars.} Many close pairs have a distant companion, and the motion around it makes the period seem to change. This gives both signs equally often. If all \nallL{} lengthening orbits were of this kind, the same number of shrinking ones would be too, and \xex\% of the shrinking orbits would still need another cause.
+
+\section{Where the excess sits}
+\begin{table}[t]\centering\caption{Confirmed pairs of 0.5 to 1.6 days with rates above $3\ee{-6}$ \yr{} in the bulge.}\label{tab:s}\small
+\begin{tabular}{lcc@{\hspace{2em}}lcc}\toprule
+Part & shrink : lengthen & ratio & Part & shrink : lengthen & ratio\\\midrule
+two unequal eclipses & \nuneqS{} : \nuneqL & $\nuneqQ\pm\nuneqE$ & period 0.50--0.60 d & \nPOneS{} : \nPOneL & $\nPOneQ\pm\nPOneE$\\
+\quad very unequal & \nveryS{} : \nveryL & $\nveryQ\pm\nveryE$ & period 0.60--0.85 d & \nPTwoS{} : \nPTwoL & $\nPTwoQ\pm\nPTwoE$\\
+eclipses alike & \nalikeS{} : \nalikeL & $\nalikeQ\pm\nalikeE$ & period 0.85--1.60 d & \nPThreeS{} : \nPThreeL & $\nPThreeQ\pm\nPThreeE$\\
+OGLE type NC (not in contact) & \nNCS{} : \nNCL & $\nNCQ\pm\nNCE$ & brighter than $I=\xmI$ & \nbrightS{} : \nbrightL & $\nbrightQ\pm\nbrightE$\\
+OGLE type C (contact) & \nCS{} : \nCL & $\nCQ\pm\nCE$ & fainter & \nfaintS{} : \nfaintL & $\nfaintQ\pm\nfaintE$\\
+OGLE type ELL (ellipsoidal) & \nELLS{} : \nELLL & $\nELLQ\pm\nELLE$ & amplitude below \xmA{} mag & \nsmallS{} : \nsmallL & $\nsmallQ\pm\nsmallE$\\
+rate (3 to 5)$\ee{-6}$ & \nslowS{} : \nslowL & $\nslowQ\pm\nslowE$ & amplitude above & \nlargeS{} : \nlargeL & $\nlargeQ\pm\nlargeE$\\
+rate above $5\ee{-6}$ & \noverFiveS{} : \noverFiveL & $\noverFiveQ\pm\noverFiveE$ & & &\\
+\bottomrule\end{tabular}\end{table}
+Table~\ref{tab:s} and Figure~\ref{fig}c show the ratio in parts of the confirmed sample. It is above one everywhere. It is highest for pairs whose two eclipses are clearly different in depth, which means that the two stars have different temperatures. Such stars are close to each other but do not share one surface. It is lowest for contact pairs. It also grows with the rate: from $\nslowQ\pm\nslowE$ between 3 and $5\ee{-6}$ \yr{} to $\noverFiveQ\pm\noverFiveE$ above $5\ee{-6}$ \yr. The excess does not depend much on brightness, though it is a little higher in the brighter half and at small amplitudes. That may come from smaller errors, or from the mix of types.
+
+\section{What it may mean}
+In a close pair of unequal stars the heavier one swells first until it fills the space its gravity allows, and gas flows to the lighter star. If no gas is lost,
+\begin{equation}
+\frac{1}{P}\frac{dP}{dt}=-3\,|\dot M|\left(\frac{1}{M_2}-\frac{1}{M_1}\right),\label{eq}
+\end{equation}
+with the donor $M_1$ and the receiver $M_2$. The orbit shrinks as long as the donor is the heavier star. Later the masses are reversed and it lengthens, but more slowly, and most such pairs move to longer periods. This is the ordinary picture for near-contact pairs, and it predicts the sign, the type of pair and the range of periods that we see. It is a likely cause. We have no masses and no spectra, so we have not proved it.
+
+There is one difficulty. For stars of 2 and 1 solar masses, a rate of $3\ee{-6}$ \yr{} needs a flow of $\xmdot\ee{-6}$ solar masses per year in equation~(\ref{eq}). A star of 2 solar masses can keep up a flow for long only at the pace at which it can replace its heat, about $\xmth\ee{-6}$ solar masses per year (for a radius of 2 and a luminosity of 15 in solar units), four times less. So either the donors are heavier than this, or the fast rates are phases that do not last, or a second effect adds to the flow. The next section speaks for phases that do not last.
+
+\section{Not a list of coming mergers}
+A pair on the way to a merger like V1309~Sco shrinks faster and faster. Of \xgn{} fast shrinking pairs with good season times, \xgup{} speed up and \xgdown{} slow down (more than three standard errors). Part of this is selection, because we pick stars while their rate is high. But it means that a typical fast rate is a passing state, and that the class as a whole is not spiralling in.
+
+Five stars were picked out because their shrinking has become faster in a smooth way since the first data: OGLE-BLG-ECL-159116, 052921, 176971, 036066 and 208109. Both programs see the speeding up. We give no date for a merger, and none should be derived, for these reasons. The five were chosen from hundreds with all data in hand. Among similar stars slowing down is more than twice as common as speeding up. A third star in a wide orbit together with a steady shrinking fits the five about as well as a merger does. And any date depends on the law assumed for the last years. New times of eclipse and spectra would help to tell what they are.
+
+\section{Comparison with earlier work}
+With our limits, the tables of \citet{Pietrukowicz2017} contain 12 shrinking and 4 lengthening pairs at 0.5 to 1.6 days, and 20 and 27 at 0.2 to 0.5 days. The ratio is the same as ours, from 16 stars instead of \xnone. (The first star on their list, OGLE-BLG-ECL-139622, has a period above 1.6 days and is not among these 12. In a separate note we show that its period is constant.) The nearly symmetric rates of \citet{Hong2022} are not in conflict: their pairs are all of contact type, all rates are counted, and most contact pairs have periods below 0.5 days, where we also find no excess. \citet{Yang2026} asks how long a change lasts and not how often each sign occurs, but the place of his effect, near-contact pairs with unequal eclipses above 0.5 days, is the place of ours. In the plan he counts 144 decreasing and 124 increasing near-contact pairs with a detectable change of any size, among bulge stars that have no OGLE-III data and are not in our bulge sample. His deposit is earlier than this paper, and the two results support each other.
+
+What we add is the count from a large sample with a control inside the data, the confirmation star by star and in a random sample, and the dependence on period, rate and type of pair.
+
+\section{Limits of this work}
+Both programs use OGLE light curves and were written with the same AI system, so they are separate but not fully independent. The confirmed list begins with the stars found by the first program; only the random sample is free of it. The even count at short periods rests on the first measurement, in the bulge and in the disk; the second program has measured only \xSZerousable{} usable stars there (\nSZeroThreeS{} against \nSZeroThreeL), because this control was planned with 1000 stars and stopped at \xSZerodrawn{} for lack of time. The type of a pair is taken from the light curve. Selection by brightness and light curve shape was not modelled, so the percentages describe the OGLE collection and not all pairs in the Galaxy.
+
+\section*{Data and code}
+The files with this paper contain the rates of all \xusable{} usable bulge pairs, the \xlist{} fast ones with both measurements, the random sample, the disk stars, and the programs. The light curves are at \url{https://www.astrouw.edu.pl/ogle/ogle4/OCVS/}.
+
+\section*{Acknowledgements}
+We thank the OGLE team for making their light curves public.
+
+The work was done with the help of Claude (Anthropic), an AI system, which carried out the searches, wrote the analysis code including the second program, inspected the light curves, and made the figure and the draft of the text, under the author's direction. The author is responsible for the content.
+
+\begin{thebibliography}{}\setlength{\itemsep}{0pt}\small
+\bibitem[Hong et~al.(2022)]{Hong2022} Hong, K., Lee, J. W., Park, J.-H., et~al. 2022, AJ, 163, 157 (arXiv:2202.07852)
+\bibitem[Pietrukowicz et~al.(2017)]{Pietrukowicz2017} Pietrukowicz, P., Soszy\'nski, I., Udalski, A., et~al. 2017, Acta Astronomica, 67, 115 (arXiv:1706.06647)
+\bibitem[Soszy\'nski et~al.(2026)]{Soszynski2026} Soszy\'nski, I., G\l owacki, M., Urbanowicz, M. A., et~al. 2026, The OGLE Collection of Variable Stars. Over 1.3 Million Human-Verified Eclipsing and Ellipsoidal Binaries in the Milky Way, arXiv:2611.25024
+\bibitem[Tylenda et~al.(2011)]{Tylenda2011} Tylenda, R., Hajduk, M., Kami\'nski, T., et~al. 2011, A\&A, 528, A114
+\bibitem[Udalski(2003)]{Udalski2003} Udalski, A. 2003, Acta Astronomica, 53, 291
+\bibitem[Udalski et~al.(2015)]{Udalski2015} Udalski, A., Szyma\'nski, M. K., \& Szyma\'nski, G. 2015, Acta Astronomica, 65, 1
+\bibitem[Yang(2026)]{Yang2026} Yang, Y. 2026, Opposite asymmetries in the persistence of orbital-period changes in contact and near-contact binaries, Zenodo, doi:10.5281/zenodo.24739111
+\end{thebibliography}
+\end{document}

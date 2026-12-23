@@ -1,0 +1,46 @@
+number;source
+0.5;limit of the period range, set in the programs
+1.6;limit of the period range, set in the programs
+0.2;limit of the control range, set in the programs
+22462;Pietrukowicz et al. 2017, abstract
+56;Pietrukowicz et al. 2017, abstract: pairs with a shrinking period
+52;Pietrukowicz et al. 2017, abstract: pairs with a growing period
+14127;Hong et al. 2022, title
+1.33;Soszynski et al. 2026, abstract: 1,330,024 objects
+5;longest period searched, in days; also limits of 5 standard errors, 5e-6 per year, 5 arcsec
+0.4;half width of the period search in percent, set in the scan program
+0.03;largest scatter in orbits, set in the programs
+0.01;probability required in advance for the random sample
+288;stars of the random sample with an own OGLE-IV period, output of the second program
+12;years between the mean dates of the two phases (2004.5 and 2016.5); also Pietrukowicz et al. 2017, tables 1 and 2 with our limits
+4;Pietrukowicz et al. 2017, table 2 with our limits
+16;12 plus 4
+20;Pietrukowicz et al. 2017, table 1 with our limits, 0.2 to 0.5 days
+27;Pietrukowicz et al. 2017, table 2 with our limits, 0.2 to 0.5 days
+144;Yang 2026, section 10 of the deposited plan
+124;Yang 2026, section 10 of the deposited plan
+2;masses assumed in the example; also day of the deposit of Yang (2 December 2026)
+1;mass assumed in the example; also limit 1e-6 per year
+3;limit 3e-6 per year; three standard errors
+0.6;limit of a period bin
+0.60;limit of a period bin
+0.50;limit of a period bin
+0.85;limit of a period bin
+1.60;limit of a period bin
+2001;first year of OGLE-III
+2009;last year of OGLE-III
+2010;first year of OGLE-IV
+2013;first year of the disk data
+2024;last year of the data
+2008;Tylenda et al. 2011: outburst of V1309 Sco
+2017;year of a paper
+2026;year
+1309;name of the star V1309 Sco
+139622;name of a star
+159116;name of a star
+052921;name of a star
+176971;name of a star
+036066;name of a star
+208109;name of a star
+15;luminosity assumed in the example
+1000;stars planned for the control of the random sample, rule_random_sample.md

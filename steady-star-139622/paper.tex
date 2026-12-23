@@ -1,0 +1,71 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}\usepackage{newtxtext,newtxmath}\usepackage[margin=2.1cm]{geometry}\usepackage{graphicx,booktabs,natbib,xcolor,microtype}
+\usepackage[colorlinks,allcolors=blue!50!black]{hyperref}
+\bibpunct{(}{)}{;}{a}{}{,}
+\setlength{\parskip}{2pt}
+\input{numbers.tex}
+\newcommand{\ee}[1]{\times10^{#1}}\makeatletter\newcommand{\rawinput}[1]{\@@input #1 }\makeatother
+\title{\bfseries The orbit of OGLE-BLG-ECL-139622 does not shrink:\\ a constant period from 2001 to 2024}
+\author{Arhan Canli\\[2pt]\normalsize Quantavane, Dubai, United Arab Emirates\\\normalsize\href{mailto:arhan@quantavane.com}{arhan@quantavane.com}}
+\date{23 December 2026. Preprint, not peer reviewed.}
+\begin{document}
+\maketitle
+\begin{abstract}\noindent
+The eclipsing pair of stars OGLE-BLG-ECL-139622 was listed in 2017 with the fastest shrinking orbit in a search of 22\,462 pairs in the Galactic bulge, $-1.943\ee{-4}$ days per year. Only the years 2001 to 2009 were available for it then, and the authors asked for new data. The new OGLE collection now has them. \nS{} seasons of eclipses from 2001 to 2024 fit one constant period of \nP{} days. Any steady change is smaller than $\nLim\ee{-7}$ days per year (three standard errors), more than \nFac{} times less than the published value, and the measurements of the Gaia satellite agree. The old value can be explained by the method. When the period is measured in each season by itself with a curve of \nK{} waves, too smooth for short eclipses, we find the seven published periods again, and an artificial star of exactly constant period seems to shrink by $\nKc\ee{-4}$ days per year.
+\end{abstract}
+
+\section{The question}
+V1309~Sco was a pair of stars whose orbit shrank faster and faster until the two merged in an outburst in 2008 \citep{Tylenda2011}. \citet{Pietrukowicz2017} looked for the next such pair among 22\,462 eclipsing binaries seen by the OGLE survey towards the Galactic bulge. They found 56 pairs with a shrinking and 52 with a growing period. The fastest change of all, $(-1.94\pm0.28)\ee{-4}$ days per year, belonged to OGLE-BLG-ECL-139622 (17:51:33.33 $-$29:54:38.7, $I=15.3$), a detached pair with a period of 2.817436 days near the year 2005. The next one on their list changes about eleven times more slowly. They wrote: ``Unfortunately, this object was monitored only in the OGLE-III phase. New time-series data would help in verification of the observed trend.'' This note does what they asked for.
+
+\section{Data}
+The OGLE collection of binary stars was renewed in November 2026 \citep{Soszynski2026}. It holds \nThree{} brightness measurements in the $I$ band from the third phase of the survey (2001 to 2009, \citealt{Udalski2003}) and \nFour{} from the fourth \citep[2010 to 2024,][]{Udalski2015} for this star. The position, the star number and the form of the light curve are those of the 2017 paper. The deeper eclipse takes away \nDa{} mag and the other one \nDb{} mag, and the deeper one lasts \nWh{} hours at half depth, \nWp\% of the orbit. Gaia DR4 \citep{Gaia2016,GaiaDR4} has the star as source 4056443091771935104, with \nG{} measurements in the $G$ band from 2014 to 2019 and an eclipsing binary period of $\nGc\pm\neGc$ days.
+
+\section{One constant period}
+We took the mean brightness of each season out, made an average light curve from all data, and measured for each season how early or late its eclipses are against that curve. The \nS{} seasons lie on a straight line (Figure~\ref{fig}b), with a scatter of \nRms{} minutes:
+\begin{equation}
+T_{\rm min}({\rm HJD})=\nT+\nP\,E .
+\end{equation}
+An extra error of \nFloor{} minutes per season makes the scatter agree with the errors ($\chi^2=\nChi$ for \nDof{} degrees of freedom). The best steady change is $(\nRate\pm\neRate)\ee{-7}$ days per year, which is zero within two standard errors, and at three standard errors it is smaller than $\nLim\ee{-7}$ days per year.
+
+Several checks agree. OGLE-III alone gives \nPthree{} days (around \nYthree) and OGLE-IV alone \nPfour{} days (around \nYfour). The difference is $(\ndP\pm\nedP)\ee{-6}$ days; the published change would have made it $\ndPold\ee{-6}$. If we use no average curve at all and find the middle of the deeper eclipse from its symmetry, in eight groups of years, the middle is never more than \nMax{} minutes from the line, and the change is $(\nMr\pm\neMr)\ee{-7}$ days per year. With the published rate, starting from the published period in 2005, the eclipses would by \nLate{} come \nShift{} days early, more than a whole orbit.
+
+Gaia's own points, compared with the OGLE curve, fall on the same eclipses at the same time ($\ndG\pm\nedG$ minutes). They give a period of \nPG{} days (\nGlo{} to \nGhi{} at two standard errors). With the published change the period in the middle of the Gaia years would be \nGold{} days, and Gaia excludes it: with the errors scaled so that the best fit has $\chi^2=\nGd$, the constant period of OGLE has \nGx{} and the changed period \nGo.
+
+\begin{figure}[t]\centering\includegraphics[width=\textwidth]{figure.pdf}
+\caption{(a) All data folded with one constant period; the three sets are shifted for clarity. (b) Times of the eclipses of each season against the constant period (points; the small panel shows the same in minutes), and what the published change would give (line). (c) Periods measured in single seasons: published in 2017 (circles, read from their Figure 2), from the same OGLE-III data with our program and \nK{} waves (squares), and for an artificial star with exactly constant period, with the noise of the real one (triangles, mean and scatter of 200 trials). The grey line is the constant period.}\label{fig}\end{figure}
+
+\section{Where the old value came from}
+\citet{Pietrukowicz2017} measured one period per season with a program that fits a sum of waves \citep{Schwarzenberg1996}, and then drew a straight line through the periods. Their reason was good: spots and small shifts between the phases of the survey do not disturb such a measurement. Most of their stars are contact pairs, whose brightness changes smoothly all the time. This star is different. Its light changes mainly in two short eclipses, and a sum of a few waves cannot follow them. In a single season there are also few eclipses: OGLE-III caught the deeper one in \nEmin{} to \nEmax{} different nights per season. The best wave then depends on which nights those were, and the period of the season comes out wrong by up to a few parts in ten thousand.
+
+We repeated the procedure on the OGLE-III data. The 2017 paper does not say how many waves were used, so we tried 1 to 14. With \nK{} waves our periods agree with the seven published points, which we read from their Figure 2, to $\nKr\ee{-6}$ days (root mean square) (Figure~\ref{fig}c, Table~\ref{tab}). That is well inside their errors ($\chi^2=\nKx$ for seven points). No other number of waves comes near this. Then we gave the same dates to an artificial star with the average light curve of the real one, exactly constant period and no noise. With \nK{} waves it ``shrinks'' by $\nKc\ee{-4}$ days per year. The real star treated in the same way gives $\nKreal\ee{-4}$, the seven published points $\nRead\ee{-4}$. In 200 trials with the real noise the artificial star gives $(\nKm\pm\nKs)\ee{-4}$. More waves follow the eclipses better, and the false change fades: with 14 waves it is $\nWFourteen\ee{-4}$.
+
+So the published trend does not need a change of the orbit. We did not have the exact settings of the 2017 work, and the number of waves was chosen by us because it fits their points best; but every choice from two to nine waves gives the star of constant period a false decrease of about this size or more.
+
+\begin{table}[t]\centering\caption{Periods of single seasons in days, all from OGLE-III data. The last two columns show the artificial star of constant period.}\label{tab}\small
+\begin{tabular}{lcccc}\toprule
+Season & published 2017 & our program, \nK{} waves & artificial, no noise & artificial, 200 trials\\\midrule
+\rawinput{tab.tex}
+\bottomrule\end{tabular}\end{table}
+
+\section{What follows}
+OGLE-BLG-ECL-139622 is an ordinary detached pair with a steady orbit and no longer a candidate for a merger. The other 55 shrinking pairs of the 2017 list are contact binaries with smooth light curves, and what is said here is no argument against them; we have not tested them in this note. For stars with short eclipses it is safer to measure the times of the eclipses against one average curve, or to use enough waves and to run the same program on an artificial star of constant period with the same dates.
+
+\section*{Data and code}
+The files with this note contain the times of the seasons, the periods in Table~\ref{tab}, the trials with 1 to 14 waves, the Gaia measurements used, and the programs that download the OGLE data and make every number and the figure. The OGLE light curves are at \url{https://www.astrouw.edu.pl/ogle/ogle4/OCVS/blg/ecl/}.
+
+\section*{Acknowledgements}
+We thank the OGLE team for making their light curves public. This work has made use of data from the European Space Agency (ESA) mission {\it Gaia} (\url{https://www.cosmos.esa.int/gaia}), processed by the {\it Gaia} Data Processing and Analysis Consortium (DPAC, \url{https://www.cosmos.esa.int/web/gaia/dpac/consortium}). Funding for the DPAC has been provided by national institutions, in particular the institutions participating in the {\it Gaia} Multilateral Agreement.
+
+The work was done with the help of Claude (Anthropic), an AI system, which carried out the searches, wrote the analysis code, inspected the light curves, and made the figure and the draft of the text, under the author's direction. The author is responsible for the content.
+
+\begin{thebibliography}{}\setlength{\itemsep}{0pt}\small
+\bibitem[Gaia Collaboration et~al.(2016)]{Gaia2016} Gaia Collaboration, Prusti, T., de Bruijne, J. H. J., et~al. 2016, A\&A, 595, A1
+\bibitem[Gaia Collaboration et~al.(2026)]{GaiaDR4} Gaia Collaboration, Brown, A. G. A., Vallenari, A., et~al. 2026, Gaia Data Release 4: Content and properties, arXiv:2612.06191
+\bibitem[Pietrukowicz et~al.(2017)]{Pietrukowicz2017} Pietrukowicz, P., Soszy\'nski, I., Udalski, A., et~al. 2017, Acta Astronomica, 67, 115 (arXiv:1706.06647)
+\bibitem[Schwarzenberg-Czerny(1996)]{Schwarzenberg1996} Schwarzenberg-Czerny, A. 1996, ApJ, 460, L107
+\bibitem[Soszy\'nski et~al.(2026)]{Soszynski2026} Soszy\'nski, I., G\l owacki, M., Urbanowicz, M. A., et~al. 2026, The OGLE Collection of Variable Stars. Over 1.3 Million Human-Verified Eclipsing and Ellipsoidal Binaries in the Milky Way, arXiv:2611.25024
+\bibitem[Tylenda et~al.(2011)]{Tylenda2011} Tylenda, R., Hajduk, M., Kami\'nski, T., et~al. 2011, A\&A, 528, A114
+\bibitem[Udalski(2003)]{Udalski2003} Udalski, A. 2003, Acta Astronomica, 53, 291
+\bibitem[Udalski et~al.(2015)]{Udalski2015} Udalski, A., Szyma\'nski, M. K., \& Szyma\'nski, G. 2015, Acta Astronomica, 65, 1
+\end{thebibliography}
+\end{document}
