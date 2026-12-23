@@ -1,0 +1,25 @@
+# RULE, written 23 Dec 2026, before any light curve was opened or fitted
+## Question
+What share f of the known cool giant planets (period above 15 days, where the star no longer forces the planet upright) can have rings like Saturn's? One number with a 95 percent interval, from two independent keys.
+Ring meant ("Saturn copy"): C, B, Cassini division, A at 1.24-1.53, 1.53-1.95, 1.95-2.03, 2.03-2.27 planet radii, normal optical depths 0.10, 1.5, 0.10, 0.50, light blocked 1-exp(-tau/|sin B|). Ring lies in the planet's equator. Spin axis: random direction, at least 20 degrees from the orbit's normal. f = share of planets with such a ring AND such a tilt.
+Second table: opaque ring from 1.24 to X planet radii, X = 1.5, 1.75, 2.0, 2.27, 2.7, 3.2.
+## Seen before freezing (honest list)
+The abstracts and samples of Heising 2015, Aizawa 2017 and 2018, Umetani 2025, Zuluaga 2026, Zhu 2026; a table of the 28 largest catalogue radii of planets with P>10 d and a mass (largest reliable ones 1.38, 1.26, 1.25, 1.23 Jupiter radii), so key A is NOT blind; no light curve, no density.
+## Key A, apparent size against mass (published radii)
+Sample: exoplanet.eu copy of today, confirmed, transiting, P>15 d, mass 0.3-13 Jupiter masses with error below 50 percent, radius error below 12 percent (floor 2 percent), irradiation below 147 times the Earth's (2e8 erg/s/cm2, no inflation), star not known to be younger than 0.2 Gyr, not grazing (b + k < 1 where b is given), not around two stars.
+Model: ln R = c0 + c1 x + c2 x^2 + c3 ln(F/10) + scatter (normal, width free), x = ln M; with probability f a ring adds 0.5 ln(blocked area). All five numbers and f fitted together (flat priors; width flat in log, 0.01 to 0.4). No theory of planet radii is used. Checks, not chosen afterwards: scatter with long tails (Student, 4 degrees); without the irradiation term.
+## Key B, shape of the transit and density of the star (light curves)
+Sample: data/targets.csv (all cool planets with radius 0.5-2.5 Jupiter, TESS magnitude below 12.5 with a transit in public TESS data to sector 109; the 64 Kepler cool giants with the best expected signal). Control: 36 hot giants (P<5 d) that cannot keep tilted rings.
+Preparation: window on each side W = max(1.25 T14, 0.62 T14 + 0.25 d); base line from |t| > 0.62 T14, straight line or parabola by BIC; a transit is used if at least 70 percent of the points inside and 40 percent on each side outside exist; middle of each transit fitted (transit times may wander); folded in bins of max(4 min, T14/90) for each exposure class, exposure time folded into the model.
+Fit: k, b, star density (circular), two limb darkening numbers, shift. Priors: limb darkening normal, width 0.1, around an approximate line through the published tables; density normal in the log around Gaia's star (not from the transit paper), shifted and widened by the measured eccentricity and its angle; unknown eccentricity: width 0.5. Ring models use the same fit and priors on a grid of 10 axis ratios (0.05 to 0.95) by 12 position angles (15 degrees).
+Noise: the same steps are run on quiet stretches of the same light curves (transit put in by multiplication); error bars are multiplied by beta >= 1 so that the quiet stretches give the right spread along the ring directions.
+Per planet: L(g)/L0 = exp(-(chi2_ring - chi2_bare)/2), never below 0.011 (no planet may exclude an orientation by more than 3 sigma: guard against unknown errors). Bayes number B = mean of L/L0 over random directions.
+Vetting on hidden numbers (names replaced by codes). "Ring-like": ln B > 5 AND larger than in all its own quiet stretches AND favoured in both halves of its transits. If a cause other than a ring is shown (spots, times, blend) the planet is set to B = 1. A ring-like planet is a "candidate" only if the ring also fits inside the Roche limit for ring matter of 1 to 3 g/cm3.
+## Together
+Likelihood of f: product over planets of (1 - f + f * mean_g[A(g) B(g)]). Flat prior on f. Report: f95 for A alone, B alone, together, for the Saturn copy (MAIN NUMBER: together) and for the six opaque rings; and per planet the share of orientations excluded at 3 sigma.
+## Pass marks
+K1 own ring model against the open program JoJo: worst difference below 0.3 percent of the depth on 60 random rings. (Done before freezing: worst 0.13 percent, median 2.8 ppm.)
+K2 hot control: ln B > 3 in at most 8 percent of the hot planets with S/N above 100; median ratio of transit density to Gaia density of the circular ones 1 +- 0.07; its scatter (robust) becomes the width of the density prior (not below 0.10).
+K3 planted rings: Saturn copies with random directions planted in the quiet stretches; made-up populations with f = 0, 0.2, 0.5: the 95 percent upper limit is above the truth in at least 90 percent of them, for A, for B and together.
+K4 published depth found again: k within 5 percent of the published value for at least 80 percent of the planets used.
+If K1-K4 pass: kind M (a limit, or a share with an interval). If f95 of B alone is above 0.8, key B decides nothing and this is said. If a K fails: say so, repair once under a dated amendment, never silently.

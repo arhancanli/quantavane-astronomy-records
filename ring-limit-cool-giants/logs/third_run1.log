@@ -1,0 +1,30 @@
+N 60 mean ln gain 0.319
+1 Saturn copy, tilt>20 isotropic                                               best 0.000 median 0.016 95% 0.076 99% 0.983 | f>0.5 2e-02 ess 9208
+   plain least squares [-0.027  0.219 -0.076  0.013] rms 0.101 robust 0.063
+   control planets P 1-10 d 52 fit [-0.038  0.124 -0.081  0.017] rms 0.108 | cool sample against the control relation: mean 0.015 rms 0.107
+2 relation from 52 control + 60 cool planets, control cannot have rings        best 0.000 median 0.015 95% 0.066 99% 0.101 | f>0.5 2e-12 ess 4090
+   control errors [0.055 0.054 0.097 0.025]
+3 relation of the control held fixed, only a common offset (sd 0.05) and width free best 0.000 median 0.016 95% 0.068 99% 0.104 | f>0.5 7e-12 ess 11764
+   against Thorngren+2019: mean 0.040 rms 0.104, largest [('Kepler-87 b', 0.22), ('TOI-4465 b', 0.22), ('TOI-7025 b', 0.2), ('K2-115 b', 0.17)]
+4 Thorngren 2019 relation, offset sd 0.05, width free                          best 0.000 median 0.015 95% 0.066 99% 0.100 | f>0.5 3e-11 ess 12873
+4b same, no offset                                                             best 0.000 median 0.019 95% 0.083 99% 0.124 | f>0.5 8e-11 ess 13446
+   with ln age and [Fe/H], n 54 coefs [-0.021  0.23  -0.088  0.016  0.    -0.146] +- [0.036 0.058 0.128 0.011 0.021 0.102]
+5 age and metal terms added                                                    best 0.000 median 0.042 95% 0.997 99% 1.000 | f>0.5 4e-01 ess 6138
+6 irradiation below 20 Earths (n=33)                                           best 0.000 median 0.042 95% 0.990 99% 0.999 | f>0.5 2e-01 ess 10843
+7 four small planets removed (n=56)                                            best 0.000 median 0.018 95% 0.076 99% 0.113 | f>0.5 7e-12 ess 7695
+8 radius errors at least 5 percent                                             best 0.000 median 0.016 95% 0.084 99% 0.991 | f>0.5 3e-02 ess 9344
+9 without Kepler and K2 (n=45)                                                 best 0.000 median 0.020 95% 0.085 99% 0.136 | f>0.5 3e-03 ess 8367
+9b Kepler and K2 alone, free relation (n=15)                                   best 1.000 median 0.898 95% 0.993 99% 0.999 | f>0.5 9e-01 ess 3559
+9c Kepler and K2 alone + control planets                                       best 0.000 median 0.078 95% 0.327 99% 0.515 | f>0.5 1e-02 ess 11159
+10 P > 30 d with control planets (n=43)                                        best 0.000 median 0.022 95% 0.096 99% 0.145 | f>0.5 1e-08 ess 1341
+10 P > 50 d with control planets (n=32)                                        best 0.000 median 0.031 95% 0.132 99% 0.199 | f>0.5 3e-06 ess 9574
+10 P > 100 d with control planets (n=15)                                       best 0.000 median 0.083 95% 0.399 99% 0.863 | f>0.5 3e-02 ess 10975
+11 tilt exactly Saturn's 26.7 deg, azimuth random (mean ln gain 0.20)          best 0.981 median 0.957 95% 0.996 99% 1.000 | f>0.5 9e-01 ess 6058
+11 tilt 20-45 deg (mean ln gain 0.24)                                          best 0.000 median 0.038 95% 0.989 99% 0.998 | f>0.5 3e-01 ess 3654
+11 tilt 45-90 deg (mean ln gain 0.34)                                          best 1.000 median 0.969 95% 0.999 99% 1.000 | f>0.5 6e-01 ess 10005
+11 all directions (mean ln gain 0.31)                                          best 0.000 median 0.016 95% 0.071 99% 0.110 | f>0.5 1e-03 ess 8505
+11 tilt 10 deg (mean ln gain 0.10)                                             best 0.963 median 0.800 95% 0.983 99% 0.997 | f>0.5 7e-01 ess 3988
+12 table: 95 percent limit; ring from 1.24 planet radii (1.3: from 1.0), share of light blocked constant (0.3 0.5 1.0) | same numbers as face-on values, slanted view blocks more
+   outer 1.30 0.951 0.946 0.763 | 0.953 0.956  mean gain at 1.0: 0.088
+   outer 1.50 0.955 0.958 0.286 | 0.962 0.975  mean gain at 1.0: 0.123
+   outer 1.60 0.960 0.948 0.134 | 0.974 0.985  mean gain at 1.0: 0.170

@@ -1,0 +1,21 @@
+  cut mass error removes 24 ['HD 114082 c', 'HD 115587 b', 'K2-123 b', 'K2-174 b', 'Kepler-104 Ad', 'Kepler-1625 b', 'Kepler-1654 b', 'Kepler-167 Ae', 'Kepler-1708 b', 'Kepler-2004 b', 'Kepler-31 c', 'Kepler-31 d', 'Kepler-38 (AB)b', 'Kepler-391 c']
+  cut radius error removes 6 ['Kepler-238 e', 'Kepler-419 b', 'Kepler-420 Ab', 'KOI-134 b', 'TOI-2295 b', 'TOI-2338 b']
+  cut irradiation removes 11 ['BEBOP-2 (AB)b', 'K2-99 b', 'Kepler-56 c', 'TIC 4672985', 'TOI-2529 b', 'TOI-3362 b', 'TOI-4127 b', 'TOI-4406 b', 'TOI-5110 b', 'TOI-5479 b', 'TOI-6628 b']
+  cut age removes 1 ['HD 114082 b']
+  cut grazing removes 1 ['TOI-2179 b']
+  cut one star removes 3 ['Kepler-1647 (AB)b', 'Kepler-1657 b', 'Kepler-16 (AB)b']
+transiting, P>15 d, 0.3-13 MJ: 106 -> used 60
+size factor by axis ratio [1.05 1.13 1.2  1.27 1.35 1.44 1.52 1.56 1.59 1.62] weights [0.083 0.085 0.09  0.103 0.107 0.106 0.106 0.106 0.106 0.108]
+A main (Saturn copy)                         f median 0.016  68% 0.004-0.042  95% upper 0.067 | width 0.095
+largest Bayes numbers: [('Kepler-87 b', 3.08, 2.0), ('TOI-7025 b', 1.29, 1.6), ('TOI-4465 b', 0.78, 1.2), ('K2-115 b', 0.72, 1.2), ('TOI-6692 b', 0.59, 1.1), ('Kepler-90 h', 0.52, 0.9), ('NGTS-35 b', 0.36, 0.7), ('Kepler-289 c', 0.34, 0.8)]
+A check: long tails                          f median 0.015  68% 0.004-0.042  95% upper 0.067 | width 0.082
+A check: no irradiation                      f median 0.016  68% 0.004-0.044  95% upper 0.069 | width 0.097
+A opaque ring to 1.50                        f median 0.054  68% 0.012-0.150  95% upper 0.245 | width 0.094
+A opaque ring to 1.75                        f median 0.022  68% 0.005-0.060  95% upper 0.096 | width 0.095
+A opaque ring to 2.00                        f median 0.016  68% 0.004-0.043  95% upper 0.070 | width 0.095
+A opaque ring to 2.27                        f median 0.014  68% 0.004-0.037  95% upper 0.060 | width 0.095
+A opaque ring to 2.70                        f median 0.013  68% 0.003-0.035  95% upper 0.056 | width 0.094
+A opaque ring to 3.20                        f median 0.012  68% 0.003-0.033  95% upper 0.052 | width 0.095
+mock f=0.0: median of medians 0.020, 95% limit above truth in 40 of 40, median limit 0.082
+mock f=0.2: median of medians 0.221, 95% limit above truth in 40 of 40, median limit 0.366
+mock f=0.5: median of medians 0.543, 95% limit above truth in 40 of 40, median limit 0.730

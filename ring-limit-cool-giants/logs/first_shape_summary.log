@@ -1,0 +1,24 @@
+24 Dec 2026, 01:42
+planets fitted 190 usable (S/N>=20 after the noise factor) 183
+hot control: used 35 S/N>100: 35 ln B>3: 0 ln B>5: 0 median ln B -2.51 [-0.8, -0.2, -0.2, -0.1, -0.0, 1.2]
+cool: used 148 S/N>100: 107 informative (ln B<-1): 32 ln B>5: [] 3-5: []
+quiet stretches 853 ln B>3: 8 >5: 2 planted rings ln B>5: 12 of 144
+SHAPE TEST alone: median 0.023, 95% upper 0.090
+share of directions excluded at 3 sigma, sum over planets: real 16.3, expected 12.2 of 148
+A alone                                      f median 0.016  68% 0.004-0.042  95% upper 0.067 | width 0.095
+A AND B TOGETHER (main number)               f median 0.011  68% 0.003-0.030  95% upper 0.048 | width 0.095
+together, long tails                         f median 0.011  68% 0.003-0.030  95% upper 0.047 | width 0.083
+K3 f=0.0  B alone: limit above truth 1.000, median of medians 0.078, median limit 0.184 | together: 1.000, 0.034, 0.094
+K3 f=0.2  B alone: limit above truth 0.980, median of medians 0.202, median limit 0.328 | together: 0.975, 0.210, 0.303
+K3 f=0.5  B alone: limit above truth 0.695, median of medians 0.391, median limit 0.536 | together: 0.850, 0.450, 0.563
+--- opaque, B alone
+B alone, opaque ring to 1.50: median 0.069 95% upper 0.259
+B alone, opaque ring to 1.75: median 0.042 95% upper 0.163
+B alone, opaque ring to 2.00: median 0.033 95% upper 0.131
+B alone, opaque ring to 2.27: median 0.028 95% upper 0.111
+B alone, opaque ring to 2.70: median 0.036 95% upper 0.122
+B alone, opaque ring to 3.20: median 0.030 95% upper 0.101
+--- before setting vetted planets to 1
+cool: used 148 S/N>100: 107 informative (ln B<-1): 32 ln B>5: [('rc10931', 8.7), ('rf490d8', 8.5)] 3-5: []
+SHAPE TEST alone: median 0.076, 95% upper 0.163
+A AND B TOGETHER (main number)               f median 0.042  68% 0.022-0.069  95% upper 0.092 | width 0.095

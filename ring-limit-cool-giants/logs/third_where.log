@@ -1,0 +1,8 @@
+mean ln gain of the ring model 0.319, 16-84 percent 0.155 to 0.462
+free relation, 60 cool planets alone                                           best 0.000 median 0.016 95% 0.076 99% 0.983 | f>0.5 2e-02 ess 9208
+with 52 control planets                                                        best 0.000 median 0.015 95% 0.066 99% 0.101 | f>0.5 2e-12 ess 2497
+tilt lasts 35 full ring in rock 18 both 13 [('Kepler-117 c', '', 710), ('Kepler-1514 b', '', 396), ('Kepler-1704 b', '', 320), ('Kepler-30 c', '15.5', 471), ('Kepler-432 b', '13.0', 918), ('NGTS-20 b', '11.2', 705), ('TIC 241249530 Ab', '11.9', 575), ('TIC 279401253 b', '11.94', 500), ('TIC 65910228 b', '10.23', 502), ('TOI-2180 b', '9.2', 393), ('TOI-2589 b', '11.4', 528), ('TOI-4465 b', '10.51', 420), ('TOI-4504 c', '13.36', 412)]
+ages missing 6
+values of the papers for 26 planets, 59 planets left                           best 0.000 median 0.016 95% 0.068 99% 0.103 | f>0.5 4e-12 ess 4312
+one planet left out: limit between 0.0640 (without Kepler-87 b) and 0.0673 (without Kepler-1514 b); all 0.0657; largest offset 1.87 sigma (Kepler-87 b), Bayes number 2.67
+RESULT third_where done

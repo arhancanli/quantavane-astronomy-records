@@ -1,0 +1,27 @@
+name,radius_catalogue,radius_err_catalogue,mass_catalogue,radius_paper,radius_err_paper,mass_paper,mass_err_paper,paper,where,note
+TOI-4465 b,1.25,0.075,5.89,1.25,0.075,5.89,0.26,2506.20019,table of planet values,
+Kepler-87 b,1.204,0.049,1.02,1.2035,0.0491,1.02,0.028,1310.2064,abstract,13.49 +- 0.55 and 324.2 +- 8.8 Earth units
+TIC 241249530 Ab,1.19,0.04,4.98,1.19,0.04,4.98,0.17,10.1038/s41586-024-07688-3,Table 1,
+TOI-7025 b,1.152,0.029,0.873,1.152,0.029,0.873,0.097,2610.08584,table of planet values,
+Kepler-432 b,1.145,0.0375,5.41,1.145,0.0375,5.41,0.25,1411.4666,table of planet values,
+K2-115 b,1.115,0.059,0.84,1.115,0.059,0.84,0.19,1708.07128,table of planet values,
+TIC 65910228 b,1.09,0.06,4.55,1.088,0.061,4.554,0.255,2602.13125,table of planet values,
+Kepler-1514 b,1.108,0.025,5.28,1.108,0.023,5.28,0.22,2012.04676,text,
+Kepler-117 c,1.101,0.035,1.84,1.101,0.035,1.84,0.18,1411.3934,table of planet values,
+Kepler-30 c,1.097,0.036,2.01,1.0973,0.0357,2.014,0.157,1207.5804,Table 1,12.3 +- 0.4 and 640 +- 50 Earth units
+HD 17156 b,1.095,0.02,3.195,1.094,0.031,3.26,0.11,2305.01000,table of planet values,a later analysis; the catalogue has 3.195 for the mass
+TOI-2010 Ab,1.054,0.027,1.286,1.054,0.027,1.286,0.056,2311.10232,table of planet values,
+Kepler-1704 b,1.066,0.043,4.16,1.066,0.043,4.16,0.285,2107.06901,table of planet values,
+Kepler-289 c,1.0233,0.0121,0.843,1.0019,0.0187,0.495,0.023,2208.00022,"table, last column",the catalogue has 0.843 for the mass; the discovery paper (arXiv:1410.8114) has 132 +- 17 Earth masses
+TOI-1899 b,0.99,0.03,0.67,0.99,0.03,0.67,0.04,2301.10837,text and table,
+TOI-2449 b,1.0,0.01,0.7,1.001,0.009,0.7,0.045,2509.15424,text,
+NGTS-39 b,1.09,0.01,1.47,1.088,0.012,1.467,0.081,2607.02061,table of planet values,
+TOI-2589 b,1.08,0.03,3.5,1.08,0.03,3.5,0.1,2304.02139,abstract in the paper,
+TOI-2537 b,1.0,0.06,1.3,1.004,0.06,1.307,0.09,2412.08527,text,
+Kepler-849 b,0.721,0.028,0.94,0.721,0.028,0.94,0.2,2401.03021,text,
+Kepler-539 b,0.747,0.016,0.97,0.747,0.018,0.97,0.29,1504.04625,abstract,
+TOI-7176 b,0.772,0.026,0.632,0.772,0.026,0.632,0.063,2610.08584,table of planet values,
+TOI-5893 b,0.973,0.0355,1.012,0.973,0.036,1.012,0.073,2610.08584,table of planet values,
+TOI-6457 b,0.915,0.027,0.49,0.915,0.032,0.49,0.12,2610.08584,table of planet values,
+TOI-6883 Ab,1.073,0.0205,4.26,1.073,0.021,4.26,0.14,2610.08584,table of planet values,
+Kepler-86 b,0.8466,0.0143,0.34235,0.833,0.025,0.274,0.067,2401.03021,text,newer than the catalogue; with this mass the planet falls below the limit of 0.3

@@ -1,0 +1,3 @@
+scatter 0.102 mean 0.002 largest 0.205; relation [-0.023  0.178 -0.097  0.012] median error 0.033
+control: time to lose the tilt, Q/k2 1e5: median 1.3e+05 yr, longest 6.5e+07 yr; below 1 Gyr 51, below 0.1 Gyr 51 of 52; Q/k2 1e6 below 1 Gyr 51 periods 1.3 9.6
+RESULT figures done

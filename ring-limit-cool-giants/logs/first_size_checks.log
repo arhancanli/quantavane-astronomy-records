@@ -1,0 +1,16 @@
+main again [n=60]                            f median 0.016  68% 0.004-0.043  95% upper 0.067 | width 0.095
+mass above 0.5 [n=51]                        f median 0.019  68% 0.004-0.051  95% upper 0.082 | width 0.087
+period above 30 d [n=43]                     f median 0.022  68% 0.005-0.059  95% upper 0.096 | width 0.085
+period above 50 d [n=32]                     f median 0.029  68% 0.007-0.079  95% upper 0.128 | width 0.093
+without Kepler and K2 [n=45]                 f median 0.019  68% 0.005-0.053  95% upper 0.085 | width 0.083
+only Kepler and K2 [n=15]                    f median 0.875  68% 0.642-0.965  95% upper 0.989 | width 0.064
+radius errors 1.5 times [n=60]               f median 0.016  68% 0.004-0.044  95% upper 0.070 | width 0.084
+radius error below 5 percent [n=48]          f median 0.019  68% 0.005-0.051  95% upper 0.082 | width 0.095
+radii in the archive copy for 43 median ratio 1.000 scatter 0.000 over 10 percent apart: []
+radii from the archive copy [n=60]           f median 0.016  68% 0.004-0.043  95% upper 0.067 | width 0.093
+no quality cuts at all [n=95]                f median 0.013  68% 0.003-0.036  95% upper 0.058 | width 0.139
+opaque ring filling the Roche limit, ring matter 1.0 g/cm3 (median outer edge 2.66, below 1.5 for 0) [n=60] f median 0.013  68% 0.003-0.034  95% upper 0.054 | width 0.095
+opaque ring filling the Roche limit, ring matter 1.5 g/cm3 (median outer edge 2.32, below 1.5 for 0) [n=60] f median 0.013  68% 0.003-0.037  95% upper 0.060 | width 0.095
+opaque ring filling the Roche limit, ring matter 2.5 g/cm3 (median outer edge 1.96, below 1.5 for 0) [n=60] f median 0.017  68% 0.004-0.046  95% upper 0.074 | width 0.095
+opaque ring filling the Roche limit, ring matter 3.5 g/cm3 (median outer edge 1.75, below 1.5 for 10) [n=60] f median 0.023  68% 0.006-0.060  95% upper 0.099 | width 0.094
+second route (profile likelihood): best f 0.0  95% point of the profile 0.066, rise of 1.35 at f=0.030
