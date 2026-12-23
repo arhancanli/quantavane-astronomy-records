@@ -43,8 +43,8 @@ marton_r,6,"Marton et al. 2019, VizieR II/360, column R = 0.062"
 marton_limit,90,"Marton et al. 2019, section 3.4: PR > 0.5 and PLY >= 0.9, or PR <= 0.5 and PSY >= 0.9"
 marton_half,12.5,"Marton et al. 2019, table 1: 12 528 308 sources with PSY >= 0.50"
 vsx,0.02,"VSX: range 15.12 to 15.14"
-pec1,16,second program
-pec2,29,second program
+pec1,16,"second program: 15.8, with the corrected distance"
+pec2,30,"second program: 29.6, with the corrected distance"
 j18,0.36,both programs
 j18p,3.74,second program: TESS sectors 40 and 54 and ZTF
 j18r,1.63,Gaia DR4

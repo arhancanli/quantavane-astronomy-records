@@ -1,7 +1,8 @@
 # Columns
 Star names: J085453 = Gaia DR4 5524663853586024832, J195819 = TYC 3137-2851-1 = Gaia DR4 2072252760335820928. Years are decimal years. Empty = not measured. Changes in per cent are against the quiet years before the event.
-- **stars.csv** Gaia DR4 values: position (degrees, epoch 2017.5), parallax and motion (mas, mas/yr), G and BP-RP (mag), ruwe (quality of the one-star fit, 1 is good), rv (km/s), temperature (K), surface gravity, radius (solar radii).
+- **stars.csv** Gaia DR4 values: position (degrees, epoch 2017.5), parallax (mas) as in the catalogue, Gaia's correction of it (to be subtracted), distance (pc) from the corrected parallax, motion (mas/yr), G and BP-RP (mag), ruwe (quality of the one-star fit, 1 is good), rv (km/s), temperature (K), surface gravity, radius (solar radii).
 - **infrared_halfyear.csv** WISE/NEOWISE half-year medians of both programs: W1 = 3.4 and W2 = 4.6 micrometres (Vega magnitudes) with errors, n_exposures = single exposures used.
+- **artefact_marks.csv** all NEOWISE single exposures by half-year: number, number with an artefact mark (small letters g or h: source real, may be disturbed; no exposure has a capital letter, the mark of a false source), and median magnitude in W1 and W2 of clean and of marked exposures.
 - **dust_by_visit.csv** second program, visits after the start: rise in both bands (per cent), extra flux (mJy), colour temperature with its 68 per cent range (K), light of the dust as a share of the star's light (per cent), Gaia visible rise at the same time, ratio of the two.
 - **gaia_visible.csv** each Gaia passage: change and error in G, BP (blue) and RP (red), per cent.
 - **velocities_TYC3137.csv** single Gaia velocities (km/s); gaia_outlier_mark = 1 were left out.
