@@ -1,0 +1,120 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}\usepackage{newtxtext,newtxmath}\usepackage[margin=2.1cm]{geometry}\usepackage{graphicx,booktabs,natbib,xcolor,microtype}
+\usepackage[colorlinks,allcolors=blue!50!black]{hyperref}
+\bibpunct{(}{)}{;}{a}{}{,}
+\setlength{\parskip}{2pt}\setlength{\emergencystretch}{2em}
+\newcommand{\kms}{\,km\,s$^{-1}$}\newcommand{\Mpch}{\,$h^{-1}$\,Mpc}
+\title{\bfseries The bulk flow printed from CosmicFlows-4, tested on 867 supernovae outside that catalogue}
+\author{Arhan Canli\\[2pt]\normalsize Quantavane, Dubai, United Arab Emirates\\\normalsize\href{mailto:arhan@quantavane.com}{arhan@quantavane.com}}
+\date{24 December 2026. Preprint, not peer reviewed.}
+\begin{document}
+\maketitle
+\begin{abstract}\noindent
+\citet{Watkins2023} found from the distance catalogue CosmicFlows-4 that a sphere of radius 200\Mpch{} around us moves at $419\pm36$\kms{} toward Galactic $(l,b)=(298^\circ,-8^\circ)$, several times faster than the standard model expects. We hold this vector fixed, refit nothing of it, and ask whether supernovae carry it whose distances are not in that catalogue. We use 867 supernovae of type Ia at redshifts 0.015 to 0.068, of which 676 come from the second release of the Zwicky Transient Facility (ZTF). Along the printed direction they give $373\pm103$\kms. In an ordinary universe 0.2\% of artificial skies do this. But a galaxy map with its published external flow already predicts 151\kms{} for the same places; once this is allowed for, 1 to 2.5\% do. The signal leans on ZTF, whose authors write that the photometric accuracy of this release ``is not yet suited for cosmological parameter inference''. A calibration error that changes with declination can imitate the flow, and we cannot exclude it. The 117 supernovae measured without any ZTF photometry give $295\pm212$\kms, which confirms nothing by itself. With 318 more ZTF supernovae that have no redshift from a host galaxy, 1185 in all, the speed is $300\pm96$\kms. One survey of the whole sky with one photometric system would decide: 500 to 1000 supernovae in this redshift range, 120 to 240 of them below declination $-30^\circ$, where we have 40.
+\end{abstract}
+
+\section{The question}
+Galaxies do not only follow the expansion of the universe. They also fall toward regions with more matter. The mean of these motions over a large volume is called the bulk flow. It should become small for large volumes, so a fast flow of a large sphere would be a problem for the standard model of cosmology.
+
+\citet{Watkins2009} joined several distance catalogues and found 407\kms{} toward $(287^\circ,8^\circ)$ on a scale of 50\Mpch, more than expected. CosmicFlows-4, from here on CF4 \citep{Tully2023}, holds distances of 55,877 galaxies. From it \citet{Watkins2023} derived $419\pm36$\kms{} for a sphere of 200\Mpch, where they expect 120\kms, and give a chance of 0.00021\%. \citet{Whitford2023} tested the errors on artificial catalogues; with a similar method they find $428\pm108$\kms{} at a depth of 173\Mpch{} and a chance of 0.11\%. \citet{Nusser2026} find CF4 broadly consistent with the standard model ($2.3\sigma$ over six shells), with a stronger feature at 120 to 160\Mpch{} and with smaller flows in the supernovae than in some of the galaxy samples. \citet{Duangchan2026} find the flows on the largest scales in tension with the standard model and the local ones less so. \citet{Weinberg2026} splits CF4 by the kind of distance: 193 groups with a supernova give $363\pm99$\kms, groups with other distances $549\pm47$\kms.
+
+Supernovae have been used for this for a long time. \citet{Colin2011} found about 260\kms{} near redshift 0.06, \citet{Turnbull2012} $249\pm76$\kms{} from 245 supernovae, consistent with the standard model, and \citet{Feindt2013} a flow out to redshift 0.06. For the Hawai`i Supernova Flows, \citet{Do2026} find 100 to 400\kms{} depending on method and sample, all consistent with the standard model. The thesis of \citet{Brinnel2024} used about 850 early ZTF supernovae together with two other samples and reports no significant flow between redshifts 0.06 and 0.1; we know it from its abstract only. The ZTF team has published a method for the dipole of the Hubble constant, tested on simulations, and will apply it to the next release \citep{Barjou2026}.
+
+Part of the flow is no surprise. \citet{Carrick2015} built a map of the matter within 200\Mpch{} from the galaxy survey 2M++. To fit measured distances they had to add an external flow of $159\pm23$\kms{} toward $(304^\circ,6^\circ)$, almost the direction of the CF4 flow; \citet{Boruah2020} found $171\pm11$\kms{} toward $(301^\circ,0^\circ)$ with more supernovae.
+
+Our question is narrow: \emph{do supernovae with distances that are not in CF4 show the printed vector of \citet{Watkins2023}?} We take the vector as it stands and do not examine how it was measured. We found no earlier test of the printed vector on these supernovae (arXiv, DataCite and GitHub, searched on 24 December 2026).
+
+\section{The supernovae}\label{sec:data}
+We use the tables that three surveys have made public. From the second ZTF release \citep{Rigault2025} we take normal type Ia supernovae that pass the two quality flags of the release and the usual cuts in stretch and colour, and that have a redshift from the host galaxy. From the first release of the Hawai`i Supernova Flows \citep{Do2025} we take the distances as printed, and from the second part of the Carnegie Supernova Project \citep{Uddin2024} the maxima in the $B$ band. We remove every supernova within 2 arcmin and 600\kms{} of a galaxy that has a supernova distance in CF4, Hawai`i supernovae that are also in ZTF, and places with a Milky Way reddening above 0.2 mag. Between redshift 0.015 and 0.0678 (200\Mpch), in the frame of the microwave background, 676 supernovae remain from ZTF, 112 from Hawai`i and 79 from Carnegie, together 867 (Figure~\ref{fig:sky}, left).
+
+The distances are thus independent of CF4. The structures are not: the supernovae move in the same part of the universe, and the dust map and our own motion are shared. This is therefore a test of the measurement. It says nothing about how rare such a flow is.
+
+The samples, the test and its marks were fixed in writing before any dependence of these distances on direction was looked at. The file was closed on 24 December 2026, one minute before the number was computed. We kept its checksum, but nobody outside saw it, so the reader has only our word. Everything that was not in the rule is marked in the tables of the files.
+
+\begin{figure}[t]\centering\includegraphics[width=\textwidth]{fig1.pdf}
+\caption{Left: the 867 supernovae on the sky (equatorial coordinates). Grey: below declination $-30^\circ$, not seen by ZTF. Right: how much brighter (negative) supernovae are per unit cosine of the angle to the printed direction, in shells of redshift, with their numbers. The red curve is the printed flow and is not fitted. A calibration error would be the same at all redshifts (dashed); a selection effect would grow with redshift (dash-dotted).}\label{fig:sky}\end{figure}
+
+\section{The method}\label{sec:method}
+A velocity $v$ along the line of sight changes the magnitude of a supernova at a given observed redshift by $-F v$, with
+\begin{equation}
+F=\frac{5}{\ln 10}\,\frac{1+z}{H(z)\,D(z)},
+\end{equation}
+where $D$ is the comoving distance. We work in magnitudes, where the errors are close to Gaussian. Every survey has its own free zero point, its own free slope with redshift and its own light-curve terms (stretch, colour, host mass), so the zero point of one survey is never compared with that of another. An error that changes over the sky \emph{within} a survey is another matter (Section~\ref{sec:cal}). All these terms are integrated out.
+
+The speed is that of the whole sphere of 200\Mpch{} along the printed direction, estimated with the minimum variance method \citep{Peery2018}, the one used for the printed value. Its error holds the noise and the uneven places of the supernovae. The flows of an ordinary universe come from linear theory with the Planck parameters \citep{Planck2020}, plus 200\kms{} of random motion. We also give $\ln B$, the logarithm of the ratio of the two likelihoods: the printed flow (with its error of 36\kms{} per component and the differences between places that remain inside such a sphere) against an ordinary universe.
+
+In 500 artificial skies with the same places and errors, the printed flow would pass the mark of our rule ($\ln B>3$ and a speed within two joint errors of 419) in 77\%, and it would get the opposite verdict in 0.4\%. An ordinary universe would pass in 0.4\%. With half the printed flow the test is mostly undecided.
+
+The numbers come from three programs. The second and the third were written apart from the first, with other libraries, power spectra and fits; the third was made to attack the result. They agree: $373\pm102$ in the first and $373\pm103$\kms{} in the third, which we quote; the second finds $0.90\pm0.24$ of the printed flow. All three were written with the same AI system (see the acknowledgements), so they are separate but not fully independent.
+
+\section{The result, against two kinds of universe}
+Along the printed direction the 867 supernovae give $373\pm103$\kms. Values between 170 and 580\kms{} are allowed at two errors, so half the printed flow is not excluded. Without a direction given in advance the best vector has 399\kms{} toward $(312^\circ,8^\circ)$, about $21^\circ$ from the printed one. How strong this is depends on what one compares it with (Table~\ref{tab:null} and Figure~\ref{fig:speed}, right).
+
+\begin{table}[t]\centering\small
+\caption{The same measurement against different universes. Speeds in km\,s$^{-1}$ along the printed direction, for the 867 places and weights. Chance: share of 20,000 artificial skies that reach the measured $\ln B$ or speed (both are given where they differ). The external flow is the published $159\pm23$\kms, of which 154 lie along the printed direction.}\label{tab:null}\vspace{4pt}
+\begin{tabular}{@{}lccc@{}}\toprule
+universe & expected speed & chance & $\ln B$ of the printed flow\\\midrule
+ordinary, nothing known about our surroundings & $0\pm129$ & 0.16, 0.21\% & 4.4\\
+galaxy map with its published external flow & $151\pm94$ & 0.98, 0.84\% & 2.7\\
+the same, external flow as uncertain as an ordinary one & $151\pm112$ & 2.38, 2.49\% & 1.7\\
+galaxy map, only an ordinary flow from outside & $-3\pm112$ & 0.04\% & 5.0 to 6.3\\
+\bottomrule\end{tabular}\end{table}
+
+Against an ordinary universe of which nothing else is known, $\ln B$ is 4.4 (4.41 and 4.44; 4.53 if the terms are fitted instead of integrated). By our rule the printed flow ``holds'', with odds of 85 to 1. We do not take this as the headline, because more is known. The map with its published external flow predicts 151\kms{} for these places. Against this, $\ln B$ is 2.7, or 1.7 if the external flow is given the freedom of an ordinary one: odds of about 5 to 15 to 1.
+
+The map itself does not explain the flow. The galaxies inside 200\Mpch{} give $-3$\kms{} along the printed direction for these places; all of the 151 is the external part, which was once fitted to distances. If the inner map is taken out, $389\pm89$\kms{} are left, against $154\pm23$ in the literature. There is also a sign that something is not understood: the supernovae want the inner map at only $0.47\pm0.14$ of its published strength (ZTF alone $0.66\pm0.18$, without the ZTF release $0.33\pm0.19$).
+
+\begin{figure}[t]\centering\includegraphics[width=\textwidth]{fig2.pdf}
+\caption{Left: speed along the printed direction for different treatments and samples. Band: printed value. Dashed: galaxy map with its external flow. Open signs: supernovae beyond the sphere, and supernovae that are inside CF4. Right: the speeds of 20,000 artificial skies for three of the universes of Table~\ref{tab:null}, with the measured value.}\label{fig:speed}\end{figure}
+
+\section{Could it be the calibration of ZTF?}\label{sec:cal}
+This is the strongest doubt. The flow points to declination $-70^\circ$, and ZTF sees nothing below $-30^\circ$. For ZTF the flow is a slope with declination, and an error of the photometry that depends on declination looks the same. The effect is small: at these redshifts 0.01 mag per unit cosine is about 55\kms. The abstract of the release paper says: ``The photometric accuracy of the `DR2' is not yet suited for cosmological parameter inference, which will follow as `DR2.5' release'' \citep{Rigault2025}, and members of the team have repeated for the absolute zero point that it is not yet known well enough \citep{Rigault2026}. A wrong zero point does no harm here, since it is free. A slope over the sky would.
+
+\emph{The law with distance.} A flow makes a magnitude change that falls as one over the distance. A calibration error is the same at all distances, and a selection effect grows. With 1421 supernovae out to redshift 0.13 (Figure~\ref{fig:sky}, right) the flow fits best: $\chi^2=5.5$ for 5 degrees of freedom, against 11.2 for a constant slope, 16.3 for one that grows with redshift, and 19.6 for 6 without any slope. Fitted together, the flow keeps $497\pm194$\kms{} and the constant is $0.031\pm0.032$ mag. But with ZTF alone the values are 5.6, 8.2 and 12.0 (16.8 without a slope), so ZTF alone cannot tell a flow from a calibration error.
+
+\emph{Free slopes with declination.} If ZTF may have a constant slope with the sine of declination, the speed is $289\pm138$\kms{} and $\ln B=2.5$. With separate zero points in four bands of declination it is $278\pm129$ and 2.2. Both are below the mark of 3. With a free slope of constant size along all three axes nothing is left to measure ($286\pm309$).
+
+\emph{Without ZTF.} If the ZTF release is left out, 302 supernovae give $281\pm129$\kms. This is not a test without ZTF: 185 of the 223 Hawai`i supernovae in it have ZTF photometry in their light curves. Truly free of ZTF are 117 (113 of the 867, and four that stand in the main sample with their ZTF data). They give $295\pm212$\kms, $\ln B=0.7$, no independent confirmation.
+
+\emph{Signs that speak against an error.} Stretch, colour, host mass and dust of the ZTF supernovae have no slope along the axis (all below $1.8\sigma$). Free terms for the air mass, for dust and for each half year leave 354 to 371\kms. Seven other light-curve fits of the release give 347 to 382. If any one of twelve regions of the sky is left out, the speed stays between 313 and 434 and $\ln B$ between 2.8 and 5.8. We take this as weakening the doubt, not as removing it. Single fields of the ZTF camera could not be tested with the tables of the release.
+
+\section{Depth, more supernovae, and the ones inside CF4}\label{sec:depth}
+\begin{table}[t]\centering\small
+\caption{Speed along the printed direction and $\ln B$ of the printed flow against an ordinary universe without the map. The rows overlap and must not be combined. The rows with the mark $^{a}$ are from the first program and were listed in the rule.}\label{tab:rows}\vspace{4pt}
+\begin{tabular}{@{}lrcr@{\qquad}lrcr@{}}\toprule
+sample & $n$ & speed & $\ln B$ & sample & $n$ & speed & $\ln B$\\\midrule
+all & 867 & $373\pm103$ & 4.4 & nearer than 100\Mpch & 197 & $292\pm167$ & 1.1\\
+ZTF alone & 676 & $398\pm134$ & 4.2 & 100 to 200\Mpch & 670 & $373\pm166$ & 2.4\\
+Hawai`i alone & 223 & $188\pm155$ & 0.1 & 120 to 200\Mpch & 557 & $385\pm195$ & 1.9\\
+Carnegie alone & 79 & $408\pm256$ & 1.4 & 150 to 200\Mpch & 388 & $438\pm240$ & 1.8\\
+without the ZTF release & 302 & $281\pm129$ & 1.0 & 200 to 290\Mpch & 482 & $50\pm286$ & $-0.7$\\
+no ZTF photometry & 117 & $295\pm212$ & 0.7 & Galactic north$^{a}$ & 594 & $268\pm143$ & 0.6\\
+with 318 more redshifts & 1185 & $300\pm96$ & 2.4 & Galactic south$^{a}$ & 273 & $598\pm165$ & 5.0\\
+the 318 alone & 318 & $11\pm224$ & $-1.5$ & supernovae inside CF4 & 711 & $261\pm83$ & 1.9\\
+\bottomrule\end{tabular}\end{table}
+
+\emph{Depth.} The printed flow belongs to a sphere of 200\Mpch, but half of the information in our sample lies nearer than 103\Mpch. The flow is not only nearby: the 670 supernovae beyond 100\Mpch{} give $373\pm166$\kms{} for the sphere, those beyond 150 still $438\pm240$ (Table~\ref{tab:rows}). No shell decides alone. Beyond the sphere, between 200 and 290\Mpch, we find $50\pm286$, which says little.
+
+\emph{ZTF supernovae without a host redshift.} The rule left out 318 ZTF supernovae whose redshift comes from the supernova spectrum and is much less precise, and promised to show them. Alone they give $11\pm224$\kms. With them the 1185 supernovae give $300\pm96$ and $\ln B=2.4$ ($282\pm96$ and 1.8 if they share the zero point of the others). Against the map with its external flow $\ln B$ is then only 0.3 to 1.3: no preference.
+
+\emph{Supernovae inside CF4.} With the same method, their distances as printed and one free zero point, the 711 supernova galaxies of CF4 in this range give $261\pm83$\kms. They, too, lie below 419, by $1.7\sigma$. Lower speeds from supernovae than from galaxies were also reported by \citet{Weinberg2026} and \citet{Nusser2026}.
+
+\emph{Halves of the sky.} The Galactic south gives $598\pm165$\kms, the north $268\pm143$. The difference is $1.5\sigma$.
+
+\section{What this means, and what would decide}
+Supernovae with distances outside CF4 lean the way of the printed flow. They fit it better than an ordinary universe, and somewhat better than the known galaxy map with its external flow. They do not fix the size, they do not show that the standard model fails, and they cannot yet be separated from a slope in the ZTF photometry.
+
+Better tests are near. We asked, with artificial places and a scatter of 0.15 mag per supernova, when the printed 419 and the 151 of the map would be three errors apart. A southern sample alone helps little if its zero point is free: with 800 supernovae below declination $-30^\circ$ added to ours, and the slope of ZTF left free, the error falls only from 136 to 119\kms. What helps is \emph{one photometric system over the whole sky}. With 500 supernovae between redshift 0.015 and 0.0678, about 120 of them below $-30^\circ$, the error is 81\kms, with 1000 (about 240 below $-30^\circ$) it is 67, and the two values are 2.9 and 3.4 errors apart. We have 40 supernovae below $-30^\circ$, none from ZTF. The photometry must then be even over the sky to better than 0.01 mag: if a slope with declination has to be left free, even 1000 supernovae give $\pm226$\kms.
+
+TITAN comes closest: 8378 supernovae below redshift 0.15 \citep{Tweddle2026} from the four telescopes of ATLAS, which cover the whole sky and were recalibrated to a few thousandths of a magnitude between detectors \citep{Marlin2026}. Its light curves were not public when we looked. The next ZTF release will show whether the slope survives the final calibration. The Rubin Observatory will find many southern supernovae \citep{Rosselli2025}. Alone, between declinations $-75^\circ$ and $+5^\circ$, 1000 of them (about 400 below $-30^\circ$) would give $\pm119$\kms; joined to the north by a common calibration they would complete the sky. DEBASS has more than 400 southern supernovae \citep{Sherman2026}. The peculiar velocities of DESI rest on 98,292 distances from the fundamental plane \citep{Ross2026} and 10,262 from the Tully--Fisher relation \citep{Douglass2025}. They share neither the light curves nor the calibration of supernovae, but DESI, too, sees little of the south. Their tables were not public on 24 December 2026. The programs of this paper can be run on each of these samples without a change of the test.
+
+\section*{Data and programs}
+\begin{sloppypar}\noindent The files are in the folder \texttt{printed-flow-supernovae} of \url{https://github.com/arhancanli/quantavane-astronomy-records}. They hold the results of all treatments, the logs, the three programs, the rule with its checksum, the names of the supernovae, a program that builds the table of the 867 (place, redshift, distance modulus, flags) from the public tables of the surveys, and a program that checks the numbers of this text. The table itself is not included, because we found no licence that covers copies of the ZTF and Carnegie tables.\end{sloppypar}
+
+\section*{Acknowledgements}
+This work rests on the public tables of the Zwicky Transient Facility, the Hawai`i Supernova Flows, the Carnegie Supernova Project and CosmicFlows-4 (through the VizieR copy at the Center for Astrophysics), and on the 2M++ velocity field in the package pvhub (\url{https://github.com/KSaid-1/pvhub}). We thank everybody who made them public. We used astropy \citep{Astropy2022}, numpy, scipy, pandas and matplotlib.
+
+The work was done with the help of Claude (Anthropic), an AI system, which carried out the searches, wrote the three programs, made the checks and the figures and the draft of the text, under the author's direction. The author is responsible for the content.
+
+\input{bib.tex}
+\end{document}

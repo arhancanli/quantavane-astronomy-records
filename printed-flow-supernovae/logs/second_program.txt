@@ -1,0 +1,9 @@
+counts [676 112  79] 867
+sigma8 set, shape 0.168
+rms flow of the 200 sphere 127.0 one-point radial 302.0
+lnB (claim against ordinary) 4.53 scatter [0.131 0.069 0.161] ZTF stretch, colour, step [-0.158  2.592 -0.085]
+fixed patterns, 300 km/s random only: printed minus zero 9.91
+strength of the printed vector (1 = as printed), no structure: 0.89 +- 0.20
+strength of the printed vector (1 = as printed), structure around the claim: 0.90 +- 0.24
+shuffled skies 20000: strength 0.88, shuffled mean 0.16 scatter 0.18, share at least as large 0.00000
+marginal lnB 4.44; 5000 ordinary skies: mean of B 0.95, share with lnB at least the real one 0.0024, above 3: 0.0054; 2000 skies with the claim: share at or below the real one 0.285, mean of 1/B 1.00

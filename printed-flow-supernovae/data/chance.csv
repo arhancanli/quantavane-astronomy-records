@@ -1,0 +1,6 @@
+universe,skies,share_with_lnB_at_least_real,share_with_speed_at_least_real,mean_speed_kms,scatter_kms
+"ordinary universe, no map",20000,0.0016,0.0021,-0,129
+"map inside, ordinary flow from outside",20000,0.0004,0.0004,-3,112
+"half the map inside, ordinary flow from outside",20000,0.0006,0.0003,-1,113
+"map with its published external flow, +- 23 per axis",20000,0.0098,0.0084,151,94
+"map with its published external flow, ordinary width",20000,0.0238,0.0249,151,112

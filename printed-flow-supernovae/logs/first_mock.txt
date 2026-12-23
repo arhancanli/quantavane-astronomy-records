@@ -1,0 +1,20 @@
+main with_flow n 867 sky 500: lnB median 5.5 (16-84: 2.5 8.3) | speed along printed 416 +- 108 | holds 0.774 falls 0.004 cannot tell 0.222
+main ordinary  n 867 sky 500: lnB median -7.4 (16-84: -12.2 -2.9) | speed along printed 4 +- 130 | holds 0.004 falls 0.834 cannot tell 0.162
+main half_flow n 867 sky 500: lnB median -0.2 (16-84: -3.7 3.1) | speed along printed 212 +- 107 | holds 0.172 falls 0.200 cannot tell 0.628
+main error of the speed along printed: 102 (noise and window), scatter in an ordinary universe 129, simple amplitude error 0.20; map predicts 150 along printed for the same places (22 places outside the grid)
+ZTF with_flow n 676 sky 200: lnB median 3.6 (16-84: 1.5 6.4) | speed along printed 408 +- 137 | holds 0.600 falls 0.010 cannot tell 0.390
+ZTF ordinary  n 676 sky 200: lnB median -4.8 (16-84: -8.5 -1.2) | speed along printed -1 +- 156 | holds 0.010 falls 0.705 cannot tell 0.285
+ZTF half_flow n 676 sky 200: lnB median -0.3 (16-84: -3.3 2.5) | speed along printed 196 +- 137 | holds 0.100 falls 0.195 cannot tell 0.705
+ZTF error of the speed along printed: 134 (noise and window), scatter in an ordinary universe 153, simple amplitude error 0.24; map predicts 133 along printed for the same places (21 places outside the grid)
+HSF with_flow n 223 sky 200: lnB median 3.2 (16-84: 1.1 5.4) | speed along printed 418 +- 172 | holds 0.500 falls 0.015 cannot tell 0.485
+HSF ordinary  n 223 sky 200: lnB median -4.4 (16-84: -7.6 -0.7) | speed along printed -21 +- 180 | holds 0.005 falls 0.630 cannot tell 0.365
+HSF half_flow n 223 sky 200: lnB median -0.3 (16-84: -2.5 2.3) | speed along printed 207 +- 156 | holds 0.105 falls 0.095 cannot tell 0.800
+HSF error of the speed along printed: 155 (noise and window), scatter in an ordinary universe 174, simple amplitude error 0.30; map predicts 130 along printed for the same places (3 places outside the grid)
+CSP2 with_flow n 79 sky 200: lnB median 1.5 (16-84: -0.3 2.6) | speed along printed 411 +- 270 | holds 0.095 falls 0.010 cannot tell 0.895
+CSP2 ordinary  n 79 sky 200: lnB median -1.1 (16-84: -3.0 0.6) | speed along printed 24 +- 259 | holds 0.000 falls 0.160 cannot tell 0.840
+CSP2 half_flow n 79 sky 200: lnB median -0.1 (16-84: -1.6 1.2) | speed along printed 173 +- 233 | holds 0.015 falls 0.030 cannot tell 0.955
+CSP2 error of the speed along printed: 256 (noise and window), scatter in an ordinary universe 271, simple amplitude error 0.54; map predicts 144 along printed for the same places (0 places outside the grid)
+R150 with_flow n 478 sky 200: lnB median 3.7 (16-84: 1.8 5.9) | speed along printed 390 +- 118 | holds 0.645 falls 0.000 cannot tell 0.355
+R150 ordinary  n 478 sky 200: lnB median -5.5 (16-84: -9.2 -1.6) | speed along printed 0 +- 141 | holds 0.000 falls 0.735 cannot tell 0.265
+R150 half_flow n 478 sky 200: lnB median -0.1 (16-84: -3.1 2.6) | speed along printed 188 +- 125 | holds 0.120 falls 0.165 cannot tell 0.715
+R150 error of the speed along printed: 119 (noise and window), scatter in an ordinary universe 149, simple amplitude error 0.25; map predicts 177 along printed for the same places (0 places outside the grid)

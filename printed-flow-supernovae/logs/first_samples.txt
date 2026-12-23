@@ -1,0 +1,23 @@
+ZTF rows 3628 types {'snia-cosmo': 2800, 'snia': 666, 'snia-pec': 162} sources {'z_gal': 2203, 'z_snid': 1081, 'z_nonSEDm': 199, 'z_SEDm': 121, 'z_override': 12, 'z_unknown': 12}
+{'z_SEDm': 0.00150489, 'z_gal': 1.414e-05, 'z_nonSEDm': 0.00042233, 'z_override': 0.00100499, 'z_snid': 0.00332866, 'z_unknown': 0.001}
+ZTF after quality 2109 {'z_gal': 1206, 'z_snid': 703, 'z_nonSEDm': 101, 'z_SEDm': 90, 'z_override': 7, 'z_unknown': 2}
+CSP 390 {'CSPII': 217, 'CSPI': 121} {'Ia': 290, 'Ia-91T': 23, 'Ia-91bg': 19, 'Ia-86G': 4, 'Ia-pec': 1, 'Ia-06gz': 1}
+CSP-II rows 217 without place 9 good 176
+K4 same supernovae HSF and ZTF: 181 with z_gal 132 heliocentric difference km/s median 3, 16-84 [-15.  48.], above 600: 0
+K4 my CMB redshift against the HSF column, km/s: max 36.8458735909066
+CF4 galaxies with a supernova distance 1004
+           n  inZTF  inCF4
+survey                    
+CSP2     170      0     38
+HSF      362    181      9
+HSFebv   357    176      7
+ZTF     2109      0     19
+z .015 to 0.0506 all {'CSP2': 61, 'HSF': 139, 'ZTF': 342} not in ZTF {'CSP2': 61, 'HSF': 75, 'ZTF': 342}
+z .015 to 0.0678 all {'CSP2': 79, 'HSF': 223, 'ZTF': 676} not in ZTF {'CSP2': 79, 'HSF': 112, 'ZTF': 676}
+z .015 to 0.1 all {'CSP2': 105, 'HSF': 331, 'ZTF': 1084} not in ZTF {'CSP2': 105, 'HSF': 167, 'ZTF': 1084}
+             dmin       dmed  south  far      zmed       ebv
+survey                                                      
+CSP2   -75.817083 -14.518436     52   28  0.033763  0.030300
+HSF    -39.693589  10.437389     70   12  0.045170  0.040400
+ZTF    -27.603422  23.287571    112    0  0.050007  0.030678
+HSF MJD 58526.252687 60082.935635 ZTF 58130.778798013016 59225.74825303177

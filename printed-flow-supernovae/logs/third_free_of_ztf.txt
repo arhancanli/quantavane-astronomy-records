@@ -1,0 +1,3 @@
+Hawaii supernovae with ZTF bands in the fit: 185 of 223 (sample without ZTF), 78 of 112 (in the 867)
+Hawaii without any ZTF band + CSP2 117 lnB 0.66 sphere along 295 +- 212
+RESULT third_free_of_ztf done

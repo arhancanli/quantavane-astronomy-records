@@ -1,0 +1,26 @@
+of the 867 below declination -30: 40 ({'CSP': 28, 'HSF': 12}); below -20: 73; ZTF below -20: 15
+published: speed the map with external flow gives 151, printed 419
+867 as they are                                south    0 error 101 km/s, 419 and 151 apart by 2.4 errors
+867, slope with declination of ZTF free        south    0 error 136 km/s, 419 and 151 apart by 1.9 errors
+--- a southern sample below declination -30 with its own zero point and slope
+southern sample alone                          south  200 error 401 km/s, 419 and 151 apart by 0.7 errors
+867 (slope of ZTF free) and the southern sample south  200 error 129 km/s, 419 and 151 apart by 2.0 errors
+southern sample alone                          south  800 error 240 km/s, 419 and 151 apart by 1.1 errors
+867 (slope of ZTF free) and the southern sample south  800 error 119 km/s, 419 and 151 apart by 2.1 errors
+southern sample alone                          south 1500 error 212 km/s, 419 and 151 apart by 1.2 errors
+--- one survey of the whole sky, one zero point and slope, nothing else used; second line: with a free slope with sin(declination), constant in magnitude
+whole sky, 250 supernovae                      south   51 error 111 km/s, 419 and 151 apart by 2.3 errors
+whole sky, 250, slope with declination free    south   51 error 328 km/s, 419 and 151 apart by 0.8 errors
+whole sky, 500 supernovae                      south  124 error  81 km/s, 419 and 151 apart by 2.9 errors
+whole sky, 500, slope with declination free    south  124 error 255 km/s, 419 and 151 apart by 1.0 errors
+whole sky, 1000 supernovae                     south  243 error  67 km/s, 419 and 151 apart by 3.4 errors
+whole sky, 1000, slope with declination free   south  243 error 226 km/s, 419 and 151 apart by 1.2 errors
+whole sky, 2000 supernovae                     south  450 error  54 km/s, 419 and 151 apart by 3.9 errors
+declination -75 to +5, 250 supernovae          south  100 error 201 km/s, 419 and 151 apart by 1.3 errors
+declination -75 to +5, 250, slope with declination free south  100 error 546 km/s, 419 and 151 apart by 0.5 errors
+declination -75 to +5, 500 supernovae          south  203 error 150 km/s, 419 and 151 apart by 1.7 errors
+declination -75 to +5, 500, slope with declination free south  203 error 419 km/s, 419 and 151 apart by 0.6 errors
+declination -75 to +5, 1000 supernovae         south  404 error 119 km/s, 419 and 151 apart by 2.1 errors
+declination -75 to +5, 1000, slope with declination free south  404 error 349 km/s, 419 and 151 apart by 0.8 errors
+declination -75 to +5, 2000 supernovae         south  824 error 102 km/s, 419 and 151 apart by 2.4 errors
+RESULT south done

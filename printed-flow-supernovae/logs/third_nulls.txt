@@ -1,0 +1,27 @@
+mean flow of the inside part over the 200 sphere, galactic [  9. -24. -10.] along printed 26
+main 867                 eps 0.00 n  867 P_uniform 4.41 P_map 2.45 N0 0.00 N1a -4.53 N1a_half 2.36 N1b -0.83 N1c 0.58 || lnB P_uniform over N1a 8.94 N1b 5.24 N1c 3.83 ; P_map over N1a 6.98 N1b 3.28 N1c 1.87
+main 867                 eps 0.15 n  867 P_uniform 4.41 P_map 3.47 N0 0.00 N1a -2.83 N1a_half 3.28 N1b 0.81 N1c 1.83 || lnB P_uniform over N1a 7.24 N1b 3.60 N1c 2.59 ; P_map over N1a 6.30 N1b 2.66 N1c 1.64
+main 867                 eps 0.30 n  867 P_uniform 4.41 P_map 3.88 N0 0.00 N1a -1.98 N1a_half 3.71 N1b 1.58 N1c 2.35 || lnB P_uniform over N1a 6.40 N1b 2.83 N1c 2.06 ; P_map over N1a 5.86 N1b 2.30 N1c 1.53
+all sources 1185         eps 0.15 n 1185 P_uniform 2.41 P_map -1.33 N0 0.00 N1a -5.78 N1a_half 1.73 N1b -2.34 N1c -1.65 || lnB P_uniform over N1a 8.19 N1b 4.75 N1c 4.06 ; P_map over N1a 4.45 N1b 1.01 N1c 0.32
+without ZTF              eps 0.15 n  302 P_uniform 0.95 P_map -3.50 N0 0.00 N1a -6.40 N1a_half -0.77 N1b -3.66 N1c -3.93 || lnB P_uniform over N1a 7.35 N1b 4.61 N1c 4.89 ; P_map over N1a 2.89 N1b 0.16 N1c 0.43
+ZTF                      eps 0.15 n  676 P_uniform 4.21 P_map 6.14 N0 0.00 N1a 0.52 N1a_half 2.21 N1b 3.64 N1c 4.29 || lnB P_uniform over N1a 3.69 N1b 0.57 N1c -0.08 ; P_map over N1a 5.62 N1b 2.50 N1c 1.85
+beyond 100 Mpc/h         eps 0.15 n  666 P_uniform 2.33 P_map 1.42 N0 0.00 N1a -1.89 N1a_half -0.05 N1b 0.60 N1c 0.82 || lnB P_uniform over N1a 4.21 N1b 1.73 N1c 1.50 ; P_map over N1a 3.31 N1b 0.83 N1c 0.60
+inside 100               eps 0.15 n  201 P_uniform 1.18 P_map 1.94 N0 0.00 N1a -0.17 N1a_half 2.88 N1b 2.01 N1c 1.69 || lnB P_uniform over N1a 1.36 N1b -0.82 N1c -0.50 ; P_map over N1a 2.12 N1b -0.06 N1c 0.26
+external flow, map as published: vector [ 237. -328.   61.] +- [74. 80. 53.] along printed 389 +- 89; ordinary expectation 0 +- 66 -> 3.5 sigma; against Vext 154 +- 23 -> 2.5 sigma; chi2 (3) against 0 15.0, against Vext 9.5
+external flow, map at half strength: vector [ 248. -314.   58.] +- [74. 80. 53.] along printed 382 +- 89; ordinary expectation 0 +- 66 -> 3.4 sigma; against Vext 154 +- 23 -> 2.5 sigma; chi2 (3) against 0 14.6, against Vext 9.1
+external flow, no map: vector [ 259. -299.   56.] +- [74. 80. 53.] along printed 375 +- 89; ordinary expectation 0 +- 66 -> 3.4 sigma; against Vext 154 +- 23 -> 2.4 sigma; chi2 (3) against 0 14.3, against Vext 8.9
+check lnB 4.41 speed 373.0
+chance in 20000 skies of N0      : lnB>=real 0.0016  speed>=real 0.0021  mean speed -0 scatter 129
+chance in 20000 skies of N1a     : lnB>=real 0.0004  speed>=real 0.0004  mean speed -3 scatter 112
+chance in 20000 skies of N1a_half: lnB>=real 0.0006  speed>=real 0.0003  mean speed -1 scatter 113
+chance in 20000 skies of N1b     : lnB>=real 0.0098  speed>=real 0.0084  mean speed 151 scatter 94
+chance in 20000 skies of N1c     : lnB>=real 0.0238  speed>=real 0.0249  mean speed 151 scatter 112
+response of the sphere estimate to a uniform flow, by distance: half inside 94 Mpc/h, 16-84: 54 to 162
+information (random only): half inside 103 Mpc/h; share beyond 100: 0.52, 120: 0.37, 150: 0.22; numbers beyond 100,120,150: [670, 557, 388]
+44 to 100 Mpc/h n  197 lnB  1.11 sphere along  292 +- 167 | flow of the shell along printed  286 +- 123 (random only), +- 191 with ordinary flows
+100 to 200 Mpc/h n  670 lnB  2.37 sphere along  373 +- 166 | flow of the shell along printed  361 +- 120 (random only), +- 173 with ordinary flows
+120 to 200 Mpc/h n  557 lnB  1.88 sphere along  385 +- 195 | flow of the shell along printed  398 +- 144 (random only), +- 197 with ordinary flows
+150 to 200 Mpc/h n  388 lnB  1.80 sphere along  438 +- 240 | flow of the shell along printed  464 +- 185 (random only), +- 236 with ordinary flows
+200 to 290 Mpc/h n  482 lnB -0.71 sphere along   50 +- 286 | flow of the shell along printed  104 +- 223 (random only), +- 265 with ordinary flows
+100 to 290 Mpc/h n 1152 lnB  1.76 sphere along  302 +- 147 | flow of the shell along printed  300 +- 107 (random only), +- 149 with ordinary flows
+RESULT third_nulls done

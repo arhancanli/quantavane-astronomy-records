@@ -1,0 +1,3 @@
+rows 867 {'ZTF DR2': 676, 'Hawaii Supernova Flows': 112, 'Carnegie Supernova Project II': 79} with ZTF photometry 754 scatter around the Hubble line 0.168, median error 0.149
+names 1185 unique 1185
+RESULT make_table done

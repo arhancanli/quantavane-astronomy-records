@@ -1,0 +1,19 @@
+one-point radial rms 306.0 sphere 200, 150: 3D rms 135.0 166.0 | flow at centre made by matter beyond 200,150,125,50: per axis [66, 82, 93, 157]
+printed direction RA, Dec 178 -70 Vext along printed 154 |Vext| 159
+N {'ZTF': 676, 'HSF': 112, 'CSP': 79} 867 hsf by PGC in CF4 still inside 0
+MAIN                               n  867 lnB  4.41 | sphere along  373 +- 103 | vector [ 263. -295.   55.] +- [89. 94. 65.] | simple along  379 +-  78 (random only)| sig {'ZTF': 0.134, 'HSF': 0.064, 'CSP': 0.161}
+only ZTF                           n  676 lnB  4.21 | sphere along  398 +- 134 | vector [ 207. -351.   37.] +- [107. 119.  76.] | simple along  404 +-  97 (random only)| sig {'ZTF': 0.134}
+only HSF                           n  223 lnB  0.07 | sphere along  188 +- 155 | vector [  86. -175.   40.] +- [140. 134. 101.] | simple along  264 +- 116 (random only)| sig {'HSF': 0.071}
+only CSP                           n   79 lnB  1.44 | sphere along  408 +- 256 | vector [ 686. -113.   75.] +- [210. 261. 150.] | simple along  500 +- 212 (random only)| sig {'CSP': 0.161}
+without ZTF                        n  302 lnB  0.95 | sphere along  281 +- 129 | vector [ 271. -182.   34.] +- [120. 116.  87.] | simple along  318 +- 102 (random only)| sig {'HSF': 0.071, 'CSP': 0.161}
+all sources, as in the first program n 1185 lnB  1.76 | sphere along  282 +-  96 | vector [ 201. -230.   85.] +- [83. 88. 63.] | simple along  310 +-  72 (random only)| sig {'ZTF': 0.136, 'HSF': 0.064, 'CSP': 0.161}
+all sources, own zero+scatter      n 1185 lnB  2.41 | sphere along  300 +-  96 | vector [ 213. -241.   70.] +- [83. 88. 63.] | simple along  321 +-  72 (random only)| sig {'ZTF': 0.134, 'z_snid': 0.121, 'z_oth': 0.166, 'HSF': 0.064, 'CSP': 0.161}
+{'z_snid': 246, 'z_SEDm': 44, 'z_nonSEDm': 28}
+only without host redshift         n  318 lnB -1.47 | sphere along   11 +- 224 | vector [ 32. -17. 140.] +- [190. 197. 164.] | simple along    0 +- 196 (random only)| sig {'z_snid': 0.121, 'z_oth': 0.166}
+ordinary model alone (no noise), same weights: rms along printed 99 noise alone 83
+map: outside grid 22 | same estimator applied to the map: total 151, inside part -3, external part 154 vector total [ 112. -116.   17.]
+simple estimator (weights of the sample) on the map: total 126, inside -34; on the data 379 +- 78
+data regressed on the map (1 = map right, zero = no): 0.66 +- 0.14
+data on inside map and uniform flow along printed: beta/0.43 = 0.48 +- 0.14, uniform 395 +- 78
+... free vector: inside 0.47 +- 0.14, vector [ 256. -307.   63.] +- [63. 71. 44.] along 379 +- 79
+RESULT third_main done

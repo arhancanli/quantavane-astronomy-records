@@ -1,0 +1,6 @@
+CF4 supernova galaxies 1004 median quoted error 0.15
+CF4 own supernovae, .015-.0678               n  711 (cut 3 at 4 sigma) lnB  1.87 sphere  261 +-  83 simple  248 +-  50 vector [ 150. -221.   18.] scatter {'CF4SN': 0.0}
+CF4 own supernovae, .015-.0338               n  433 (cut 1 at 4 sigma) lnB  2.27 sphere  291 +- 111 simple  249 +-  55 vector [ 136. -261.    1.] scatter {'CF4SN': 0.0}
+CF4 own supernovae, .0338-.0678              n  278 (cut 2 at 4 sigma) lnB  1.49 sphere  308 +- 157 simple  298 +- 116 vector [ 241. -230.   35.] scatter {'CF4SN': 0.0}
+867 later                                    n  865 (cut 2 at 4 sigma) lnB  4.06 sphere  359 +- 102 simple  361 +-  77 vector [ 262. -279.   52.] scatter {'ZTF': 0.129, 'HSF': 0.064, 'CSP': 0.161}
+RESULT third_cf4 done

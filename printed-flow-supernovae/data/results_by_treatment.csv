@@ -1,0 +1,98 @@
+program,when,treatment,supernovae,speed_kms,error_kms,lnB_printed_against_ordinary
+first,listed in the rule,MAIN,867,373,102,4.44
+first,listed in the rule,R150,478,318,119,2.81
+first,listed in the rule,only ZTF,676,399,134,4.25
+first,listed in the rule,only HSF,223,188,155,0.07
+first,listed in the rule,only CSP2,79,403,256,1.43
+first,listed in the rule,only HSFebv,231,305,143,2.24
+first,listed in the rule,without ZTF,302,281,129,0.97
+first,listed in the rule,without HSF,755,419,112,4.95
+first,listed in the rule,without CSP2,788,345,116,3.80
+first,listed in the rule,V1 z<0.06,684,358,109,3.62
+first,listed in the rule,V2 z>0.023,810,341,126,3.05
+first,listed in the rule,V3 no slope,867,394,100,4.85
+first,listed in the rule,V4 all redshift sources,1185,283,96,1.78
+first,listed in the rule,V6 no dust cut,890,368,101,4.44
+first,listed in the rule,V6b dust below 0.05,634,414,130,3.80
+first,listed in the rule,V7 constant magnitude dipole free,867,284,308,0.27
+first,listed in the rule,V11 small scatter 100,867,371,100,4.52
+first,listed in the rule,V11 large scatter 350,867,376,109,4.24
+first,listed in the rule,shell 0.015-0.035,218,325,145,1.91
+first,listed in the rule,shell 0.035-0.05,252,313,225,0.89
+first,listed in the rule,shell 0.05-0.0678,397,438,235,1.83
+first,listed in the rule,shell 0.0678-0.1,489,44,284,-0.63
+first,listed in the rule,sky ahead of the printed direction,234,138,260,-0.08
+first,listed in the rule,sky behind,633,505,177,3.41
+first,listed in the rule,galactic north,594,268,143,0.63
+first,listed in the rule,galactic south,273,598,165,4.96
+first,listed in the rule,declination above 0,657,346,165,2.97
+first,listed in the rule,declination below 0,210,336,284,0.97
+first,listed in the rule,ZTF before 1 Nov 2019,363,322,176,1.67
+first,listed in the rule,ZTF after 1 Nov 2019,313,388,171,2.81
+first,after opening,main again,867,373,102,4.44
+first,after opening,"E2 plus free terms: dust, ZTF height above horizon",867,362,108,4.21
+first,after opening,E2b own zero point per survey and galactic half,867,396,104,5.10
+first,after opening,E2c own zero point per survey and declination half,867,328,142,3.04
+first,after opening,"E3 all redshifts, own zero point and slope each",1185,297,96,2.30
+first,after opening,E3b only those without a host redshift,318,3,219,-1.55
+first,after opening,E6 without outliers beyond 3.0 sigma (8),859,359,99,4.38
+first,after opening,E6 without outliers beyond 2.5 sigma (17),850,374,97,4.96
+third,after opening,MAIN,867,373,103,4.41
+third,after opening,only ZTF,676,398,134,4.21
+third,after opening,only HSF,223,188,155,0.07
+third,after opening,only CSP,79,408,256,1.44
+third,after opening,without ZTF,302,281,129,0.95
+third,after opening,"all sources, as in the first program",1185,282,96,1.76
+third,after opening,"all sources, own zero+scatter",1185,300,96,2.41
+third,after opening,only without host redshift,318,11,224,-1.47
+third,after opening,44 to 100 Mpc/h,197,292,167,1.11
+third,after opening,100 to 200 Mpc/h,670,373,166,2.37
+third,after opening,120 to 200 Mpc/h,557,385,195,1.88
+third,after opening,150 to 200 Mpc/h,388,438,240,1.80
+third,after opening,200 to 290 Mpc/h,482,50,286,-0.71
+third,after opening,100 to 290 Mpc/h,1152,302,147,1.76
+third,after opening,main,867,373,103,4.41
+third,after opening,sin dec of ZTF free (constant magnitude),867,289,138,2.50
+third,after opening,"air mass of ZTF, constant and with z",867,354,109,3.95
+third,after opening,"dust, constant and with z",867,371,103,4.41
+third,after opening,free dipole growing with z,867,365,103,3.84
+third,after opening,"free magnitude dipole, all three axes",867,286,309,0.54
+third,after opening,own zero point inside the SDSS area,867,375,103,4.60
+third,after opening,ZTF own zero point in 4 declination bands,867,278,129,2.22
+third,after opening,ZTF own zero point per half year,867,370,103,4.15
+third,after opening,broken stretch relation,867,375,102,4.48
+third,after opening,"CF4 overlap 10 arcmin, 1000 km/s",857,344,102,3.77
+third,after opening,|b|>25,773,389,114,4.21
+third,after opening,host below 1e10,461,328,125,2.32
+third,after opening,host above 1e10,597,376,112,3.68
+third,after opening,ZTF host below 1e10 only,270,330,198,1.76
+third,after opening,ZTF host above 1e10 only,406,396,156,3.17
+third,after opening,ZTF colour below 0.05,447,243,146,0.99
+third,after opening,ZTF colour above 0.05,229,596,218,3.53
+third,after opening,ZTF season 2018,171,379,220,1.43
+third,after opening,ZTF season 2019,227,305,229,0.97
+third,after opening,ZTF season 2020,278,405,176,2.70
+third,after opening,without dec band 0 RA quarter 0 (62),805,313,109,2.80
+third,after opening,without dec band 0 RA quarter 1 (17),850,434,108,5.75
+third,after opening,without dec band 0 RA quarter 2 (22),845,388,109,4.50
+third,after opening,without dec band 0 RA quarter 3 (20),847,350,107,3.74
+third,after opening,without dec band 1 RA quarter 0 (91),776,316,106,3.09
+third,after opening,without dec band 1 RA quarter 1 (94),773,369,108,3.95
+third,after opening,without dec band 1 RA quarter 2 (139),728,367,107,4.04
+third,after opening,without dec band 1 RA quarter 3 (67),800,362,104,3.80
+third,after opening,without dec band 2 RA quarter 0 (17),850,417,106,4.99
+third,after opening,without dec band 2 RA quarter 1 (119),748,403,111,4.57
+third,after opening,without dec band 2 RA quarter 2 (168),699,323,107,2.94
+third,after opening,without dec band 2 RA quarter 3 (51),816,390,107,4.89
+third,after opening,_phase-10to40_gr_salt2-T21,864,372,103,4.25
+third,after opening,_phase-10to40_gri_salt2-2.4,864,380,103,4.62
+third,after opening,_phase-10to40_gri_salt3,857,380,103,4.49
+third,after opening,_phase-10to40_gr_salt3,853,382,103,4.32
+third,after opening,_phase-10to30_gri_salt2-T21,855,364,103,3.87
+third,after opening,_phase0to40_gri_salt2-T21,717,378,112,3.14
+third,after opening,_phase-20to50_gri_salt2-T21,864,347,102,3.68
+third,after opening,"CF4 own supernovae, .015-.0678",711,261,83,1.87
+third,after opening,"CF4 own supernovae, .015-.0338",433,291,111,2.27
+third,after opening,"CF4 own supernovae, .0338-.0678",278,308,157,1.49
+third,after opening,867 later,865,359,102,4.06
+third,after opening,Hawaii without any ZTF band + CSP2,117,295,212,0.66
