@@ -1,0 +1,22 @@
+clusters 31 stars used 50176 | with isochrone distance 27 | with a tip 24
+common offset +0.0 +- 3: 27 clusters of the rule    s = +0.052 +- 0.033 mag, chi2 23.8
+common offset +0.0 +- 3: 26 without NGC 6366        s = +0.009 +- 0.035 mag, chi2 13.5
+common offset +0.0 +- 3: 24 with a tip              s = +0.009 +- 0.037 mag, chi2 13.4
+common offset +0.0 +- 3: 31, mean distances BV21    s = -0.015 +- 0.025 mag, chi2 27.0
+common offset +2.5 +- 2: 27 clusters of the rule    s = +0.050 +- 0.029 mag, chi2 22.6
+common offset +2.5 +- 2: 26 without NGC 6366        s = +0.016 +- 0.030 mag, chi2 12.4
+common offset +2.5 +- 2: 24 with a tip              s = +0.016 +- 0.032 mag, chi2 12.3
+common offset +2.5 +- 2: 31, mean distances BV21    s = -0.007 +- 0.022 mag, chi2 26.1
+leave one out of the 27 (offset 0 +- 3): 288 +0.052 (22.6); 362 +0.052 (23.8); 1261 +0.053 (23.8); 5024 +0.053 (23.8); 5053 +0.051 (23.8); 5272 +0.052 (23.8); 5466 +0.054 (23.6); 5897 +0.050 (23.3); 5904 +0.052 (23.7); 6093 +0.051 (23.8); 6101 +0.051 (23.8); 6171 +0.054 (23.6); 6205 +0.050 (23.2); 6218 +0.045 (22.5); 6254 +0.045 (23.0); 6341 +0.052 (23.8); 6352 +0.051 (23.8); 6362 +0.054 (22.1); 6366 +0.009 (13.5); 6397 +0.058 (23.4); 6541 +0.055 (21.0); 6723 +0.053 (21.6); 6752 +0.057 (23.5); 6779 +0.051 (23.7); 6809 +0.054 (23.7); 6838 +0.051 (23.8); 7099 +0.052 (23.8)
+offset left free: 27 clusters of the rule    s = +0.108 +- 0.043, offset +8.9 +- 2.7 microarcsec
+offset left free: 26 without NGC 6366        s = +0.053 +- 0.046, offset +6.3 +- 2.9 microarcsec
+offset left free: 24 with a tip              s = +0.058 +- 0.050, offset +6.5 +- 3.0 microarcsec
+offset left free: 31, mean distances BV21    s = +0.001 +- 0.030, offset +3.8 +- 2.2 microarcsec
+extra scatter from cluster to cluster, isochrone: DR4 3.5 microarcsec (27), DR3 10.9 (26)
+extra scatter from cluster to cluster, BV21: DR4 4.3 microarcsec (31), DR3 10.0 (30)
+DR3 control, own minus Vasiliev and Baumgardt 2021: 30 clusters, median 0.2, robust scatter 2.2
+BV21 minus isochrone modulus, 24 clusters: +0.0125 mag; s of the tip clusters through BV21 with offset +2.5 +- 2: +0.005 +- 0.024
+error of s for the 24 clusters if the offset were known to 2, 1, 0 microarcsec: 0.032 0.024 0.020
+shared distance term of Gontcharov et al.: mean absolute size 0.024 mag, mean with sign -0.008 mag
+NGC 6366: parallax 278.1 +- 2.0; minus 2.5: D = 3.63 +- 0.08 kpc; expected 290.4 (BV21), 303.0 (isochrones)
+NGC 5139: parallax 185.3 +- 0.4; minus 2.5: D = 5.47 +- 0.16 kpc; expected 184.3 (BV21)

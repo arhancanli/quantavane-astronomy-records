@@ -1,0 +1,5 @@
+published distances, response G26                    tips +0.062 +0.036 -0.036 (2.8) | g13 best 0.00, limit 0.66 | expected without axions 16/50/84 per cent 0.78 1.04 1.30 | quoted by the rule 0.78 | sets 1000, without a limit 0
+published distances, response S20                    tips +0.062 +0.036 -0.036 (2.8) | g13 best 0.00, limit 0.51 | expected without axions 16/50/84 per cent 0.63 0.91 1.17 | quoted by the rule 0.63 | sets 1000, without a limit 0
+rule, 27 clusters, s +0.052 +- 0.033, response S20   tips +0.022 +0.048 -0.048 (0.2) | g13 best 0.00, limit 0.91 | expected without axions 16/50/84 per cent 0.74 1.04 1.35 | quoted by the rule 0.91 | sets 1000, without a limit 0
+rule, 27 clusters, s +0.052 +- 0.033, response G26   tips +0.022 +0.048 -0.048 (0.2) | g13 best 0.00, limit 1.02 | expected without axions 16/50/84 per cent 0.90 1.18 1.48 | quoted by the rule 1.02 | sets 1000, without a limit 0
+24 clusters, s +0.009 +- 0.037, response S20         tips +0.065 +0.051 -0.051 (1.6) | g13 best 0.00, limit 0.72 | expected without axions 16/50/84 per cent 0.77 1.08 1.39 | quoted by the rule 0.77 | sets 1000, without a limit 0

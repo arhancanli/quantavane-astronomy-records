@@ -1,0 +1,25 @@
+# RULE, frozen 2026-12-24 00:18 +0400, before any Gaia DR4 parallax of a cluster was looked at by this lane
+## Question (one)
+The strongest published red giant tip limit on the axion-electron coupling (Gontcharov et al. 2026, 2608.04801: g13 = g_ae/1e-13 < 0.64) rests on tips that are 0.078 (+0.036 -0.037) mag FAINTER than standard cooling predicts. Is the distance scale the cause? Measure one number, s: the shift in distance modulus that Gaia DR4 parallaxes of the same clusters ask for (s > 0: clusters farther, tips brighter), and give the limits on g13 and on the neutrino magnetic moment (mu12 = mu/1e-12 muB) with the DR4 scale.
+## Parallax of a cluster
+- 36 clusters: the 27 of Gontcharov et al. plus NGC 104, 5139, 4590, 7078, 6121, 6656, 3201, 6637, 6553 (list fixed in code/ax_tables.py). Centres and motions from Vasiliev and Baumgardt 2021 (DR3).
+- Stars: 13 <= G < 18; field radius R = 0.5 deg (0.7 for 104 and 5139); inside r_in = R/2 = cluster region, between 0.7 R and R = background; inner r < 2 arcmin left out (5 for 104, 5139). Proper motion within 2.5 x sqrt(s_int^2 + e^2 + 0.03^2) in each coordinate (e = the star's own error), s_int = s0/(4.74 D), s0 = 8 km/s (12 for 104, 16 for 5139).
+- DR4 quality: astrometry_origin = all_source_astrometry; unreliable_astrometry not true; astrometric_gof_al < 3; ipd_frac_multi_peak <= 2; visibility_periods_used >= 10; nu_eff_used_in_astrometry present (colour known, no pseudocolour). DR3: ruwe < 1.15, astrometric_params_solved = 31, ipd_frac_multi_peak <= 2, visibility_periods_used >= 10.
+- Corrected parallax = parallax - tentative_parallax_bias (DR4, ESA's column), Lindegren et al. 2021 function for DR3. Weight 1/((1.1 e)^2 + 20^2 uas); outliers beyond 4 sigma from the weighted median dropped (three rounds); background removed statistically: (sum_in - f sum_bg) with f = area ratio, for the weighted sums. Statistical error from the weights (background part included).
+- Error model: covariance = diag(stat^2 + s_loc^2) + s_glob^2. s_loc = 5 uas or the extra scatter found by maximum likelihood around the published relative scale, whichever is LARGER; s_glob = 3 uas. (ESA's quasar map keeps 3.5 uas after correction, 2612.30241; our Cepheid lane found -1 +- 3 uas for bright red stars.)
+## Scale shift
+s(X) = least squares of plx_i = 1/D_i(X) x 10^(-0.2 s) with that covariance plus the published relative error of D_i. X = G26 (isochrone distances, 27 clusters, PRIMARY), BV21 (Baumgardt and Vasiliev 2021 mean, 36 clusters). Check only: s and a free common parallax offset fitted together; without NGC 6397; only clusters with E(B-V) < 0.1.
+## Tips
+- G26 likelihood rebuilt from the published tables (variable-inclusive tips, 24 clusters without the three 'hot flasher' ones): finite number of giants by the order-statistics density of their eq. 2.6 to 2.8 with a luminosity function 10^(b M), b chosen once so that their 27 published medians are matched; shared terms as signed modes with unit Gaussians; theory shift +-0.023. With DR4: the shared distance mode is REMOVED and replaced by the shift s with its error. Response to axions: Straniero et al. 2020 Table 1, interpolated in [M/H]; second form 0.058 g13^2 (Gontcharov's own small-coupling response).
+- Limit: one-sided profile likelihood, 95 per cent (drop 2.71), and beside it the EXPECTED limit (median and 16 per cent quantile of 1000 synthetic data sets without axions). The quoted limit is the LARGER of the observed one and the 16 per cent quantile (their power constraint).
+- omega Centauri alone with the published formula of Capozzi and Raffelt 2020 (I0 = 9.635 +- 0.041, theory -4.08, shift and error of their eq. 22, 95.45 per cent of the positive side), for g13 and mu12, with the direct DR4 parallax and with BV21 distance shifted by s(BV21).
+- 47 Tuc, M 5, NGC 362 with Straniero's apparent bolometric tips and DR4 distances, beside their published limits (1.87, 2.30, 1.37).
+## Marks (all must be right before a number is quoted as a result)
+C1 G26 rebuilt with published distances: common offset 0.078 within 0.015 and its error 0.0365 within 0.010; observed limit 0.607 within 0.10.
+C2 omega Cen rebuilt with 5.24 kpc: g13 < 1.29 and mu12 < 1.18 within 0.06.
+C3 DR3 parallaxes, same code: against the 36 published values median difference below 3 uas, robust scatter below 6 uas.
+C4 DR4 quasars (Gaia-CRF4, all of them, no cut on source structure) within 4 deg of the clusters: weighted mean corrected parallax 0 +- 3 uas (beyond its error).
+C5 inside clusters, DR4: bright (13 to 15.5) minus faint (15.5 to 18) and red minus blue half, averaged over clusters: below 5 uas.
+A failed mark is reported as failed; the number is then given as provisional.
+## Decision words
+'the deficit is a matter of distance' if the common offset with the DR4 scale is within 1 sigma of 0; 'the deficit stands' if it is above 2 sigma; 'undecided' between. 'Hint of extra cooling' only if the best g13 is above 0 with a drop of 4 or more in -2 ln L at g13 = 0; never 'axions found'.

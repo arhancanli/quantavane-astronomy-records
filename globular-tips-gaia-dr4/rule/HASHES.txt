@@ -1,0 +1,6 @@
+SHA-256 sums written down during the work, with the time. The files are the ones in this package, unchanged.
+b32a266023ecc08be719239c5538a6cf60ab12047cbf9679e1f7c1f68d0ac982  rule/RULE_frozen.md  (24 December 2026, 00:18 (UTC+4))
+a8a659880eb27010dc30890f64b7dbc60dfa7c4d1e65f309b814924fceb5d69f  data/clusters.csv  (00:18)
+93cfb2a8f9f6832c301270f18712268249c0fe3d97030e4957c6a9f0437742ff  data/tips.csv  (00:18)
+1b799adcc451eb8109f4ba0eb696b04ffeb2e499dcbe47f9cc1092f44d77566d  data/lf.json  (00:25)
+6a05463a1ece53ec395eb84b19bf4123e8c83077731ed1bafcb85e3a8b6c28d6  data/plx_dr4.csv  (01:26, when the DR4 parallaxes were opened)

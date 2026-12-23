@@ -1,0 +1,9 @@
+set,clusters,offset_uas,e_offset_uas,s_mag,e_s_mag,chi2
+27 clusters of the rule,27,0,3,0.0517,0.0332,23.8
+26 without NGC 6366,26,0,3,0.0095,0.0351,13.5
+24 with a tip,24,0,3,0.0088,0.0374,13.4
+"31, mean distances BV21",31,0,3,-0.0149,0.0253,27.0
+27 clusters of the rule,27,2.5,2,0.0495,0.0287,22.6
+26 without NGC 6366,26,2.5,2,0.016,0.0301,12.4
+24 with a tip,24,2.5,2,0.0158,0.0319,12.3
+"31, mean distances BV21",31,2.5,2,-0.0074,0.0225,26.1

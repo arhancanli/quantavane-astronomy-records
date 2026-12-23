@@ -1,0 +1,8 @@
+published distances, response G26                    tips +0.062 +0.036 -0.036 (2.8) | g13 best 0.00, limit 0.66
+published distances, response S20                    tips +0.062 +0.036 -0.036 (2.8) | g13 best 0.00, limit 0.51
+rule, 27 clusters, s +0.052 +- 0.033, response S20   tips +0.022 +0.048 -0.048 (0.2) | g13 best 0.00, limit 0.91
+rule, 27 clusters, s +0.052 +- 0.033, response G26   tips +0.022 +0.048 -0.048 (0.2) | g13 best 0.00, limit 1.02
+24 clusters, s +0.009 +- 0.037, response S20         tips +0.065 +0.051 -0.051 (1.6) | g13 best 0.00, limit 0.72
+24 clusters, s +0.009 +- 0.037, response G26         tips +0.065 +0.051 -0.051 (1.6) | g13 best 0.00, limit 0.85
+27 clusters, stars that do not vary, response S20    tips +0.076 +0.049 -0.049 (2.4) | g13 best 0.00, limit 0.68
+RESULT done

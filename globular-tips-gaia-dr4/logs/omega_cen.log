@@ -1,0 +1,6 @@
+control, four published targets: NGC 4258 1.58 (published 1.58); LMC F20 1.59 (published 1.6); LMC Y19 1.26 (published 1.24); omega Cen 1.27 (published 1.29)
+as published                       D 5.24 +- 0.05 kpc, M_I -3.962: g13 < 1.27 (extinction error 0.035 instead of 0.011: 1.36)
+mean of older distances            D 5.43 +- 0.05 kpc, M_I -4.037: g13 < 1.54 (extinction error 0.035 instead of 0.011: 1.65)
+the same, moved to the DR4 scale   D 5.41 +- 0.07 kpc, M_I -4.030: g13 < 1.55 (extinction error 0.035 instead of 0.011: 1.65)
+kinematic, 2025                    D 5.49 +- 0.06 kpc, M_I -4.064: g13 < 1.70 (extinction error 0.035 instead of 0.011: 1.81)
+DR4 parallax alone                 D 5.47 +- 0.16 kpc, M_I -4.055: g13 < 1.95 (extinction error 0.035 instead of 0.011: 2.04)

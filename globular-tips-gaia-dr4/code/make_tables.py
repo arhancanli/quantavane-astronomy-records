@@ -1,0 +1,29 @@
+"""Tables of the package and of the paper from the result files.  python code/make_tables.py -> data/table_clusters.csv, data/offset_tracers.csv, paper/tab_*.tex"""
+from tips_lib import *
+import re
+f=float; N={'104':'47 Tuc','5139':'$\\omega$ Cen','5272':'M 3','5904':'M 5','6205':'M 13','6218':'M 12','6254':'M 10','6341':'M 92','6171':'M 107','6093':'M 80','6809':'M 55','6838':'M 71','7078':'M 15','7099':'M 30','5024':'M 53','6779':'M 56','4590':'M 68'}
+P4={r['ngc']:r for r in rows('plx_dr4.csv')}; P2={r['ngc']:r for r in rows('plx_dr4_program2.csv')}; P3=parallaxes('dr3'); TP={r['ngc']:r for r in rows('tips.csv')}; T=[]
+for n in sorted(ALL,key=int):
+    c,p=C[n],P4[n]; x,e=f(p['plx']),f(p['e']); E=math.hypot(e,5,2); d=1e3/(x-2.5); t=TP.get(n)
+    T.append(dict(ngc=n,other_name=N.get(n,'').replace('$\\omega$','omega'),ra=c['ra'],dec=c['dec'],e_bv=c['ebv_g'],stars=p['n'],parallax_dr4=round(x,1),e_stat=round(e,1),e_total=round(E,1),parallax_dr4_program2=P2[n]['plx_program2'],median_effective_wavenumber=P2[n]['median_effective_wavenumber'],parallax_dr3=round(P3[n][0],1) if n in P3 else '',e_stat_dr3=round(P3[n][1],1) if n in P3 else '',distance_dr4=round(d,2),e_distance_dr4=round(d*E/(x-2.5),2),distance_isochrone=c['d_g'],e_distance_isochrone=c['ed_g'],distance_mean_BV21=c['d_bv'],e_distance_mean_BV21=c['ed_bv'],tip_mbol=t['mt'] if t else '',tip_e_faint=t['up'] if t else '',tip_e_bright=t['lo'] if t else '',tip_predicted=t['mth'] if t else '',metallicity_mh=t['mh'] if t else '',use='tip and distance' if n in G24 else 'distance (hot flasher)' if n in HOT else 'distance, BV21 only'))
+w=csv.DictWriter(open(DATA+'table_clusters.csv','w',newline=''),list(T[0])); w.writeheader(); w.writerows(T)
+mark=lambda r: '$^{a}$' if 'hot' in r['use'] else '$^{b}$' if 'BV21' in r['use'] else ''
+row=lambda r: f"{r['ngc']}{mark(r)} & {N.get(r['ngc'],'')} & ${r['parallax_dr4']:.1f}\\pm{r['e_stat']:.1f}$ & ${r['distance_dr4']:.2f}\\pm{r['e_distance_dr4']:.2f}$ & "+(f"${f(r['distance_isochrone']):.2f}\\pm{f(r['e_distance_isochrone']):.2f}$" if r['distance_isochrone'] else '--')+f" & ${f(r['distance_mean_BV21']):.2f}\\pm{f(r['e_distance_mean_BV21']):.2f}$ & "+(f"${f(r['tip_mbol']):.2f}$ ($+{f(r['tip_e_faint']):.2f}$, $-{f(r['tip_e_bright']):.2f}$)" if r['tip_mbol'] else '--')
+open(ROOT+'/paper/tab_clusters.tex','w').write('\\\\\n'.join(row(r) for r in T)+'\\\\\n')
+L={(r['clusters_and_scale'],r['theory_error']):r for r in rows('limits_by_choice.csv')}
+def lim(k,t,name):
+    r=L[(k,t)]; v=lambda a: f"{f(r['S_'+a]):.2f} / {f(r['G_'+a]):.2f}"; return f"{name} & ${f(r['s_mag']):+.3f}\\pm{f(r['e_s_mag']):.3f}$ & {t.replace('bolometric','bol.')} & ${f(r['tip_offset']):+.2f}\\pm{f(r['e_tip_offset']):.2f}$ & {v('limit')} & {v('flat_g')} & {v('flat_g2')} & {v('expected')}\\\\\n"
+A='0.038 + 0.04 bolometric'; o=''
+for nm,t in(('24 clusters','24 clusters with a tip'),('27 clusters','27 clusters of the rule')):
+    for i,e in enumerate(('0.023','0.038',A,'0.10 together')): s=lim(nm,e,t if i==0 else ''); o+=('\\textbf{main} '+s if False else s)
+    o+='\\addlinespace\n'
+o+=lim('24 clusters, scale through BV21',A,'24, scale through BV21')+lim('24 clusters, stars that do not vary',A,'24, stars that do not vary')+'\\addlinespace\n'+lim('24 clusters, offset 0 +- 3 (rule)','0.023','24, offset $0\\pm3$')+lim('27 clusters, offset 0 +- 3 (rule)','0.023','27, offset $0\\pm3$ (the rule)')
+open(ROOT+'/paper/tab_limits.tex','w').write(o)
+NM={'as published':'as published','mean of older distances':'mean of older distances','the same, moved to the DR4 scale':'the same, moved to the DR4 scale','kinematic, 2025':'kinematic','DR4 parallax alone':'DR4 parallax alone'}; CT={'Baumgardt et al. 2019':'\\citet{Baumgardt2019}','Baumgardt and Vasiliev 2021':'\\citet{Baumgardt2021}','Haeberle et al. 2025':'\\citet{Haeberle2025}','this work':'this work'}
+open(ROOT+'/paper/tab_ocen.tex','w').write(''.join(f"{NM[r['distance']]} & {CT[r['source']]} & ${f(r['d_kpc']):.2f}\\pm{f(r['e_d_kpc']):.2f}$ & ${f(r['M_I']):.2f}$ & {f(r['g13_limit']):.2f} & {f(r['g13_limit_larger_extinction_error']):.2f}\\\\\n" for r in rows('omega_cen.csv')))
+# tracers of the common offset
+g=lambda p,s: [f(x) for x in re.search(p,s).groups()]; K=open(LOGS+'clouds.log').read(); Q=open(LOGS+'quasars.log').read(); S=open(LOGS+'scale_shift.log').read(); a=g(r'lmc: \d+ giants.*?expected (\S+),.*?mean (\S+)',K); b=g(r'smc: \d+ giants.*?expected (\S+),.*?mean (\S+)',K); c=g(r'both by G: 13-15: (\S+)\+-(\S+) ',K); q=g(r'G 0-18.5: (\S+) \+- (\S+) ',Q); z=g(r'free: 31, mean.*?offset (\S+) \+- (\S+) ',S)
+O=[('Large Cloud, giants G 13 to 17.2',a[0],a[1],'this work'),('Small Cloud, giants G 13 to 17.2',b[0],b[1],'this work'),('both Clouds, giants G 13 to 15',*c,'this work'),('Large Cloud, all stars, centre',round(21.06-1e3/49.59,2),1.01,'Gaia Collaboration 2026, arXiv:2612.14073'),('Large Cloud, 20 eclipsing binaries',.95,round(1.53/20**.5,2),'Gaia Collaboration 2026, arXiv:2612.14073: median, r.m.s. 1.53'),('red clump stars',3.90,'','Deng et al. 2026, arXiv:2612.30241'),('RR Lyrae stars',1.79,'','Deng et al. 2026, arXiv:2612.30241'),('Cepheids',2.15,'','Deng et al. 2026, arXiv:2612.30241'),('quasars, whole sky',.59,.16,'Ding et al. 2026, doi:10.5281/zenodo.24764616: weighted mean; mean +2.0, median +1.4'),('quasars G < 18.5 near the clusters',*q,'this work'),('31 clusters against BV21 distances',*z,'this work, not independent of the result')]
+with open(DATA+'offset_tracers.csv','w',newline='') as h: w=csv.writer(h); w.writerow('tracer,offset_uas,e_offset_uas,source'.split(',')); w.writerows(O)
+open(ROOT+'/paper/qso.tex','w').write('$%+.1f\\pm%.1f$%%\n'%tuple(q)); open(ROOT+'/paper/qall.tex','w').write('$%+.1f\\pm%.1f$%%\n'%tuple(g(r'corrected (\S+) \+- (\S+) ',Q))); open(ROOT+'/paper/nq.tex','w').write('%d %%\n'%len(rows('quasars.csv')))
+print(len(T),'clusters;',len(O),'tracers'); [print(x) for x in O]
