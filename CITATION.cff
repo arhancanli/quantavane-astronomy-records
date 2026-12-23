@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite the Zenodo record of the paper that you use."
+title: "Astronomy records from public space-telescope data"
+authors:
+  - family-names: Canli
+    given-names: Arhan
+    affiliation: Quantavane
+license: CC-BY-4.0
+url: "https://github.com/arhancanli/quantavane-astronomy-records"
+date-released: 2026-12-23

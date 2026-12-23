@@ -1,0 +1,20 @@
+# Astronomy records
+
+Finds made with public space-telescope data (Gaia DR4, TESS, WISE/NEOWISE), by Arhan Canli, Quantavane, Dubai. Everything here is a **preprint or a candidate: not peer reviewed**. Each folder says what is new, what others had already published, and what could still be wrong.
+
+| Folder | What it is | State on 23 December 2026 |
+|---|---|---|
+| [triple-star](triple-star) | TIC 421256472: three stars that eclipse each other, with **eclipses predicted for 8 January 2027, 06:25 UTC, and 27 March 2027, 04:28 UTC** | preprint; two separate programs agree |
+| [heartbeat-stars](heartbeat-stars) | 62 heartbeat stars (2 of them published ten days earlier by R. Flanagan), 7 more with strong eclipses, 27 doubtful ones | preprint; a second program given stars without names confirms 68 of the 69 |
+| [dust-outburst-star](dust-outburst-star) | A star that dimmed while hot dust lit up around it: a possible collision of planets or planetesimals, or a changing disc around a young star | preprint; confirmed by a second program that did not know which star mattered |
+| [oldest-star](oldest-star) | A bright giant with about 1/12,000 of the Sun's metals | candidate note; colour-based values were in print since 2024, the first support from a spectrum is new |
+
+## How it was done
+The searches, programs, figures and drafts were made with the help of Claude (Anthropic), an AI system, under the author's direction. Second programs were written separately and mostly run blind, with traps mixed in, but by the same AI system, so they are separate and not fully independent.
+Programs are published as they were run, with local paths shortened; shared helpers are in [common](common). Raw data are not copied here: they are public at the ESA Gaia archive, at MAST and at IRSA.
+
+## Corrections
+Errors found after this page went public will be listed here with their date. If you find one, or if a star was published before by someone else, please open an issue or write to arhan@quantavane.com.
+
+## Licence and citation
+CC BY 4.0. Please cite the Zenodo record of the paper that you use.
