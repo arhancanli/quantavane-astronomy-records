@@ -26,6 +26,13 @@ Programs are published as they were run, with local paths shortened; shared help
 ## Corrections
 Errors found after this page went public will be listed here with their date.
 
+- **23 December 2026, 23:35 (Dubai): an audit of all papers on this page** (every external table and column compared with its owner's description). No main claim falls, but these published statements are wrong. New versions are being prepared.
+  - **falling-planets:** the remaining lifetimes (column "Left", one bullet and the README) are too short by a factor of 1.5, because a formula for the size of the orbit was used with the period (2/13 instead of 3/13). WASP-12 b: 0.72 million years at its measured rate, not 0.48. The derived rate is 5e-12 per star and year, not 7e-12. The count of 1 in 13 is not affected.
+  - **dust-outburst-star:** the star has G = 15.41, not 15.47 (an old zero point was used), and the bolometric correction had the wrong sign. The two errors nearly cancel: the star has 4.0 solar luminosities instead of 4.1, and the dust re-emits about 10 per cent.
+  - **sudden-dust-two-stars:** it is not true that all exposures are free of artefact marks. For TYC 3137-2851-1, 63 of 391 carry a mark for a possible glint; they agree with the others, so the event stands. The corrected distances are 1057 and 661 parsecs, not 1133 and 685.
+  - **star-pairs-not-planets:** the masses of 95 of the 260 stars are assumed values (1.3 or 1.1 +- 0.3 solar masses), not read from a table as the text says. Five entries depend on this: EPIC 201299088.01, TOI-162.01, TOI-2038.01, TOI-2891.01 and TOI-7093.01.
+  - **heartbeat-stars:** "all orbits based on velocities" is not true: 879 orbits of rarer types were not searched. No star in the catalogue is wrong because of it.
+  - **ladder-dr4** and **shrinking-star-pairs:** some cuts are missing or rounded in the text; no result changes.
 - **23 December 2026, 21:58 (Dubai), direction-test-wide-pairs:** the paper says that stars in the Gaia DR4 table of non-single stars were removed. That is wrong. The table we used, `nss_multiplicity`, lists stars with a resolved neighbour within 4 arcseconds, not stars with a measured orbit. Pairs in which one star has a DR4 orbit are therefore still in the sample. We are removing them and running the test again; the numbers may change. Until then please do not use the result.
  If you find one, or if a star was published before by someone else, please open an issue or write to arhan@quantavane.com.
 

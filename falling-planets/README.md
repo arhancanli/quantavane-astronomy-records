@@ -1,3 +1,5 @@
+> **Correction, 23 December 2026:** the remaining lifetimes given here and in the paper are too short by a factor of 1.5 (a formula for the size of the orbit was used with the period). The count of falling planets is not affected. A new version is being prepared.
+
 # How many close-in giant planets fall into their stars as strongly as WASP-12 b?
 
 An update of Adams et al. 2024 (arXiv:2404.07339) with TESS transit times up to 2026.
