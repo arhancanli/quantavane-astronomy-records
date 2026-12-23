@@ -1,6 +1,6 @@
 # TIC 421256472: a compact triple star, with predicted eclipses
 
-Preprint: [note/note.pdf](note/note.pdf). Gaia DR4 5772491919057111424, magnitude 12.9, RA 216.8415, Dec -82.4988.
+Preprint: [note/note.pdf](note/note.pdf), published as [doi:10.5281/zenodo.25568330](https://doi.org/10.5281/zenodo.25568330) on 23 December 2026. Gaia DR4 5772491919057111424, magnitude 12.9, RA 216.8415, Dec -82.4988.
 
 | Date | Deepest point (UTC) | Start and end | Depth |
 |---|---|---|---|

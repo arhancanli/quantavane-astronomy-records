@@ -40,7 +40,7 @@ for o in D:
     o['gvar'] = GV.get(o['id'], {}).get('cls', '') not in ('', 'none') and not o['listed']; o['sb2'] = 'SB2' in A.Q[o['id']]['type']
     h = [z for z in (e.get('harm') or []) if z[1] >= 6 and not (o['ecl'] and max(x[1] for x in o['ecl']) > 2e5)]; 
     if h and o['cls'] in 'AB': PUL[o['id']] = h
-    o['notes'] = ''.join(c for c, t in (('p', o['id'] in PUL), ('n', bool(o['nb'])), ('v', o['listed']), ('w', o['id'] in WEAK2), ('i', o['c25'] == 'True'), ('e', o['edom']), ('u', o['pos'] == 'UNCLEAR'), ('o', o['pos'] == 'OFF'), ('r', o['redo']), ('f', o['id'] in {'1944804111242580096', '515945217161069312'}), ('d', o['gvar']), ('s', o['sb2']), ('l', o['z'] < 3)) if t)
+    o['notes'] = ''.join(c for c, t in (('p', o['id'] in PUL), ('n', bool(o['nb'])), ('v', o['listed']), ('w', o['id'] in WEAK2), ('i', o['c25'] == 'True'), ('e', o['edom']), ('u', o['pos'] == 'UNCLEAR'), ('o', o['pos'] == 'OFF'), ('r', o['redo']), ('f', o['id'] in {'1944804111242580096', '515945217161069312', '1143461757535195392'}), ('d', o['gvar']), ('s', o['sb2']), ('l', o['z'] < 3)) if t)
 cnt = collections.Counter(o['cls'] for o in D); AB = [o for o in D if o['cls'] in 'AB']; CA = [o for o in D if o['cls'] == 'A']
 def name(o): n = SB.get(o['id'], {}).get('name', ''); return n if n and not n.startswith(('FAILED', 'NOT', 'TIC', 'Gaia')) else ''
 def ecl(o): return f"{o['deep']/1000:.1f}" if o['ecl'] else '--'
