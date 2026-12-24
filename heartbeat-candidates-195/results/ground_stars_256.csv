@@ -1,0 +1,257 @@
+gaia_dr4,tic,name,list,orbit_type,ground_velocities,verdict_by_the_rule,usable_nights,surveys,nights_cut,fit_probability,share_of_other_clocks,centre_shift_kms,rms_kms,change_predicted_kms,own_against_foreign_orbit,with_flagged_apogee_nights,reason,foreign_orbits_follows,foreign_orbits_follows_centre_moved,foreign_orbits_leans,foreign_orbits_says_nothing,foreign_orbits_against,foreign_orbits_doubt
+1433908165012554112,198386733,TYC 3895-694-1,this paper,SB1,follows,follows,45,APOGEE+LAMOST low,11 x APOGEE flag 20; 1 x APOGEE no velocity; 1 x LAMOST medium weak,1,0.014,-0.2,1.3,58.7,7.383e+60,follows,"45 nights, the change is right and few other clocks fit",0,0,0,0,60,0
+2552122588655164928,344718513,TYC 25-563-1,this paper,SB1,follows,follows,12,GALAH+LAMOST low+LAMOST medium,1 x APOGEE flag 20,0.99,0.008,-2.5,3.8,49.0,2.444e+08,follows,"12 nights, the change is right and few other clocks fit",0,0,0,0,60,0
+2064572156209011200,64426990,TYC 3157-1134-1,this paper,SB1,follows,follows,8,LAMOST medium,,1,0.009,0.2,1.9,97.8,1.18e+09,follows,"8 nights, the change is right and few other clocks fit",0,0,0,0,60,0
+255691948734025856,391918838,TYC 3347-1439-1,this paper,SB1,follows,follows,7,LAMOST low+LAMOST medium,1 x LAMOST medium arms differ by 22,0.99,0.018,-0.1,3.3,58.3,6.11e+05,follows,"7 nights, the change is right and few other clocks fit",0,0,0,1,58,0
+259175579531361024,286365651,TYC 3351-692-1,this paper,SB1,follows,follows,6,LAMOST medium,1 x LAMOST medium no velocity,0.94,0.002,-0.8,2.7,94.3,9.027e+04,follows,"6 nights, the change is right and few other clocks fit",0,0,0,0,60,0
+651214795529260672,6992675,UCAC4 518-047418,this paper,SB1,follows,follows,4,GALAH+LAMOST low,1 x LAMOST low weak,0.87,0.016,0.1,7.1,42.7,77.55,follows,"4 nights, the change is right and few other clocks fit",0,0,1,1,58,0
+1095875718921625984,71216067,TYC 4124-4-1,this paper,SB1,follows,follows,4,APOGEE,,0.94,0.011,-1.0,0.5,8.5,2.322e+06,follows,"4 nights, the change is right and few other clocks fit",0,2,0,1,56,0
+340953337390337280,396558437,A39 TYC 3296-2045-1,first paper,SB1,follows,follows,3,LAMOST low+LAMOST medium,,0.19,0.015,-2.2,3.4,30.3,71.7,follows,"3 nights, the change is right and few other clocks fit",0,1,1,1,56,0
+3364639588272630016,392023665,TYC 1348-231-1,this paper,SB1,follows,follows,3,LAMOST low,,0.98,0.018,-0.8,1.5,69.6,59.85,follows,"3 nights, the change is right and few other clocks fit",1,0,4,6,49,0
+558868398758762624,418183960,BD+73 90,this paper,SB1,follows,follows,3,APOGEE,1 x APOGEE flag 20,0.98,0.002,-0.1,0.6,55.5,8276,follows,"3 nights, the change is right and few other clocks fit",1,0,1,2,55,0
+411055239544653952,240864843,TYC 3669-45-1,this paper,SB1,follows,follows,3,LAMOST low,,0.95,0.008,-0.2,3.7,53.0,55.73,follows,"3 nights, the change is right and few other clocks fit",1,1,7,10,41,0
+675983395185734144,82291125,TYC 1389-953-1,this paper,SB1,follows,follows,2,LAMOST low+LAMOST medium,,0.99,0.002,-0.2,0.7,67.0,52.04,follows,"2 nights, the change is right and few other clocks fit",0,0,2,8,49,0
+709426175216415616,172950982,TYC 2484-1148-1,this paper,SB1,follows,follows,2,LAMOST low+LAMOST medium,,0.71,0.002,-0.2,3.0,17.5,18.27,follows,"2 nights, the change is right and few other clocks fit",0,0,4,6,49,0
+2920158400673222144,172736049,TYC 6525-2472-1,this paper,SB1,follows,follows,2,GALAH,,0.62,0.002,-0.7,2.0,16.8,33.35,follows,"2 nights, the change is right and few other clocks fit",1,0,2,6,51,0
+993921991405421696,11801145,TYC 3766-375-1,this paper,SB1,follows,follows,2,LAMOST low+LAMOST medium,2 x LAMOST medium no velocity,0.95,0.008,0.9,0.3,59.1,27.38,follows,"2 nights, the change is right and few other clocks fit",0,0,3,8,49,0
+663602413221820672,14454574,TYC 1386-496-1,this paper,SB1,leans,leans,5,APOGEE+GALAH+LAMOST low+LAMOST medium,1 x APOGEE flag 20; 1 x LAMOST low weak,0.7,0.069,0.8,4.4,21.2,92.97,leans,"fits, but other clocks fit too (7 %)",0,0,1,5,53,0
+994531258284604416,11594113,TYC 3765-485-1,this paper,SB1,leans,leans,4,LAMOST low+LAMOST medium,,0.82,0.073,1.4,2.5,8.0,52.75,leans,"fits, but other clocks fit too (7 %)",0,0,1,3,56,0
+199313356147430784,156678143,UCAC4 639-019395,this paper,SB1,leans,leans,4,LAMOST low+LAMOST medium,,0.34,0.060,-1.1,3.1,67.0,3953,leans,"fits, but other clocks fit too (6 %)",0,0,0,0,60,0
+442583357512005632,117804123,A36 UCAC4 704-024025,first paper,SB1,leans,leans,3,LAMOST low+LAMOST medium,,0.74,0.023,0.8,7.6,20.5,145.4,leans,"fits, but other clocks fit too (2 %)",2,2,0,1,54,0
+248548215533453568,65649069,A54 Cl Melotte 20 1357,first paper,SB1,leans,leans,3,LAMOST low,,0.45,0.092,2.5,7.1,27.6,16.62,leans,"fits, but other clocks fit too (9 %)",3,0,4,15,37,0
+190780218203931264,67023623,TYC 2914-1114-1,this paper,SB1,leans,leans,3,LAMOST low+LAMOST medium,,0.8,0.042,-0.2,15.2,41.7,1.587,leans,"fits, but other clocks fit too (4 %)",0,0,5,20,35,0
+3163746513091432832,247094184,A60 TYC 776-128-1,first paper,SB1,leans,leans,2,LAMOST low+LAMOST medium,,0.92,0.072,-1.1,0.7,2.4,10.36,leans,"fits, but other clocks fit too (7 %)",0,0,3,27,30,0
+1039614361760085632,356490149,TYC 4128-1420-1,this paper,SB1,leans,leans,2,LAMOST medium,,0.71,0.046,-0.4,1.2,3.5,80.44,leans,"fits, but other clocks fit too (5 %)",0,0,6,5,49,0
+467247125611947904,81755546,UCAC4 775-016522,this paper,SB1,leans,leans,2,LAMOST medium,1 x LAMOST medium weak; 1 x LAMOST medium no velocity,0.7,0.041,-0.0,2.9,44.4,160.4,leans,"fits, but other clocks fit too (4 %)",0,0,1,3,56,0
+405588472026941184,309232182,TYC 3287-1269-1,this paper,SB1,leans,leans,2,LAMOST low+LAMOST medium,,0.62,0.092,-0.9,2.2,12.9,8.474,leans,"fits, but other clocks fit too (9 %)",0,0,4,24,32,0
+3562482652555932416,181817391,BD-15 3188,this paper,SB1,leans,leans,2,RAVE,,0.72,0.069,0.3,1.6,0.0,677.2,leans,"fits, but other clocks fit too (7 %)",0,0,2,5,53,0
+892001348022122752,239129029,TYC 2452-1891-1,this paper,SB1,leans,leans,2,LAMOST low,,0.89,0.010,-0.1,3.3,12.6,4.213,leans,"fits, but the change is too small",0,0,6,12,42,0
+453746119255815936,301570469,TYC 3687-238-1,this paper,SB1,leans,leans,2,LAMOST low+LAMOST medium,,0.96,0.028,-0.3,0.8,12.6,89.56,leans,"fits, but other clocks fit too (3 %)",0,0,0,4,56,0
+3382346737703839744,55074690,,this paper,SB1,leans,leans,2,LAMOST medium,1 x LAMOST medium arms differ by 25; 1 x LAMOST medium moonlight; 1 x LAMOST low weak,0.11,0.022,-2.5,2.3,5.4,12.67,leans,"fits, but other clocks fit too (2 %)",0,0,1,4,54,0
+3220440321916302976,4159443,HD 290309,this paper,SB1,leans,leans,2,LAMOST low+LAMOST medium,1 x APOGEE flag 20,0.91,0.055,0.3,3.2,9.5,4.29,says nothing,"fits, but other clocks fit too (6 %)",0,0,6,24,30,0
+192960201867600512,273724854,TYC 2919-1976-1,this paper,SB1,leans,leans,2,LAMOST low,,0.12,0.091,1.4,2.4,14.7,2.842,leans,"fits, but other clocks fit too (9 %)",0,0,2,13,45,0
+5481937411545250432,150392918,TYC 8547-1379-1,this paper,SB1,leans,leans,2,APOGEE+GALAH,,0.92,0.048,0.6,0.7,15.6,43.69,leans,"fits, but other clocks fit too (5 %)",0,0,4,7,49,0
+2907179318742364928,32500561,TYC 6501-207-1,this paper,SB1,leans,leans,2,RAVE,,0.26,0.057,-1.3,3.3,28.6,16.88,leans,"fits, but other clocks fit too (6 %)",0,0,4,8,48,0
+516946047619945344,354777679,A19 TYC 4058-38-1,first paper,SB1,leans,leans,1,LAMOST medium,,1,0.001,-0.0,0.0,0.0,6.314,leans,"fits, but one night only",0,0,6,15,0,38
+494598817380822016,275912156,A29 TYC 4331-66-1,first paper,SB1,leans,leans,1,LAMOST medium,,0.85,0.048,-0.4,1.5,0.0,7.659,leans,"fits, but one night only",0,0,7,9,0,44
+348203070386781184,189468457,A42 BD+40 311,first paper,SB1,leans,leans,1,LAMOST low,,0.85,0.039,-0.1,1.2,0.0,4.208,leans,"fits, but one night only",0,0,6,26,0,28
+1944804111242580096,26004777,A45 TYC 3649-1520-1,first paper,SB1,leans,leans,1,LAMOST medium,,0.97,0.007,0.1,0.2,0.0,4.271,leans,"fits, but one night only",0,0,9,17,0,33
+1888263581209325440,150753229,BD+28 4404,this paper,SB1,leans,leans,1,LAMOST low,,0.49,0.082,-0.5,3.9,0.0,3.888,leans,"fits, but one night only",0,0,7,36,0,17
+4511600296754174080,15231393,TYC 1570-1857-1,this paper,SB1,leans,leans,1,LAMOST medium,,0.75,0.074,0.8,1.9,0.0,4.785,leans,"fits, but one night only",0,0,3,30,0,27
+239439586327543296,194557297,HD 275155,this paper,SB1,leans,leans,1,LAMOST low,,0.68,0.046,-0.5,5.0,0.0,2.679,leans,"fits, but one night only",0,0,5,37,0,17
+3103143287596830976,25700880,TYC 4810-1985-1,this paper,SB1,leans,leans,1,LAMOST medium,,0.67,0.039,-0.6,5.0,0.0,4.936,leans,"fits, but one night only",0,0,2,8,0,50
+3383206177839788416,101446434,TYC 1884-962-1,this paper,SB1,leans,leans,1,LAMOST low,,0.98,0.005,-0.0,0.1,0.0,4.9,leans,"fits, but one night only",0,0,5,29,0,26
+2150555447266812288,353779185,TYC 3908-1203-1,this paper,AstroSpectroSB1,leans,leans,1,LAMOST medium,,0.86,0.015,0.3,0.5,0.0,10.46,leans,"fits, but one night only",0,0,3,12,0,44
+3050694933687200896,124540825,TYC 5380-2575-1,this paper,SB1,leans,leans,1,LAMOST medium,,0.76,0.027,-0.8,1.9,0.0,8.145,leans,"fits, but one night only",0,0,3,20,0,36
+3331868124514698752,434409333,HD 254182,this paper,SB1,leans,leans,1,LAMOST medium,,0.69,0.083,1.1,2.3,0.0,4.035,leans,"fits, but one night only",0,0,6,29,0,25
+6003345479206258176,141663864,TYC 7834-275-1,this paper,SB1,leans,leans,1,GALAH,,0.87,0.030,0.5,0.8,0.0,6.093,leans,"fits, but one night only",0,0,12,22,0,26
+1872847603567024640,195277101,BD+38 4278,this paper,AstroSpectroSB1,leans,leans,1,LAMOST medium,,1,0.001,0.0,0.0,0.0,12.54,leans,"fits, but one night only",0,0,4,14,0,41
+711242705864554496,172952444,BD+34 1870,this paper,SB1,leans,leans,1,LAMOST low,,0.97,0.006,0.0,0.3,0.0,4.372,leans,"fits, but one night only",0,0,5,33,0,22
+6347350575542151040,257572784,TYC 9523-1730-1,this paper,SB1,leans,leans,1,RAVE,,0.95,0.006,-0.1,0.2,0.0,14.86,leans,"fits, but one night only",0,0,5,11,0,44
+6653566865980338432,411829454,TYC 8744-1988-1,this paper,SB1,leans,leans,1,GALAH,,0.66,0.010,0.5,1.6,0.0,9.202,leans,"fits, but one night only",0,0,7,14,0,39
+4858803185211795072,166791585,CD-34 1436,this paper,SB1,leans,leans,1,RAVE,,0.81,0.089,-0.3,0.9,0.0,9.747,leans,"fits, but one night only",0,0,5,17,0,37
+1845956126121053184,126223205,TYC 2180-396-1,this paper,SB1,leans,leans,1,LAMOST low,,0.62,0.095,0.7,5.3,0.0,2.809,leans,"fits, but one night only",0,0,5,37,0,18
+5667545969429294848,319324295,TYC 6058-237-1,this paper,SB1,leans,leans,1,RAVE,,0.86,0.030,0.4,1.3,0.0,3.906,leans,"fits, but one night only",0,0,7,37,0,15
+1952865455621333376,260763579,TYC 3184-642-1,this paper,SB1,leans,leans,1,LAMOST low,,0.54,0.100,-0.4,3.8,0.0,15.44,leans,"fits, but one night only",0,0,3,11,0,45
+3163033857757093120,387341198,BD+12 1504,this paper,SB1,leans,leans,1,LAMOST medium,,0.45,0.049,1.1,2.1,0.0,16.31,leans,"fits, but one night only",0,0,4,8,0,48
+3400788880598351488,353852608,,this paper,SB1,leans,leans,1,LAMOST low,,0.95,0.010,0.1,0.8,0.0,6.877,leans,"fits, but one night only",0,0,6,19,0,34
+3845758148275527936,262781201,HD 81441,this paper,SB1,leans,leans,1,LAMOST low,,0.79,0.096,0.2,1.5,0.0,9.062,leans,"fits, but one night only",0,0,2,19,0,39
+2892392575274649344,117771474,CD-31 3295,this paper,SB1,against,against,3,APOGEE,,0.00035,0.509,13.0,4.2,6.9,0.01076,against,nights do not fit,1,0,4,8,46,0
+1850652891895837824,160809775,,this paper,SB1,says nothing,doubt,1,LAMOST low,,8e-09,0.870,1.9,70.5,0.0,0.009781,doubt,by the rule a doubt on one night; the only spectrum is spoiled and was set aside by hand,0,0,6,27,0,26
+1528167647594456960,389874323,A50 HD 111423,first paper,SB2,says nothing,says nothing,31,APOGEE,1 x APOGEE flag 20,2.7e-89,0.006,-0.5,2.7,118.2,,says nothing,two sets of lines: the survey gives a mean of both stars,,,,,,
+3381758056603030016,367159170,HD 51126,this paper,SB1,says nothing,says nothing,5,LAMOST low+LAMOST medium,6 x APOGEE flag 20,0.64,0.190,2.4,7.2,13.7,12.66,leans,"fits, but so do many other clocks (19 %)",0,0,2,8,50,0
+1490671827185617280,116307482,TYC 3049-845-1,this paper,SB2,says nothing,says nothing,4,APOGEE+LAMOST medium,,0.023,0.030,2.8,3.4,60.4,,says nothing,two sets of lines: the survey gives a mean of both stars,,,,,,
+264720004348285568,321742673,A49 TYC 3749-47-1,first paper,SB1,says nothing,says nothing,2,LAMOST low,,0.28,0.335,3.2,1.5,2.8,4.075,says nothing,"fits, but so do many other clocks (34 %)",0,0,5,14,41,0
+3359061868865619584,308251887,HD 47336,this paper,SB1,says nothing,says nothing,2,LAMOST low,,0.71,0.248,-1.0,5.2,17.5,4.295,says nothing,"fits, but so do many other clocks (25 %)",0,0,6,25,29,0
+1380673144890260992,39832354,TYC 3065-2076-1,this paper,SB1,says nothing,says nothing,2,APOGEE+LAMOST low,2 x APOGEE flag 20,0.19,0.308,5.0,5.0,4.1,2.802,says nothing,"fits, but so do many other clocks (31 %)",0,0,4,21,35,0
+41988150041524096,435255584,TYC 656-1165-1,this paper,SB2,says nothing,says nothing,2,LAMOST low,,0.57,0.324,0.4,23.1,41.3,,says nothing,two sets of lines: the survey gives a mean of both stars,,,,,,
+1048472611548215552,310782830,TYC 4144-684-1,this paper,SB1,says nothing,says nothing,2,LAMOST medium,,0.003,0.085,4.8,0.6,0.5,0.2559,says nothing,"fits badly, not badly enough for a verdict (fit probability 0.003)",0,0,1,7,52,0
+6194938511377793280,32084984,HD 117424,this paper,SB1,says nothing,says nothing,2,RAVE,,0.73,0.270,-0.0,1.3,0.3,31.58,says nothing,"fits, but so do many other clocks (27 %)",0,0,5,12,43,0
+367741563810397312,283424572,BD+37 150,this paper,SB2,says nothing,says nothing,2,LAMOST low,,0.45,0.165,-0.4,3.9,20.9,,says nothing,two sets of lines: the survey gives a mean of both stars,,,,,,
+204041526728323968,29560274,A18 UCAC4 661-025778,first paper,SB1,says nothing,says nothing,1,LAMOST low,1 x LAMOST medium arms differ by 393; 1 x LAMOST medium arms differ by 20,0.41,0.206,1.0,10.5,0.0,2.027,says nothing,"fits, but so do many other clocks (21 %)",0,0,6,32,0,22
+437181186304310400,20771438,A22 HD 17127,first paper,SB2,says nothing,says nothing,1,LAMOST low,,0.81,0.830,0.1,63.8,0.0,,says nothing,two sets of lines: the survey gives a mean of both stars,,,,,,
+229331462399098368,27766022,A26 HD 276314,first paper,SB1,says nothing,says nothing,1,LAMOST medium,,0.0045,0.385,5.7,22.5,0.0,0.09711,says nothing,"fits badly, not badly enough for a verdict (fit probability 0.005)",0,0,3,26,0,31
+5721567316467667456,125051793,A34 GSC 05996-01414,first paper,SB1,says nothing,says nothing,1,GALAH,,0.44,0.248,-2.4,4.0,0.0,7.884,says nothing,"fits, but so do many other clocks (25 %)",0,0,2,10,0,48
+3132149400771316480,220114970,A40 HD 260059,first paper,SB1,says nothing,says nothing,1,LAMOST low,1 x LAMOST medium arms differ by 36; 1 x LAMOST medium arms differ by 57; 1 x LAMOST medium no velocity; 1 x LAMOST medium arms differ by 42; 1 x LAMOST medium arms differ by 21,0.12,0.223,2.3,17.3,0.0,2.802,says nothing,"fits, but so do many other clocks (22 %)",0,0,3,10,0,46
+337018627654299136,139505648,A56 Cl* NGC 1039 W 450,first paper,SB1,says nothing,says nothing,1,LAMOST low,,0.31,0.318,-1.0,16.1,0.0,1.385,says nothing,"fits, but so do many other clocks (32 %)",0,0,3,34,0,23
+138773313912417536,270054166,TYC 2347-583-1,this paper,SB2,says nothing,says nothing,1,LAMOST low,,0.99,0.018,-0.0,9.2,0.0,,says nothing,two sets of lines: the survey gives a mean of both stars,,,,,,
+6216935478443823232,368638883,HD 128817,this paper,SB1,says nothing,says nothing,1,RAVE,,0.0036,0.331,5.0,26.8,0.0,0.07451,says nothing,"fits badly, not badly enough for a verdict (fit probability 0.004)",0,0,7,29,0,24
+6445176465824182272,412014494,HD 181793,this paper,AstroSpectroSB1,says nothing,says nothing,1,RAVE,,0.61,0.166,1.2,3.5,0.0,6.891,says nothing,"fits, but so do many other clocks (17 %)",0,0,5,20,0,35
+1088785621265308032,85238412,UCAC4 763-039173,this paper,SB1,says nothing,says nothing,1,LAMOST medium,,0.65,0.102,-0.5,1.8,0.0,34.67,says nothing,"fits, but so do many other clocks (10 %)",0,0,0,4,0,55
+79954497002705024,97400184,AG+15 182,this paper,SB2,says nothing,says nothing,1,LAMOST medium,,0.76,0.649,0.4,22.5,0.0,,says nothing,two sets of lines: the survey gives a mean of both stars,,,,,,
+1873021257683017984,196025628,TYC 3171-208-1,this paper,SB1,says nothing,says nothing,1,LAMOST medium,,0.92,0.126,-0.3,0.6,0.0,4.913,says nothing,"fits, but so do many other clocks (13 %)",0,0,6,23,0,31
+1950597094415314816,160859192,TYC 2712-869-1,this paper,SB2,says nothing,says nothing,1,LAMOST medium,,0.84,0.304,0.3,15.1,0.0,,says nothing,two sets of lines: the survey gives a mean of both stars,,,,,,
+335633517880912256,433417026,TYC 2849-1287-1,this paper,SB1,says nothing,says nothing,1,LAMOST low,,0.65,0.200,-0.2,3.9,0.0,3.422,says nothing,"fits, but so do many other clocks (20 %)",0,0,6,16,0,37
+3164827607898730752,17591630,TYC 1362-1509-1,this paper,SB1,says nothing,says nothing,1,LAMOST medium,,0.6,0.199,0.7,1.5,0.0,9.149,says nothing,"fits, but so do many other clocks (20 %)",0,0,3,10,0,47
+422535279111594880,347301421,TYC 3660-919-1,this paper,SB1,says nothing,says nothing,1,LAMOST medium,,0.5,0.147,0.6,3.0,0.0,4.475,says nothing,"fits, but so do many other clocks (15 %)",0,0,7,25,0,28
+2168165633517159424,365489252,A2 HD 198400,first paper,SB1,says nothing,says nothing,0,,12 x APOGEE flag 20,,,,,,,follows,no usable night,,,,,,
+202192496067552128,260695792,A4 HD 32143,first paper,SB1,says nothing,says nothing,0,,8 x APOGEE flag 20; 1 x APOGEE flag 19,,,,,,,against,no usable night,,,,,,
+894633789313896448,4429239,A6 BD+35 1680,first paper,SB1,says nothing,says nothing,0,,3 x APOGEE flag 20,,,,,,,leans,no usable night,,,,,,
+6100828008325580160,160635438,A20 HD 131340,first paper,SB1,says nothing,says nothing,0,,1 x GALAH two peaks,,,,,,,says nothing,no usable night,,,,,,
+1983296638942566784,200465069,A25 HD 214166,first paper,SB1,says nothing,says nothing,0,,3 x APOGEE flag 20; 1 x LAMOST medium arms differ by 239,,,,,,,leans,no usable night,,,,,,
+1870025015470070528,195449500,A31 HD 199496,first paper,SB1,says nothing,says nothing,0,,7 x APOGEE flag 20,,,,,,,says nothing,no usable night,,,,,,
+2049132405932583680,139103312,A48 HD 186200,first paper,SB1,says nothing,says nothing,0,,27 x APOGEE flag 20,,,,,,,follows,no usable night,,,,,,
+2196466105043681152,316077089,A59 HD 201478,first paper,SB1,says nothing,says nothing,0,,14 x APOGEE flag 20,,,,,,,leans,no usable night,,,,,,
+512027966474167680,399209020,TYC 4036-2276-1,this paper,SB1,says nothing,says nothing,0,,2 x LAMOST medium arms differ by 29; 1 x LAMOST medium no velocity; 1 x LAMOST medium arms differ by 64; 1 x LAMOST medium arms differ by 30,,,,,,,says nothing,no usable night,,,,,,
+1980434094799226368,325778859,HD 209901,this paper,SB1,says nothing,says nothing,0,,1 x APOGEE flag 19,,,,,,,says nothing,no usable night,,,,,,
+3055977537302245632,93753456,TYC 4843-2398-1,this paper,SB1,says nothing,says nothing,0,,1 x LAMOST medium no velocity,,,,,,,says nothing,no usable night,,,,,,
+1830498294007202304,396021058,HD 192304,this paper,SB2,says nothing,says nothing,0,,10 x APOGEE flag 20; 3 x APOGEE flag 19,,,,,,,says nothing,no usable night,,,,,,
+2160468914684907264,233728101,TYC 4218-2331-1,this paper,SB1,says nothing,says nothing,0,,2 x APOGEE two peaks,,,,,,,says nothing,no usable night,,,,,,
+1638720621189842176,219885534,BD+70 932,this paper,SB1,says nothing,says nothing,0,,1 x APOGEE flag 20,,,,,,,leans,no usable night,,,,,,
+3451953593340468992,312694132,A1 BD+34 1225,first paper,SB2,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+4849175792679591552,129838370,A3 HD 23136,first paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+3126164346662793856,256991959,A5 HD 289174,first paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+5532228218707472384,143267786,A7 TYC 7657-1631-1,first paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+2896779626668908800,37743382,A8 HD 43369,first paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+5998035907510847232,58838502,A9 HD 142787,first paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+1988256638984622080,468856514,A10 GSC 03628-02060,first paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+2075783120366609280,185446533,A11 TYC 3162-1580-1,first paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+471915514544533632,148252155,A12 TYC 4065-696-1,first paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+5626997290570013184,186057966,A13 TYC 7145-2461-1,first paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+3052008162887237376,179110323,A14 HD 56333,first paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+2989254670597590016,24454515,A15 HD 34815,first paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+5134052177329530880,66645701,A16 HD 16144,first paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+5883525447966092416,283115851,A17 TYC 8699-172-1,first paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+4216991035171854080,71206910,A21 HD 191030,first paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+5632065180175615616,24920688,A24 HD 82314,first paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+5597873220428531072,153734736,A27 CD-27 4954,first paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+5858244652032094592,337047808,A28 TYC 9001-2170-1,first paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+2821555301701545728,302048865,A30 HD 223554,first paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+490630267595062272,86126288,A32 HD 25048,first paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+2216766040331785088,410237305,A33 TYC 4270-47-1,first paper,SB2,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+3055682043550500992,65062000,A35 HD 59378,first paper,SB2,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+523831288212689280,421381446,A37 HD 4348,first paper,SB2,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+5836546649077319168,423100496,A38 CD-55 6471,first paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+5405293690104829184,132958640,A41 HD 297685,first paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+6001176456321896320,464795628,A43 TYC 7848-1436-1,first paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+3029871695290067328,259068465,A44 HD 60448,first paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+515945217161069312,49713372,A46 UCAC4 772-017660,first paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+1977912845902806016,395788214,A47 BD+47 3553,first paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+281161963793005056,320790056,A51 TYC 3760-2140-1,first paper,SB2,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+235633489388119936,177991623,A52 HD 20163,first paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+5858367999137056256,333886281,A53 TYC 9000-322-1,first paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+2078606876688892544,274123892,A55 TYC 3149-1510-1,first paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+1808373856612878464,51223058,A57 HD 193389,first paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+2203762361132796800,405590521,A58 BD+59 2405,first paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+5532431761495110528,143150847,A61 CD-43 3584,first paper,AstroSpectroSB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+5390050335756327040,158406087,A62 CD-41 6214,first paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+395898441698986880,201936755,TYC 3259-1862-1,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+2299851224894967808,461564911,TYC 4650-2187-1,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+128042187799346432,436837418,BD+28 449,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+5423740952586543744,76330752,HD 80857,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+6763450069501206016,109074619,HD 177265,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+5369005923715943680,332467542,HD 104141,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+6700516944496428928,439451259,TYC 7445-1311-1,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+5422462289280514816,76909062,HD 81450,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+5330260130391265664,447931033,CD-45 4809,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+1919980437220007296,333169278,BD+37 4854,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+5343832570657803392,268997606,HD 102706,this paper,SB2,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+5346936801225088640,450028937,HD 97652,this paper,AstroSpectroSB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+1982767980006715136,200060717,TYC 3212-825-1,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+5341102483299248256,304776841,HD 301260,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+1732618879841185280,387419214,BD+04 4629,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+2196616772495388672,376021200,TYC 4256-1539-1,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+2244524452622831104,236982462,TYC 4241-236-1,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+2195886868574308608,365670788,BD+61 2067,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+1827151625460621824,301965316,HD 345228,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+5717103814655460224,231371572,TYC 5984-169-1,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+1775505880638434432,456807537,HD 210617,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+313650672669048192,431238133,HD 7181,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+2006804506791598720,64948312,BD+55 2778,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+2921788254864403456,173040728,TYC 6525-681-1,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+1969792918177915520,136854695,TYC 3177-2500-1,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+1986778586111123968,200398115,TYC 3624-860-1,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+1771015750028523520,301725214,BD+14 4653,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+2161749609516161280,468590078,TYC 3175-248-1,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+5442486766839408000,105989796,HD 91079,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+1999547833120955648,65179451,BD+58 2664,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+5993487910786616448,164026093,UCAC4 241-096102,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+4510364720568431872,73653331,HD 229400,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+5711910993038042624,141510326,,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+5448581527292746880,71406983,HD 89672,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+4178408244442558976,464241622,TYC 5087-545-1,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+5359130179013640064,219350021,HD 297888,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+2092738483018768512,42205626,BD+35 3467,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+2027387364478719488,117793472,HD 339352,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+6071313718946735232,390150594,TYC 8645-470-1,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+1973140621840344192,427916236,GSC 03197-02086,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+5626162898685713024,181304122,TYC 7149-2407-1,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+5411760158497143680,35655828,CD-44 5997,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+5228388896307422080,295291134,CD-69 873,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+5526120053658969216,140133997,TYC 7673-455-1,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+5531460622155578496,143913108,HD 65317,this paper,SB2,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+1814232840536066816,243569009,HD 352773,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+5426063877057680256,76845599,TYC 7699-2776-1,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+5615364590685022976,109837945,TYC 6539-958-1,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+2088491825514045824,294470794,TYC 3571-929-1,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+5786398473408247936,395397412,HD 119531,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+5559639936937004160,130647686,TYC 7637-1902-1,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+3778539706774474240,36722540,BD-06 3123,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+5494301939493862272,268184025,,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+1960140992778970880,331339873,TYC 3206-1533-1,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+5252907185302463104,377769651,HD 307610,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+5910878715975015424,305677089,HD 158206,this paper,AstroSpectroSB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+2218840651271551104,375848139,TYC 4276-753-1,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+5552891168924406784,157080766,HD 48799,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+2041635385884168576,68843153,TYC 2638-1005-1,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+2062193946924275968,11211048,HD 228592,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+1833970693475124352,245011394,TYC 2158-1202-1,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+5715654452170603904,140816980,TYC 5989-1487-1,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+1861337159934828160,136203029,TYC 2168-1483-1,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+2003528958572332416,388461730,HD 214891,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+3295132036576571776,303684539,HD 287392,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+3456970596179014144,174757717,TYC 2925-1037-1,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+5534585743440017664,133766338,HD 67265,this paper,AstroSpectroSB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+6125153229928637568,334618668,CD-51 6487,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+6085054693693569920,244952270,CD-47 8107,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+990125171594851200,51059973,TYC 3788-662-1,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+2166416001280647040,356757823,UCAC4 683-090418,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+2023822571657215360,89439959,HD 338146,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+2207504342795449344,268949406,TYC 4283-198-1,this paper,AstroSpectroSB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+454886759487982336,250823226,HD 232627,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+1933842942382302208,153939768,HD 215347,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+2059948851592675456,1966659741,,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+2067039430242637440,297153209,BD+43 3725,this paper,AstroSpectroSB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+1950876125547372544,305297842,TYC 2729-2098-1,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+5426816488463081984,5780310,HD 82963,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+5243848480771973248,370627460,TYC 9209-2476-1,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+5355289206946587520,463469507,HD 300543,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+3357771450232561152,59719351,,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+3007416644183479680,143213568,HD 43542,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+1002080913141751296,444946530,TYC 3775-1154-1,this paper,SB2,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+2017377268855012352,272952230,UCAC4 775-056034,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+5729370550482397952,332516661,HD 78198,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+3045463526078595584,178644446,TYC 5402-682-1,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+2027889635140588928,435712657,GSC 02148-01845,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+5359496625618841472,120920181,GSC 08615-00972,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+4141872465179590528,171679719,UCAC4 391-074471,this paper,,none,none,,,,,,,,,,,no velocity orbit in Gaia DR4 with our period,,,,,,
+2948632728175686656,147964110,,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+4302303787338392832,280988320,HD 185207,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+5642563420284021504,1624940,TYC 6584-1428-1,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+5335363101336254848,324833260,TYC 8973-710-1,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+2220741741235997056,427146710,TYC 4257-458-1,this paper,AstroSpectroSB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+6739279810321205120,113644230,,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+2019994763674749440,377684534,TYC 2139-1972-1,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+5564464800119033216,157660811,HD 55071,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+4791446003383056768,200392987,UCAC4 232-004748,this paper,AstroSpectroSB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+2002544208469359360,444186133,TYC 3984-653-1,this paper,AstroSpectroSB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+463013043770676224,458917773,BD+60 642,this paper,AstroSpectroSB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+5644290443815712000,55411536,HD 70945,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+3325009542778393472,302931019,HD 43911,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+5600865090331411200,129520351,GSC 06565-00099,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+5546922229548239488,55635623,TYC 7139-1349-1,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+953901550563003392,192016606,TYC 3390-1503-1,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+956149609462184576,258448520,TYC 2926-65-1,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+180449928503175680,367258459,TYC 2389-1711-1,this paper,AstroSpectroSB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+5198348971625057920,394729816,TYC 9422-1648-1,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+3046571593283775744,177443566,,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+5872394438950250368,209708399,HD 122399,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+5931688283511628288,207978391,CD-55 6616,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+5311696182251368192,364237692,TYC 8178-289-1,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+2804395842202251648,15532935,BD+23 137,this paper,AstroSpectroSB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+4826309318076755968,78014357,TYC 7051-379-1,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+485298838794256640,279462605,TYC 4343-562-1,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+5238930360961110400,398436047,TYC 8969-815-1,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+6564349640643195776,147351080,TYC 8437-253-1,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+6148376118088996864,134871265,CD-40 7183,this paper,SB1,none,none,,,,,,,,,,,"in none of the five surveys, or without a velocity there",,,,,,
+3415201798705745920,27216040,HD 240915,this paper,,none,none,,,,,,,,,,,no velocity orbit in Gaia DR4 with our period,,,,,,

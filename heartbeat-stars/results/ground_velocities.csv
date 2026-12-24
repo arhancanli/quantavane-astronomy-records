@@ -1,0 +1,62 @@
+no,gaia_dr4_source_id,tic,name,ground_velocities,remark,usable_nights,surveys,nights_cut,fit_probability,share_of_other_clocks,with_flagged_apogee_nights,reason
+A1,3451953593340468992,312694132,BD+34 1225,none,,,,,,,,"in none of the five surveys, or without a velocity there"
+A2,2168165633517159424,365489252,HD 198400,says nothing,,0,,12 x APOGEE flag 20,,,follows,no usable night
+A3,4849175792679591552,129838370,HD 23136,none,,,,,,,,"in none of the five surveys, or without a velocity there"
+A4,202192496067552128,260695792,HD 32143,says nothing,,0,,8 x APOGEE flag 20; 1 x APOGEE flag 19,,,against,no usable night
+A5,3126164346662793856,256991959,HD 289174,none,,,,,,,,"in none of the five surveys, or without a velocity there"
+A6,894633789313896448,4429239,BD+35 1680,says nothing,,0,,3 x APOGEE flag 20,,,leans,no usable night
+A7,5532228218707472384,143267786,TYC 7657-1631-1,none,,,,,,,,"in none of the five surveys, or without a velocity there"
+A8,2896779626668908800,37743382,HD 43369,none,,,,,,,,"in none of the five surveys, or without a velocity there"
+A9,5998035907510847232,58838502,HD 142787,none,,,,,,,,"in none of the five surveys, or without a velocity there"
+A10,1988256638984622080,468856514,GSC 03628-02060,none,,,,,,,,"in none of the five surveys, or without a velocity there"
+A11,2075783120366609280,185446533,TYC 3162-1580-1,none,,,,,,,,"in none of the five surveys, or without a velocity there"
+A12,471915514544533632,148252155,TYC 4065-696-1,none,,,,,,,,"in none of the five surveys, or without a velocity there"
+A13,5626997290570013184,186057966,TYC 7145-2461-1,none,,,,,,,,"in none of the five surveys, or without a velocity there"
+A14,3052008162887237376,179110323,HD 56333,none,,,,,,,,"in none of the five surveys, or without a velocity there"
+A15,2989254670597590016,24454515,HD 34815,none,,,,,,,,"in none of the five surveys, or without a velocity there"
+A16,5134052177329530880,66645701,HD 16144,none,,,,,,,,"in none of the five surveys, or without a velocity there"
+A17,5883525447966092416,283115851,TYC 8699-172-1,none,,,,,,,,"in none of the five surveys, or without a velocity there"
+A18,204041526728323968,29560274,UCAC4 661-025778,says nothing,,1,LAMOST low,1 x LAMOST medium arms differ by 393; 1 x LAMOST medium arms differ by 20,0.41,0.206,says nothing,"fits, but so do many other clocks (21 %)"
+A19,516946047619945344,354777679,TYC 4058-38-1,leans,,1,LAMOST medium,,1,0.001,leans,"fits, but one night only"
+A20,6100828008325580160,160635438,HD 131340,says nothing,,0,,1 x GALAH two peaks,,,says nothing,no usable night
+A21,4216991035171854080,71206910,HD 191030,none,,,,,,,,"in none of the five surveys, or without a velocity there"
+A22,437181186304310400,20771438,HD 17127,says nothing,The survey could not separate the two stars; its velocity is their mean and does not test the orbit.,1,LAMOST low,,0.81,0.830,says nothing,two sets of lines: the survey gives a mean of both stars
+A24,5632065180175615616,24920688,HD 82314,none,,,,,,,,"in none of the five surveys, or without a velocity there"
+A25,1983296638942566784,200465069,HD 214166,says nothing,,0,,3 x APOGEE flag 20; 1 x LAMOST medium arms differ by 239,,,leans,no usable night
+A26,229331462399098368,27766022,HD 276314,says nothing,"One LAMOST night fits the Gaia orbit badly. The star is hot, its lines are broad, and the blue and the red half of the spectrum differ by about 13 km/s: one night decides nothing.",1,LAMOST medium,,0.0045,0.385,says nothing,"fits badly, not badly enough for a verdict (fit probability 0.005)"
+A27,5597873220428531072,153734736,CD-27 4954,none,,,,,,,,"in none of the five surveys, or without a velocity there"
+A28,5858244652032094592,337047808,TYC 9001-2170-1,none,,,,,,,,"in none of the five surveys, or without a velocity there"
+A29,494598817380822016,275912156,TYC 4331-66-1,leans,,1,LAMOST medium,,0.85,0.048,leans,"fits, but one night only"
+A30,2821555301701545728,302048865,HD 223554,none,,,,,,,,"in none of the five surveys, or without a velocity there"
+A31,1870025015470070528,195449500,HD 199496,says nothing,,0,,7 x APOGEE flag 20,,,says nothing,no usable night
+A32,490630267595062272,86126288,HD 25048,none,,,,,,,,"in none of the five surveys, or without a velocity there"
+A33,2216766040331785088,410237305,TYC 4270-47-1,none,,,,,,,,"in none of the five surveys, or without a velocity there"
+A34,5721567316467667456,125051793,GSC 05996-01414,says nothing,,1,GALAH,,0.44,0.248,says nothing,"fits, but so do many other clocks (25 %)"
+A35,3055682043550500992,65062000,HD 59378,none,,,,,,,,"in none of the five surveys, or without a velocity there"
+A36,442583357512005632,117804123,UCAC4 704-024025,leans,,3,LAMOST low+LAMOST medium,,0.74,0.023,leans,"fits, but other clocks fit too (2 %)"
+A37,523831288212689280,421381446,HD 4348,none,,,,,,,,"in none of the five surveys, or without a velocity there"
+A38,5836546649077319168,423100496,CD-55 6471,none,,,,,,,,"in none of the five surveys, or without a velocity there"
+A39,340953337390337280,396558437,TYC 3296-2045-1,follows,,3,LAMOST low+LAMOST medium,,0.19,0.015,follows,"3 nights, the change is right and few other clocks fit"
+A40,3132149400771316480,220114970,HD 260059,says nothing,,1,LAMOST low,1 x LAMOST medium arms differ by 36; 1 x LAMOST medium arms differ by 57; 1 x LAMOST medium no velocity; 1 x LAMOST medium arms differ by 42; 1 x LAMOST medium arms differ by 21,0.12,0.223,says nothing,"fits, but so do many other clocks (22 %)"
+A41,5405293690104829184,132958640,HD 297685,none,,,,,,,,"in none of the five surveys, or without a velocity there"
+A42,348203070386781184,189468457,BD+40 311,leans,,1,LAMOST low,,0.85,0.039,leans,"fits, but one night only"
+A43,6001176456321896320,464795628,TYC 7848-1436-1,none,,,,,,,,"in none of the five surveys, or without a velocity there"
+A44,3029871695290067328,259068465,HD 60448,none,,,,,,,,"in none of the five surveys, or without a velocity there"
+A45,1944804111242580096,26004777,TYC 3649-1520-1,leans,,1,LAMOST medium,,0.97,0.007,leans,"fits, but one night only"
+A46,515945217161069312,49713372,UCAC4 772-017660,none,,,,,,,,"in none of the five surveys, or without a velocity there"
+A47,1977912845902806016,395788214,BD+47 3553,none,,,,,,,,"in none of the five surveys, or without a velocity there"
+A48,2049132405932583680,139103312,HD 186200,says nothing,,0,,27 x APOGEE flag 20,,,follows,no usable night
+A49,264720004348285568,321742673,TYC 3749-47-1,says nothing,,2,LAMOST low,,0.28,0.335,says nothing,"fits, but so do many other clocks (34 %)"
+A50,1528167647594456960,389874323,HD 111423,says nothing,,31,APOGEE,1 x APOGEE flag 20,2.7e-89,0.006,says nothing,two sets of lines: the survey gives a mean of both stars
+A51,281161963793005056,320790056,TYC 3760-2140-1,none,,,,,,,,"in none of the five surveys, or without a velocity there"
+A52,235633489388119936,177991623,HD 20163,none,,,,,,,,"in none of the five surveys, or without a velocity there"
+A53,5858367999137056256,333886281,TYC 9000-322-1,none,,,,,,,,"in none of the five surveys, or without a velocity there"
+A54,248548215533453568,65649069,Cl Melotte 20 1357,leans,,3,LAMOST low,,0.45,0.092,leans,"fits, but other clocks fit too (9 %)"
+A55,2078606876688892544,274123892,TYC 3149-1510-1,none,,,,,,,,"in none of the five surveys, or without a velocity there"
+A56,337018627654299136,139505648,Cl* NGC 1039 W 450,says nothing,,1,LAMOST low,,0.31,0.318,says nothing,"fits, but so do many other clocks (32 %)"
+A57,1808373856612878464,51223058,HD 193389,none,,,,,,,,"in none of the five surveys, or without a velocity there"
+A58,2203762361132796800,405590521,BD+59 2405,none,,,,,,,,"in none of the five surveys, or without a velocity there"
+A59,2196466105043681152,316077089,HD 201478,says nothing,,0,,14 x APOGEE flag 20,,,leans,no usable night
+A60,3163746513091432832,247094184,TYC 776-128-1,leans,,2,LAMOST low+LAMOST medium,,0.92,0.072,leans,"fits, but other clocks fit too (7 %)"
+A61,5532431761495110528,143150847,CD-43 3584,none,,,,,,,,"in none of the five surveys, or without a velocity there"
+A62,5390050335756327040,158406087,CD-41 6214,none,,,,,,,,"in none of the five surveys, or without a velocity there"
