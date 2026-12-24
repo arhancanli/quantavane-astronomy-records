@@ -1,0 +1,20 @@
+CHANGES OF VERSION 2 AGAINST VERSION 1 (doi:10.5281/zenodo.25583065)
+24 December 2026
+
+Why: a mirror of the SIMBAD database, which had given no answer for version 1, answered a few hours after version 1 had appeared. It lists the star as a white dwarf of type DQ.
+
+SENTENCES THAT WERE WRONG OR INCOMPLETE, AND WHAT STANDS THERE NOW
+
+1. Abstract, "no X-ray pulse and no spectrum have been seen": wrong. Gaia had taken a spectrum, public since 2022. Now: no X-ray pulse has been seen; the Gaia spectrum shows hydrogen in emission.
+2. Section 2 (what was known): incomplete. Now with the two lists of white dwarf candidates (Gentile Fusillo et al. 2019 and 2021, probabilities 0.16 and 0.04), the type DQ of Vincent et al. 2024 and SIMBAD, and Gaia's own table of emission-line stars.
+3. "What it is not": "a spectrum without hydrogen would betray it" (a helium binary). Now: the spectrum shows hydrogen, which speaks against a helium binary. DQ white dwarfs are named and excluded.
+4. "What would prove it": asked for a spectrum with hydrogen lines. Now: a spectrum of higher resolution, to separate ionised helium from hydrogen and to measure velocities.
+5. "What is open", first point, "There is no spectrum and no X-ray pulse": now, no X-ray pulse and no spectrum fine enough for ionised helium or velocities.
+6. "What is open", second point, "SIMBAD ... We do not know what it holds on this star": removed. New open point: a catalogue of stars with H alpha emission in Gaia DR3 (Malhotra et al. 2026) could not be reached.
+7. README, "No spectrum and no X-ray pulse exist", "The SIMBAD database did not answer" and "one spectrum shows whether matter falls in": replaced in the same way.
+
+NEW
+Section 5 and Figure 3 (the Gaia spectrum beside 297 known stars), files data/xp_*, data/dq_stars.csv, data/gaia_h_alpha.csv, data/white_dwarf_catalogues.json, data/gaia_spectrum_tables.json, tables/xp_indices.csv, results/xp_*, programs/xp_*, rules/, this file. The number check has more lines.
+
+NOT CHANGED
+Title, clock, second period, ephemeris, times of maximum, X-ray numbers, the three old figures (now Figures 1, 2 and 4) and all data files of version 1. The section on an unpublished account before version 1 has a new heading and two reworded sentences.

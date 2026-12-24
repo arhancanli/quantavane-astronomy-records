@@ -1,0 +1,5 @@
+Thu Dec 24 09:08:31 +04 2026
+# Split test, second form (the first form failed on a control star)
+First form (xp_split.py as frozen with the rule, run at 09:06): mean of all samples of all visits. It gave impossible values, for the control DW Cnc +0.65 and -0.79 in the two halves, for the star -0.15 and +1.20: single visits with up to 47,000 electrons in one sample (cosmic rays, saturation) decide the mean. By the rule it is left out. The cause was looked for on the five control stars only.
+Second form, fixed now, before it is run on the star: visits with a total of samples below 0.3 or above 3 times the star's median total are dropped; each visit is divided by its own mean between 676 and 760 nm and put on a common grid of 3 nm; the median over the visits is taken; line = mean of 650 to 666 nm over mean of 676 to 700 nm, against the same ratio of the two DQ stars; error from 500 random redraws of the visits.
+Pass: UU Col, DW Cnc and 1RXS J203242.4+104937 (accretors) must show an excess above 3 errors in both halves and the two DQ stars none in either half, or the test is left out. The star passes if its excess is above 3 errors in both halves.

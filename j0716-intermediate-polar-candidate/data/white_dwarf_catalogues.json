@@ -1,0 +1,43 @@
+{
+ "source": "VizieR (vizier.cfa.harvard.edu), read 24 December 2026",
+ "J/A+A/682/A5 (Vincent et al. 2024)": {
+  "GaiaDR3": "5589261737965864832",
+  "SpType": "DQ",
+  "PDA": 0.0,
+  "PDB": 0.0,
+  "PDC": 0.04,
+  "PDO": 0.0,
+  "PDQ": 1.0,
+  "PDZ": 0.0,
+  "Teff": null,
+  "logg": null,
+  "M": null,
+  "comp": "-",
+  "umag": 18.2199,
+  "gmag": 18.2451,
+  "rmag": 18.1934,
+  "imag": 18.045,
+  "zmag": 18.0241
+ },
+ "J/MNRAS/482/4570 (Gentile Fusillo et al. 2019)": {
+  "WD": "WDJ071657.28-372825.63",
+  "Pwd": 0.16273,
+  "f_Pwd": 0
+ },
+ "J/MNRAS/508/3877 (Gentile Fusillo et al. 2021)": {
+  "WDJname": "WDJ071657.28-372825.63",
+  "Pwd": 0.040091,
+  "ExFluxErr": 44.443,
+  "Teff": null
+ },
+ "SIMBAD (simbad.idia.ac.za, 24 December 2026)": {
+  "object_type": "WD*",
+  "spectral_type": "DQ",
+  "spectral_type_reference": "2024A&A...682A...5V",
+  "bibcodes": [
+   "2024A&A...682A...5V",
+   "2019MNRAS.482.4570G"
+  ],
+  "ROSAT_source": "1RXS J071657.0-372838, separate entry, type X, no papers, 12.8 arcsec away"
+ }
+}

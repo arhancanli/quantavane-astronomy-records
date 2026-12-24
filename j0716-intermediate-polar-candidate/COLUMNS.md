@@ -32,7 +32,31 @@ Times called `bjd_tdb` are Barycentric Julian Dates in Barycentric Dynamical Tim
 **vsx_2deg.csv** (Variable Star Index, stars with periods below 0.16 d within two degrees)
 - `distance_deg`, `name`, `type`, `max_mag`, `period_d`
 
+**xp_star_mean_spectrum.csv**: the mean BP/RP spectrum of the star as Gaia DR4 delivers it (coefficients, errors, correlations; product MEAN_SPECTRUM_XP)
+
+**xp_coefficients.csv**: `source_id` (Gaia DR4) and the coefficients of the mean BP and RP spectra of the star and all comparison stars
+
+**xp_stars.csv**: the same stars
+- `class`: star; IP = intermediate polar, polar, DN = dwarf nova (Ritter and Kolb); CV = cataclysmic variable with SDSS spectrum; "unfitted DQ" = called DQ by Vincent et al. without a temperature; AM CVn = helium binary; DQ, DA, DC, DB = white dwarfs; `class_from`: source of the class
+- `g_mag`, `bp_rp`, `parallax_mas`, `parallax_error`: Gaia DR4; `bp_measurements`, `rp_measurements`: samples in the mean spectrum; `bp_useful_bases`, `rp_useful_bases`: number of basis functions that Gaia calls relevant
+
+**xp_spectra.csv**, **xp_spectra_short.csv**: calibrated spectra, W per square metre per nm; column f656 = flux at 656 nm. "short" uses only the useful basis functions.
+
+**xp_epochs_rp.npz**: red (RP) spectra of the single visits of six stars: `w_ID` nominal wavelength in nm, `f_ID` electrons per second, `e_ID` errors, `t_ID` time as given by Gaia
+
+**xp_before_rule.txt**: the comparison stars at hand when the rule was written
+
+**gaia_h_alpha.csv** (Gaia DR4, table ap_xp and ap_emission)
+- `ew_h_alpha_nm`, `ew_error_nm`: width of H alpha measured by Gaia, negative = emission; `probability_emission`; `emission_class`: class in Gaia's table of emission-line stars
+
+**dq_stars.csv**: the 601 stars called DQ by Vincent et al. (2024)
+- `gaia_dr3_source_id`; `p_dq`, `teff_k`, `mass_msun`: from that catalogue (empty = no fit); `g_mag_dr4`, `bp_rp`, `parallax_mas`, `parallax_error`: Gaia DR4; `abs_mag_g`: absolute magnitude, not corrected for dust; `vsx_name`, `vsx_type`: entry in the Variable Star Index (only looked up for stars without a temperature)
+
+**white_dwarf_catalogues.json**, **gaia_spectrum_tables.json**: the rows of the star in the white dwarf catalogues, in SIMBAD and in Gaia's tables on the spectrum
+
 ## tables/
+
+**xp_indices.csv**: for every spectrum the strength of H alpha and H beta (`index_...`), the same in scatters of the white dwarfs (`z_...`), at three places without a line (`z_570`, `z_720`, `z_788`), and the test of the whole shape (`shape_cv_minus_dq`: above 0 = like an accretor)
 
 **maxima_2027.csv**
 - `cycle`: count E of the ephemeris; `bjd_tdb`; `utc_geocentre`: UTC at the centre of the Earth
@@ -57,3 +81,7 @@ Times called `bjd_tdb` are Barycentric Julian Dates in Barycentric Dynamical Tim
 - `b_gaia_periods.json`: largest half amplitude in TESS at the two periods listed by Gaia
 - `phase_other.json`: test of the clock in other telescopes; `as_good`: how many of 4,000 random frequencies explain the data as well
 - `known_accretors.json`: comparison with known systems (16, 50 and 84 per cent points)
+- `xp_lines.json`: line strengths by kind of star; `median_wd`, `scatter_wd`: middle and scatter of the white dwarfs; `z_star`: the star in scatters; `share_z5`: share of each kind above 5
+- `xp_checks.json`: checks added after the frozen measurement; `xp_star_errors.json`: formal errors
+- `xp_split.json`: excess at H alpha and its error in all visits and in the two halves
+- `xp_cards_1.png`, `xp_cards_2.png`, `xp_cards_marks.csv`, `xp_cards_key.csv`, `xp_cards_marks.time`: the cards read without names, the marks (E emission, N none, U unsure), the key, and time and checksum of the marks

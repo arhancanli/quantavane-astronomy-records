@@ -1,0 +1,117 @@
+{
+ "short basis": {
+  "white_dwarfs": 150,
+  "accretors": 147,
+  "star": 0.4140597214088664,
+  "z": 12.044137895622066,
+  "wd_above": 0,
+  "largest_z_wd": 3.8681427126370416,
+  "accretors_z3": 0.4421768707482993
+ },
+ "before rule": {
+  "white_dwarfs": 32,
+  "accretors": 34,
+  "star": 0.5015937026815569,
+  "z": 8.016248302992551,
+  "wd_above": 0,
+  "largest_z_wd": 1.5176850552318057,
+  "accretors_z3": 0.8823529411764706
+ },
+ "line place": {
+  "star": 656.3833333333333,
+  "accretors": 108,
+  "median": 655.9458527532447,
+  "p16": 654.3468761019394,
+  "p84": 657.3949827387802
+ },
+ "gaia h alpha": {
+  "star": [
+   -2.0107038,
+   0.30110002,
+   0.9726
+  ],
+  "white_dwarfs": 52,
+  "wd_most_negative": -0.77286005,
+  "wd_largest_probability": 0.8353,
+  "accretors": 81,
+  "accretors_median": -1.9073313,
+  "accretors_above_0_9": 53
+ },
+ "helium binaries": {
+  "ES Cet": {
+   "z_h_alpha": 2.888714942033736,
+   "peak": 661.3970588235294,
+   "gaia": [
+    -1.100539,
+    0.9266
+   ],
+   "h_beta": -0.1820120852723368,
+   "max_460_500": 466.0
+  },
+  "V396 Hya": {
+   "z_h_alpha": 3.216037800680209,
+   "peak": 665.7035830618893,
+   "gaia": [
+    0.07169969,
+    0.5126
+   ],
+   "h_beta": 0.07160540686213657,
+   "max_460_500": 494.0
+  },
+  "CR Boo": {
+   "z_h_alpha": 0.971573250273523,
+   "peak": 650.0826446280992,
+   "gaia": [
+    -0.12622361,
+    0.6006
+   ],
+   "h_beta": -0.03153536422550751,
+   "max_460_500": 460.0
+  },
+  "GP Com": {
+   "z_h_alpha": 2.72754570912243,
+   "peak": 667.8730158730159,
+   "gaia": [
+    0.24996191,
+    0.7126
+   ],
+   "h_beta": 0.03832599749363452,
+   "max_460_500": 500.0
+  },
+  "V803 Cen": {
+   "z_h_alpha": 1.936942541789724,
+   "peak": 656.5172413793108,
+   "gaia": null,
+   "h_beta": -0.03738433160888155,
+   "max_460_500": 464.0
+  }
+ },
+ "star blue peak": 488.0,
+ "dq brightness": {
+  "all": 601,
+  "fitted_with_parallax": 575,
+  "unfitted_others": 20,
+  "star": 9.54,
+  "star_colour": 0.51828957,
+  "near_colour": 147,
+  "near_brightest": 12.47,
+  "near_median": 13.4,
+  "near_faintest": 14.13,
+  "brightest_fitted": 10.75,
+  "brightest_fitted_colour": -0.46463966,
+  "times_light": 34.99451670283577,
+  "times_radius": 5.915616341754743,
+  "unfitted_brightest": 8.55,
+  "unfitted_faintest": 11.65,
+  "unfitted_with_parallax": 19,
+  "unfitted_types": {
+   "UG": 7,
+   "UG+E": 1,
+   "UG/DQ": 1,
+   "UG:+NL/VY:": 1,
+   "UGSU": 7,
+   "UGSU:": 2,
+   "UGWZ/DQ+E+ZZ/GWLIB": 1
+  }
+ }
+}
