@@ -1,0 +1,10 @@
+6011752040180085248 P 1316 n 22 D_G 7.3 errors x1.00 | lnL(dark)-lnL(still) 27.9, against other sign 109.1 | f 1.02+-0.14 | WITNESS peaks (d, power): 1317 0.75, 638 0.53, 146 0.41
+3960124193836508288 P 283 n 23 D_G 10.4 errors x1.00 | lnL(dark)-lnL(still) 58.6, against other sign 220.0 | f 1.00+-0.10 | WITNESS peaks (d, power): 280 0.75, 110 0.62, 50 0.53
+2434560567734707840 P 98 n 29 D_G 7.5 errors x1.00 | lnL(dark)-lnL(still) 34.0, against other sign 104.5 | f 0.97+-0.14 | WITNESS peaks (d, power): 98 0.68, 32 0.44, 64 0.38
+1380108270791070464 P 637 n 38 D_G 2.6 errors x1.20 | lnL(dark)-lnL(still) 4.3, against other sign 13.3 | f 1.38+-0.45 | WITNESS 
+840653300307325696 P 186 n 44 D_G 4.4 errors x1.00 | lnL(dark)-lnL(still) 8.8, against other sign 33.5 | f 0.89+-0.23 | WITNESS 
+706237419696911744 P 568 n 37 D_G 5.2 errors x1.00 | lnL(dark)-lnL(still) 12.3, against other sign 48.6 | f 0.94+-0.19 | WITNESS peaks (d, power): 560 0.48, 77 0.32, 117 0.32
+876234286856582528 P 619 n 25 D_G 3.7 errors x1.00 | lnL(dark)-lnL(still) 2.8, against other sign 16.3 | f 0.71+-0.28 | MUTE 
+3262514165143175040 P 512 n 35 D_G 3.0 errors x1.00 | lnL(dark)-lnL(still) 3.2, against other sign 14.2 | f 0.87+-0.33 | WITNESS 
+all 16 together: mean f 0.98 +- 0.06, chi2 about 1: 2.4
+RESULT gtest Counter({'WITNESS': 7, 'MUTE': 1})

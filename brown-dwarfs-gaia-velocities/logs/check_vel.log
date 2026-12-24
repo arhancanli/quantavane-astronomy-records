@@ -1,0 +1,16 @@
+raw rows read 2659222
+KOI-7151      Orbital      visits 18 used 18 dropped [] epochs 11 tel {'0': 18} range 1.22 | still chi2 149 dark chi2 4.6 (orbit pull 3.8) lnL gain 70.2 vs other sign 69.8 | f 1.15+-0.16 | M 22 24 26 28 31 | 15%: 20 23 26 29 32
+U295-214952   Orbital      visits 3 used 3 dropped [] epochs 3 tel {'0': 3} range 1.63 | still chi2 143 dark chi2 0.3 (orbit pull 0.3) lnL gain 71.3 vs other sign 228.2 | f 1.01+-0.09 | M 30 33 36 39 42 | 15%: 28 32 36 40 44
+BD+00 4734    AstroSpectro visits 6 used 6 dropped [] epochs 2 tel {'0': 6} range 2.70 | still chi2 471 dark chi2 1.0 (orbit pull 0.2) lnL gain 234.8 vs other sign 17.8 | f 1.14+-0.20 | M 37 45 53 60 68 | 15%: 36 45 53 60 68
+U591-051095   OrbitalAlter visits 36 used 36 dropped [] epochs 14 tel {'0': 36} range 5.15 | still chi2 10940 dark chi2 25.6 (orbit pull 2.9) lnL gain 5456.0 vs other sign 240.5 | f 1.03+-0.09 | M 51 55 59 63 67 | 15%: 47 53 59 65 71
+T3497-315-1   Orbital      visits 8 used 8 dropped [] epochs 6 tel {'0': 8} range 0.63 | still chi2 26 dark chi2 4.1 (orbit pull 0.4) lnL gain 10.7 vs other sign 16.9 | f 0.82+-0.21 | M 53 58 62 66 71 | 15%: 49 55 62 68 74
+U783-020058   OrbitalAlter visits 3 used 3 dropped [] epochs 3 tel {'0': 3} range 0.60 | still chi2 25 dark chi2 0.2 (orbit pull 0.2) lnL gain 12.3 vs other sign 42.0 | f 0.93+-0.21 | M 54 58 62 66 70 | 15%: 49 56 62 68 74
+U448-004274   Orbital      visits 10 used 10 dropped [] epochs 2 tel {'0': 10} range 3.24 | still chi2 2489 dark chi2 1.6 (orbit pull 1.8) lnL gain 1242.7 vs other sign 68.9 | f 0.92+-0.09 | M 52 58 65 72 80 | 15%: 49 57 65 74 84
+BD+29 2346    OrbitalAlter visits 17 used 16 dropped [(nan, nan)] epochs 7 tel {'0': 16} range 1.66 | still chi2 913 dark chi2 9.8 (orbit pull 0.1) lnL gain 451.6 vs other sign 25.5 | f 1.12+-0.25 | M 57 62 67 71 76 | 15%: 52 59 66 73 80
+U607-048626   OrbitalAlter visits 4 used 4 dropped [] epochs 2 tel {'0': 4} range 2.96 | still chi2 849 dark chi2 0.6 (orbit pull 1.5) lnL gain 423.7 vs other sign 39.6 | f 0.86+-0.14 | M 52 59 67 76 84 | 15%: 50 58 67 77 87
+T3135-468-1   AstroSpectro visits 8 used 8 dropped [] epochs 6 tel {'0': 8} range 2.74 | still chi2 1295 dark chi2 5.4 (orbit pull 1.2) lnL gain 644.0 vs other sign 72.2 | f 1.03+-0.15 | M 49 60 70 80 90 | 15%: 49 60 70 80 91
+U3 45-27542   OrbitalAlter visits 5 used 5 dropped [] epochs 3 tel {'0': 5} range 1.45 | still chi2 175 dark chi2 1.1 (orbit pull 0.4) lnL gain 87.0 vs other sign 318.4 | f 0.96+-0.08 | M 61 66 70 75 79 | 15%: 56 64 70 77 83
+U769-029924   OrbitalAlter visits 6 used 6 dropped [] epochs 4 tel {'0': 6} range 1.14 | still chi2 94 dark chi2 3.5 (orbit pull 0.6) lnL gain 45.1 vs other sign 85.0 | f 0.84+-0.11 | M 61 67 72 78 84 | 15%: 56 64 72 80 88
+HG 8-6        OrbitalAlter visits 3 used 3 dropped [] epochs 3 tel {'0': 3} range 0.97 | still chi2 63 dark chi2 3.4 (orbit pull 0.6) lnL gain 29.5 vs other sign 121.2 | f 0.85+-0.12 | M 64 69 73 78 83 | 15%: 59 66 74 81 87
+U487-026151   OrbitalAlter visits 4 used 4 dropped [] epochs 3 tel {'0': 4} range 3.16 | still chi2 233 dark chi2 4.4 (orbit pull 1.1) lnL gain 113.7 vs other sign 245.7 | f 1.19+-0.12 | M 63 69 74 79 84 | 15%: 58 66 74 81 88
+RESULT vel 14

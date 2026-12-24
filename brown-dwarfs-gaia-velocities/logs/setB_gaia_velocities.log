@@ -1,0 +1,18 @@
+4572474276982274176 P 1223 n 74 D_G 2.5 errors x1.33 | lnL(dark)-lnL(still) 2.0, against other sign 7.4 | f 1.04+-0.53 | MUTE 
+3403588653814137600 P 149 n 37 D_G 4.1 errors x1.00 | lnL(dark)-lnL(still) 2.5, against other sign 22.0 | f 0.64+-0.24 | MUTE 
+391702941541140224 P 500 n 39 D_G 7.2 errors x1.00 | lnL(dark)-lnL(still) 40.8, against other sign 64.2 | f 1.04+-0.14 | WITNESS peaks (d, power): 482 0.51, 69 0.48, 27 0.42
+921478434424926208 P 389 n 22 D_G 1.1 errors x1.96 | lnL(dark)-lnL(still) 0.7, against other sign 1.6 | f 2.84+-1.87 | MUTE 
+3617512350532043136 forecast below 1: not opened
+4166514032591770880 P 1039 n 21 D_G 4.4 errors x1.00 | lnL(dark)-lnL(still) 12.3, against other sign 44.1 | f 1.12+-0.23 | WITNESS 
+1769970870385049856 forecast below 1: not opened
+4627234766408178816 forecast below 1: not opened
+1382075670754634240 P 1066 n 37 D_G 2.4 errors x1.00 | lnL(dark)-lnL(still) 4.9, against other sign 15.6 | f 1.33+-0.42 | WITNESS 
+1935409402857538688 forecast below 1: not opened
+1610274331232918784 P 82 n 43 D_G 3.1 errors x1.47 | lnL(dark)-lnL(still) 2.7, against other sign 9.4 | f 1.13+-0.50 | MUTE 
+5484304423857522560 P 81 n 26 D_G 4.4 errors x1.00 | lnL(dark)-lnL(still) 40.5, against other sign 49.5 | f 1.01+-0.26 | WITNESS 
+1504405689489608832 P 25 n 49 D_G 5.4 errors x1.05 | lnL(dark)-lnL(still) 19.5, against other sign 58.2 | f 1.12+-0.20 | WITNESS peaks (d, power): 25 0.38, 36 0.34, 40 0.21
+1439275740261101696 forecast below 1: not opened
+1997999961267435520 forecast below 1: not opened
+2052951967572505088 forecast below 1: not opened
+all 16 together: mean f 1.03 +- 0.08, chi2 about 1: 4.5
+RESULT gtest Counter({'WITNESS': 5, 'MUTE': 4})

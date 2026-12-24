@@ -1,0 +1,59 @@
+real pairs with a full orbit 320
+orbits that reproduce the published velocities 212
+rows read 2633327 stars kept 1496
+steady single stars: dwarfs 265 giants 30 visits 1679
+noise of S by S/N {10: np.float64(30.9), 30: np.float64(15.3), 60: np.float64(10.0), 100: np.float64(9.4), 180: np.float64(13.6)} | level c of dwarfs, percentiles 2,16,50,84,98 [  29.   58.   95.  284. 1373.] giants [ 46.  57.  75.  89. 106.]
+real pairs with visits below 25 km/s 191 visits 609
+q 0.40-0.70 dv 4-8: visits 26, S above single level 98 (theory 27), 16-84% 61 to 217; velocity weight of the second star 0.02 (theory 0.13)
+q 0.40-0.70 dv 8-12: visits 24, S above single level 215 (theory 51), 16-84% 50 to 726; velocity weight of the second star 0.03 (theory 0.12)
+q 0.40-0.70 dv 12-16: visits 9, S above single level 669 (theory 103), 16-84% 387 to 1634; velocity weight of the second star -0.06 (theory 0.12)
+q 0.40-0.70 dv 16-20: visits 11, S above single level 598 (theory 185), 16-84% 233 to 1849; velocity weight of the second star -0.10 (theory 0.12)
+q 0.40-0.70 dv 20-25: visits 35, S above single level 951 (theory 318), 16-84% 293 to 2430; velocity weight of the second star -0.01 (theory 0.12)
+q 0.70-0.85 dv 4-8: visits 43, S above single level 112 (theory 47), 16-84% 28 to 720; velocity weight of the second star 0.18 (theory 0.29)
+q 0.70-0.85 dv 8-12: visits 35, S above single level 276 (theory 108), 16-84% 35 to 994; velocity weight of the second star 0.03 (theory 0.28)
+q 0.70-0.85 dv 12-16: visits 41, S above single level 757 (theory 222), 16-84% 292 to 1675; velocity weight of the second star -0.00 (theory 0.28)
+q 0.70-0.85 dv 16-20: visits 25, S above single level 763 (theory 404), 16-84% 367 to 2256; velocity weight of the second star -0.03 (theory 0.31)
+q 0.70-0.85 dv 20-25: visits 52, S above single level 1262 (theory 565), 16-84% 273 to 2449; velocity weight of the second star 0.00 (theory 0.29)
+q 0.85-0.95 dv 4-8: visits 50, S above single level 162 (theory 49), 16-84% -20 to 535; velocity weight of the second star 0.24 (theory 0.42)
+q 0.85-0.95 dv 8-12: visits 43, S above single level 613 (theory 131), 16-84% 105 to 1015; velocity weight of the second star 0.23 (theory 0.40)
+q 0.85-0.95 dv 12-16: visits 27, S above single level 1153 (theory 284), 16-84% 440 to 2641; velocity weight of the second star 0.13 (theory 0.40)
+q 0.85-0.95 dv 16-20: visits 38, S above single level 1311 (theory 446), 16-84% 549 to 2340; velocity weight of the second star 0.10 (theory 0.41)
+q 0.85-0.95 dv 20-25: visits 55, S above single level 2340 (theory 713), 16-84% 1017 to 3359; velocity weight of the second star 0.01 (theory 0.40)
+q 0.95-1.01 dv 4-8: visits 41, S above single level 321 (theory 50), 16-84% 57 to 1119; velocity weight of the second star 0.30 (theory 0.47)
+q 0.95-1.01 dv 8-12: visits 17, S above single level 597 (theory 127), 16-84% 127 to 1310; velocity weight of the second star 0.43 (theory 0.47)
+q 0.95-1.01 dv 12-16: visits 12, S above single level 888 (theory 245), 16-84% 367 to 2025; velocity weight of the second star 0.60 (theory 0.47)
+q 0.95-1.01 dv 16-20: visits 4, S above single level 1183 (theory 509), 16-84% 873 to 1274; velocity weight of the second star 0.13 (theory 0.47)
+q 0.95-1.01 dv 20-25: visits 20, S above single level 2370 (theory 678), 16-84% 1095 to 3729; velocity weight of the second star 0.16 (theory 0.48)
+measured slope over theory, q above 0.7, dv 10 to 20: g = 3.68
+REAL PAIRS: share wrongly called "no twin"
+mass ratio below 0.70, largest dv below 8: stars 2, draws 4 | frozen line 0.000 | chance below 1 percent 0.000, below 10 percent 0.000
+mass ratio below 0.70, largest dv 8 to 15: stars 6, draws 15 | frozen line 0.067 | chance below 1 percent 0.267, below 10 percent 0.400
+mass ratio below 0.70, largest dv 15 to 25: stars 13, draws 371 | frozen line 0.170 | chance below 1 percent 0.402, below 10 percent 0.415
+mass ratio 0.70 to 0.85, largest dv below 8: stars 5, draws 67 | frozen line 0.000 | chance below 1 percent 0.000, below 10 percent 0.000
+mass ratio 0.70 to 0.85, largest dv 8 to 15: stars 14, draws 167 | frozen line 0.000 | chance below 1 percent 0.030, below 10 percent 0.042
+mass ratio 0.70 to 0.85, largest dv 15 to 25: stars 28, draws 786 | frozen line 0.090 | chance below 1 percent 0.154, below 10 percent 0.214
+mass ratio 0.85 to 0.95, largest dv below 8: stars 5, draws 40 | frozen line 0.000 | chance below 1 percent 0.000, below 10 percent 0.000
+mass ratio 0.85 to 0.95, largest dv 8 to 15: stars 16, draws 129 | frozen line 0.000 | chance below 1 percent 0.000, below 10 percent 0.000
+mass ratio 0.85 to 0.95, largest dv 15 to 25: stars 38, draws 1091 | frozen line 0.001 | chance below 1 percent 0.081, below 10 percent 0.128
+mass ratio above 0.95, largest dv below 8: stars 6, draws 72 | frozen line 0.000 | chance below 1 percent 0.000, below 10 percent 0.000
+mass ratio above 0.95, largest dv 8 to 15: stars 11, draws 179 | frozen line 0.000 | chance below 1 percent 0.000, below 10 percent 0.000
+mass ratio above 0.95, largest dv 15 to 25: stars 14, draws 409 | frozen line 0.000 | chance below 1 percent 0.073, below 10 percent 0.147
+all with largest dv 8 to 25: draws 3147 stars 106 frozen line wrong 0.043, below 1 percent wrong 0.126
+THE 16
+5280169679163034368 n 5 twin would be q 0.93 l_H 0.77, dv up to 24 km/s | width range seen 0.9, twin needs 11.0 -> frozen line NO TWIN | S median 173, twin adds 439 | chance of a twin: widths 4.5e-19, velocities 2.4e-01, both 5.6e-25 | light ratio below 0.02 (95%)
+6737030660529219840 n 3 twin would be q 0.96 l_H 0.88, dv up to 24 km/s | width range seen 1.5, twin needs 4.7 -> frozen line NO TWIN | S median 169, twin adds 583 | chance of a twin: widths 2.8e-12, velocities 4.4e-02, both 8.8e-15 | light ratio below 0.01 (95%)
+3265783734767056640 n 10 twin would be q 0.94 l_H 0.82, dv up to 31 km/s | width range seen 0.9, twin needs 8.5 -> frozen line NO TWIN | S median 82, twin adds 1250 | chance of a twin: widths 5.6e-28, velocities 1.5e-01, both 7.6e-61 | light ratio below 0.00 (95%)
+3133713520479205376 n 4 twin would be q 0.94 l_H 0.81, dv up to 30 km/s | width range seen 1.7, twin needs 13.8 -> frozen line NO TWIN | S median 112, twin adds 289 | chance of a twin: widths 8.3e-13, velocities 3.3e-02, both 6.1e-23 | light ratio below 0.00 (95%)
+479078523559577216 n 6 twin would be q 0.92 l_H 0.77, dv up to 24 km/s | width range seen 1.5, twin needs 11.3 -> frozen line NO TWIN | S median 72, twin adds 418 | chance of a twin: widths 9.5e-18, velocities 3.5e-01, both 6.4e-24 | light ratio below 0.03 (95%)
+1463814468970812032 n 36 twin would be q 0.95 l_H 0.84, dv up to 52 km/s | width range seen 2.9, twin needs 41.4 -> frozen line NO TWIN | S median 96, twin adds 1532 | chance of a twin: widths 6.1e-201, velocities 4.2e-02, both 9.6e-238 | light ratio below 0.00 (95%)
+151308060002171136 n 3 twin would be q 0.91 l_H 0.73, dv up to 34 km/s | width range seen 0.5, twin needs 11.7 -> frozen line NO TWIN | S median 57, twin adds 1103 | chance of a twin: widths 1.6e-14, velocities 6.1e-01, both 1.3e-19 | light ratio below 0.01 (95%)
+1456486911165988736 n 4 twin would be q 0.93 l_H 0.80, dv up to 23 km/s | width range seen 0.6, twin needs 2.5 -> frozen line NO TWIN | S median 90, twin adds 667 | chance of a twin: widths 1.7e-08, velocities 2.8e-01, both 2.3e-10 | light ratio below 0.03 (95%)
+2107203009456314496 n 18 twin would be q 0.97 l_H 0.91, dv up to 21 km/s | width range seen 4.1, twin needs 10.0 -> frozen line NO TWIN | S median 102, twin adds 312 | chance of a twin: widths 1.5e-15, velocities 3.2e-02, both 1.8e-40 | light ratio below 0.01 (95%)
+2052173380209489408 n 8 twin would be q 0.95 l_H 0.84, dv up to 31 km/s | width range seen 0.5, twin needs 16.8 -> frozen line NO TWIN | S median 69, twin adds 481 | chance of a twin: widths 1.0e-37, velocities 7.9e-02, both 3.0e-50 | light ratio below 0.01 (95%)
+2073705082057954048 n 8 twin would be q 0.96 l_H 0.87, dv up to 18 km/s | width range seen 14.2, twin needs 7.0 -> frozen line not able | S median 502, twin adds 124 | chance of a twin: widths 1.0e+00, velocities 1.1e-01, both 1.0e+00 | light ratio below 1.00 (95%)
+2688446499898182016 n 6 twin would be q 0.96 l_H 0.87, dv up to 40 km/s | width range seen 0.2, twin needs 16.8 -> frozen line NO TWIN | S median 97, twin adds 730 | chance of a twin: widths 3.5e-40, velocities 6.2e-02, both 1.3e-49 | light ratio below 0.00 (95%)
+1095314693111048704 n 3 twin would be q 0.95 l_H 0.83, dv up to 27 km/s | width range seen 0.3, twin needs 9.2 -> frozen line NO TWIN | S median 63, twin adds 766 | chance of a twin: widths 2.5e-14, velocities 1.7e-01, both 4.8e-20 | light ratio below 0.01 (95%)
+1427738667829926656 n 4 twin would be q 0.95 l_H 0.86, dv up to 8 km/s | width range seen 1.0, twin needs 1.4 -> frozen line not able | S median 89, twin adds 51 | chance of a twin: widths 1.2e-01, velocities 1.7e-01, both 8.9e-04 | light ratio below 0.03 (95%)
+1464103812327049984 n 16 twin would be q 0.95 l_H 0.84, dv up to 31 km/s | width range seen 1.9, twin needs 18.3 -> frozen line NO TWIN | S median 165, twin adds 21 | chance of a twin: widths 5.5e-33, velocities 1.1e-01, both 3.2e-41 | light ratio below 0.00 (95%)
+1424342272115487488 n 8 twin would be q 0.97 l_H 0.88, dv up to 12 km/s | width range seen 1.4, twin needs 3.4 -> frozen line NO TWIN | S median 215, twin adds 67 | chance of a twin: widths 4.4e-10, velocities 2.4e-01, both 5.1e-15 | light ratio below 0.03 (95%)
+RESULT width 16

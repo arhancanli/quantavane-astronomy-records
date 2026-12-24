@@ -1,0 +1,21 @@
+slices 96 of 96; rows 147787 set B stars 745
+RESULT ext ok
+745
+elB_main 950 713
+elB_supp 0 0
+elB_mass 754 745
+elB_multi 55 55
+elB_src 745 745
+elB_rvs 745 745
+RESULT elem done
+visits 4281 stars 745
+tested orbits 149 stars 106 D>=5 45
+chance other 13800 {'NO MOTION': 6955, 'WRONG CURVE': 5598, 'TWIN': 242, 'UNDECIDED': 710, 'HEAVIER': 156, 'CONFIRMED': 139}
+chance shuffled 1020 {'WRONG CURVE': 913, 'UNDECIDED': 20, 'CONFIRMED': 53, 'NO MOTION': 4, 'HEAVIER': 24, 'TWIN': 6}
+injected dark {'UNDECIDED': 629, 'CONFIRMED': 745, 'WRONG CURVE': 3, 'TWIN': 2, 'HEAVIER': 1}
+injected twin {'UNDECIDED': 557, 'TWIN': 814, 'NO MOTION': 5, 'HEAVIER': 3, 'WRONG CURVE': 1}
+injected still {'NO MOTION': 1316, 'UNDECIDED': 64}
+verdicts D>=5 Counter({'CONFIRMED BROWN DWARF': 19, 'CONFIRMED EDGE': 18, 'HEAVIER': 14, 'DOUBLE': 9, 'UNDECIDED': 7, 'WRONG CURVE': 2})
+verdicts 3-5 Counter({'UNDECIDED': 44, 'DOUBLE': 15, 'HEAVIER': 8, 'WRONG CURVE': 6, 'CONFIRMED BROWN DWARF': 4, 'CONFIRMED EDGE': 3})
+RESULT test B
+RESULT chainB done

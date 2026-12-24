@@ -1,0 +1,114 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}\usepackage{newtxtext,newtxmath}\usepackage[margin=1.65cm,top=1.4cm,bottom=1.55cm,footskip=.7cm]{geometry}\usepackage{graphicx,booktabs,natbib,xcolor,microtype,multicol}
+\usepackage{titlesec}\titlespacing*{\section}{0pt}{7pt plus 2pt}{3pt}\setlength{\textfloatsep}{9pt plus 2pt}\setlength{\intextsep}{7pt}
+\usepackage[colorlinks,allcolors=blue!50!black]{hyperref}
+\bibpunct{(}{)}{;}{a}{}{,}\setlength{\parskip}{2pt}\setlength{\abovecaptionskip}{4pt}\setlength{\belowcaptionskip}{3pt}\emergencystretch=1em
+\makeatletter\newcommand{\rawinput}[1]{\@@input #1 }\makeatother
+\newcommand{\mj}{\,M$_{\rm Jup}$}
+\title{\vspace{-1.8cm}\Large\bfseries Ground velocities follow the predicted motion in 16 of the 23\\ brown dwarf candidates of Gaia that we can test, and safely contradict one}
+\author{Arhan Canli\\[2pt]\normalsize Quantavane, Dubai, United Arab Emirates\\\normalsize\href{mailto:arhan@quantavane.com}{arhan@quantavane.com}}
+\date{24 December 2026. Preprint, not peer reviewed.}
+\begin{document}\linespread{.965}\selectfont
+\maketitle
+\begin{abstract}\noindent
+Gaia DR4 lists stars whose light swings on the sky as if a brown dwarf circled them. A pair of nearly equal stars can imitate this. Velocities measured from the ground can tell the two apart. The candidates are Gaia's, and the method was used first by C.~Vander Galien. We apply it with public APOGEE velocities to 265 Gaia orbits, with a pass line fixed before the velocities were opened. For 212 of them Gaia's tables allow a companion below 0.08 solar masses (84 Jupiter masses); we count only these. Gaia's own list of brown dwarf candidates has 2,092 stars, and APOGEE can test 23 of them. Sixteen move as a dark companion predicts: three at seven epochs or more, nine at three or four, and four at only two, which is one velocity difference each. Five stay open and two do not fit, one of them probably because the star is active. The right motion does not prove a brown dwarf: only five of the 16 companions are probably below 75 Jupiter masses, and the other 11 lie at or above the border with the smallest stars. Among 181 orbits on no candidate list, the velocities contradict a dark companion in 71; in nearly all of these Gaia itself had left a stellar companion open. Two companions are confirmed at many epochs. KOI-7151, a planet candidate of Gaia, has one of 25 Jupiter masses (21 to 30). BD+29\,2346 has one of 67 (57 to 76). There, adding SOPHIE velocities gives $f=0.97\pm0.16$ of the predicted motion, and one ELODIE velocity of 2002 sharpens this to $1.03\pm0.06$.
+\end{abstract}
+
+\section{The question}
+If a dark body circles a star, the motion of the light on the sky gives the mass of the body. If the companion shines, the light of the two stars partly cancels, and a pair of nearly equal stars can look like a star with a brown dwarf. Of 53 candidates around small stars in the previous data release, 11 were brown dwarfs and 37 were pairs \citep{Kalinowski2026}. A second programme found six and 13 \citep{Marcussen2026}. In DR4, 16 of 24 cool candidate hosts were double \citep{Petigura2026}.
+
+The velocity of the star decides. A dark companion makes the star move by an amount and at times that the Gaia orbit fixes in advance. We call the measured share of this motion $f$. A dark companion gives $f=1$, a wrong orbit usually $f=0$, and the blended lines of two similar stars something near 0.4 to 0.7.
+
+\section{Who was first}\label{sec:prior}
+\textbf{Gaia made the candidates.} Its tables contain the orbits, a list of brown dwarf candidates with a mass for each \citep{Segransan2026}, and a list of planet candidates \citep{Sozzetti2026}. Some companions it has weighed with its own velocities. Our masses are nearly the same, because they rest on the same orbits.
+
+\textbf{C.~Vander Galien used the method first} \citep{VanderGalien2026}. On 6 December 2026 they laid APOGEE, LAMOST and other velocities over 425 Gaia orbits, among them 15 of the 23 stars of the title. Eleven were confirmed, one was refuted and 413 stayed open. Two of the 11 are among our 23: UCAC4\,591-051095, whose companion they weighed at 58.3\mj\ and whose velocity orbit was published before \citep{Laos2020}, and UCAC4\,721-052221 (80.5\mj). They were the first to see that KOI-7151 agrees. J12272628+2446569, a velocity binary known since \citet{Mermilliod2009}, they first confirmed and then set aside, because Gaia DR3 also gave it an orbit of 3.9 days. The APOGEE visits do not show that motion ($0.04\pm0.08$ instead of 4.2\,km\,s$^{-1}$). What we add is a test that carries the uncertainty of the orbit along, a check on twins with real pairs, and the count for Gaia's own list.
+
+\section{Data and method}
+\textbf{Orbits.} We matched Gaia orbits with stars that APOGEE has seen at least three times \citep{Abdurrouf2022}. For 265 the expected signal, computed from dates and errors alone, was above 3 sigma. For 53 of these the mass below 0.08 solar masses (84\mj) in Gaia's table belongs to a different solution, mostly a separate velocity orbit, or is absent. The orbit tested then gives a heavier companion. We do not count these. This leaves 212.
+
+\textbf{Test.} We predict the velocity curve from the Gaia orbit and its full covariance. The velocity of the system and the sign are free. A star passes if the dark companion is preferred to no motion by $\Delta\ln L\ge8$, if $f$ agrees with 1 within 2 sigma and is known to 0.25 or better, and if the fit is good. Errors of the visits are enlarged as in \citet{PriceWhelan2020}. A second program with its own sampler gives the same $f$.
+
+\textbf{Words.} Visits less than 15 days apart are one epoch. \emph{Confirmed} needs five epochs, a low rate of chance passes, no twin, and a mass that is probably below 75\mj, a conventional border with the smallest stars. \emph{Agrees} means three epochs or more, \emph{one difference} two.
+
+\textbf{Chance.} We gave each star the orbits of all others, also shifted in time, and counted how often a foreign orbit passes (``swap'' in Tables~\ref{tab:lists} and~\ref{tab:no}). \emph{Confirmed} requires 5 per cent or less. Where the rate is above 10 per cent, the agreement is weak. We also put 3,156 invented dark companions with real errors into the visits. Only 1.3 per cent were contradicted, 32 per cent passed, and the rest stayed open.
+
+\textbf{Twins.} The lines of two similar stars separate as they circle, so the measured width grows. We took real pairs from \citet{Kounkel2021} and counted how many look as narrow as our star at the separation that a twin would need. For hosts below 0.4 solar masses we used red pairs only. More than one in 20 leaves a star with three or more epochs open; a star with two epochs is only marked.
+
+\textbf{Masses} rest on the Gaia orbit, narrowed by the velocities for the stars that pass, and on the mass of the star, from \citet{Mann2019} for red dwarfs and from Gaia for the others, with an error of 10 per cent, or 20 for giants. Ranges contain 95 per cent.
+
+\begin{figure}[t]\centering\includegraphics[width=.74\textwidth]{../figures/forest.pdf}
+\caption{Left: the 23 stars on Gaia's list of brown dwarf candidates, and KOI-7151 above them, with companion mass (Jupiter masses) and number of epochs. Right: the two confirmed companions and the control. For BD+29\,2346 the curve was fitted to APOGEE, and SOPHIE and ELODIE share one free shift.}\label{fig:forest}\end{figure}
+
+\section{Result}
+\begin{table}[t]\centering\small
+\caption{The 212 orbits. ``Safely'': the contradiction does not hang on one visit, nor on 0.2\,km\,s$^{-1}$ of extra scatter.}\label{tab:split}
+\begin{tabular}{lrrrr}\toprule & tested & pass & contradicted (safely) & undecided\\\midrule
+\rawinput{tab_split.tex}\bottomrule\end{tabular}\end{table}
+
+\textbf{The part of Gaia's list that we can test holds up well} (Table~\ref{tab:split}, Figure~\ref{fig:forest}). Of 23 stars, 16 pass. One is safely contradicted: J11485250+5445584 moves 1.8 times as much as predicted. The other that does not fit is V677\,Tau, an active, spotted star of the Pleiades. Its velocity jumps by 1.2\,km\,s$^{-1}$ in three days, which no orbit of 1209 days can do. We take it as open. Four of the 16 rest on two epochs, and for one of these, TYC\,3065-418-1, a twin is not excluded. In six of the 16 the companion has a middle value of 80 to 90\mj. Foreign orbits pass on these 16 stars in 5.9 per cent of tries on average, so chance would give about one.
+
+\textbf{Orbits on no list.} Of 181, 71 are contradicted. This is no error rate of Gaia: the upper limit lies above 84\mj\ for 192 of the 212. In all, 76 of the 212 are contradicted, 61 safely. In 28 the lines are double, in 24 the star moves too much, in 17 the curve is wrong, in six there is no motion, and one looks like a twin. The list of double-lined stars of \citet{Kounkel2021} contains 35 of the 76, and one of the 65 that pass.
+
+\textbf{Planet candidates.} Of eight, KOI-7151 passes and three do not fit. ASOI-02359 is safely contradicted: over 27 visits it moves 3.5 times as much as predicted. ASOI-00054 is Ross\,1063, shown in 2023 to be a pair of nearly equal stars \citep{Marcussen2023}. ASOI-07920 hangs on one of three visits, and we take it as open.
+
+\textbf{KOI-7151} (Gaia DR4 2107203009456314496) has the lightest companion that we can confirm, at 25\mj. Its 18 visits were made by the programme of \citet{Canas2023}, who list the star as a false positive and did not model it. The false alarm is a 5.6-day eclipse. In the Kepler pixels of four quarters the light goes missing 1.5 to 2.4 arcsec east of the star, where a background star of magnitude 15.6 lies. KOI-7151 itself does not move with that period ($0.11\pm0.05$\,km\,s$^{-1}$). Foreign orbits pass in $4.5\pm0.8$ per cent of tries, just within our limit. The Gaia orbit alone gives 24\mj\ (19 to 28). None of 1,035 foreign orbits describes the velocities as well as its own.
+
+\textbf{BD+29\,2346}, in the direction of the Coma Berenices cluster, has the longest record. APOGEE alone gives $f=1.11\pm0.24$. \citet{Soubiran2018} published 15 SOPHIE velocities of 2011 and 2012, and one ELODIE velocity of 2002, on a common zero point. With SOPHIE $f$ is $0.97\pm0.16$, and with both $1.03\pm0.06$. If the zero point of ELODIE is doubted by 0.15\,km\,s$^{-1}$, the error grows to 0.10. Gaia's own weighing gives 58\mj\ (46 to 71); an estimate of $0.26\pm0.12$ solar masses \citep{Gratton2025} is not supported.
+
+\textbf{Stars on no list that pass.} Table~\ref{tab:no} shows the 25 with a middle value below 80\mj, and one that misses the line by a hair. The other 23 lie above, four of them between 80 and 81. For the red dwarfs LP\,387-32 and G\,100-32, with companions near 54\mj, Gaia allows anything between 54 and 177, and between 54 and 277, because it cannot tell a light companion from a twin. The velocities side with the light one. J12534519+4232133 (43\mj, eight epochs, $f=1.03\pm0.16$) is not confirmed: foreign orbits pass in 6.7 per cent of tries, and its spectra are too faint to exclude a twin. KIC\,5032950 passes the velocity test but is almost surely a pair: its lines widen just as a twin's must.
+
+\begin{table}[p]\centering\scriptsize\setlength{\tabcolsep}{3.1pt}\renewcommand{\arraystretch}{.93}
+\caption{The stars on Gaia's lists. No.: Gaia's candidate number (BDASOI or ASOI). Masses in Jupiter masses, ranges 95 per cent. ``Gaia'': its own value; v means weighed with Gaia's velocities, two numbers are the limits where a star is allowed. Swap: per cent of foreign orbits that pass. Pairs: real pairs with lines as narrow, of all at like separation ($^r$ red pairs). Last column: Gaia's epoch velocities, where they have power. U4 and U3 stand for UCAC4 and UCAC3.}\label{tab:lists}
+\begin{tabular}{llrrllllrll}\toprule Star & No. & $P$ (d) & Ep. & Mass & Gaia & $f$ & $f$, program 2 & Swap & Pairs & $f$, Gaia vel.\\\midrule
+\rawinput{tab_lists.tex}\bottomrule\end{tabular}\\[7pt]
+\caption{Stars on no list that pass the velocity test, or miss it by a hair, with a companion below 80\mj.}\label{tab:no}
+\begin{tabular}{lrrllllrll}\toprule Star & $P$ (d) & Ep. & Mass & Gaia & $f$ & $f$, program 2 & Swap & Pairs & $f$, Gaia vel.\\\midrule
+\rawinput{tab_nolist.tex}\bottomrule\end{tabular}\\[2pt]
+{\raggedright $^a$ Gaia's orbit has a significance of only 1.2. $^b$ All visits within 15 days. $^c$ Twin not excluded. $^d$ Not independent: Gaia used these velocities for the orbit. $^e$ $f$ is 0.174 above 1, the rule allows 0.171. $^s$ Safely contradicted.\par}\end{table}
+
+\section{Older velocities}
+Under a rule fixed beforehand we also tested Gaia's low-mass orbits with public ELODIE, SOPHIE, HARPS and Keck velocities \citep{Soubiran2018,Barbieri2023,Perdelwitz2024,TalOr2019}. Of 191 matched stars, 67 could be tested, and 23 pass. All but BD+29\,2346 were known before as hosts of planets or brown dwarfs. They are controls: LHS\,1610 gives $f=1.00\pm0.02$, HD\,203771 \citep{Feng2022} $1.00\pm0.01$, and HD\,33636\,b, which Gaia's team has restored as a planet \citep{Sozzetti2026}, $1.02\pm0.03$. In five stars with orbits of 1 to 29 days (HD\,91347, HD\,19518, HD\,218868, HIP\,22907, HIP\,92200) the star stands still in 34 to 78 nights, so these are not orbits of these stars. Two of the five were shown before us: HIP\,22907, Gaia's candidate BDASOI-00278 \citep{Mulay2026}, and HD\,19518 \citep{Hulmukh2026}. For HD\,91347, HD\,218868 and HIP\,92200 Gaia's own check table gives a false-alarm chance of 16, 3 and 32 per cent, and leaves them out of its strict sample. The other failures, mostly stars with several planets or uncleaned bad points, say nothing about Gaia.
+
+\section{What could be wrong, and what went wrong}\label{sec:free}
+\textbf{Few epochs.} Two epochs give one number, three give two. This shows motion of the right size, not a period. \textbf{Twins} with narrow lines exist, about one in 54 of the real pairs. The red pairs were found because their lines separate, which flatters the test, and 0 of 16 proves only ``below 17 per cent''. \textbf{Masses} depend on the star: with 15 per cent the upper limit of KOI-7151 becomes 31\mj. For TYC\,3135-468-1 the APOGEE gravity suggests a companion of 77 to 89\mj. \textbf{Not read:} the list of APOGEE binaries made with The Joker is on a server that is closed to programs. C.~Vander Galien's files name three of our stars in it: UCAC4\,591-051095, UCAC4\,721-052221 and J12272628+2446569. There may be more. BD+00\,4734 is in the earlier list of \citet{PriceWhelan2018}. We also did not read the LAMOST velocities and the files of OpenOrbit \citep{ElBadry2026}.
+
+Three rules were written and hashed before the data they name were opened, but several choices came later. (1)~The first twin test read a column with the width of the \emph{model} spectrum, which cannot show a twin. (2)~We first wrote that nobody had done this, and then that most of the stars were new. Both were wrong. (3)~An earlier version called 93 of 265 orbits contradicted and took that for a weakness of Gaia's list; the count mixed in the 53 orbits above. (4)~It left out J12534519+4232133 and LSPM\,J0042+0015 without a word. The first had failed the repeated width test, the second misses the rule for $f$ by a hair. Its table also mixed two ways of choosing stars. Now one rule holds for all. (5)~For the control the sampler was changed after its first result was seen. (6)~KOI-5026 passes every line, but Gaia's orbit has a significance of only 1.2. We left it open by a line added afterwards. (7)~The way of counting safe contradictions was made by a hostile check after the results were known. (8)~The words \emph{confirmed}, \emph{agrees} and \emph{one difference}, with their limits of five epochs, 5 per cent and one in 20, were fixed after the APOGEE velocities were opened, when the first numbers for KOI-7151 and BD+29\,2346 were known. The border of 80\mj\ for Table~\ref{tab:no} was also drawn afterwards.
+
+\section{Conclusion}
+The 23 stars of Gaia's list of brown dwarf candidates that we can test hold up well: 16 pass and one is safely contradicted. Only five of the 16 companions are probably below 75\mj; the others lie at or above the border with the smallest stars. Of the orbits on no list, 71 of 181 are contradicted. This is not an error rate of Gaia, whose tables allow a star as the companion in nearly all of them. Two light companions, of KOI-7151 and BD+29\,2346, are confirmed at many epochs.
+
+{\footnotesize\textbf{Files.} The tables, the visits, the list of all 265 orbits, the programs of all sides, the rules with their hashes (SHA-256, beginning c775b522b6e1424d, 4cd1752e3d05bfe2 and 62417db67fa55d0c), the logs, and a script that checks the numbers of this text are deposited with this paper.}
+
+\section*{Acknowledgements}
+{\scriptsize We thank the Gaia, APOGEE, SOPHIE, ELODIE, HARPS and Kepler teams, and C.~Vander Galien for making their files public. This work has made use of data from the European Space Agency (ESA) mission Gaia, processed by the Gaia Data Processing and Analysis Consortium (DPAC). Funding for the DPAC has been provided by national institutions, in particular the institutions participating in the Gaia Multilateral Agreement. Funding for the Sloan Digital Sky Survey IV has been provided by the Alfred P. Sloan Foundation, the U.S. Department of Energy Office of Science, and the Participating Institutions. This paper includes data collected by the Kepler mission and obtained from the MAST data archive at the Space Telescope Science Institute. It uses the VizieR catalogue access tool and the SIMBAD database, CDS, Strasbourg, through the mirrors at the Center for Astrophysics and at IDIA, and data from the ESO Science Archive Facility. The programs use NumPy, SciPy, Astropy and Matplotlib.
+
+The work was done with the help of Claude (Anthropic), an AI system, which carried out the search, wrote the programs, and made the figures and the draft of the text, under the author's direction. The author is responsible for the content.\par}
+
+\begin{multicols}{2}\begin{thebibliography}{}\scriptsize\raggedright\setlength{\itemsep}{0pt}
+\bibitem[Abdurro'uf et~al.(2022)]{Abdurrouf2022} Abdurro'uf, Accetta, K., Aerts, C., et~al. 2022, ApJS, 259, 35
+\bibitem[Barbieri(2023)]{Barbieri2023} Barbieri, M. 2023, arXiv:2312.06586
+\bibitem[Ca\~nas et~al.(2023)]{Canas2023} Ca\~nas, C. I., Bender, C. F., Mahadevan, S., et~al. 2023, ApJS, 265, 50
+\bibitem[El-Badry et~al.(2026)]{ElBadry2026} El-Badry, K., Rix, H.-W., Lam, C. Y., et~al. 2026, arXiv:2612.30798
+\bibitem[Feng et~al.(2022)]{Feng2022} Feng, F., Butler, R. P., Vogt, S. S., et~al. 2022, ApJS, 262, 21
+\bibitem[Gratton et~al.(2025)]{Gratton2025} Gratton, R., et~al. 2025, A\&A, 694, A175
+\bibitem[Hulmukh(2026)]{Hulmukh2026} Hulmukh, K. 2026, Zenodo, doi:10.5281/zenodo.25421009
+\bibitem[Kalinowski et~al.(2026)]{Kalinowski2026} Kalinowski, K. K., Albrecht, S. H., Marcussen, M. L., et~al. 2026, arXiv:2611.41859
+\bibitem[Kounkel et~al.(2021)]{Kounkel2021} Kounkel, M., Covey, K. R., Stassun, K. G., et~al. 2021, AJ, 162, 184
+\bibitem[Laos et~al.(2020)]{Laos2020} Laos, S., Stassun, K. G., Mathieu, R. D., et~al. 2020, ApJ, 902, 107
+\bibitem[Mann et~al.(2019)]{Mann2019} Mann, A. W., Dupuy, T., Kraus, A. L., et~al. 2019, ApJ, 871, 63
+\bibitem[Marcussen \& Albrecht(2023)]{Marcussen2023} Marcussen, M. L., \& Albrecht, S. H. 2023, arXiv:2305.08623
+\bibitem[Marcussen et~al.(2026)]{Marcussen2026} Marcussen, M. L., Albrecht, S. H., et~al. 2026, arXiv:2609.08590
+\bibitem[Mermilliod et~al.(2009)]{Mermilliod2009} Mermilliod, J.-C., Mayor, M., \& Udry, S. 2009, A\&A, 498, 949
+\bibitem[Mulay(2026)]{Mulay2026} Mulay, A. 2026, skydex.org, 10 December
+\bibitem[Perdelwitz et~al.(2024)]{Perdelwitz2024} Perdelwitz, V., Trifonov, T., Teklu, J. T., et~al. 2024, A\&A, 683, A125
+\bibitem[Petigura et~al.(2026)]{Petigura2026} Petigura, E. A., et~al. 2026, arXiv:2612.37897
+\bibitem[Price-Whelan et~al.(2018)]{PriceWhelan2018} Price-Whelan, A. M., Hogg, D. W., Rix, H.-W., et~al. 2018, AJ, 156, 18
+\bibitem[Price-Whelan et~al.(2020)]{PriceWhelan2020} Price-Whelan, A. M., Hogg, D. W., Rix, H.-W., et~al. 2020, ApJ, 895, 2
+\bibitem[S\'egransan et~al.(2026)]{Segransan2026} Gaia Collaboration, S\'egransan, D., et~al. 2026, arXiv:2612.06171
+\bibitem[Soubiran et~al.(2018)]{Soubiran2018} Soubiran, C., Jasniewicz, G., Chemin, L., et~al. 2018, A\&A, 616, A7
+\bibitem[Sozzetti et~al.(2026)]{Sozzetti2026} Gaia Collaboration, Sozzetti, A., Pinamonti, M., et~al. 2026, arXiv:2612.15775
+\bibitem[Tal-Or et~al.(2019)]{TalOr2019} Tal-Or, L., Trifonov, T., Zucker, S., et~al. 2019, MNRAS, 484, L8
+\bibitem[Vander Galien(2026)]{VanderGalien2026} Vander Galien, C. 2026, Zenodo, doi:10.5281/zenodo.24885218
+\end{thebibliography}\end{multicols}
+\end{document}

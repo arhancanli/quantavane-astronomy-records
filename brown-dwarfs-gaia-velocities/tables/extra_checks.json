@@ -1,0 +1,28 @@
+{
+ "gaia_brown_dwarf_list": {
+  "query": "select count(distinct source_id) as n from gaiadr4.nss_orbital_alternative_validation_criteria_k1_a0 where gaia_candidate_id like 'Gaia-BDASOI%'",
+  "answer": 2092,
+  "asked": "24 Dec 2026"
+ },
+ "KOI-7151": {
+  "orbit_alone_star_from_Ks": {
+   "star": 0.6593033210212089,
+   "low": 19.416708935546588,
+   "mid": 23.724528346616516,
+   "high": 28.361248148888066
+  },
+  "orbit_alone_star_from_Gaia": {
+   "star": 0.69300336,
+   "low": 20.0610664909873,
+   "mid": 24.507733229788382,
+   "high": 29.364312663047837
+  }
+ },
+ "J12272628+2446569": {
+  "period": 3.939372263048113,
+  "dr3_amplitude": 4.221053895561924,
+  "largest_amplitude": 0.0383914759449315,
+  "error": 0.04662499076966943,
+  "error_of_the_second_reader": 0.08
+ }
+}

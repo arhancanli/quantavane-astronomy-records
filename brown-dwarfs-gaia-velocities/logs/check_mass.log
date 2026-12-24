@@ -1,0 +1,36 @@
+orbit BD+29: P 2640+-151 e 0.85
+epochs [2455627.9 2456015.  2452419.5] velocities [-0.766 -0.96   0.041] spread inside 0.016 0.032
+f 1.0 predicted at the 3 old epochs [-0.461 -0.706  0.263] +- [0.02  0.02  0.053] | difference SOPHIE2-SOPHIE1 predicted -0.245+-0.009 seen -0.194
+f 0.0 predicted at the 3 old epochs [-0.022 -0.022 -0.022] +- [0. 0. 0.] | difference SOPHIE2-SOPHIE1 predicted 0.000+-0.000 seen -0.194
+f None predicted at the 3 old epochs [-0.425 -0.712  0.612] +- [0.06  0.033 0.588] | difference SOPHIE2-SOPHIE1 predicted -0.287+-0.072 seen -0.194
+BD+29 APOGEE+SOPHIE+ELODIE: f 1.03+-0.06 chi2 at f=1 10.5 for 17 offset between surveys -0.274
+Gaia velocities KOI-7151      n 8 gain 0.0 f 1.51+-0.87
+Gaia velocities U295-214952   n 14 gain 0.2 f 1.39+-0.82
+Gaia velocities BD+00 4734    n 25 gain 34.9 f 0.93+-0.17
+Gaia velocities U591-051095   n 38 gain 16.8 f 0.92+-0.18
+Gaia velocities T3497-315-1   n 32 gain 0.0 f 0.89+-0.60
+Gaia velocities U783-020058   n 42 gain 11.2 f 1.12+-0.24
+Gaia velocities U448-004274   n 31 gain 0.4 f 0.65+-0.37
+Gaia velocities BD+29 2346    n 27 gain 8.7 f 0.95+-0.26
+Gaia velocities U607-048626   n 52 gain 2.5 f 1.04+-0.47
+Gaia velocities T3135-468-1   n 38 gain 41.8 f 0.94+-0.13
+Gaia velocities U3 45-27542   n 28 gain 19.5 f 1.11+-0.18
+Gaia velocities U769-029924   n 36 gain 5.8 f 1.24+-0.37
+Gaia velocities HG 8-6        n 19 gain 3.5 f 1.08+-0.40
+Gaia velocities U487-026151   n 37 gain 2.3 f 0.98+-0.43
+star | M_Ks | Gaia M1 | Mann | Torres | giants gL/T4 | companion mass with each star mass
+KOI-7151       4.57 | 0.69 | 0.66 | 0.65 | Teff 4256 [Fe/H] 0.17 | m2 25 -> 24, 24
+U295-214952    4.38 | 0.69 | 0.69 | 0.68 | Teff 4822 [Fe/H] -0.52 | m2 36 -> 36, 36
+BD+00 4734    -0.81 | 0.90 | giant: gL/T4 0.84 (raw gravity 0.88) | [Fe/H] -0.51 [a/M] 0.3017 | m2 51 -> 48, 50
+U591-051095    4.14 | 0.79 | 0.72 | 0.76 | Teff 4844 [Fe/H] -0.08 | m2 59 -> 56, 58
+T3497-315-1    2.57 | 1.10 | 1.33* | 1.13 | Teff 6216 [Fe/H] -0.37 | m2 62 -> 70, 64
+U783-020058    4.13 | 0.79 | 0.72 | 0.77 | Teff 4765 [Fe/H] 0.07 | m2 62 -> 58, 61
+U448-004274    4.19 | 0.78 | 0.71 | 0.79 | Teff 4768 [Fe/H] 0.15 | m2 70 -> 66, 70
+BD+29 2346     3.73 | 0.88 | 0.79* | 0.93 | Teff 5405 [Fe/H] -0.03 | m2 66 -> 62, 69
+U607-048626    4.40 | 0.72 | 0.68 | 0.69 | Teff 4486 [Fe/H] 0.03 | m2 72 -> 70, 70
+T3135-468-1   -1.49 | 0.97 | giant: gL/T4 1.14 (raw gravity 1.43) | [Fe/H] -0.09 [a/M] 0.1508 | m2 70 -> 77, 89
+U3 45-27542    4.79 | 0.63 | 0.63 | 0.63 | Teff 4322 [Fe/H] -0.11 | m2 70 -> 70, 70
+U769-029924    4.55 | 0.66 | 0.66 | 0.63 | Teff 4521 [Fe/H] -0.37 | m2 74 -> 74, 72
+HG 8-6         5.24 | 0.55 | 0.56 | 0.50 | Teff 4015 [Fe/H] -0.44 | m2 74 -> 74, 69
+U487-026151    4.05 | 0.83 | 0.74 | 0.82 | Teff 4784 [Fe/H] 0.30 | m2 71 -> 66, 70
+RESULT mass
