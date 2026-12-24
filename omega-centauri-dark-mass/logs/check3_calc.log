@@ -1,0 +1,34 @@
+eq4 174.39 Myr, 300 trh 3.93
+1 sky core mass 18918-44267 rh<0.0407 in .03: 12487 life [(20, 7.8), (5, 25.7), (1.4, 79.4), (0.6, 170.0), (0.1, 867.7), (0.04, 2015.6)] cost rh>= {0.1: 17.9, 0.13: 19.9} core collapse 20/1.4: 0.41 4.2 cost of 100 Myr WD .6: 3.5, 1000 Myr WD: 19.9
+1 jwst core mass 19342-42346 rh<0.0265 in .03: 18644 life [(20, 4.1), (5, 13.5), (1.4, 41.7), (0.6, 89.3), (0.1, 455.9), (0.04, 1058.9)] cost rh>= {0.1: 38.4, 0.13: 41.0} core collapse 20/1.4: 0.22 2.2 cost of 100 Myr WD .6: 7.1, 1000 Myr WD: 40.9
+2 acc core mass 25099-41701 rh<0.0266 in .03: 19615 life [(20, 4.0), (5, 13.3), (1.4, 41.0), (0.6, 87.7), (0.1, 447.2), (0.04, 1038.4)] cost rh>= {0.1: 34.1, 0.13: 37.9} core collapse 20/1.4: 0.21 2.2 cost of 100 Myr WD .6: 7.9, 1000 Myr WD: 37.9
+2 base core mass 25099-40828 rh<0.0208 in .03: 21634 life [(20, 2.7), (5, 8.8), (1.4, 27.0), (0.6, 57.7), (0.1, 293.9), (0.04, 681.8)] cost rh>= {0.1: 36.2, 0.13: 40.1} core collapse 20/1.4: 0.14 1.4 cost of 100 Myr WD .6: 10.4, 1000 Myr WD: 40.1
+2 acc_jaffe cusp mass 25232-46354 rh<0.0450 in .03: 16132 life [(20, 9.3), (5, 30.9), (1.4, 95.6), (0.6, 204.7), (0.1, 1046.4), (0.04, 2431.8)] cost rh>= {0.1: 18.6, 0.13: 21.2} core collapse 20/1.4: 0.50 5.1 cost of 100 Myr WD .6: 2.1, 1000 Myr WD: 19.4
+2 noA_jaffe cusp mass 23308-45624 rh<0.0578 in .03: 12520 life [(20, 12.9), (5, 42.8), (1.4, 132.0), (0.6, 282.3), (0.1, 1439.9), (0.04, 3343.6)] cost rh>= {0.1: 11.4, 0.13: 14.1} core collapse 20/1.4: 0.69 7.0 cost of 100 Myr WD .6: 0.2, 1000 Myr WD: 13.5
+mixture 5-60 slope 2.35 mean 11.6 psi 2.4 core equal masses at the mean 6.3 Myr, with psi 2.6
+mixture 5-60 slope 2.35 mean 11.6 psi 2.4 cusp equal masses at the mean 14.2 Myr, with psi 5.9
+mixture 5-60 slope 1 mean 22.1 psi 1.9 core equal masses at the mean 3.6 Myr, with psi 1.9
+mixture 5-60 slope 1 mean 22.1 psi 1.9 cusp equal masses at the mean 8.2 Myr, with psi 4.2
+mixture 5-40 slope 2.35 mean 10.6 psi 1.9 core equal masses at the mean 6.8 Myr, with psi 3.6
+mixture 5-40 slope 2.35 mean 10.6 psi 1.9 cusp equal masses at the mean 15.4 Myr, with psi 8.1
+mixture 1.4-40 slope 2.35 mean 3.8 psi 4.6 core equal masses at the mean 16.8 Myr, with psi 3.6
+mixture 1.4-40 slope 2.35 mean 3.8 psi 4.6 cusp equal masses at the mean 38.0 Myr, with psi 8.2
+life 4 refill 3e4 suns: 9e+07 suns = 25.4 clusters (3.55e6); share of 12 Gyr 0.00033
+life 5 refill 3e4 suns: 7.2e+07 suns = 20.3 clusters (3.55e6); share of 12 Gyr 0.00042
+life 9 refill 3e4 suns: 4e+07 suns = 11.3 clusters (3.55e6); share of 12 Gyr 0.00075
+life 40 refill 3e4 suns: 9e+06 suns = 2.5 clusters (3.55e6); share of 12 Gyr 0.00333
+life 95 refill 3e4 suns: 3.79e+06 suns = 1.1 clusters (3.55e6); share of 12 Gyr 0.00792
+sink back: core relaxation 4 Gyr x .5/20 = 100 Myr, neutron stars 1429 Myr
+r^-2 cusp of 2.5e5 suns, half-mass 2.4 pc: inside .03 pc 3086 suns
+speeds 0 sigma: least mass at escape speed {62: 15244, 68: 14243, 75: 13047, 80: 12080, 90: 9923, 100: 7580, 106: 6039}
+speeds -2 sigma: least mass at escape speed {62: 10839, 68: 9819, 75: 8618, 80: 7597, 90: 5490, 100: 3050, 106: 1360}
+A base bend x1e-3: 2.5 2.1 16 4.8 med 13.4 84 30.7 97.5 71.3 east of north -12 13 37 deg 3sig now 0.24, 2028 0.59
+A Bahcall-Wolf bend x1e-3: 2.5 2.4 16 6.0 med 16.2 84 36.5 97.5 88.3 east of north -12 13 37 deg 3sig now 0.30, 2028 0.67
+A mass 2.0e4 bend x1e-3: 2.5 5.1 16 9.0 med 15.5 84 29.5 97.5 66.3 east of north -14 12 36 deg 3sig now 0.25, 2028 0.73
+A mass 4.5e4 bend x1e-3: 2.5 1.3 16 3.0 med 11.1 84 33.1 97.5 80.3 east of north -12 13 37 deg 3sig now 0.24, 2028 0.52
+A wide centre .4 bend x1e-3: 2.5 1.5 16 4.5 med 11.0 84 30.2 97.5 110.9 east of north -47 13 70 deg 3sig now 0.22, 2028 0.53
+A program 1 centre bend x1e-3: 2.5 1.9 16 4.5 med 13.8 84 34.6 97.5 86.5 east of north -41 -16 12 deg 3sig now 0.27, 2028 0.60
+A centre AvdM bend x1e-3: 2.5 1.3 16 3.3 med 15.1 84 69.3 97.5 142.1 east of north 68 79 89 deg 3sig now 0.39, 2028 0.59
+A Haeberle centre bend x1e-3: 2.5 2.8 16 5.3 med 9.1 84 17.7 97.5 43.1 east of north -5 18 40 deg 3sig now 0.11, 2028 0.43
+A no speed bend x1e-3: 2.5 1.9 16 4.5 med 13.1 84 31.3 97.5 74.0 east of north -12 13 37 deg 3sig now 0.24, 2028 0.58
+C base [ 3.   6.9 15.3 33.6 86.4] [110. 133. 156.] 0.07 0.27

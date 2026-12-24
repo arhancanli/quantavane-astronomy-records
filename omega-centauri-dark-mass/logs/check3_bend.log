@@ -1,0 +1,15 @@
+A as program 2             bend 18.2 (8.7-36.6) dir 13 (-13..36) r 3254 au 3s now 0.33 2028 0.76
+A no noise in chance       bend 18.2 (8.7-36.6) dir 13 (-13..36) r 3254 au 3s now 0.28 2028 0.76
+A bound stars fewer, .2    bend 15.1 (7.1-31.5) dir 13 (-12..36) r 3502 au 3s now 0.26 2028 0.67
+A bound more, 1            bend 19.9 (9.9-38.9) dir 13 (-13..36) r 3138 au 3s now 0.36 2028 0.80
+A f rises inward .25       bend 21.1 (10.0-43.2) dir 12 (-13..36) r 3063 au 3s now 0.40 2028 0.80
+A f falls inward -.5       bend 14.4 (7.2-27.3) dir 13 (-12..36) r 3574 au 3s now 0.22 2028 0.66
+A M 20k                    bend 22.5 (14.6-40.2) dir 11 (-16..37) r 2367 au 3s now 0.42 2028 0.91
+A M 45k                    bend 16.1 (5.6-38.5) dir 13 (-12..37) r 3859 au 3s now 0.31 2028 0.65
+A centre program 1         bend 19.1 (8.4-41.0) dir -16 (-42..12) r 3118 au 3s now 0.36 2028 0.75
+A centre Haeberle +-.3     bend 13.5 (8.5-25.1) dir 18 (-8..43) r 3915 au 3s now 0.20 2028 0.67
+A centre HB26 .35,.0 +-.3  bend 16.7 (7.8-41.6) dir 32 (-25..84) r 3258 au 3s now 0.33 2028 0.71
+A centre AvdM exact        bend 24.8 (6.5-84.4) dir 79 (74..83) r 2387 au 3s now 0.49 2028 0.73
+A centre Goold min         bend 19.3 (9.0-34.8) dir -13 (-26..-1) r 3197 au 3s now 0.33 2028 0.77
+A printed error 23.5  bend 18.7 (9.4-36.3) dir 13 (-13..36) r 3221 au 3s now 0.33 2028 0.78
+C bend 20.7 (11.2-40.9) dir 134 (109..157) r 3051 au 3s now 0.09 2028 0.38

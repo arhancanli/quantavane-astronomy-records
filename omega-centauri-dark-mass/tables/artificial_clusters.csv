@@ -1,0 +1,111 @@
+program,data,dark_body,true_mass,true_half_mass_radius_pc,best_mass,mass_lo,mass_hi,half_mass_radius_99,range_holds_mass,limit_holds_size,cost_of_a_ge_0.1pc,cost_of_point
+1,sky,point,30000,0.000,34526,24298,41156,0.0196,yes,yes,46.9,0.0
+1,sky,point,30000,0.000,28964,24298,41156,0.0587,yes,yes,15.3,4.3
+1,sky,point,30000,0.000,28964,20383,34526,0.0196,yes,yes,36.5,0.1
+1,sky,point,30000,0.000,28964,24298,34526,0.0196,yes,yes,66.5,0.3
+1,sky,point,30000,0.000,34526,24298,34526,0.0130,yes,yes,36.5,0.5
+1,sky,point,30000,0.000,24298,20383,34526,0.0130,yes,yes,36.5,0.0
+1,sky,point,30000,0.000,34526,20383,41156,0.0587,yes,yes,16.5,2.9
+1,sky,point,30000,0.000,34526,28964,34526,0.0078,yes,yes,72.3,0.0
+1,sky,point,30000,0.000,34526,28964,41156,0.0587,yes,yes,15.3,2.2
+1,sky,point,30000,0.000,34526,28964,41156,0.0391,yes,yes,39.5,1.3
+1,sky,point,30000,0.000,24298,20383,28964,0.0130,no,yes,42.0,0.3
+1,sky,point,30000,0.000,24298,20383,28964,0.0130,no,yes,27.0,0.0
+1,sky,core,30000,0.065,28964,12034,69711,0.2610,yes,yes,0.1,5.2
+1,sky,core,30000,0.065,24298,20383,58480,0.1305,yes,yes,2.5,3.7
+1,sky,core,30000,0.065,34526,20383,49059,0.0914,yes,yes,6.1,4.1
+1,sky,core,30000,0.065,28964,17100,49059,0.1305,yes,yes,1.4,3.5
+1,sky,core,30000,0.065,28964,20383,34526,0.0587,yes,no,14.3,7.3
+1,sky,core,30000,0.065,17100,12034,28964,0.0587,no,no,12.9,0.6
+1,sky,core,30000,0.065,49059,20383,69711,0.2610,yes,yes,0.0,8.2
+1,sky,core,30000,0.065,49059,41156,58480,0.1305,no,yes,0.0,12.8
+1,sky,core,30000,0.065,28964,12034,69711,0.2610,yes,yes,3.3,2.8
+1,sky,core,30000,0.065,34526,14345,58480,0.2610,yes,yes,0.4,5.8
+1,sky,"point, radial orbits",30000,0.000,34526,24298,41156,0.0391,yes,yes,44.4,3.6
+1,sky,"point, radial orbits",30000,0.000,28964,24298,34526,0.0130,yes,yes,54.8,0.1
+1,sky,"point, radial orbits",30000,0.000,28964,24298,34526,0.0078,yes,yes,48.1,0.0
+1,sky,"point, radial orbits",30000,0.000,28964,24298,34526,0.0130,yes,yes,89.9,0.0
+1,sky,"point, radial orbits",30000,0.000,24298,20383,34526,0.0587,yes,yes,15.5,0.0
+1,sky,"point, radial orbits",30000,0.000,24298,20383,34526,0.0391,yes,yes,27.3,0.2
+1,sky,"point, radial orbits",30000,0.000,34526,20383,41156,0.0391,yes,yes,22.1,1.0
+1,sky,"point, radial orbits",30000,0.000,28964,24298,41156,0.0261,yes,yes,39.5,0.0
+1,sky,"point, tangential orbits",30000,0.000,28964,20383,34526,0.0261,yes,yes,17.0,0.0
+1,sky,"point, tangential orbits",30000,0.000,28964,24298,41156,0.0261,yes,yes,58.0,0.5
+1,sky,"point, tangential orbits",30000,0.000,24298,17100,34526,0.0391,yes,yes,21.1,0.0
+1,sky,"point, tangential orbits",30000,0.000,28964,24298,34526,0.0130,yes,yes,53.4,0.0
+1,sky,"point, tangential orbits",30000,0.000,28964,20383,41156,0.0261,yes,yes,40.2,0.0
+1,sky,"point, tangential orbits",30000,0.000,24298,20383,28964,0.0130,no,yes,67.6,0.0
+1,sky,"point, tangential orbits",30000,0.000,41156,24298,49059,0.0914,yes,yes,8.7,4.7
+1,sky,"point, tangential orbits",30000,0.000,28964,20383,41156,0.0130,yes,yes,35.9,0.1
+1,sky and speeds,core,45000,0.131,41156,24298,58480,0.1305,yes,yes,1.0,4.2
+1,sky and speeds,core,45000,0.131,34526,24298,69711,0.2610,yes,yes,0.0,12.0
+1,sky and speeds,core,45000,0.131,49059,28964,83097,0.1305,yes,yes,0.0,16.4
+1,sky and speeds,core,45000,0.131,28964,17100,41156,0.0914,no,no,7.4,5.4
+1,sky and speeds,core,45000,0.131,49059,24298,83097,0.2610,yes,yes,0.0,6.8
+1,sky and speeds,core,45000,0.131,41156,7105,83097,0.1305,yes,yes,1.4,4.5
+1,sky and speeds,core,45000,0.131,69711,5000,99055,1.3050,yes,yes,0.0,4.6
+1,sky and speeds,core,45000,0.131,41156,20383,69711,0.1305,yes,yes,0.9,3.6
+1,sky and speeds,core,45000,0.131,28964,14345,118077,0.6525,yes,yes,0.5,4.2
+1,sky and speeds,core,45000,0.131,69711,20383,83097,0.2610,yes,yes,0.0,8.4
+1,sky and speeds,core,45000,0.131,83097,34526,83097,0.2610,yes,yes,0.0,16.4
+1,sky and speeds,core,45000,0.131,83097,28964,83097,0.2610,yes,yes,0.0,10.8
+2,sky and speeds,point,30000,0.000,30000,22200,34200,0.0172,yes,yes,67.2,0.0
+2,sky and speeds,point,30000,0.000,30000,18100,37000,0.0375,yes,yes,21.3,2.4
+2,sky and speeds,point,30000,0.000,30000,21900,39900,0.0231,yes,yes,29.7,0.0
+2,sky and speeds,point,30000,0.000,30000,22900,36500,0.0145,yes,yes,40.5,0.0
+2,sky and speeds,point,30000,0.000,30000,21800,78100,0.1605,yes,yes,4.4,1.1
+2,sky and speeds,point,30000,0.000,25000,20700,35200,0.0223,yes,yes,61.7,0.0
+2,sky and speeds,point,30000,0.000,30000,20100,38200,0.0335,yes,yes,35.8,0.0
+2,sky and speeds,point,30000,0.000,20000,16700,36400,0.0213,yes,yes,38.1,0.0
+2,sky and speeds,point,30000,0.000,36000,24800,43100,0.0517,yes,yes,20.4,3.6
+2,sky and speeds,point,30000,0.000,30000,23800,36900,0.0079,yes,yes,40.1,0.0
+2,sky and speeds,point,30000,0.000,30000,24900,35300,0.0025,yes,yes,49.6,0.0
+2,sky and speeds,point,30000,0.000,25000,17300,36200,0.0298,yes,yes,35.9,0.9
+2,sky and speeds,point,45000,0.000,45000,40800,47500,0.0137,yes,yes,101.0,0.0
+2,sky and speeds,point,45000,0.000,45000,39000,48400,0.0161,yes,yes,77.0,0.0
+2,sky and speeds,point,45000,0.000,45000,40500,47700,0.0073,yes,yes,59.3,0.0
+2,sky and speeds,point,45000,0.000,45000,42000,49500,0.0146,yes,yes,109.0,0.0
+2,sky and speeds,point,45000,0.000,45000,35200,47200,0.0163,yes,yes,42.4,0.0
+2,sky and speeds,point,45000,0.000,45000,38300,48300,0.0298,yes,yes,55.8,0.0
+2,sky and speeds,point,45000,0.000,45000,39700,48600,0.0145,yes,yes,89.2,0.0
+2,sky and speeds,point,45000,0.000,45000,35700,47200,0.0130,yes,yes,88.2,0.0
+2,sky and speeds,point,45000,0.000,45000,33400,47500,0.0221,yes,yes,46.5,1.6
+2,sky and speeds,point,45000,0.000,45000,35200,47500,0.0024,yes,yes,67.3,0.0
+2,sky and speeds,point,45000,0.000,45000,35100,50500,0.0526,yes,yes,35.2,7.1
+2,sky and speeds,point,45000,0.000,45000,33500,47200,0.0130,yes,yes,92.4,0.0
+2,sky and speeds,core,35000,0.039,30000,23100,38400,0.0441,yes,yes,22.6,1.7
+2,sky and speeds,core,35000,0.039,25000,20000,41100,0.0940,yes,yes,8.1,0.2
+2,sky and speeds,core,35000,0.039,36000,25100,42000,0.0052,yes,no,26.2,0.0
+2,sky and speeds,core,35000,0.039,25000,21500,35600,0.0351,yes,no,26.7,3.6
+2,sky and speeds,core,35000,0.039,36000,21600,43300,0.0790,yes,yes,10.6,3.5
+2,sky and speeds,core,35000,0.039,30000,21900,37300,0.0535,yes,yes,12.8,2.7
+2,sky and speeds,core,35000,0.039,45000,32100,49200,0.0949,yes,yes,8.1,1.9
+2,sky and speeds,core,35000,0.039,30000,23700,38500,0.0462,yes,yes,30.5,2.4
+2,sky and speeds,core,35000,0.039,30000,20100,71000,0.3262,yes,yes,0.5,2.1
+2,sky and speeds,core,35000,0.039,45000,27400,92100,0.2480,yes,yes,0.0,6.2
+2,sky and speeds,core,35000,0.039,36000,25500,54300,0.0693,yes,yes,9.4,1.2
+2,sky and speeds,core,35000,0.039,36000,25900,46000,0.1194,yes,yes,5.7,5.5
+2,sky and speeds,core,55000,0.131,45000,36300,100000,0.3262,yes,yes,3.9,6.1
+2,sky and speeds,core,55000,0.131,45000,35600,49800,0.0890,no,no,10.2,4.4
+2,sky and speeds,core,55000,0.131,45000,37800,52600,0.1240,no,no,5.8,13.4
+2,sky and speeds,core,55000,0.131,45000,32900,51300,0.1396,no,yes,3.9,3.6
+2,sky and speeds,core,55000,0.131,45000,38500,57100,0.1749,yes,yes,3.1,5.8
+2,sky and speeds,core,55000,0.131,45000,35100,100000,0.3262,yes,yes,3.3,3.6
+2,sky and speeds,core,55000,0.131,45000,38500,79600,0.1905,yes,yes,1.4,4.2
+2,sky and speeds,core,55000,0.131,45000,39800,52400,0.1566,no,yes,3.5,7.4
+2,sky and speeds,core,55000,0.131,45000,29900,67100,0.1749,yes,yes,0.4,4.8
+2,sky and speeds,core,55000,0.131,45000,38900,61600,0.1251,yes,no,5.7,6.4
+2,sky and speeds,core,55000,0.131,36000,32000,48100,0.0767,no,no,9.5,14.1
+2,sky and speeds,core,55000,0.131,45000,40800,57800,0.0915,yes,no,7.6,0.0
+2,sky and speeds,"cusp, fitted as core",60000,0.200,45000,35700,48400,0.0493,no,no,16.2,12.6
+2,sky and speeds,"cusp, fitted as core",60000,0.200,45000,34400,48300,0.0626,no,no,17.3,6.5
+2,sky and speeds,"cusp, fitted as core",60000,0.200,45000,33400,56700,0.2179,no,yes,1.8,5.2
+2,sky and speeds,"cusp, fitted as core",60000,0.200,36000,28000,45600,0.0706,no,no,9.8,5.5
+2,sky and speeds,"cusp, fitted as core",60000,0.200,45000,40800,72900,0.1696,yes,no,1.4,5.1
+2,sky and speeds,"cusp, fitted as core",60000,0.200,36000,26600,42300,0.0719,no,no,12.6,2.6
+2,sky and speeds,"cusp, fitted as core",60000,0.200,45000,33900,100000,0.3262,yes,yes,2.0,10.7
+2,sky and speeds,"cusp, fitted as core",60000,0.200,45000,32300,51300,0.1383,no,no,4.7,3.8
+2,sky and speeds,"cusp, fitted as core",60000,0.200,36000,31300,48600,0.0650,no,no,9.2,11.4
+2,sky and speeds,"cusp, fitted as core",60000,0.200,36000,29800,53400,0.0818,no,no,9.4,1.6
+2,sky and speeds,"cusp, fitted as core",60000,0.200,36000,31700,49000,0.1501,no,no,2.9,0.0
+2,sky and speeds,"cusp, fitted as core",60000,0.200,36000,29000,46900,0.1031,no,no,6.4,5.1

@@ -1,0 +1,13 @@
+MOCK s10 0 nfast 1 nlos 2 M 4.5e+04 a 0.03 a99 0.25 Mlo 3.63e+04 Mhi 1e+05 big 3.85 point 6.1 none 190 Tc 4.53
+MOCK s10 1 nfast 1 nlos 1 M 4.5e+04 a 0.045 a99 0.0682 Mlo 3.56e+04 Mhi 4.98e+04 big 10.2 point 4.44 none 200 Tc 27.3
+MOCK s10 2 nfast 0 nlos 1 M 4.5e+04 a 0.045 a99 0.095 Mlo 3.78e+04 Mhi 5.26e+04 big 5.76 point 13.4 none 180 Tc 12.2
+MOCK s10 3 nfast 1 nlos 4 M 4.5e+04 a 0.045 a99 0.107 Mlo 3.29e+04 Mhi 5.13e+04 big 3.89 point 3.61 none 211 Tc 22.6
+MOCK s10 4 nfast 0 nlos 3 M 4.5e+04 a 0.045 a99 0.134 Mlo 3.85e+04 Mhi 5.71e+04 big 3.11 point 5.84 none 225 Tc 10.2
+MOCK s10 5 nfast 1 nlos 4 M 4.5e+04 a 0.045 a99 0.25 Mlo 3.51e+04 Mhi 1e+05 big 3.28 point 3.59 none 219 Tc 4.58
+MOCK s10 6 nfast 1 nlos 1 M 4.5e+04 a 0.045 a99 0.146 Mlo 3.85e+04 Mhi 7.96e+04 big 1.43 point 4.16 none 178 Tc 10.8
+MOCK s10 7 nfast 0 nlos 1 M 4.5e+04 a 0.045 a99 0.12 Mlo 3.98e+04 Mhi 5.24e+04 big 3.55 point 7.43 none 205 Tc 13
+MOCK s10 8 nfast 1 nlos 3 M 4.5e+04 a 0.045 a99 0.134 Mlo 2.99e+04 Mhi 6.71e+04 big 0.424 point 4.76 none 133 Tc 16
+MOCK s10 9 nfast 0 nlos 4 M 4.5e+04 a 0.045 a99 0.0959 Mlo 3.89e+04 Mhi 6.16e+04 big 5.68 point 6.43 none 275 Tc 18.9
+MOCK s10 10 nfast 0 nlos 2 M 3.6e+04 a 0.03 a99 0.0588 Mlo 3.2e+04 Mhi 4.81e+04 big 9.51 point 14.1 none 148 Tc 17.6
+MOCK s10 11 nfast 2 nlos 2 M 4.5e+04 a 0.001 a99 0.0701 Mlo 4.08e+04 Mhi 5.78e+04 big 7.59 point 0 none 243 Tc 15.3
+RESULT mock s10 N 12: M in 99% range 7 ; true a <= a99 7 ; a99 median 0.113 (16-84 0.070-0.171) ; M best median 4.5e+04 ; cost of a>=0.1 median 3.9 min 0.4 ; cost of point median 5.3 ; 208 s

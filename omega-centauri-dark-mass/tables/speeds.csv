@@ -1,0 +1,13 @@
+star,line_of_sight_kms,printed_error,minus_cluster_kms,source,used_in_main_fit
+A,286.05,23.51,53.1,"JWST, Goold et al. 2026",yes
+B,233.10,3.32,0.1,"JWST, Goold et al. 2026",no
+C,148.29,5.43,-84.7,"JWST, Goold et al. 2026",yes
+D,190.53,10.49,-42.5,"JWST, Goold et al. 2026",yes
+E,238.81,6.76,5.8,"JWST, Goold et al. 2026","yes, mean of both"
+E,261.68,2.7,28.9,"MUSE, Nitschai et al. 2023","yes, mean of both"
+F,232.48,4.0,-0.3,"MUSE, Nitschai et al. 2023",yes
+H,279.92,5.89,46.9,"JWST, Goold et al. 2026",no
+I,214.70,12.15,-18.3,"JWST, Goold et al. 2026",no
+J,197.83,5.23,-35.2,"JWST, Goold et al. 2026",no
+K,319.87,9.99,86.9,"JWST, Goold et al. 2026",no
+L,177.58,7.78,-55.4,"JWST, Goold et al. 2026",no

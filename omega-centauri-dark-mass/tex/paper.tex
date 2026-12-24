@@ -1,0 +1,113 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}\usepackage{newtxtext,newtxmath}\usepackage[hmargin=1.85cm,top=1.5cm,bottom=1.75cm]{geometry}\linespread{.985}\usepackage{graphicx,booktabs,natbib,xcolor,microtype,multicol}
+\usepackage[colorlinks,allcolors=blue!50!black]{hyperref}
+\bibpunct{(}{)}{;}{a}{}{,}\setlength{\parskip}{1.5pt}\setlength{\abovecaptionskip}{4pt}\setlength{\belowcaptionskip}{2pt}\setlength{\textfloatsep}{9pt}\emergencystretch=1em
+\makeatletter\newcommand{\rawinput}[1]{\@@input #1 }\renewcommand\section{\@startsection{section}{1}{\z@}{-1.5ex plus -.5ex}{.5ex}{\normalfont\large\bfseries}}\makeatother
+\newcommand{\lnl}{2\,\Delta\!\ln L}\newcommand{\om}{$\omega$~Centauri}
+\title{\vspace{-1.3cm}\bfseries The dark mass in the heart of omega Centauri: one body,\\ or a swarm of dead stars that could not last}
+\author{Arhan Canli\\[2pt]\normalsize Quantavane, Dubai, United Arab Emirates\\\normalsize\href{mailto:arhan@quantavane.com}{arhan@quantavane.com}}
+\date{\normalsize\vspace{-1mm}24 December 2026. Preprint, not peer reviewed.\vspace{-3mm}}
+\begin{document}
+\maketitle
+\begin{abstract}\noindent
+\citet{Haeberle2024} found stars in the centre of the star cluster \om\ that move too fast for the cluster to hold, and argued first that one black hole of intermediate mass holds them. On 10 December 2026 \citet{Goold2026} published their speeds along the line of sight from the Webb telescope, and a lower limit of 16,600 suns. The main doubt is whether the dark mass is a swarm of small dead stars. \citet{Swanson2026} mapped its mass and size from five fast stars and pulsars, without the new speeds. We fit all 2,292 well-measured stars within 10 arcseconds of the centre together with the new speeds, repeat the fit at 41 false centres and on artificial swarms, and work out how long every swarm that fits could live. The dark mass is 20,000 to 45,000 suns, and at least 16,000 suns of it lie within 0.03 parsec, about 6,000 times the distance from the Earth to the Sun. A swarm of black holes of 20 suns that fits would last 4 to 9 million years at most, one of neutron stars 40 to 95 million. The cluster is about 12,000 million years old. A swarm is therefore strongly disfavoured, and the mass is most simply one black hole. The limit on the size leans on two stars, A and C. If star~A misleads us, as little as 12,500 suns may lie within 0.03 parsec and a swarm could last 40 per cent longer, which is still far too short. No star has been seen to curve yet. Star~A should, by about 0.018 milliarcseconds per year squared (0.009 to 0.037), which Webb may show by 2028.
+\end{abstract}
+
+\section{The question}
+Black holes between a hundred and a hundred thousand suns are the missing middle. The best case near us is \om, the most massive star cluster of the Milky Way, probably the core of a small galaxy that was torn apart. \citet{Haeberle2024} followed its stars with Hubble for 20 years. Within 3 arcseconds of the centre they found seven that move faster than 62\,km/s, the speed at which a star escapes from the cluster. Five are beyond doubt, and we call them A, C, D, E and F as they did. The stars must be held by at least 8,200 suns of dark mass. The authors argued that this is one black hole and not a swarm of small ones.
+
+\citet{Banares2025} came to another answer. From the motions of many stars and from pulsars they preferred a swarm of 200,000 to 300,000 suns with a scale radius of 1.5 to 2.2 parsec, and allowed a single black hole of at most 6,000 suns. So we ask: one body or a swarm? And if a swarm, how large, and could it have lasted until today?
+
+\section{Earlier work}\label{sec:prior}
+\citet{HenaultBrunet2026} fitted orbits to the five stars and found 45,000 suns (38,000 to 57,000), and more than 32,000 at 99 per cent, if each star is bound to the black hole alone. The simulations of \citet{Haeberle2024} fit best with 39,000 and 47,000. \citet{Goold2026} measured speeds along the line of sight for 102 stars with Webb, among them A, C, D and E. They named five new fast stars and gave a lower limit of 16,600 suns. They give no upper limit and do not test a swarm. \citet{Swanson2026}, not peer reviewed, put mass and size on one map. With five stars and the pulsars, but without the new speeds, the fit prefers a compact body, and the size (the scale of Plummer's law) came out below 0.009 to 0.017 parsec at 90 per cent. The text also notes that a swarm of 0.2 parsec relaxes in about 100,000 years and does not persist. Its verdict is that the data ``cannot yet decide''. Pulsars allow up to 80,000 suns \citep{Colom2026}. Radio waves and infrared light show nothing at the centre \citep{Mahida2026,Chen2026}, which is possible if a black hole gets almost no gas.
+What we add is the joint fit of the new speeds with every well-measured star, the false centres, swarms put in by hand, and the lifetime of every swarm that fits.
+
+\section{Data and method}
+\textbf{Stars.} We use the public Hubble catalogue of motions \citep{Haeberle2024b,Haeberle2025} with the quality cuts of \citet{Haeberle2024}. This leaves 2,292 stars within 10 arcseconds of the centre of \citet{Anderson2010}. Speeds along the line of sight are used for the five fast stars. They come from \citet{Goold2026} for A, C, D and E, with errors enlarged by half because their partial spectra scatter more than the printed errors say, and from \citet{Nitschai2023} for E and F. For E the two sources disagree by 3.2 sigma, and we take the mean with an enlarged error. Adding the new speeds of B, H, J, K and L barely changes the result. We assume a distance of 5.43\,kiloparsec. The measured but uncertain bends of the paths \citep{Haeberle2024} enter program~2.
+
+\textbf{Model.} The pull comes from the cluster and from a dark body with a free mass, size and centre. The body is a point, a swarm with a flat core (Plummer's law), or a swarm with a steep cusp whose density falls as the square of the distance (Jaffe's law). For every star we compute how probable its speed is at its distance from the centre. A star that is bound to nothing must be a chance star of the Milky Way, whose number we measure further out. We do not use the number of stars at each distance, only their speeds. Sizes are given as the radius that holds half of the dark mass. We compare models by $\lnl$. Zero is the best model. The nominal limits of 99 per cent are 5.4 for a size and 6.6 for a range of mass.
+
+\textbf{Two programs.} Program~1 assumes how the stars bound to the dark body spread in energy, with two free numbers. It exists in two versions, written separately. Program~2 was written later as a critical check, with no code in common. It leaves this spread free, and it alone tries the steep cusp.
+
+\textbf{Life of a swarm.} The members of a swarm pull on each other until it falls apart. We follow \citet{Maoz1998}: a swarm of equal members evaporates after 300 relaxation times $t=0.14\,N/\ln(0.4N)\,\sqrt{r^3/GM}$, with $N$ members, mass $M$ and half-mass radius $r$ \citep[after][]{Spitzer1972}. This is generous. Its core collapses about 20 times sooner, after 16 relaxation times. Mergers of the members are not counted. A mixture lives shorter, because its heavy members sink and push the light ones out: about two times shorter for black holes of 5 to 60 suns \citep[rule in][]{Antonini2020}.
+
+\begin{figure}[t]\centering\includegraphics[width=.87\textwidth]{../figures/heart.pdf}
+\caption{Left: the innermost stars of \om. Arrows show the motion on the sky, numbers the full speed. The circle of 0.03\,parsec around the best centre (cross) holds at least 16,000 suns of dark mass in both programs and for both shapes, if all stars and speeds are used. Right: how much worse a swarm fits than one body, for each size (program~2, best mass for each size; the dotted curve is without the measured bends). Red numbers: longest life of a swarm of 20-sun black holes.}\label{fig:heart}\end{figure}
+
+\begin{table}[t]\centering\footnotesize\setlength{\abovecaptionskip}{3pt}
+\caption{Dark mass and size in both programs. Ranges and limits are nominal 99 per cent. ``Within 0.03'': least dark mass inside 0.03\,parsec. ``Cost'': $\lnl$ of the best swarm with a half-mass radius of 0.1\,parsec or more. ``Life'': longest life of any swarm within the limits, with members of 20 suns and with neutron stars of 1.4 suns.}\label{tab:main}
+\begin{tabular}{lcccccc}\toprule & mass & half-mass radius & within 0.03 & cost & \multicolumn{2}{c}{life (million years)}\\
+ & (1,000 suns) & (parsec), at most & (1,000 suns) & & 20 suns & neutron stars\\\midrule
+\rawinput{tab_main.tex}\bottomrule\end{tabular}\\[2pt]{\footnotesize $^*$ without the measured bends. With all stars, the bends change the mass little but loosen the size limit from 0.021 to 0.026 (flat core) and from 0.028 to 0.045 (steep cusp). $^\dagger$ second version, fitted at five sizes only: cost for 0.13\,parsec or more, size read between two of them.}\end{table}
+
+\section{Result}
+Figure~\ref{fig:heart} and Table~\ref{tab:main} give the result. \textbf{The dark mass is 20,000 to 45,000 suns, with best values of 29,000 and 34,000 in the two programs. At least 16,000 suns lie within 0.03\,parsec.} If the body is a swarm with a flat core, half of its mass lies inside 0.026\,parsec in both programs (0.029 in one variant). With a steep cusp the limit is 0.045. The upper end of the mass depends on the centre and reaches 47,000 at the centre of \citet{Haeberle2024}. The simulations and orbit fits in print prefer 39,000 to 47,000, the upper end of our range and a little more. The simulation of \citet{Haeberle2024} with 20,000 suns failed, and the limit of \citet{HenaultBrunet2026} is 32,000.
+
+The reason can be seen without a detailed model. A and C are fast and close to the centre. To hold them, a wide swarm must be heavier than a point. That extra mass would also speed up ordinary stars that pass by. Between 1 and 10 arcseconds we see three stars faster than 70\,km/s, where 1.8 chance strangers are expected. A flat swarm with a half-mass radius of 0.09\,parsec would add at least 14 more. A steep cusp escapes this simple argument, but the full fit limits it too.
+
+The swarm of 2025 alone, without a compact body, is worse by more than 100, if a star that is not bound must be a stranger. It may exist \emph{beside} a compact body, and then the fit is as good as without it. Only its limit of 6,000 suns for a single black hole is contradicted. Its authors answered the fast stars of 2024 with a higher escape speed of the cluster, about 10 per cent more, or with a halo of dark matter. With the new speeds 10 per cent more is not enough: even if all speeds are 2 sigma lower, about 10,000 suns are needed. We have not tested a halo.
+
+\textbf{Two stars carry the limit on the size.} Without star~C or star~A the cost of a swarm of 0.1\,parsec falls from 36 to 22 or 20 in program~2 (without the measured bends), and from 37 to about 16 in the second version of program~1 (0.13\,parsec). We had asked for 25 to call it excluded, and so we do not. With star~A left out and a steep cusp it is only 11, and the least mass within 0.03\,parsec falls from 16,000 to 12,500 suns. If C is a binary and its Webb speed misleads, the limit hardly changes. The limit on the size holds at four published centres, though at the last of them the cost is only 18.
+
+\section{How long could a swarm last?}
+\begin{figure}[t]\centering\includegraphics[width=.87\textwidth]{../figures/controls_life.pdf}
+\caption{Left: how much a compact dark body improves the fit at 41 false centres and at the true one. Program~1 is shown with its wider net. Right: the price of a long life. For each age the curve gives the best swarm that can last at least so long (program~2, all data).}\label{fig:life}\end{figure}
+
+Every swarm that fits is so dense that it cannot last. \textbf{With members of 20 suns it evaporates within 4 million years, or 9 with a steep cusp. With members of 5 suns the numbers are 13 and 31, with neutron stars 40 and 95, with white dwarfs of 0.6 suns 86 and 204.} Figure~\ref{fig:life} (right) shows the price of a longer life. A swarm of 20-sun black holes that can last 100 million years is worse than one body by 31 to 42, and one that lasts 1,000 million years by 59 with a flat core. The cluster is about 12,000 million years old.
+
+Could the swarm be refilled? For holes of 20 suns, 30,000 suns every 5 million years add up to 70 million suns, about 20 times the whole cluster. For neutron stars it is one to three times the cluster. Members that leave the swarm but stay in the cluster can sink back. The stars of the core need about 4,000 million years to exchange their energy \citep{Harris1996}, and heavier members sink faster in proportion to their mass. By this rough estimate sinking back takes about 100 million years for holes of 20 suns and more than 1,000 million for neutron stars, much longer than the swarm lives. We conclude that a swarm of known dead stars is strongly disfavoured, and that the dark mass is most simply one black hole, as \citet{Haeberle2024} argued first.
+
+\section{Controls, and how far to trust the ranges}
+\begin{table}[t]\centering\footnotesize\setlength{\abovecaptionskip}{3pt}
+\caption{Artificial clusters, 12 of each kind, made from the model with real errors and fitted like the real one. ``Held'': how often the nominal 99 per cent range held the true value. Last column: highest cost of a swarm of 0.13\,parsec or more (true centre: 38 to 41).}\label{tab:art}
+\begin{tabular}{llccccc}\toprule program & dark body put in & mass (suns) & half-mass radius (pc) & mass held & size held & highest cost\\\midrule
+\rawinput{tab_art.tex}\bottomrule\end{tabular}\end{table}
+
+\textbf{False centres.} The same fit was made at 41 places 25 to 65 arcseconds from the centre. A compact body improves the fit there by at most 4.3 in program~1 and 8.4 in program~2, at the true centre by 20.5 and 36.8 (motions on the sky only).
+
+\textbf{Artificial clusters.} If the dark body is a point, the ranges of program~2 held the truth in 24 of 24 cases. \textbf{For true swarms they did not hold as promised}: the size limit held in 10 of 12 cases for a small swarm and in 7 of 12 for a wide one. The mass range held in only 7 of 12 wide ones and was too low in the other five. A cusp fitted as a flat core came out too small and too light in 10 of 12 (Table~\ref{tab:art}). So ``99 per cent'' is a name, not a proven rate, and the size is best remembered as about 0.03\,parsec, or 0.06 with every doubt. What does not depend on this rate is that none of these 48 artificial swarms looks like the real centre. A wide swarm costs them at most 31, the real centre 38 to 41.
+
+\textbf{Strangers and runaways.} The chance that one Milky Way star with the speed of the cluster lies within 1 arcsecond is about one in 2,000. Stars thrown out steadily by binaries would also cross the space further out. To see two inside 1 arcsecond we should see about 40 more between 10 and 30. We see 8, and 12 strangers are expected.
+
+\section{What an opponent can still hold}
+(a)~We see the swarm soon after its birth or shortly before its end. For black holes of 20 suns the chance is below one in a thousand, for neutron stars below one in a hundred, for white dwarfs at most two in a hundred. (b)~The members are lighter than about 0.04 suns (0.1 with a steep cusp), or unknown particles. Such a swarm could last for 1,000 million years. (c)~Neutron stars in a steep cusp of 0.05 to 0.1\,parsec could last about 100 million years at a cost of only 6 (3 without star~A). That is still a hundred times too short. (d)~Star~A is misread \emph{and} the swarm has a cusp. (e)~Our model is wrong in shape: it is a sphere at rest, with stars moving in all directions alike.
+
+\section{What would settle it}
+A star near one heavy point must curve. With the new speeds, A and C must be closer to it than was thought, about 3,300 and 3,100 times the distance from the Earth to the Sun. \textbf{We predict for star~A a bend of 0.018 milliarcseconds per year squared (68 per cent: 0.009 to 0.037), roughly to the north}, towards the centre. Program~1 gives 0.015 (0.010 to 0.027). Hubble's error is about 0.009, and it sees no significant bend, as expected. The Webb programme GO-8322 (2025, 2027 and 2028) should make the errors 2.5 times smaller \citep{Haeberle2026}. The chance of a 3-sigma detection by then is about three in four. \citet{HenaultBrunet2026}, without the new speeds, gave 43 per cent. These chances are rough: with other centres, masses and bound stars the bend is 0.014 to 0.025 and the chance two in three to nine in ten.
+
+\section{How free we were, and what went wrong}
+\textbf{Not blind.} We knew the papers and the fast stars before we wrote our rule. The rule and its hash were fixed before the catalogue was opened, and amended three times. (1)~Our first selection let in 25 times too many false fast stars, because the first file lacks the quality columns. We saw this outside 30 arcseconds, before the centre was opened. (2)~After the false centres were run, but before the true one was opened, we added a second measure for them. (3)~The wider net, the wide artificial swarms and the lifetimes came after opening, and program~2, the steep cusp, the bends and the four centres last.
+
+\textbf{Marks missed.} The two versions of program~1 were to agree within 1 in $\ln L$. At half-mass radii of 0.04 to 0.06\,parsec they differ by 1.9 to 2.6, and we quote the weaker one. The mass range of program~1 held the truth in only 33 of 38 artificial clusters, because its steps were coarse. Our first summary gave the size as the scale of Plummer's law, which holds only 35 per cent of the mass, and our first lifetimes were about a quarter too long.
+
+\section{Conclusion}
+One compact dark mass of 20,000 to 45,000 suns explains the stars and the new speeds. A swarm of dead stars small enough to fit would be gone within a small part of the life of the cluster. This is an argument from motion and time, not a direct sight. The bend of star~A can confirm it or put it in doubt.
+
+{\small\textbf{Files.} The stars, the speeds, the fits of both programs, the false centres, the artificial clusters, all programs, the rule with its amendments and hashes (SHA-256, beginning 7d970a3ca3310a22 and at the end 8ad5b807), the logs, and a script that checks the numbers of this text are deposited with this paper.}
+
+\section*{Acknowledgements}
+{\small We thank M.~H\"aberle, N.~Neumayer, A.~Seth, K.~Goold and the oMEGACat team, who gave their catalogues and speeds to everyone. This work rests on their data. It uses results from observations made with the NASA/ESA Hubble Space Telescope and the NASA/ESA/CSA James Webb Space Telescope (programme GO-5137), and with ESO's Very Large Telescope.
+
+The work was done with the help of Claude (Anthropic), an AI system, which carried out the search, wrote the programs, and made the figures and the draft of the text, under the author's direction. The author is responsible for the content.\par}
+
+\begin{multicols}{2}\begin{thebibliography}{}\footnotesize\raggedright\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}
+\bibitem[Anderson \& van der Marel(2010)]{Anderson2010} Anderson, J., \& van der Marel, R. P. 2010, ApJ, 710, 1032
+\bibitem[Antonini \& Gieles(2020)]{Antonini2020} Antonini, F., \& Gieles, M. 2020, MNRAS, 492, 2936 (arXiv:1906.11855)
+\bibitem[Ba\~nares-Hern\'andez et~al.(2025)]{Banares2025} Ba\~nares-Hern\'andez, A., Calore, F., Martin Camalich, J., \& Read, J. I. 2025, A\&A, 693, A104 (arXiv:2408.00939)
+\bibitem[Chen et~al.(2026)]{Chen2026} Chen, S., Hare, J., Kargaltsev, O., et~al. 2026, ApJ, 1001, 127 (arXiv:2511.20945)
+\bibitem[Colom i Bernadich et~al.(2026)]{Colom2026} Colom i Bernadich, M., Dai, S., Abbate, F., et~al. 2026, arXiv:2603.21845
+\bibitem[Goldsbury et~al.(2010)]{Goldsbury2010} Goldsbury, R., Richer, H. B., Anderson, J., et~al. 2010, AJ, 140, 1830
+\bibitem[Goold et~al.(2026)]{Goold2026} Goold, K., Seth, A., Neumayer, N., et~al. 2026, arXiv:2612.17784
+\bibitem[H\"aberle et~al.(2024a)]{Haeberle2024} H\"aberle, M., Neumayer, N., Seth, A., et~al. 2024a, Nature, 631, 285 (arXiv:2405.06015)
+\bibitem[H\"aberle et~al.(2024b)]{Haeberle2024b} H\"aberle, M., Neumayer, N., Bellini, A., et~al. 2024b, ApJ, 970, 192; data: doi:10.5281/zenodo.11104046
+\bibitem[H\"aberle et~al.(2025)]{Haeberle2025} H\"aberle, M., Neumayer, N., Clontz, C., et~al. 2025, ApJ, 983, 95; data: doi:10.5281/zenodo.14978551
+\bibitem[H\"aberle et~al.(2026)]{Haeberle2026} H\"aberle, M., Clontz, C., Griggio, M., et~al. 2026, arXiv:2611.23150
+\bibitem[Harris(1996)]{Harris1996} Harris, W. E. 1996, AJ, 112, 1487 (2010 edition)
+\bibitem[H\'enault-Brunet et~al.(2026)]{HenaultBrunet2026} H\'enault-Brunet, V., Hayduk, M., \& Thompson, W. 2026, arXiv:2612.05975
+\bibitem[Mahida et~al.(2026)]{Mahida2026} Mahida, A. D., Bahramian, A., Miller-Jones, J. C. A., et~al. 2026, ApJ, 996, 122
+\bibitem[Maoz(1998)]{Maoz1998} Maoz, E. 1998, ApJ, 494, L181 (arXiv:astro-ph/9710309)
+\bibitem[Nitschai et~al.(2023)]{Nitschai2023} Nitschai, M. S., Neumayer, N., Clontz, C., et~al. 2023, ApJ, 958, 8
+\bibitem[Spitzer \& Thuan(1972)]{Spitzer1972} Spitzer, L., \& Thuan, T. X. 1972, ApJ, 175, 31
+\bibitem[Swanson(2026)]{Swanson2026} Swanson, T. 2026, Zenodo, doi:10.5281/zenodo.25399229
+\end{thebibliography}\end{multicols}
+\end{document}

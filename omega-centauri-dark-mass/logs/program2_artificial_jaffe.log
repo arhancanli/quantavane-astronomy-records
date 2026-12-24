@@ -1,0 +1,13 @@
+MOCK jaffe 0 nfast 0 nlos 5 M 4.5e+04 a 0.03 a99 0.0378 Mlo 3.57e+04 Mhi 4.84e+04 big 16.2 point 12.6 none 239 Tc 26.1
+MOCK jaffe 1 nfast 3 nlos 3 M 4.5e+04 a 0.03 a99 0.048 Mlo 3.44e+04 Mhi 4.83e+04 big 17.3 point 6.51 none 194 Tc 42.2
+MOCK jaffe 2 nfast 0 nlos 2 M 4.5e+04 a 0.03 a99 0.167 Mlo 3.34e+04 Mhi 5.67e+04 big 1.83 point 5.22 none 143 Tc 8.23
+MOCK jaffe 3 nfast 1 nlos 2 M 3.6e+04 a 0.03 a99 0.0541 Mlo 2.8e+04 Mhi 4.56e+04 big 9.77 point 5.55 none 147 Tc 11.7
+MOCK jaffe 4 nfast 0 nlos 3 M 4.5e+04 a 0.045 a99 0.13 Mlo 4.08e+04 Mhi 7.29e+04 big 1.39 point 5.09 none 236 Tc 15.1
+MOCK jaffe 5 nfast 1 nlos 3 M 3.6e+04 a 0.015 a99 0.0551 Mlo 2.66e+04 Mhi 4.23e+04 big 12.6 point 2.57 none 159 Tc 20
+MOCK jaffe 6 nfast 0 nlos 2 M 4.5e+04 a 0.045 a99 0.25 Mlo 3.39e+04 Mhi 1e+05 big 2.01 point 10.7 none 161 Tc 3.55
+MOCK jaffe 7 nfast 0 nlos 2 M 4.5e+04 a 0.03 a99 0.106 Mlo 3.23e+04 Mhi 5.13e+04 big 4.68 point 3.79 none 174 Tc 15.7
+MOCK jaffe 8 nfast 1 nlos 0 M 3.6e+04 a 0.03 a99 0.0498 Mlo 3.13e+04 Mhi 4.86e+04 big 9.24 point 11.4 none 132 Tc 11.5
+MOCK jaffe 9 nfast 0 nlos 5 M 3.6e+04 a 0.02 a99 0.0627 Mlo 2.98e+04 Mhi 5.34e+04 big 9.4 point 1.62 none 202 Tc 20.2
+MOCK jaffe 10 nfast 1 nlos 2 M 3.6e+04 a 0.001 a99 0.115 Mlo 3.17e+04 Mhi 4.9e+04 big 2.86 point 0 none 188 Tc 18.5
+MOCK jaffe 11 nfast 1 nlos 5 M 3.6e+04 a 0.03 a99 0.079 Mlo 2.9e+04 Mhi 4.69e+04 big 6.36 point 5.08 none 170 Tc 14
+RESULT mock jaffe N 12: M in 99% range 2 ; true a <= a99 1 ; a99 median 0.071 (16-84 0.049-0.139) ; M best median 4.05e+04 ; cost of a>=0.1 median 7.8 min 1.4 ; cost of point median 5.2 ; 213 s

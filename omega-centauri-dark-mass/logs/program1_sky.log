@@ -1,0 +1,21 @@
+P1 n(3-10) 2077 n(0-3) 215 ring n/arcsec2 6.33, 62-75 0.00437, >75 0.00490 per arcsec2 known stars: ABCDEFG err classes [0.11273144 0.86269532 0.02457324]
+P2 n(3-10) 1317 n(0-3) 139 ring n/arcsec2 4.17, 62-75 0.00104, >75 0.00496 per arcsec2 known stars: --CD-F- err classes [0.16959229 0.82827998 0.00212773]
+sets 91 stars real P1 2292 P2 1456 background share 0.00100 fake sizes [1691. 1988. 2324.]
+nuisance 24/192 110 s
+nuisance 48/192 187 s
+nuisance 72/192 262 s
+nuisance 96/192 351 s
+nuisance 120/192 445 s
+nuisance 144/192 537 s
+nuisance 168/192 623 s
+nuisance 192/192 703 s
+RESULT stage1 done 192 nuisance sets, 703 s
+nuisance sets done 192
+FALSE CENTRES n=41: T0 median 10.4, 5 largest [20.5 23.  28.4 28.8 31.9]  their M,a: [(200000, 1.0), (200000, 1.0), (167780, 0.5), (118076, 1.0)]
+point  n=12 T0 med 79 min 64 | M med 3.17e+04 (16-84 2.43e+04-3.45e+04) M99low med 2.43e+04 | a99 med 0.015 max 0.045 | 2dlnL point: med 0.3 max 4.3 | 2dlnL a>=0.1 or wide only: med 37 min 15
+swarm  n=10 T0 med 37 min 11 | M med 2.9e+04 (16-84 2.64e+04-4.27e+04) M99low med 1.87e+04 | a99 med 0.1 max 0.2 | 2dlnL point: med 4.7 max 12.8 | 2dlnL a>=0.1 or wide only: med 2 min 0
+wide   n=5 T0 med 2 min 1 | M med 2.43e+04 (16-84 1.82e+04-5.25e+04) M99low med 5e+03 | a99 med 1 max 1 | 2dlnL point: med 0.8 max 3.4 | 2dlnL a>=0.1 or wide only: med 0 min 0
+none   n=5 T0 med 2 min 1 | M med 1.01e+04 (16-84 5e+03-3.66e+04) M99low med 5e+03 | a99 med 1 max 1 | 2dlnL point: med 0.6 max 2.7 | 2dlnL a>=0.1 or wide only: med 0 min 0
+radial n=8 T0 med 97 min 52 | M med 2.9e+04 (16-84 2.49e+04-3.39e+04) M99low med 2.43e+04 | a99 med 0.025 max 0.045 | 2dlnL point: med 0.1 max 3.6 | 2dlnL a>=0.1 or wide only: med 42 min 16
+tang   n=8 T0 med 90 min 46 | M med 2.9e+04 (16-84 2.49e+04-2.9e+04) M99low med 2.04e+04 | a99 med 0.02 max 0.07 | 2dlnL point: med 0.0 max 4.7 | 2dlnL a>=0.1 or wide only: med 38 min 9
+CHAIN RESULT ok

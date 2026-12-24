@@ -1,0 +1,24 @@
+TITLE
+The dark mass in the heart of omega Centauri: one body, or a swarm of dead stars that could not last
+
+AUTHOR
+Canli, Arhan (Quantavane, Dubai, United Arab Emirates)
+
+TYPE
+Publication / Preprint, with data tables and code
+
+DESCRIPTION
+Häberle et al. (2024) found stars in the centre of omega Centauri that move too fast for the cluster to hold, and argued first that one black hole of intermediate mass holds them. On 10 December 2026 Goold et al. published their speeds along the line of sight from the Webb telescope, and a lower limit of 16,600 suns. Swanson (10.5281/zenodo.25399229) mapped mass and size from five stars and pulsars, without the new speeds, and that fit prefers a compact body.
+
+We fit all 2,292 well-measured stars within 10 arcseconds together with the new speeds, repeat the fit at 41 false centres and on artificial swarms, and work out how long every swarm that fits could live. The dark mass is 20,000 to 45,000 suns, and at least 16,000 suns lie within 0.03 parsec. A swarm of black holes of 20 suns that fits would last 4 to 9 million years at most, one of neutron stars 40 to 95 million, one of white dwarfs 86 to 204 million, in a cluster about 12,000 million years old. A swarm is strongly disfavoured, and the mass is most simply one black hole. No star has been seen to curve yet; the paper predicts the bend of star A, which Webb may show by 2028.
+
+The limit on the size leans on two stars. If star A misleads us, as little as 12,500 suns may lie within 0.03 parsec and a swarm could last 40 per cent longer. The 99 per cent ranges are nominal: on artificial swarms the size limit held in 10 of 12 and 7 of 12 cases, and in 2 of 12 for swarms with a steep cusp fitted with the wrong shape. The files contain the paper, the stars, the fits of two programs, the controls, the rule with its hashes, the programs, logs, and a script that checks the numbers in the text. Preprint, not peer reviewed. The work was done with the help of an AI system, as stated in the paper.
+
+KEYWORDS
+omega Centauri; NGC 5139; intermediate-mass black holes; globular clusters; stellar dynamics; dark clusters; JWST; HST
+
+LICENCE
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+RELATED IDENTIFIERS (References)
+arXiv:2405.06015; arXiv:2612.17784; 10.5281/zenodo.25399229; arXiv:2612.05975; arXiv:2408.00939; 10.5281/zenodo.14978551; 10.5281/zenodo.11104046; arXiv:2611.23150; arXiv:astro-ph/9710309

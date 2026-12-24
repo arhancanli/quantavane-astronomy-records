@@ -1,0 +1,4 @@
+grid 700 mass mean 2.71e+04 centre mean [-0.38  0.35]
+star A 5 to 95 per cent: 6.4 to 39.9 bend median 15.4 (16-84: 9.5 to 27.3) x1e-3 mas/yr2 ; distance 3201 au (2539 to 3916) ; chance of 3 sigma: now 0.23, errors 2.5 times smaller 0.74
+star C 5 to 95 per cent: 8.4 to 48.5 bend median 19.3 (16-84: 12.4 to 30.3) x1e-3 mas/yr2 ; distance 2956 au (2336 to 3411) ; chance of 3 sigma: now 0.04, errors 2.5 times smaller 0.30
+RESULT bend done

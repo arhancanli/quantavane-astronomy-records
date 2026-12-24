@@ -1,0 +1,6 @@
+without C M(point) 2.64e+04 ; 2dlnL at a = point, .02, .03, .1, .2: [np.float64(0.0), np.float64(0.2), np.float64(6.0), np.float64(16.4), np.float64(17.5)] 72 s
+without A M(point) 2.67e+04 ; 2dlnL at a = point, .02, .03, .1, .2: [np.float64(0.0), np.float64(3.3), np.float64(9.4), np.float64(15.5), np.float64(16.4)] 133 s
+without D M(point) 2.57e+04 ; 2dlnL at a = point, .02, .03, .1, .2: [np.float64(0.0), np.float64(6.7), np.float64(17.5), np.float64(32.7), np.float64(30.9)] 192 s
+without F M(point) 2.63e+04 ; 2dlnL at a = point, .02, .03, .1, .2: [np.float64(0.0), np.float64(7.4), np.float64(18.1), np.float64(38.2), np.float64(37.4)] 249 s
+without E M(point) 2.49e+04 ; 2dlnL at a = point, .02, .03, .1, .2: [np.float64(0.0), np.float64(6.7), np.float64(17.5), np.float64(37.5), np.float64(35.6)] 322 s
+RESULT loo done
