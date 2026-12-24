@@ -1,0 +1,27 @@
+shift against forecast, s: e [0, -6, 12, -12, -108, -120, -60, -120, -138, -168, -138, -162, -120, -120, -168, -192, -186, -294, -198] b [None, None, None, None, 0, 0, 0, 6, 0, 0, 6, -6, -6, 6, 6, 6, 0, 18, 0]
+e 18 b 15
+pairs e-b          CO2 0.01 1 bar       A +0.66 +- 0.25  excluded at 1.4, seen at 2.7, scatter/error 1.46, visits 14 | median +0.74 +- 0.32 excluded at 0.8
+pairs e-b          CO2 0.0004 1 bar     A +0.81 +- 0.28  excluded at 0.7, seen at 2.9, scatter/error 1.27, visits 14 | median +0.77 +- 0.32 excluded at 0.7
+pairs e-b          CO2 1 1 bar          A +0.79 +- 0.33  excluded at 0.6, seen at 2.4, scatter/error 1.66, visits 14 | median +0.82 +- 0.42 excluded at 0.4
+pairs e-b          CO2 0.01 0.1 bar     A +0.89 +- 0.31  excluded at 0.3, seen at 2.8, scatter/error 1.23, visits 14 | median +0.81 +- 0.34 excluded at 0.5
+pairs e-b          CH4 0.06 1.5 bar     A -0.53 +- 0.24  excluded at 6.5, seen at -2.2, scatter/error 1.89, visits 14 | median -0.57 +- 0.34 excluded at 4.6
+pairs e-b          CH4 0.06 0.01 bar    A -1.03 +- 0.38  excluded at 5.3, seen at -2.7, scatter/error 1.58, visits 14 | median -0.98 +- 0.51 excluded at 3.9
+pairs e-b          CH4 0.001 1 bar      A -0.79 +- 0.32  excluded at 5.6, seen at -2.5, scatter/error 1.77, visits 14 | median -0.76 +- 0.44 excluded at 4.0
+pairs e-b          H2O 0.001 1 bar      A +0.42 +- 0.38  excluded at 1.5, seen at 1.1, scatter/error 1.83, visits 14 | median +0.37 +- 0.36 excluded at 1.7
+e minus mean b     CO2 0.01 1 bar       A +0.34 +- 0.19  excluded at 3.5, seen at 1.8, scatter/error 1.69, visits 18 | median +0.40 +- 0.15 excluded at 4.1
+e minus mean b     CO2 0.0004 1 bar     A +0.40 +- 0.23  excluded at 2.6, seen at 1.8, scatter/error 1.53, visits 18 | median +0.47 +- 0.25 excluded at 2.1
+e minus mean b     CO2 1 1 bar          A +0.41 +- 0.24  excluded at 2.4, seen at 1.7, scatter/error 1.93, visits 18 | median +0.49 +- 0.22 excluded at 2.3
+e minus mean b     CO2 0.01 0.1 bar     A +0.43 +- 0.26  excluded at 2.2, seen at 1.6, scatter/error 1.52, visits 18 | median +0.50 +- 0.32 excluded at 1.6
+e minus mean b     CH4 0.06 1.5 bar     A -0.30 +- 0.17  excluded at 7.5, seen at -1.7, scatter/error 2.21, visits 18 | median -0.33 +- 0.25 excluded at 5.2
+e minus mean b     CH4 0.06 0.01 bar    A -0.56 +- 0.30  excluded at 5.2, seen at -1.9, scatter/error 2.06, visits 18 | median -0.68 +- 0.47 excluded at 3.5
+e minus mean b     CH4 0.001 1 bar      A -0.43 +- 0.24  excluded at 5.9, seen at -1.8, scatter/error 2.17, visits 18 | median -0.53 +- 0.37 excluded at 4.1
+e minus mean b     H2O 0.001 1 bar      A +0.21 +- 0.26  excluded at 3.0, seen at 0.8, scatter/error 1.83, visits 18 | median +0.23 +- 0.38 excluded at 2.0
+b alone (control)  CO2 0.01 1 bar       A -0.01 +- 0.13  excluded at 7.6, seen at -0.1, scatter/error 1.36, visits 15 | median +0.10 +- 0.20 excluded at 4.6
+b alone (control)  CO2 0.0004 1 bar     A -0.00 +- 0.15  excluded at 6.5, seen at -0.0, scatter/error 1.20, visits 15 | median +0.07 +- 0.21 excluded at 4.4
+b alone (control)  CO2 1 1 bar          A -0.02 +- 0.16  excluded at 6.3, seen at -0.1, scatter/error 1.53, visits 15 | median +0.17 +- 0.25 excluded at 3.3
+b alone (control)  CO2 0.01 0.1 bar     A -0.00 +- 0.17  excluded at 5.7, seen at -0.0, scatter/error 1.18, visits 15 | median +0.09 +- 0.23 excluded at 4.0
+b alone (control)  CH4 0.06 1.5 bar     A +0.01 +- 0.11  excluded at 9.4, seen at 0.1, scatter/error 1.66, visits 15 | median -0.07 +- 0.14 excluded at 7.7
+b alone (control)  CH4 0.06 0.01 bar    A +0.02 +- 0.20  excluded at 5.0, seen at 0.1, scatter/error 1.55, visits 15 | median -0.01 +- 0.24 excluded at 4.3
+b alone (control)  CH4 0.001 1 bar      A +0.02 +- 0.15  excluded at 6.4, seen at 0.1, scatter/error 1.64, visits 15 | median -0.09 +- 0.21 excluded at 5.1
+b alone (control)  H2O 0.001 1 bar      A -0.01 +- 0.14  excluded at 7.0, seen at -0.0, scatter/error 1.19, visits 15 | median -0.04 +- 0.07 excluded at 15.1
+RESULT second program 24

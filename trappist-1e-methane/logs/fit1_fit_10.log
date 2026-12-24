@@ -1,0 +1,21 @@
+LD u1 [0.26 0.2  0.2  0.15 0.12 0.13 0.11 0.12 0.12] u2 [0.26 0.3  0.23 0.22 0.24 0.21 0.21 0.08 0.08]
+01331001 planets [4] white rms  134 dt(s) vs forecast [3] white depth [5011] red med 1.00 max 1.26 err e at 4.3um 111
+01331002 planets [4] white rms  126 dt(s) vs forecast [-4] white depth [5035] red med 1.00 max 1.73 err e at 4.3um 87
+01331003 planets [4] white rms  137 dt(s) vs forecast [13] white depth [4994] red med 1.00 max 1.23 err e at 4.3um 91
+01331104 planets [4] white rms  126 dt(s) vs forecast [-17] white depth [4721] red med 1.00 max 1.49 err e at 4.3um 116
+06456001 planets [1, 3, 4] white rms  302 dt(s) vs forecast [  -9 -128  -30] white depth [7442 2841 4895] red med 1.11 max 2.59 err e at 4.3um 94
+06456003 planets [1, 4] white rms  126 dt(s) vs forecast [ -4 -61] white depth [7321 5017] red med 1.00 max 1.59 err e at 4.3um 84
+06456015 planets [1, 4] white rms  174 dt(s) vs forecast [  -3 -170] white depth [7371 5041] red med 1.00 max 1.35 err e at 4.3um 80
+06456004 planets [1, 4] white rms  142 dt(s) vs forecast [   4 -131] white depth [7230 4933] red med 1.00 max 1.24 err e at 4.3um 81
+06456005 planets [1, 4] white rms  119 dt(s) vs forecast [  -2 -130] white depth [7323 4940] red med 1.00 max 1.15 err e at 4.3um 87
+06456002 planets [1, 4] white rms  131 dt(s) vs forecast [   0 -123] white depth [7457 4979] red med 1.00 max 1.63 err e at 4.3um 108
+09256006 planets [1, 4] white rms  122 dt(s) vs forecast [   3 -126] white depth [7332 4896] red med 1.00 max 1.47 err e at 4.3um 91
+09256008 planets [1, 4] white rms  154 dt(s) vs forecast [  -1 -124] white depth [7301 4727] red med 1.02 max 1.37 err e at 4.3um 77
+09256009 planets [1, 4] white rms  193 dt(s) vs forecast [  -2 -120] white depth [7260 4703] red med 1.00 max 1.86 err e at 4.3um 77
+09256007 planets [1, 2, 3, 4] white rms  169 dt(s) vs forecast [   0   72 -355 -161] white depth [7414 7309 3806 5091] red med 1.03 max 1.51 err e at 4.3um 74
+09256010 planets [1, 4] white rms  232 dt(s) vs forecast [  -2 -167] white depth [7401 4951] red med 1.07 max 1.68 err e at 4.3um 80
+09256011 planets [1, 4] white rms  159 dt(s) vs forecast [   2 -196] white depth [7344 4729] red med 1.00 max 1.47 err e at 4.3um 86
+12492001 planets [1, 4] white rms  414 dt(s) vs forecast [   4 -201] white depth [7893 4933] red med 1.19 max 2.07 err e at 4.3um 84
+09256012 planets [1, 3, 4, 7] white rms  214 dt(s) vs forecast [  -2 -352 -185  556] white depth [7117 3714 5201 3534] red med 1.01 max 1.46 err e at 4.3um 78
+09256013 planets [1, 4] white rms  276 dt(s) vs forecast [  33 -285] white depth [7540 4763] red med 1.10 max 1.71 err e at 4.3um 79
+RESULT 19 transits of e 15 of b

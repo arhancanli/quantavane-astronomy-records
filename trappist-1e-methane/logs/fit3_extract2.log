@@ -1,0 +1,9 @@
+jw06456001001_04101_00001-seg003.npz integrations 5520 replaced share 0.00001 29 s
+jw06456001001_04101_00001-seg004.npz integrations 5510 replaced share 0.00000 45 s
+('CH4', 0.06, 1.5) ('01331003', 4) lane extraction +0.46, own extraction +0.47, error 0.23
+('CH4', 0.06, 1.5) ('06456001', 1) lane extraction -0.38, own extraction -0.38, error 0.54
+('CH4', 0.06, 1.5) ('06456001', 4) lane extraction -0.84, own extraction -0.84, error 0.71
+('CO2', 0.01, 1.0) ('01331003', 4) lane extraction -0.61, own extraction -0.61, error 0.36
+('CO2', 0.01, 1.0) ('06456001', 1) lane extraction +0.41, own extraction +0.41, error 0.62
+('CO2', 0.01, 1.0) ('06456001', 4) lane extraction +0.75, own extraction +0.78, error 0.76
+RESULT extraction check, files 6

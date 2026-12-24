@@ -1,0 +1,125 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}\usepackage{newtxtext,newtxmath}\usepackage[margin=2.1cm]{geometry}\usepackage{graphicx,booktabs,natbib,xcolor,microtype,multicol}
+\usepackage[colorlinks,allcolors=blue!50!black]{hyperref}
+\bibpunct{(}{)}{;}{a}{}{,}\setlength{\parskip}{2pt}\setlength{\belowcaptionskip}{5pt}\emergencystretch=1em
+\makeatletter\newcommand{\rawinput}[1]{\@@input #1 }\makeatother
+\title{\bfseries The hint of methane on TRAPPIST-1 e\\ fades with fifteen more Webb transits}
+\author{Arhan Canli\\[2pt]\normalsize Quantavane, Dubai, United Arab Emirates\\\normalsize\href{mailto:arhan@quantavane.com}{arhan@quantavane.com}}
+\date{24 December 2026. Preprint, not peer reviewed.}
+\begin{document}
+\maketitle
+\begin{abstract}\noindent
+TRAPPIST-1 e is one of the best places to look for air on a rocky planet where water could be liquid. Its first four transits seen by the Webb telescope, in 2023, gave a tentative preference for nitrogen air with methane, which its authors called ``at best, a hint''. Fifteen more transits have been taken since, and all are public. We test the hint on these alone. We measure the strength $A$ of the methane pattern: $A=1$ if the planet has clear nitrogen air with 6 per cent methane and 1.5 bar, $A=0$ if it shows none. The four transits of 2023 give $0.44\pm0.16$, the fifteen since then $-0.14\pm0.14$. The hint has faded with more data. All 19 together give $-0.01\pm0.13$ and exclude this air at about 5 sigma, and at 3.7 in the weakest of eight versions. Three separate fits of the light curves agree, and so does a spectrum that others published from their own reduction. A table of single visits published by another author excludes this air less strongly, at 1.7 sigma, or 2.9 without a visit with a flare. \textbf{This does not mean that the planet has no air.} Thin air, air under high clouds or haze, air of pure nitrogen or oxygen, and thick nitrogen with only traces of methane all remain possible. We see no carbon dioxide and claim no limit on it. These visits had been combined twice before, and our test was not blind. The analysis by the team that planned the observations is still to come.
+\end{abstract}
+
+\section{The question}
+No rocky planet in the zone where water could be liquid has been shown to have air. TRAPPIST-1 e \citep{Gillon2017} is the most accessible case. When it passes in front of its small red star, gas around it would block a little more light at the colours that the gas absorbs. The effect is about one part in ten thousand, and the star has spots that can imitate it.
+
+\citet{Espinoza2025} observed four transits in 2023 with the NIRSpec instrument of the James Webb Space Telescope. \citet{Glidden2025} compared them with models of air. They found ``a tentative preference for CH$_4$ absorption'' in a nitrogen atmosphere. They called it ``at best, a hint to be investigated further'', noted that a line without any gas is preferred by the evidence, and named the star and the instrument as other possible sources. Methane matters because in the light of such a star it is destroyed, so that something would have to supply it. A supply from rock or ice is one possibility.
+
+The programmes that followed have so far given fifteen more transits of e, each with a transit of the inner planet b in the same visit \citep{Allen2025}. We ask one thing. If the hint of 2023 is air, it must be there in the fifteen new transits too. Is it?
+
+\section{Earlier work on the same visits}\label{sec:prior}
+We are not the first to combine them. Two analyses, neither of them refereed yet, came before this one.
+
+M.~Waqas and T.~Hidayat deposited code and combined spectra on 24 November 2026 \citep{Waqas2026}. They reduced 18 visits from the raw files and combined 17 transits of e. Their paper, ``constraints from a self-consistent atmosphere grid'' included, is with a journal, and its text is not public. It may therefore contain limits on methane that we do not know of.
+
+D.~Jim\'enez Alba deposited the first combination of all 19 visits on 10 December 2026 \citep{Jimenez2026}, in its own words ``combining all 19 public transits''. It gives 95 per cent upper limits of 46.0\,ppm for the height of the methane band at 3.3\,$\mu$m and 28.7\,ppm for that of carbon dioxide at 4.3\,$\mu$m, and says: ``The presence and pressure of an atmosphere remain open.'' It does not speak of the hint of 2023, does not compare old and new visits, and does not say which air is excluded. \citet{Dannenberg2026} tested with fourteen pairs whether planet b helps to calibrate the carbon dioxide band, and found no reliable gain.
+
+\citet{Rathcke2026} set limits on carbon dioxide for planet c from four transits, with 17 transits of b as a control. The programme team has published its first three pairs \citep{Allen2025}. Its analysis of the full set is still to come. What we add is the test of the hint on the new visits alone, and a statement about which methane-bearing air the 19 visits exclude.
+
+\section{Data and method}
+\textbf{Data.} We used the spectra extracted by the observatory's own pipeline (version 3.0.0) for all public PRISM visits with a transit of e: four of programme GTO~1331, six of GO~6456, eight of GO~9256 and one of DD~12492, from 22 June 2023 to 6 June 2026. The last 15 also contain a transit of b. We averaged them to 30\,s and to 35 channels of 0.1\,$\mu$m from 1.65 to 5.15\,$\mu$m.
+
+\textbf{The measured quantity.} For a given model of air we know how much more light the planet blocks in each channel (Figure~\ref{fig:spec}, left). The strength $A$ is the weighted sum of the channels that is 1 for this pattern. The weights ignore anything that is constant, or changes as a straight line or a parabola in the logarithm of wavelength. Broad effects of the star therefore drop out. $A=1$ means that this air is there, $A=0$ that its pattern is not.
+
+\textbf{The air tested.} The rule named nitrogen with 6 per cent methane, clear, 250\,K, 1.5\,bar. This is close to the ``Titan-like'' air that one of the two retrievals of \citet{Glidden2025} favours, though hotter than Titan. It is \emph{not} their best model. Their three best are thick nitrogen, 10 or 100\,bar, with only 0.001 or 0.01\,bar of methane. We treat these in Section~\ref{sec:air}. The absorption was computed line by line from HITRAN \citep{Gordon2022}, with a planet of 0.920 Earth radii and 0.692 Earth masses \citep{Agol2021}.
+
+\textbf{Three fits.} The light curves were fitted by three programs, written one after the other. The paper rests on the third. It was written as a critical check of the first two, with its own rule fixed before it ran. It forms one light curve per gas, with the weights above, and fits the transits of all planets in the visit, a straight line in time and correlated noise. Times are measured on the total light. Limb darkening is shared by all visits and both planets. Flares are cut out where the H$\alpha$ line shows them. Fit~1 measures the depth in each channel with a parabola in time and a term that follows the total light, and fit~2 compares each channel with the total light inside and outside the transit. For Table~\ref{tab:main} the same weights were applied to the spectra of all three.
+
+\textbf{Errors} come from the scatter between visits, never from photon noise alone. Exclusions are chances from Student's $t$ distribution, written as one-sided Gaussian sigmas, so that four visits are not treated like nineteen.
+
+\textbf{Controls.} The 6 per cent air, put into the real light curves of all visits, comes back at 0.995. Transits invented at 189 empty places of the same visits scatter 0.96 times as much as their errors say. Planet b, which has no thick air \citep{Greene2023,Gillon2025}, gives $+0.06\pm0.09$. The official spectra of two visits were also read by a separate program; the strengths moved by 0.03 at most.
+
+\section{Result}\label{sec:res}
+\begin{figure}[t]\centering\includegraphics[width=.98\textwidth]{../figures/visits.pdf}
+\caption{Strength of the methane pattern (nitrogen with 6 per cent methane, clear, 1.5\,bar). Left: every transit of planet e in three fits; errors are those of fit~3. The dotted line separates the four transits of 2023. Right: means, with errors from the scatter between visits. ``Other reduction'': our pattern fitted to the combined spectrum of \citet{Waqas2026}.}\label{fig:vis}\end{figure}
+
+\begin{table}[t]\centering\small
+\caption{Strength $A$ of the methane pattern, and in brackets the sigma at which $A=1$ is excluded. Fits 1 and 2 are plain means over visits. Fit~2 has no value for the visit of 29 October 2025, where two other planets cross next to e, so its rows with new visits hold one transit fewer.}\label{tab:main}
+\begin{tabular}{lccc}\toprule & fit 3 (main) & fit 1 & fit 2\\\midrule
+\rawinput{tab_main.tex}\bottomrule\end{tabular}\\[2pt]{\footnotesize $^*$ plain mean; the plain mean of fit 3 with the flare visit is $-0.16\pm0.14$.}\end{table}
+
+Figure~\ref{fig:vis} and Table~\ref{tab:main} give the result. \textbf{The four transits of 2023 show the hint again, at $A=0.44\pm0.16$, and the fifteen since do not, at $A=-0.14\pm0.14$.} The new visits alone exclude the 6 per cent air at 4.9 sigma. Eight versions of fit~3 differ in the treatment of flares, the baseline, the weights and the length of the light curve; for the new visits they give 3.9 to 4.9 sigma, for all 19 visits 3.7 to 5.2. With planet b as a reference for the star, taken visit by visit, it is 4.9.
+
+\textbf{The hint by itself} was weak. $0.44$ is 2.7 times its error, but the scatter of only four visits is poorly known. With that counted, it differs from zero at 1.4 to 1.8 sigma in the three fits.
+
+\textbf{Old and new visits} differ by 2.7 times the combined error in the main version, and by 2.3, 2.5 and 3.1 times in fits 3, 1 and 2 without the flare visit. The air of a planet does not come and go like this. The star may have changed. Hubble spectra show slow changes of its infrared light over years, which ``likely'' reflect ``multiple activity-related and photospheric processes'' \citep{Amaro2026}. For planet h, two Webb visits 150 days apart gave ``markedly different transmission spectra'' \citep{Peacock2026}. It may also be chance. We cannot decide this.
+
+\textbf{Do the fits agree?} At first the first two seemed not to. Over all visits their strengths for e are correlated by only 0.28. One visit causes this. On 5 July 2024 a flare fell into the transit of e, and the fits give $+1.5$, $-1.8$ and $-0.8\pm0.7$. Without it the correlation is 0.77 between fits 1 and 2, and 0.79 and 0.94 between fit~3 and these two. Ten sets of invented light curves with the real noise led us to expect about 0.57. Leaving the visit out changes the result little (Table~\ref{tab:main}).
+
+\textbf{Other reductions.} All three fits start from the same extracted spectra. \citet{Waqas2026} started from the raw files with another pipeline. Our pattern, fitted to their published mean spectrum of 17 transits, gives $-0.12\pm0.10$, and $-0.19\pm0.14$ for their version corrected with b (13 transits), with their errors. One comparison goes less far. In the per-visit table of \citet{Jimenez2026}, our weights give $+0.54\pm0.25$ for all 19 visits, which excludes $A=1$ at only 1.7 sigma, and $+0.37\pm0.19$ (2.9 sigma) without the flare visit. That table has channels twice as wide and is not corrected for the star. The same order holds there too: $+0.93\pm0.33$ in 2023 and $+0.21\pm0.21$ since, without the flare visit.
+
+\section{Which air is excluded}\label{sec:air}
+\begin{figure}[t]\centering\includegraphics[width=.98\textwidth]{../figures/spectrum_map.pdf}
+\caption{Left: mean spectra of e and of b (scaled by the ratio of the two depths) in fit~3, before any treatment of the star, and the pattern of the 6 per cent air. e and b share a broad hump, which must come from the star or the instrument. Right: exclusion of clear air by the share of methane and the pressure. Above 1\,bar nothing more can be learned, because light is bent away before it gets that deep.}\label{fig:spec}\end{figure}
+
+\begin{table}[t]\centering\small
+\caption{Other kinds of air: strength from all 19 visits, and the sigma at which each is excluded, in the main version and in the weakest one, for all visits and for the 15 new ones.}\label{tab:air}
+\begin{tabular}{lccccc}\toprule & & \multicolumn{2}{c}{all 19} & \multicolumn{2}{c}{15 new}\\
+air & strength $A$ & main & weakest & main & weakest\\\midrule
+\rawinput{tab_air.tex}\bottomrule\end{tabular}\end{table}
+
+\textbf{Excluded.} Figure~\ref{fig:spec} (right) shows the map for clear air of 250\,K. The weakest of 18 versions is the lowest of six ways to fit and three ways to use planet b. In all 18, \textbf{air with at least 1 per cent methane is excluded at 3 sigma from a pressure of 0.3\,bar upwards, and air with at least 6 per cent from 0.03\,bar upwards}. If the air is colder, the pattern is weaker: at 200\,K the 6 per cent air at 1.5\,bar is excluded at 4.3 sigma, and at 2.8 in the weakest version (Table~\ref{tab:air}).
+
+\textbf{Not firmly excluded.} The best models of \citet{Glidden2025}, traces of methane in thick nitrogen, are excluded at 3.1 to 3.7 sigma in the main version, but only at 0.8 to 2.0 in the weakest. With 6 per cent methane above clouds at 10\,mbar the new visits give 4.0 sigma, and 2.99 in the weakest version. Our rule asked for 3 in every version, so this case misses its mark by a hair. The clear air passes.
+
+\textbf{What this does not say.} The planet may have air. Air thinner than in the map, air under high clouds or haze, and air of pure nitrogen or oxygen would look the same to this test as bare rock.
+
+\section{Carbon dioxide: none seen, exclusion not claimed}
+We made the same measurement for nitrogen with 1 per cent carbon dioxide at 1\,bar. All 19 visits give $+0.08\pm0.12$ in fit~3, $-0.01\pm0.13$ in fit~1 and $+0.40\pm0.18$ in fit~2. There is no sign of the gas. We nevertheless claim no exclusion, because the fits do not agree well enough. Fit~2 excludes this air at only 2.9 sigma, and at 1.8 when b is used as the reference. For 400 parts per million the weakest version of fit~3 gives 2.6.
+
+The newer visits lean to the positive side in all three fits: $+0.27\pm0.12$, $+0.11\pm0.13$ and $+0.61\pm0.18$, which is 1.9, 0.9 and 2.9 sigma. The four old visits lean to the negative side ($-0.43\pm0.26$ in fit~3). The spectrum of \citet{Waqas2026} gives $+0.11\pm0.15$, and the table of \citet{Jimenez2026} $-0.28\pm0.22$ for the new visits. We read this as the same slow or random changes that made the hint of methane, now with the other sign, and not as a hint of carbon dioxide.
+
+\section{What could be wrong}
+\textbf{The star.} A spot pattern that looks like negative methane in the new visits could hide real methane. Planet b crosses nearly the same strip of the star in the same visits and shows no such pattern, and the pairs give the same result as e alone. But b cleans e badly: most of the scatter belongs to single transits.
+
+\textbf{The model.} Fits, map and tables share one set of absorption data. For planet c our methane patterns are 17 to 21 per cent weaker than those that \citet{Rathcke2026} computed with another code, PLATON, which makes our limits too weak and not too strong. We assume one temperature and evenly mixed gas. Our strength $A$ is also not the retrieval of \citet{Glidden2025}. That it is positive for the same four visits shows that it responds to the same features, not that the two numbers can be set equal.
+
+\textbf{The scatter.} Band strengths scatter more between visits than each fit expects from its own noise, and we take the scatter as the error. Slow changes during a visit are enough to explain it: in fit~1 invented curves without any gas, made with the real noise, scatter by 0.70 per visit, and the real ones by 0.66. If visits of one season share the same spots, there are fewer independent measurements than 19.
+
+\section{How free we were, and what went wrong}\label{sec:free}
+\textbf{The test was not blind.} We had read the result lines of \citet{Jimenez2026} and \citet{Dannenberg2026} before we wrote our first rule, though none of our own spectra. We found the deposit of \citet{Waqas2026} only while writing this paper, and compared with it after all our own numbers were fixed.
+
+\textbf{Fit~1} as first run gave $-0.05\pm0.09$ for the new visits and an exclusion at 12 sigma. Its errors ignored slow changes during a visit and were too small; the numbers here use the scatter. Its map went up to 10\,bar, which light cannot reach, and we cut it at 1\,bar. Three of its controls missed their marks: b alone showed methane at 2.2 sigma (mark 2), invented data without gas scattered 1.13 times as much as the errors (mark 1.10), and old and new visits disagreed, which is the subject of this paper. \textbf{Fit~2} was repaired twice after its results had been seen. It first used predicted transit times, which are 1 to 5 minutes late for e; then it got its own times, and then a term for flares and wider gaps around other planets. In all three states the 6 per cent air is excluded at 3.9 sigma or more by its own errors. \textbf{Fit~3} was run a second time after the times of planets d and h in one visit had been corrected; the methane numbers did not change. The first run is kept. While it was being checked, a folder of downloaded files was deleted by accident and loaded again. All three programs, and the critical check, were made within this project and not by outside specialists.
+
+\textbf{Choices.} We computed 191 kinds of air with fit~1 and found none that is preferred (best 1.2 sigma, chance 0.58 among so many). Fit~3 was run for five kinds of air in eight versions; the map and the other rows of Table~\ref{tab:air} use six of these. All are in the files. The hint was tested with the two cases the rule had named, clear air and a cloud top at 10\,mbar.
+
+\section{Conclusion}
+The hint of methane in the first four Webb transits of TRAPPIST-1 e does not return in the next fifteen. Its authors had said that more data would tell whether it came from the planet, the star or the instrument, and more data point away from the planet. Together the 19 transits exclude clear nitrogen air of about 250\,K with a per cent or more of methane at a third of a bar or more. They leave open whether the planet has air. The next steps are the programme team's own analysis, and a way to clean the star better than b does.
+
+{\small\textbf{Files.} The strengths of every visit in all fits, the spectra, the map, the programs, both rules with their hashes (SHA-256, beginning 380f823b52fb3519 and 87d6848182fe92ef), the logs, and a script that checks the numbers of this text against the files are deposited with this paper.}
+
+\section*{Acknowledgements}
+{\small We thank N.~Espinoza, N.~Allen, N.~Lewis, E.~Agol and their teams, whose programmes gave these observations to everyone, 15 of the 19 on the day they were taken or soon after. This work is based on observations made with the NASA/ESA/CSA James Webb Space Telescope. The data were obtained from the Mikulski Archive for Space Telescopes at the Space Telescope Science Institute, which is operated by the Association of Universities for Research in Astronomy, Inc., under NASA contract NAS 5-03127 for JWST. These observations are associated with programmes 1331, 6456, 9256 and 12492; those of the first three are collected at \href{https://doi.org/10.17909/rxgd-dk83}{doi:10.17909/rxgd-dk83}, and the first pairs of 6456 at \href{https://doi.org/10.17909/6p0w-fa37}{doi:10.17909/6p0w-fa37}. We used line lists from HITRAN, the transit forecast of \citet{Agol2024}, and the public files of \citet{Waqas2026} and \citet{Jimenez2026}. The programs use NumPy, SciPy, Astropy and Matplotlib.
+
+The work was done with the help of Claude (Anthropic), an AI system, which carried out the search, wrote the programs, and made the figures and the draft of the text, under the author's direction. The author is responsible for the content.\par}
+
+\begin{multicols}{2}\begin{thebibliography}{}\footnotesize\raggedright\setlength{\itemsep}{0pt}
+\bibitem[Agol et~al.(2021)]{Agol2021} Agol, E., Dorn, C., Grimm, S. L., et~al. 2021, PSJ, 2, 1
+\bibitem[Agol et~al.(2024)]{Agol2024} Agol, E., Allen, N. H., Benneke, B., et~al. 2024, arXiv:2409.11620
+\bibitem[Allen et~al.(2025)]{Allen2025} Allen, N. H., Espinoza, N., Boehm, V. A., et~al. 2025, arXiv:2512.07695
+\bibitem[Amaro et~al.(2026)]{Amaro2026} Amaro, R. C., Lin, C.-L., Apai, D., et~al. 2026, arXiv:2612.17311
+\bibitem[Dannenberg(2026)]{Dannenberg2026} Dannenberg, R. 2026, Zenodo, doi:10.5281/zenodo.24729920
+\bibitem[Espinoza et~al.(2025)]{Espinoza2025} Espinoza, N., Allen, N. H., Glidden, A., et~al. 2025, ApJL, 990, L52 (arXiv:2509.05414)
+\bibitem[Gillon et~al.(2017)]{Gillon2017} Gillon, M., Triaud, A. H. M. J., Demory, B.-O., et~al. 2017, Nature, 542, 456
+\bibitem[Gillon et~al.(2025)]{Gillon2025} Gillon, M., Ducrot, E., Bell, T. J., et~al. 2025, arXiv:2509.02128
+\bibitem[Glidden et~al.(2025)]{Glidden2025} Glidden, A., Ranjan, S., Seager, S., et~al. 2025, ApJL, 990, L53 (arXiv:2509.05407)
+\bibitem[Gordon et~al.(2022)]{Gordon2022} Gordon, I. E., Rothman, L. S., Hargreaves, R. J., et~al. 2022, JQSRT, 277, 107949
+\bibitem[Greene et~al.(2023)]{Greene2023} Greene, T. P., Bell, T. J., Ducrot, E., et~al. 2023, Nature, 618, 39
+\bibitem[Jim\'enez Alba(2026)]{Jimenez2026} Jim\'enez Alba, D. 2026, Zenodo, doi:10.5281/zenodo.25069868
+\bibitem[Peacock et~al.(2026)]{Peacock2026} Peacock, S., Rustamkulov, Z., Moran, S. E., et~al. 2026, arXiv:2612.29605
+\bibitem[Rathcke \& Buchhave(2026)]{Rathcke2026} Rathcke, A. D., \& Buchhave, L. A. 2026, arXiv:2609.37722
+\bibitem[Waqas \& Hidayat(2026)]{Waqas2026} Waqas, M., \& Hidayat, T. 2026, Zenodo, doi:10.5281/zenodo.24491465 (code and spectra; paper submitted to AJ)
+\end{thebibliography}\end{multicols}
+\end{document}

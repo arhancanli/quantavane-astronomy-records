@@ -1,0 +1,9 @@
+spectrum,air,channels,strength,error,chi2_per_dof
+e_uncorrected,"6% CH4, clear, 1.5 bar",35,-0.119,0.102,0.94
+e_uncorrected,"1% CO2, clear, 1 bar",35,0.114,0.148,0.96
+e_bcorr_diff,"6% CH4, clear, 1.5 bar",35,-0.194,0.141,0.75
+e_bcorr_diff,"1% CO2, clear, 1 bar",35,0.235,0.206,0.77
+e_bcorr_ratio,"6% CH4, clear, 1.5 bar",35,-0.222,0.118,0.69
+e_bcorr_ratio,"1% CO2, clear, 1 bar",35,0.183,0.171,0.76
+b_combined,"6% CH4, clear, 1.5 bar",35,0.063,0.075,0.98
+b_combined,"1% CO2, clear, 1 bar",35,-0.035,0.112,1.00

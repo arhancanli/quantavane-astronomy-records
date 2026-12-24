@@ -1,0 +1,4 @@
+C1 CO2 1%, 1 bar put in 1.00, comes back 0.961 (error 0.12) others move [ 0. -0.]
+C1 CH4 6%, 1.5 bar put in 1.00, comes back 0.954 (error 0.09) others move [ 0.   -0.01]
+C2 bare, star refitted: z mean [ 0.04  0.04 -0.07] width [0.98 1.13 0.98] for CO2 CH4 H2O
+RESULT controls 60

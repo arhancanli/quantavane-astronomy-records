@@ -1,0 +1,27 @@
+shift against forecast, s: e [0, -6, 12, -12, -108, -120, -60, -120, -138, -168, -138, -162, -120, -120, -168, -192, -186, -294, -198] b [None, None, None, None, 0, 0, 0, 6, 0, 0, 6, -6, -6, 6, 6, 6, 0, 18, 0]
+e 19 b 15
+pairs e-b          CO2 0.01 1 bar       A +0.61 +- 0.35  excluded at 1.1, seen at 1.8, scatter/error 2.17, visits 15
+pairs e-b          CO2 0.0004 1 bar     A +0.68 +- 0.36  excluded at 0.9, seen at 1.9, scatter/error 1.66, visits 15
+pairs e-b          CO2 1 1 bar          A +0.82 +- 0.52  excluded at 0.3, seen at 1.6, scatter/error 2.80, visits 15
+pairs e-b          CO2 0.01 0.1 bar     A +0.74 +- 0.38  excluded at 0.7, seen at 1.9, scatter/error 1.58, visits 15
+pairs e-b          CH4 0.06 1.5 bar     A -0.62 +- 0.41  excluded at 3.9, seen at -1.5, scatter/error 3.65, visits 15
+pairs e-b          CH4 0.06 0.01 bar    A -1.10 +- 0.68  excluded at 3.1, seen at -1.6, scatter/error 3.08, visits 15
+pairs e-b          CH4 0.001 1 bar      A -0.87 +- 0.57  excluded at 3.3, seen at -1.5, scatter/error 3.43, visits 15
+pairs e-b          H2O 0.001 1 bar      A +1.02 +- 0.85  excluded at -0.0, seen at 1.2, scatter/error 3.86, visits 15
+e minus mean b     CO2 0.01 1 bar       A +0.38 +- 0.30  excluded at 2.1, seen at 1.3, scatter/error 2.44, visits 19
+e minus mean b     CO2 0.0004 1 bar     A +0.42 +- 0.31  excluded at 1.9, seen at 1.3, scatter/error 1.93, visits 19
+e minus mean b     CO2 1 1 bar          A +0.52 +- 0.44  excluded at 1.1, seen at 1.2, scatter/error 3.14, visits 19
+e minus mean b     CO2 0.01 0.1 bar     A +0.44 +- 0.34  excluded at 1.6, seen at 1.3, scatter/error 1.88, visits 19
+e minus mean b     CH4 0.06 1.5 bar     A -0.40 +- 0.35  excluded at 4.0, seen at -1.1, scatter/error 3.99, visits 19
+e minus mean b     CH4 0.06 0.01 bar    A -0.66 +- 0.58  excluded at 2.9, seen at -1.1, scatter/error 3.50, visits 19
+e minus mean b     CH4 0.001 1 bar      A -0.54 +- 0.48  excluded at 3.2, seen at -1.1, scatter/error 3.82, visits 19
+e minus mean b     H2O 0.001 1 bar      A +0.74 +- 0.69  excluded at 0.4, seen at 1.1, scatter/error 4.03, visits 19
+b alone (control)  CO2 0.01 1 bar       A -0.00 +- 0.08  excluded at 12.5, seen at -0.0, scatter/error 0.94, visits 15
+b alone (control)  CO2 0.0004 1 bar     A -0.00 +- 0.11  excluded at 9.1, seen at -0.0, scatter/error 0.91, visits 15
+b alone (control)  CO2 1 1 bar          A -0.00 +- 0.09  excluded at 11.1, seen at -0.0, scatter/error 0.97, visits 15
+b alone (control)  CO2 0.01 0.1 bar     A +0.00 +- 0.12  excluded at 8.0, seen at 0.0, scatter/error 0.92, visits 15
+b alone (control)  CH4 0.06 1.5 bar     A +0.00 +- 0.06  excluded at 17.7, seen at 0.0, scatter/error 1.03, visits 15
+b alone (control)  CH4 0.06 0.01 bar    A +0.01 +- 0.12  excluded at 8.3, seen at 0.0, scatter/error 1.08, visits 15
+b alone (control)  CH4 0.001 1 bar      A +0.00 +- 0.09  excluded at 11.7, seen at 0.0, scatter/error 1.06, visits 15
+b alone (control)  H2O 0.001 1 bar      A -0.01 +- 0.10  excluded at 9.8, seen at -0.0, scatter/error 0.90, visits 15
+RESULT second program 24

@@ -1,0 +1,65 @@
+air,fit,group,visits,strength,error,excluded_sigma,seen_sigma
+"6% CH4, clear, 1.5 bar",fit 3 (main),4 visits of 2023,4,0.43886,0.16183,2.05,1.37
+"6% CH4, clear, 1.5 bar",fit 3 (main),15 visits since,15,-0.14297,0.13658,4.93,-0.97
+"6% CH4, clear, 1.5 bar",fit 3 (main),all 19,19,-0.00640,0.12588,5.16,-0.05
+"6% CH4, clear, 1.5 bar",fit 3 (main),all 19 minus mean of b,19,-0.06651,0.14231,4.99,-0.45
+"6% CH4, clear, 1.5 bar",fit 3 (main),15 pairs e minus b,15,-0.20836,0.14517,4.92,-1.30
+"6% CH4, clear, 1.5 bar",fit 3 (main),b alone,15,0.05790,0.08684,5.52,0.63
+"6% CH4, clear, 1.5 bar","fit 3, plain mean",4 visits of 2023,4,0.44075,0.18802,1.89,1.64
+"6% CH4, clear, 1.5 bar","fit 3, plain mean",15 visits since,15,-0.15930,0.14357,4.85,-1.07
+"6% CH4, clear, 1.5 bar","fit 3, plain mean","15 since, without 6456-001",14,-0.11089,0.14519,4.63,-0.74
+"6% CH4, clear, 1.5 bar","fit 3, plain mean",all 19,19,-0.03297,0.13123,5.12,-0.25
+"6% CH4, clear, 1.5 bar","fit 3, plain mean","all, without 6456-001",18,0.01170,0.13045,4.95,0.09
+"6% CH4, clear, 1.5 bar","fit 3, plain mean",pairs e minus b,15,-0.22578,0.14562,4.95,-1.46
+"6% CH4, clear, 1.5 bar","fit 3, plain mean",b alone,15,0.06648,0.08843,5.46,0.73
+"6% CH4, clear, 1.5 bar","fit 1, plain mean",4 visits of 2023,4,0.54685,0.20474,1.58,1.78
+"6% CH4, clear, 1.5 bar","fit 1, plain mean",15 visits since,15,0.02504,0.17636,3.96,0.14
+"6% CH4, clear, 1.5 bar","fit 1, plain mean","15 since, without 6456-001",14,-0.08275,0.14993,4.50,-0.54
+"6% CH4, clear, 1.5 bar","fit 1, plain mean",all 19,19,0.13490,0.15193,4.25,0.87
+"6% CH4, clear, 1.5 bar","fit 1, plain mean","all, without 6456-001",18,0.05716,0.13800,4.68,0.41
+"6% CH4, clear, 1.5 bar","fit 1, plain mean",pairs e minus b,15,-0.16201,0.17113,4.45,-0.92
+"6% CH4, clear, 1.5 bar","fit 1, plain mean",b alone,15,0.18705,0.11877,4.47,1.48
+"6% CH4, clear, 1.5 bar","fit 2, plain mean",4 visits of 2023,4,0.48760,0.17940,1.85,1.79
+"6% CH4, clear, 1.5 bar","fit 2, plain mean",15 visits since,14,-0.41813,0.19798,4.48,-1.92
+"6% CH4, clear, 1.5 bar","fit 2, plain mean","15 since, without 6456-001",13,-0.30890,0.17835,4.44,-1.60
+"6% CH4, clear, 1.5 bar","fit 2, plain mean",all 19,18,-0.21686,0.18143,4.63,-1.15
+"6% CH4, clear, 1.5 bar","fit 2, plain mean","all, without 6456-001",17,-0.12149,0.16370,4.62,-0.72
+"6% CH4, clear, 1.5 bar","fit 2, plain mean",pairs e minus b,14,-0.50610,0.24568,4.13,-1.88
+"6% CH4, clear, 1.5 bar","fit 2, plain mean",b alone,15,0.07026,0.10231,5.12,0.67
+"6% CH4, clear, 1.5 bar","table of deposit 25069868, plain mean",4 visits of 2023,4,0.93165,0.33366,0.19,1.82
+"6% CH4, clear, 1.5 bar","table of deposit 25069868, plain mean",15 visits since,15,0.43920,0.30111,1.73,1.38
+"6% CH4, clear, 1.5 bar","table of deposit 25069868, plain mean","15 since, without 6456-001",14,0.21276,0.21320,3.00,0.96
+"6% CH4, clear, 1.5 bar","table of deposit 25069868, plain mean",all 19,19,0.54287,0.24863,1.74,2.03
+"6% CH4, clear, 1.5 bar","table of deposit 25069868, plain mean","all, without 6456-001",18,0.37252,0.19145,2.85,1.82
+"1% CO2, clear, 1 bar",fit 3 (main),4 visits of 2023,4,-0.43147,0.26107,2.51,-1.06
+"1% CO2, clear, 1 bar",fit 3 (main),15 visits since,15,0.27061,0.12222,4.14,1.86
+"1% CO2, clear, 1 bar",fit 3 (main),all 19,19,0.07675,0.12486,4.95,0.59
+"1% CO2, clear, 1 bar",fit 3 (main),all 19 minus mean of b,19,0.04489,0.14674,4.61,0.30
+"1% CO2, clear, 1 bar",fit 3 (main),15 pairs e minus b,15,0.22541,0.14316,3.91,1.41
+"1% CO2, clear, 1 bar",fit 3 (main),b alone,15,0.04514,0.09441,5.36,0.46
+"1% CO2, clear, 1 bar","fit 3, plain mean",4 visits of 2023,4,-0.44763,0.27125,2.49,-1.29
+"1% CO2, clear, 1 bar","fit 3, plain mean",15 visits since,15,0.25618,0.09687,4.73,2.34
+"1% CO2, clear, 1 bar","fit 3, plain mean","15 since, without 6456-001",14,0.22096,0.09693,4.74,2.05
+"1% CO2, clear, 1 bar","fit 3, plain mean",all 19,19,0.10801,0.11365,5.11,0.93
+"1% CO2, clear, 1 bar","fit 3, plain mean","all, without 6456-001",18,0.07238,0.11410,5.13,0.62
+"1% CO2, clear, 1 bar","fit 3, plain mean",pairs e minus b,15,0.27567,0.11916,4.19,2.09
+"1% CO2, clear, 1 bar","fit 3, plain mean",b alone,15,-0.01949,0.10045,5.37,-0.19
+"1% CO2, clear, 1 bar","fit 1, plain mean",4 visits of 2023,4,-0.49767,0.32552,2.34,-1.22
+"1% CO2, clear, 1 bar","fit 1, plain mean",15 visits since,15,0.11411,0.12509,4.55,0.88
+"1% CO2, clear, 1 bar","fit 1, plain mean","15 since, without 6456-001",14,0.18128,0.11334,4.50,1.50
+"1% CO2, clear, 1 bar","fit 1, plain mean",all 19,19,-0.01469,0.12954,5.11,-0.11
+"1% CO2, clear, 1 bar","fit 1, plain mean","all, without 6456-001",18,0.03040,0.12839,4.94,0.23
+"1% CO2, clear, 1 bar","fit 1, plain mean",pairs e minus b,15,0.19257,0.14718,3.94,1.25
+"1% CO2, clear, 1 bar","fit 1, plain mean",b alone,15,-0.07847,0.11375,5.22,-0.67
+"1% CO2, clear, 1 bar","fit 2, plain mean",4 visits of 2023,4,-0.33579,0.31435,2.26,-0.91
+"1% CO2, clear, 1 bar","fit 2, plain mean",15 visits since,14,0.60980,0.17723,1.99,2.85
+"1% CO2, clear, 1 bar","fit 2, plain mean","15 since, without 6456-001",13,0.51466,0.16152,2.54,2.66
+"1% CO2, clear, 1 bar","fit 2, plain mean",all 19,18,0.39967,0.17790,2.91,2.07
+"1% CO2, clear, 1 bar","fit 2, plain mean","all, without 6456-001",17,0.31456,0.16570,3.36,1.78
+"1% CO2, clear, 1 bar","fit 2, plain mean",pairs e minus b,14,0.57482,0.22299,1.76,2.27
+"1% CO2, clear, 1 bar","fit 2, plain mean",b alone,15,0.06191,0.11197,4.94,0.54
+"1% CO2, clear, 1 bar","table of deposit 25069868, plain mean",4 visits of 2023,4,-0.64986,0.60130,1.80,-0.92
+"1% CO2, clear, 1 bar","table of deposit 25069868, plain mean",15 visits since,15,-0.27882,0.21782,4.10,-1.22
+"1% CO2, clear, 1 bar","table of deposit 25069868, plain mean","15 since, without 6456-001",14,-0.16228,0.19767,4.04,-0.80
+"1% CO2, clear, 1 bar","table of deposit 25069868, plain mean",all 19,19,-0.35693,0.20758,4.62,-1.63
+"1% CO2, clear, 1 bar","table of deposit 25069868, plain mean","all, without 6456-001",18,-0.27063,0.19959,4.49,-1.30

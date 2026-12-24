@@ -1,0 +1,13 @@
+check2/../code/rocky_lc.py:64: RuntimeWarning: Mean of empty slice
+  d=V[i]; co=NN@(Q@(g-M@x[ix])); r=g-M@x[ix]-Nu@co; nb0=4; base[i]=base[i]*(1+Nu[:,:3]@co[:3]); q=d['good']; s=1.4826*np.median(np.abs(r[q]-np.median(r[q]))); q=q&(np.abs(r)<4.5*s); s=np.std(r[q]); rr=np.where(q,r,np.nan); m=len(r)//20; b20=np.nanmean(rr[:m*20].reshape(m,20),1); be=max(1.,np.nanstd(b20)/(s/np.sqrt(20))); BE[c,i]=be; SG[c,i]=s; W8[i]=np.where(q,1.,0.)/(s*be)**2
+realisation 0 values 101 21 s
+realisation 1 values 101 18 s
+realisation 2 values 101 17 s
+realisation 3 values 102 25 s
+realisation 4 values 101 22 s
+realisation 5 values 101 19 s
+realisation 6 values 101 23 s
+realisation 7 values 101 22 s
+realisation 8 values 101 19 s
+realisation 9 values 102 21 s
+RESULT simulation 10
