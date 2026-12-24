@@ -1,0 +1,15 @@
+samples (400, 131) Planck delay of the samples: 5/50/95 per cent 0.78 0.97 1.51 s
+B distance free 1.99, at Planck 0.45; largest single likelihood ratio (A averaged) 6655.6; error of the mean over samples: 0.37 / 0.02
+  first echo 0.60-0.90 s: mean likelihood ratio 0.52, share of the prior 0.35 (at the Planck length 0.38)
+  first echo 0.90-1.10 s: mean likelihood ratio 0.42, share of the prior 0.28 (at the Planck length 0.33)
+  first echo 1.10-1.20 s: mean likelihood ratio 0.41, share of the prior 0.10 (at the Planck length 0.14)
+  first echo 1.20-1.25 s: mean likelihood ratio 14.61, share of the prior 0.04 (at the Planck length 0.03)
+  first echo 1.25-1.30 s: mean likelihood ratio 23.57, share of the prior 0.03 (at the Planck length 0.03)
+  first echo 1.30-1.40 s: mean likelihood ratio 4.31, share of the prior 0.06 (at the Planck length 0.03)
+  first echo 1.40-1.80 s: mean likelihood ratio 0.33, share of the prior 0.08 (at the Planck length 0.04)
+weighted to mass 259+-17 and spin 0.72+-0.065 (NRSur7dq4 of the discovery paper), effective samples 92: B distance free 7.14, at Planck 0.55
+  spin 0.40-0.55 (116): B free 0.47, Planck 0.42
+  spin 0.55-0.65 (79): B free 5.52, Planck 0.31
+  spin 0.65-0.75 (119): B free 2.21, Planck 0.52
+  spin 0.75-0.98 (60): B free 0.45, Planck 0.46
+mass_2>=50 (371): B free 2.10, Planck 0.44

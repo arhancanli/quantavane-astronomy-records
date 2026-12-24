@@ -1,0 +1,32 @@
+GW190521           C01:IMRPhenomXPHM                  f_ref 10 detectors H1+L1+V1 | matched loudness of the samples 14.5 (best 15.2), expected 14.1, file 14.3 | spin 0.58 mass 227
+RESULT fit done 1
+GW231123_135430    C00:IMRPhenomXPHM-SpinTaylor       f_ref 10 detectors H1+L1 | matched loudness of the samples 20.8 (best 21.1), expected 21.2, file 20.5 | spin 0.70 mass 269
+RESULT fit done 1
+GW231028_153006    C00:IMRPhenomXPHM-SpinTaylor       f_ref 17 detectors H1+L1 | matched loudness of the samples 21.3 (best 21.5), expected 21.8, file 20.9 | spin 0.85 mass 246
+RESULT fit done 1
+GW230922_040658    C00:IMRPhenomXPHM-SpinTaylor       f_ref 14 detectors H1+L1 | matched loudness of the samples 11.4 (best 11.8), expected 11.6, file 11.4 | spin 0.80 mass 237
+RESULT fit done 1
+GW230601_224134    C00:IMRPhenomXPHM-SpinTaylor       f_ref 20.93 detectors H1+L1 | matched loudness of the samples 12.4 (best 12.7), expected 12.3, file 12.3 | spin 0.66 mass 164
+RESULT fit done 1
+GW231001_140220    C00:IMRPhenomXPHM-SpinTaylor       f_ref 14 detectors H1+L1 | matched loudness of the samples 9.8 (best 10.4), expected 9.9, file 9.6 | spin 0.64 mass 190
+RESULT fit done 1
+GW251031_185915    C00:IMRPhenomXPHM-SpinTaylor:Bilby f_ref 18 detectors H1+L1 | matched loudness of the samples 13.2 (best 13.5), expected 12.7, file 12.2 | spin 0.61 mass 148
+RESULT fit done 1
+GW251013_024414    C00:IMRPhenomXPHM-SpinTaylor:Bilby f_ref 17 detectors H1+L1 | matched loudness of the samples 11.1 (best 11.5), expected 10.9, file 10.4 | spin 0.69 mass 161
+RESULT fit done 1
+GW250912_064008    C00:IMRPhenomXPHM-SpinTaylor:Bilby f_ref 20 detectors L1+V1 | matched loudness of the samples 11.5 (best 11.8), expected 11.1, file 11.0 | spin 0.83 mass 171
+RESULT fit done 1
+GW230814_061920    C00:IMRPhenomXPHM-SpinTaylor       f_ref 21.48 detectors H1+L1 | matched loudness of the samples 10.0 (best 10.5), expected 9.4, file 9.4 | spin 0.68 mass 175
+RESULT fit done 1
+GW231005_021030    C00:IMRPhenomXPHM-SpinTaylor       f_ref 10 detectors H1+L1 | matched loudness of the samples 9.4 (best 9.9), expected 9.5, file 9.4 | spin 0.72 mass 246
+RESULT fit done 1
+GW241125_010116    C00:IMRPhenomXPHM-SpinTaylor       f_ref 18 detectors H1+L1 | matched loudness of the samples 10.2 (best 10.7), expected 10.1, file 9.8 | spin 0.73 mass 175
+RESULT fit done 1
+GW251021_032215    C00:IMRPhenomXPHM-SpinTaylor:Bilby f_ref 17 detectors H1+L1 | matched loudness of the samples 10.1 (best 10.5), expected 10.1, file 9.9 | spin 0.72 mass 193
+RESULT fit done 1
+GW250629_121304    C00:IMRPhenomXPHM-SpinTaylor:Bilby f_ref 12 detectors H1+L1 | matched loudness of the samples 10.0 (best 10.3), expected 9.5, file 9.4 | spin 0.65 mass 200
+RESULT fit done 1
+GW250629_055036    C00:IMRPhenomXPHM-SpinTaylor:Bilby f_ref 11 detectors H1+L1 | matched loudness of the samples 9.3 (best 9.6), expected 9.0, file 8.8 | spin 0.69 mass 234
+RESULT fit done 1
+GW231029_111508    C00:IMRPhenomXPHM-SpinTaylor       f_ref 20 detectors L1 | matched loudness of the samples 11.4 (best 11.8), expected 11.2, file 11.2 | spin 0.71 mass 152
+RESULT fit done 1

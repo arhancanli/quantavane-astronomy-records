@@ -1,0 +1,6 @@
+unit of the code, all samples
+GW190521, sign +1, f_low 20, 1200 samples of C01:IMRPhenomXPHM: distance free: Bayes factor 2.63, A 0.97 (0.23-1.46), first echo at 1.278 s (0.790-1.323), log10 Lambda 10.1 (-6.2-12.7) | Planck length: Bayes factor 0.46, A 0.43 (0.02-1.12) | loudness of a full first echo 3.2, both 3.9
+RESULT open done 1
+unit of the code, masses 50 to 200 as in Echoes.ini
+GW190521, sign +1, f_low 20, 1108 samples of C01:IMRPhenomXPHM: distance free: Bayes factor 2.80, A 0.97 (0.24-1.46), first echo at 1.278 s (0.807-1.323), log10 Lambda 10.2 (-5.7-12.7) | Planck length: Bayes factor 0.46, A 0.43 (0.02-1.10) | loudness of a full first echo 3.2, both 4.0
+RESULT open done 1

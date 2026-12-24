@@ -1,0 +1,13 @@
+T of the data with 400 samples -8.20; with 40 random ones -8.59 (90%: -9.93 to -7.27); 95% limits for these: 0.31, 0.47, 0.54; chance of noise 0.997, 0.972, 0.873
+95% limit without one event: from (0.46, 'GW230814') to (0.67, 'GW231123')
+reference size 0.45: 90% limit 0.38, 95% limit 0.42, chance of noise 0.993
+reference size 0.60: 90% limit 0.33, 95% limit 0.34, chance of noise 0.990
+reference size 1.07: 90% limit 0.57, 95% limit 0.62, chance of noise 0.713
+reference size 1.40: 90% limit 0.67, 95% limit 0.73, chance of noise 0.280
+GW190521 alone: size [0.17, 0.93, 1.48] | the 15 others: [0.0, 0.12, 0.37] | together: [0.0, 0.13, 0.4]
+odds for one common size against two free sizes (flat 0 to 2): 0.55 to 1
+GW190521 at the size the others allow (0.52) against its own best: ln ratio -0.87; at zero: -1.50
+Planck length held, 15 events: size [0.0, 0.1, 0.3] Bayes factor for an echo 0.11
+distance free: Bayes factor for a common echo 0.134
+15 single chances of noise: lowest 0.050, median 0.70, KS against flat 0.33
+RESULT side

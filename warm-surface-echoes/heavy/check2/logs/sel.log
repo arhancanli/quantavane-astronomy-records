@@ -1,0 +1,40 @@
+events with a listed mass 364 latest gps 1447450731.1
+GW190403_051519      HLV  Mf   102 Mtot   107 far 7.70e+00  snr  7.6 GWTC-2.1-con 
+GW190426_190642      HLV  Mf   173 Mtot   182 far 4.10e+00  snr  8.7 GWTC-2.1-con 
+GW190521             HLV  Mf   147 Mtot   153 far 1.30e-03  snr 14.3 GWTC-2.1-con USED
+GW190602_175927      HLV  Mf     0 Mtot   120 far 1.00e-03  snr 12.4 IAS-O3a      
+GW190711_030756      HL   Mf     0 Mtot   120 far 9.00e-02  snr  9.0 IAS-O3a      
+GW190814_192009      HLV  Mf     0 Mtot   130 far 1.50e+00  snr  8.0 IAS-O3a      
+GW190818_232544      HLV  Mf     0 Mtot   110 far 2.90e-01  snr  8.1 IAS-O3a      
+GW190909_114149      HL   Mf     0 Mtot   140 far 2.20e+00  snr  8.0 IAS-O3a      
+GW191109_010717      HLV  Mf   107 Mtot   112 far 1.80e-04  snr 17.3 GWTC-3-confi 
+GW200220_061928      HLV  Mf   141 Mtot   148 far 6.80e+00  snr  7.2 GWTC-3-confi 
+GW230601_224134      HL   Mf   102 Mtot   107 far 1.00e-05  snr 13.4 GWTC-4.1     USED
+GW230704_212616      HL   Mf   132 Mtot   139 far 5.10e-01  snr  8.7 GWTC-4.1     
+GW230708_230935      HL   Mf    99 Mtot   103 far 1.00e-03  snr 10.0 GWTC-4.1     
+GW230814_061920      HL   Mf   106 Mtot   111 far 5.90e-04  snr 11.2 GWTC-4.1     USED
+GW230819_171910      HL   Mf   102 Mtot   106 far 1.10e-02  snr  9.9 GWTC-4.1     
+GW230922_040658      HL   Mf   119 Mtot   125 far 1.00e-05  snr 12.5 GWTC-4.1     USED
+GW231001_140220      HL   Mf   111 Mtot   116 far 1.50e-05  snr 11.5 GWTC-4.1     USED
+GW231004_232346      HL   Mf    96 Mtot    99 far 1.60e-01  snr  8.9 GWTC-4.1     
+GW231005_021030      HL   Mf   127 Mtot   133 far 1.00e-02  snr 10.4 GWTC-4.1     USED
+GW231028_153006      HL   Mf   144 Mtot   153 far 1.00e-05  snr 22.4 GWTC-4.1     USED
+GW231029_111508      L    Mf   101 Mtot   106 far 5.10e-05  snr 10.8 GWTC-4.1     USED
+GW231102_071736      HL   Mf    98 Mtot   102 far 1.00e-05  snr 15.6 GWTC-4.1     
+GW231123_135430      HL   Mf   222 Mtot   236 far 1.00e-05  snr 21.8 GWTC-4.1     USED
+GW240519_012815      LV   Mf   100 Mtot   104 far 1.40e-02  snr 10.6 GWTC-5.0     
+GW240618_071627      HL   Mf   101 Mtot   105 far 1.60e-01  snr  8.7 GWTC-5.0     
+GW240824_205609      HLV  Mf   103 Mtot   107 far 2.50e-01  snr  9.0 GWTC-5.0     
+GW241116_151753      HLV  Mf    95 Mtot    99 far 4.40e-03  snr 10.5 GWTC-5.0     
+GW241125_010116      HLV  Mf   101 Mtot   106 far 1.10e-05  snr 11.0 GWTC-5.0     USED
+GW241230_233618      HLV  Mf   112 Mtot   116 far 4.80e-01  snr 12.2 GWTC-5.0     
+GW250208_112702      HLV  Mf   124 Mtot   129 far 6.40e-01  snr  9.5 GWTC-6.0     
+GW250629_055036      HLV  Mf   113 Mtot   118 far 2.20e-03  snr 10.0 GWTC-6.0     USED
+GW250629_121304      HL   Mf   113 Mtot   118 far 7.90e-03  snr 10.8 GWTC-6.0     USED
+GW250711_032725      HLV  Mf   106 Mtot   110 far 2.30e-02  snr  9.4 GWTC-6.0     
+GW250912_064008      LV   Mf   115 Mtot   121 far 1.00e-05  snr 12.3 GWTC-6.0     USED
+GW250927_152448      HLV  Mf   111 Mtot   117 far 2.20e-01  snr 10.5 GWTC-6.0     
+GW251013_024414      HLV  Mf   100 Mtot   104 far 1.00e-03  snr 13.2 GWTC-6.0     USED
+GW251018_152547      HLV  Mf    97 Mtot   101 far 1.00e-05  snr 12.8 GWTC-6.0     
+GW251021_032215      HL   Mf   106 Mtot   111 far 1.20e-05  snr 10.9 GWTC-6.0     USED
+GW251031_185915      HLV  Mf   104 Mtot   108 far 2.50e-04  snr 13.5 GWTC-6.0     USED

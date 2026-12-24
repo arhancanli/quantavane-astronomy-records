@@ -1,5 +1,5 @@
 """Compares the note with the files. Plain Python, no other package needed. usage: python check_paper.py
-1. six limits are computed again from the 4000 artificial catalogues in data/catalogues.csv
+1. six limits are computed again from the 4000 artificial catalogues in data/catalogues.csv, and the limits of the heavy mergers from heavy/data/heavy_catalogues.csv
 2. data/limits.csv must agree with data/result.json at every distance
 3. tex/numbers.tex and tex/tab_lim.tex are made again and must be identical; every number macro of the text must exist and be used
 4. the checksums of the rules must hold
@@ -16,6 +16,13 @@ for x in csv.reader(open(P+'data/catalogues.csv')):
     if x[0]!='case': C[x[0]].append(x)
 for k,(f,i) in {a+'_'+b:(s,j) for a,j in (('planck',26),('time_free_15',97),('distance_free',98)) for b,s in (('plus','int+'),('minus','int-'))}.items():
     u=cls(C[k]); w=r[f]['limit'][i]; n+=1; abs(u-w)<=.003 or bad.append(f'{k}: again {u:.4f}, result.json {w:.4f}')
+def cls5(rows,q): # the same recipe at 95 per cent, for the heavy mergers
+    S=[(float(x[1]),float(x[2]),sorted(map(float,x[3:]))) for x in rows]; c=[bisect.bisect_right(s,S[0][1]+5e-4)/len(s) for _,_,s in S]; v=[1.]+[x/max(c[0],1e-9) for x in c[1:]]
+    for i in range(1,len(v)): v[i]=min(v[i],v[i-1])
+    i=next(i for i,x in enumerate(v) if x<=q); a,b=math.log(max(v[i-1],2e-4)),math.log(max(v[i],2e-4)); return S[i-1][0]+(S[i][0]-S[i-1][0])*(a-math.log(q))/(a-b)
+hv=[x for x in csv.reader(open(P+'heavy/data/heavy_catalogues.csv')) if x[0]=='heavy']; hr=json.loads(rd('heavy/data/result_claim.json'))['all later heavy mergers']
+for q,k in ((.1,'limit90'),(.05,'limit95')): n+=1; abs(cls5(hv,q)-hr[k])<=.004 or bad.append(f'heavy mergers {k}: again {cls5(hv,q):.4f}, result {hr[k]:.4f}')
+len(list(csv.DictReader(open(P+'heavy/data/heavy_mergers.csv'))))==hr['events']+1 or bad.append('heavy_mergers.csv has another length')
 L=list(csv.DictReader(open(P+'data/limits.csv'))); len(L)==len(r['depths']) or bad.append('limits.csv has another length')
 for i,l in enumerate(L):
     for a,f in (('inside_plus','int+'),('inside_minus','int-'),('outside_plus','ext+'),('flat','R')):

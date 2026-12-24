@@ -1,0 +1,23 @@
+program 2 int+, 15 events: no echo: 90% limit 0.38 (0.33-0.45), 95% limit 0.42 (0.37-0.48)
+   planted 0.05: median chance 0.5009, below 0.001: 0.00
+   planted 0.10: median chance 0.4654, below 0.001: 0.00
+   planted 0.15: median chance 0.4104, below 0.001: 0.00
+   planted 0.20: median chance 0.3370, below 0.001: 0.00
+   planted 0.27: median chance 0.1948, below 0.001: 0.01
+   planted 0.35: median chance 0.0536, below 0.001: 0.08
+   planted 0.45: median chance 0.0037, below 0.001: 0.36
+   planted 0.60: median chance 0.0000, below 0.001: 0.88
+   planted 0.80: median chance 0.0000, below 0.001: 1.00
+OPENED program 2 int+: chance of noise 0.9607 | 90% limit 0.296, 95% limit 0.342 | best common size 0.00 (printed unit; twice that in the unit of the claim) | peaks of 6 or more: ['GW231123_135430']
+program 2 int-, 15 events: no echo: 90% limit 0.36 (0.33-0.43), 95% limit 0.40 (0.36-0.47)
+   planted 0.05: median chance 0.4918, below 0.001: 0.00
+   planted 0.10: median chance 0.4471, below 0.001: 0.00
+   planted 0.15: median chance 0.3857, below 0.001: 0.00
+   planted 0.20: median chance 0.3156, below 0.001: 0.00
+   planted 0.27: median chance 0.1806, below 0.001: 0.01
+   planted 0.35: median chance 0.0519, below 0.001: 0.07
+   planted 0.45: median chance 0.0047, below 0.001: 0.35
+   planted 0.60: median chance 0.0000, below 0.001: 0.89
+   planted 0.80: median chance 0.0000, below 0.001: 1.00
+OPENED program 2 int-: chance of noise 0.9808 | 90% limit 0.271, 95% limit 0.298 | best common size 0.00 (printed unit; twice that in the unit of the claim) | peaks of 6 or more: ['GW231123_135430']
+RESULT program 2 open

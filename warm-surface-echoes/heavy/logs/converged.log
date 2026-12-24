@@ -1,0 +1,4 @@
+all 15: chance of noise 0.9510, limits 90 per cent 0.4786, 95 per cent 0.5236; noise alone, 95 per cent: 0.626 (0.565-0.695); as empty with an echo of 1.07: 0.0e+00
+two loudest: chance of noise 0.8579, limits 90 per cent 0.5507, 95 per cent 0.6082; noise alone, 95 per cent: 0.659 (0.609-0.744); as empty with an echo of 1.07: 0.0e+00
+other 13: chance of noise 0.8849, limits 90 per cent 0.6951, 95 per cent 0.7786; noise alone, 95 per cent: 0.885 (0.790-1.026); as empty with an echo of 1.07: 1.3e-04
+RESULT converged

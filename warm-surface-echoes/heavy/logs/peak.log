@@ -1,0 +1,5 @@
+plain-merger filter: peak 6.4
+echo filter, trace_p: largest 3.7 at 0.193 s after the merger; from 0.4 s on: 2.4 at 2.576 s; first echo expected between 1.02 and 2.02 s
+echo filter, trace_m: largest 5.8 at 0.055 s after the merger; from 0.4 s on: 2.5 at 0.409 s; first echo expected between 1.02 and 2.02 s
+plain copy filter: 6.4 at 0.030 s; above 5 only between 0.030 and 0.058 s; from 0.4 s on at most 2.8
+RESULT peak

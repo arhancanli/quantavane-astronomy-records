@@ -1,0 +1,33 @@
+all later heavy mergers: 15 events, loudness of a full first echo 10.5 | if there is no echo: 90% limit 0.59 (0.51-0.65), 95% limit 0.64 (0.57-0.70), chance of 95% limit below 1.07: 1.000, below 0.45: 0.012
+   planted 0.30: chance of noise median 0.3355, below 0.001 in 0.01 of cases; best common size 0.25 (0.00-0.48); limits cover 1.000 (90%), 1.000 (95%)
+   planted 0.45: chance of noise median 0.1174, below 0.001 in 0.08 of cases; best common size 0.43 (0.00-0.60); limits cover 1.000 (90%), 1.000 (95%)
+   planted 0.60: chance of noise median 0.0105, below 0.001 in 0.29 of cases; best common size 0.58 (0.38-0.73); limits cover 0.954 (90%), 0.990 (95%)
+   planted 0.80: chance of noise median 0.0000, below 0.001 in 0.77 of cases; best common size 0.80 (0.65-0.90); limits cover 0.912 (90%), 0.968 (95%)
+   planted 1.07: chance of noise median 0.0000, below 0.001 in 1.00 of cases; best common size 1.06 (0.95-1.18); limits cover 0.916 (90%), 0.962 (95%)
+   planted 1.40: chance of noise median 0.0000, below 0.001 in 1.00 of cases; best common size 1.38 (1.28-1.50); limits cover 0.914 (90%), 0.958 (95%)
+   planted 2.00: chance of noise median 0.0000, below 0.001 in 1.00 of cases; best common size 1.98 (1.88-2.00); limits cover 0.904 (90%), 0.952 (95%)
+GW231123 and GW231028: 2 events, loudness of a full first echo 6.8 | if there is no echo: 90% limit 0.62 (0.56-0.69), 95% limit 0.67 (0.62-0.75), chance of 95% limit below 1.07: 1.000, below 0.45: 0.000
+   planted 0.30: chance of noise median 0.3492, below 0.001 in 0.01 of cases; best common size 0.25 (0.00-0.50); limits cover 1.000 (90%), 1.000 (95%)
+   planted 0.45: chance of noise median 0.1207, below 0.001 in 0.10 of cases; best common size 0.43 (0.00-0.62); limits cover 1.000 (90%), 1.000 (95%)
+   planted 0.60: chance of noise median 0.0136, below 0.001 in 0.35 of cases; best common size 0.60 (0.33-0.78); limits cover 0.978 (90%), 1.000 (95%)
+   planted 0.80: chance of noise median 0.0000, below 0.001 in 0.77 of cases; best common size 0.80 (0.60-0.95); limits cover 0.902 (90%), 0.968 (95%)
+   planted 1.07: chance of noise median 0.0000, below 0.001 in 0.98 of cases; best common size 1.07 (0.93-1.23); limits cover 0.908 (90%), 0.956 (95%)
+   planted 1.40: chance of noise median 0.0000, below 0.001 in 1.00 of cases; best common size 1.40 (1.25-1.58); limits cover 0.900 (90%), 0.958 (95%)
+   planted 2.00: chance of noise median 0.0000, below 0.001 in 1.00 of cases; best common size 1.98 (1.80-2.00); limits cover 0.890 (90%), 0.958 (95%)
+without these two: 13 events, loudness of a full first echo 8.1 | if there is no echo: 90% limit 0.83 (0.70-0.95), 95% limit 0.89 (0.78-1.04), chance of 95% limit below 1.07: 0.868, below 0.45: 0.002
+   planted 0.30: chance of noise median 0.4434, below 0.001 in 0.00 of cases; best common size 0.18 (0.00-0.65); limits cover 1.000 (90%), 1.000 (95%)
+   planted 0.45: chance of noise median 0.3543, below 0.001 in 0.00 of cases; best common size 0.35 (0.00-0.70); limits cover 1.000 (90%), 1.000 (95%)
+   planted 0.60: chance of noise median 0.2172, below 0.001 in 0.00 of cases; best common size 0.55 (0.00-0.80); limits cover 1.000 (90%), 1.000 (95%)
+   planted 0.80: chance of noise median 0.0712, below 0.001 in 0.02 of cases; best common size 0.75 (0.40-0.95); limits cover 0.974 (90%), 0.986 (95%)
+   planted 1.07: chance of noise median 0.0018, below 0.001 in 0.36 of cases; best common size 1.05 (0.85-1.18); limits cover 0.922 (90%), 0.970 (95%)
+   planted 1.40: chance of noise median 0.0000, below 0.001 in 0.94 of cases; best common size 1.38 (1.23-1.50); limits cover 0.904 (90%), 0.952 (95%)
+   planted 2.00: chance of noise median 0.0000, below 0.001 in 1.00 of cases; best common size 1.98 (1.83-2.00); limits cover 0.906 (90%), 0.952 (95%)
+C4 GW190521-like, true size 0.00: Bayes factor above 7.5 in 0.025 of 160; fitted size among these: too few; among all: 0.51
+C4 GW190521-like, true size 0.30: Bayes factor above 7.5 in 0.025 of 160; fitted size among these: too few; among all: 0.52
+C4 GW190521-like, true size 0.45: Bayes factor above 7.5 in 0.031 of 160; fitted size among these: 1.22 (1.12-1.92); among all: 0.55
+C4 GW190521-like, true size 0.60: Bayes factor above 7.5 in 0.044 of 160; fitted size among these: 1.22 (1.08-1.91); among all: 0.58
+C4 GW190521-like, true size 0.80: Bayes factor above 7.5 in 0.113 of 160; fitted size among these: 1.22 (1.13-1.36); among all: 0.65
+C4 GW190521-like, true size 1.07: Bayes factor above 7.5 in 0.356 of 160; fitted size among these: 1.27 (1.15-1.49); among all: 0.97
+C4 GW190521-like, true size 1.40: Bayes factor above 7.5 in 0.662 of 160; fitted size among these: 1.48 (1.31-1.64); among all: 1.37
+C4 GW190521-like, true size 2.00: Bayes factor above 7.5 in 0.906 of 160; fitted size among these: 1.80 (1.60-1.87); among all: 1.77
+RESULT power

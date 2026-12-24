@@ -1,0 +1,22 @@
+event windows with a peak of 6 or more: []
+all later heavy mergers {'events': 15, 'chance': 0.951, 'limit90': 0.4696, 'limit95': 0.5178, 'best': 0.0, 'range90': [0.0, 0.118, 0.3676], 'lnB': -2.007, 'if_107': 0.0, 'if_045': 0.0065}
+GW231123 and GW231028 {'events': 2, 'chance': 0.8658, 'limit90': 0.5495, 'limit95': 0.6062, 'best': 0.0, 'range90': [0.0, 0.1428, 0.4416], 'lnB': -1.8458, 'if_107': 0.0, 'if_045': 0.0372}
+without these two {'events': 13, 'chance': 0.8852, 'limit90': 0.6833, 'limit95': 0.7556, 'best': 0.0, 'range90': [0.0, 0.2171, 0.6343], 'lnB': -1.4858, 'if_107': 0.0, 'if_045': 0.0532}
+OUTCOME by the frozen marks (an echo of the size fitted in GW190521, common to heavy mergers): FALLS AS FITTED
+GW190521           full first echo 3.2 | Bayes factor 1.99, chance of noise 0.031, A 0.93 (0.17-1.48), peak 3.2
+GW231123_135430    full first echo 5.5 | Bayes factor 0.20, chance of noise 0.812, A 0.18 (0.00-0.60), peak 3.8
+GW231028_153006    full first echo 4.0 | Bayes factor 0.26, chance of noise 0.875, A 0.26 (0.00-0.79), peak 2.5
+GW230922_040658    full first echo 2.3 | Bayes factor 0.49, chance of noise 0.838, A 0.50 (0.03-1.36), peak 3.7
+GW230601_224134    full first echo 2.6 | Bayes factor 0.40, chance of noise 0.938, A 0.43 (0.02-1.69), peak 3.0
+GW231001_140220    full first echo 2.2 | Bayes factor 0.66, chance of noise 0.550, A 0.66 (0.04-1.62), peak 3.7
+GW251031_185915    full first echo 2.9 | Bayes factor 0.45, chance of noise 0.719, A 0.44 (0.02-1.27), peak 3.1
+GW251013_024414    full first echo 2.3 | Bayes factor 0.53, chance of noise 0.700, A 0.53 (0.03-1.39), peak 4.0
+GW250912_064008    full first echo 1.9 | Bayes factor 0.57, chance of noise 0.881, A 0.59 (0.03-1.75), peak 3.4
+GW230814_061920    full first echo 2.1 | Bayes factor 1.78, chance of noise 0.050, A 1.14 (0.15-1.85), peak 3.3
+GW231005_021030    full first echo 2.1 | Bayes factor 0.68, chance of noise 0.469, A 0.67 (0.04-1.64), peak 3.0
+GW241125_010116    full first echo 2.1 | Bayes factor 0.76, chance of noise 0.394, A 0.74 (0.05-1.73), peak 3.5
+GW251021_032215    full first echo 2.2 | Bayes factor 0.55, chance of noise 0.812, A 0.57 (0.03-1.57), peak 3.6
+GW250629_121304    full first echo 2.1 | Bayes factor 1.29, chance of noise 0.100, A 1.09 (0.11-1.84), peak 4.0
+GW250629_055036    full first echo 1.9 | Bayes factor 0.85, chance of noise 0.250, A 0.86 (0.06-1.81), peak 3.4
+GW231029_111508    full first echo 2.2 | Bayes factor 0.65, chance of noise 0.525, A 0.64 (0.04-1.53), peak 3.2
+RESULT opened

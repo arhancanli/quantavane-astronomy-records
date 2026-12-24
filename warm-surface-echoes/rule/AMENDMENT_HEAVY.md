@@ -1,0 +1,19 @@
+# AMENDMENT 1 to RULE_HEAVY.md (24 Dec 2026, 14:20 +04; written after control C1 on GW190521, before any later merger was filtered; hash in data/rule_frozen.txt)
+## 1 The unit of A
+As printed (their equations 3 and 4), two echoes of A = 1.07 would carry 32 per cent of the energy of the merger; the claim gives 6.2 per cent (+10.1 -5.2). The public code of the claim (github.com/jahedabedi/pycbc, branch Boltzmann_echoes, waveform.py, get_td_Boltzmann_echoes_waveform3) explains it: the factor exp(-|w - 2 Omega_H|/2T_H) is applied to the full Fourier transform of a real wave with w running from 0 upwards only, so the negative frequencies are wiped out, and the real part is taken. That halves the echo. So A in the claim is TWICE the A of its printed formula. Energy then: 8 per cent. **From here on A means the A of the claim's code.** Our paper's unit is the printed one: 0.14 there is 0.28 in the claim's unit. (The paper compared 1.07 with 0.14 directly; the right comparison is 0.53 with 0.14, or 1.07 with 0.28. The statement in it survives, the number 1.07 needs a word. The 0.4 of 2301.00025 comes from the same code, so it is probably 0.2 in the printed unit: TO BE CHECKED for the paper.)
+## 2 Control C1, result
+| | claim | here, IMRPhenomXPHM samples |
+|---|---|---|
+| A, distance free | 1.07 (0.45-1.64) | 0.97 (0.24-1.46); with the claim's noise recipe 1.00 (0.32-1.48) |
+| first echo | 1.272 s (+0.066 -0.073) | 1.278 s |
+| Bayes factor, distance free | 7.5 (5.2-11.3), NRSur7dq4 | 2.8; with their noise recipe and mass prior 3.8 +- 0.45 |
+| Bayes factor, Planck length held | 4, XPHM | **0.48 +- 0.03** |
+The distance-free part passes the frozen marks (2.5 to 15; A; time). The part with the Planck length held FAILS (mark 2 to 8). NRSur7dq4 can not be run here (its data file needs more memory than allowed). As a whole C1 has therefore NOT passed as frozen.
+**Consequence.** No sentence of the kind "the claim falls" or "the claim holds" may be written. What is tested instead: the echo of GW190521 AS THIS PROGRAM MEASURES IT (same feature, same time, same size, smaller Bayes factor), against the later heavy mergers in the SAME program. The four outcomes keep their marks (1.07; 0.45 to 1.64, in the claim's unit) but are worded "an echo of the size fitted in GW190521 is / is not common to heavy mergers". This does not need their Bayes factor to be reproduced.
+## 3 Forecast in the right unit
+Halving the echo halves all loudness in MAP.md: 15 events have about 11 (first echo) instead of 22. The size 1.07 (0.53 printed) is still far above the noise of the stack; the lower end 0.45 (0.22 printed) is not. FALLS (limit below 0.45) can hardly be reached any more; FALLS AS FITTED (below 1.07) can. The exact power follows from the planted echoes in real noise (C2) and is written down before opening.
+## 4 C2 in the new unit
+The planted sizes 0.3, 0.45, 0.6, 0.8, 1.07 stay, now in the claim's unit; marks unchanged. 0 to 2 stays the range of A, as in the claim.
+# AMENDMENT 2 (24 Dec 2026, 14:3x; still before any later merger was opened)
+The code of the claim differs from its printed formula in a second point: its list of frequencies starts one bin too high, which turns the second echo against the first by up to 120 degrees (logs/halfcheck.log: overlap with the code's own output 0.63 without, see there with this turn). Program 1 now uses the template of the CODE (size halved, second echo turned) as its main template, since the claimed A was fitted with it. C1 with it: distance free A 0.97 to 1.02, Bayes factor 2.6 to 4.0, first echo 1.28 to 1.29 s; Planck length held 0.47 to 0.56. The conclusion of amendment 1, section 2, stays: the Bayes factor of 4 at the Planck length is not found again, no verdict on "the claim" as such.
+Length of the merger wave inside the code (needed for the turn): 0.3 s for all events; 0.1 or 0.6 s change the turn by less than 15 degrees.

@@ -1,0 +1,130 @@
+{
+"GW190521": {
+"gps": 1242442967.4,
+"det": [
+"H1",
+"L1",
+"V1"
+],
+"url": "https://zenodo.org/records/6513631/files/IGWN-GWTC2p1-v2-GW190521_030229_PEDataRelease_mixed_cosmo.h5"
+},
+"GW231123_135430": {
+"gps": 1384782888.7,
+"det": [
+"H1",
+"L1"
+],
+"url": "https://zenodo.org/records/17014085/files/IGWN-GWTC4p0-1a206db3d_721-GW231123_135430-combined_PEDataRelease.hdf5"
+},
+"GW231028_153006": {
+"gps": 1382542224.3,
+"det": [
+"H1",
+"L1"
+],
+"url": "https://zenodo.org/records/17014085/files/IGWN-GWTC4p0-1a206db3d_721-GW231028_153006-combined_PEDataRelease.hdf5"
+},
+"GW230922_040658": {
+"gps": 1379390836.1,
+"det": [
+"H1",
+"L1"
+],
+"url": "https://zenodo.org/records/17014085/files/IGWN-GWTC4p0-1a206db3d_721-GW230922_040658-combined_PEDataRelease.hdf5"
+},
+"GW230601_224134": {
+"gps": 1369694512.1,
+"det": [
+"H1",
+"L1"
+],
+"url": "https://zenodo.org/records/17014085/files/IGWN-GWTC4p0-1a206db3d_721-GW230601_224134-combined_PEDataRelease.hdf5"
+},
+"GW231001_140220": {
+"gps": 1380204158.7,
+"det": [
+"H1",
+"L1"
+],
+"url": "https://zenodo.org/records/17014085/files/IGWN-GWTC4p0-1a206db3d_721-GW231001_140220-combined_PEDataRelease.hdf5"
+},
+"GW251031_185915": {
+"gps": 1445972373.9,
+"det": [
+"H1",
+"L1"
+],
+"url": "https://zenodo.org/records/24406113/files/IGWN-GWTC6p0-31a88669f_20-GW251031_185915-combined_PEDataRelease.hdf5"
+},
+"GW251013_024414": {
+"gps": 1444358672.3,
+"det": [
+"H1",
+"L1"
+],
+"url": "https://zenodo.org/records/24406113/files/IGWN-GWTC6p0-31a88669f_20-GW251013_024414-combined_PEDataRelease.hdf5"
+},
+"GW250912_064008": {
+"gps": 1441694426.9,
+"det": [
+"L1",
+"V1"
+],
+"url": "https://zenodo.org/records/24406113/files/IGWN-GWTC6p0-31a88669f_20-GW250912_064008-combined_PEDataRelease.hdf5"
+},
+"GW230814_061920": {
+"gps": 1376029178.5,
+"det": [
+"H1",
+"L1"
+],
+"url": "https://zenodo.org/records/17014085/files/IGWN-GWTC4p0-1a206db3d_721-GW230814_061920-combined_PEDataRelease.hdf5"
+},
+"GW231005_021030": {
+"gps": 1380507049.0,
+"det": [
+"H1",
+"L1"
+],
+"url": "https://zenodo.org/records/17014085/files/IGWN-GWTC4p0-1a206db3d_721-GW231005_021030-combined_PEDataRelease.hdf5"
+},
+"GW241125_010116": {
+"gps": 1416531694.8,
+"det": [
+"H1",
+"L1"
+],
+"url": "https://zenodo.org/records/20348005/files/IGWN-GWTC5p0-29ebe06b7_25-GW241125_010116-combined_PEDataRelease.hdf5"
+},
+"GW251021_032215": {
+"gps": 1445052153.2,
+"det": [
+"H1",
+"L1"
+],
+"url": "https://zenodo.org/records/24406113/files/IGWN-GWTC6p0-31a88669f_20-GW251021_032215-combined_PEDataRelease.hdf5"
+},
+"GW250629_121304": {
+"gps": 1435234402.4,
+"det": [
+"H1",
+"L1"
+],
+"url": "https://zenodo.org/records/24406113/files/IGWN-GWTC6p0-31a88669f_20-GW250629_121304-combined_PEDataRelease.hdf5"
+},
+"GW250629_055036": {
+"gps": 1435211454.9,
+"det": [
+"H1",
+"L1"
+],
+"url": "https://zenodo.org/records/24406113/files/IGWN-GWTC6p0-31a88669f_20-GW250629_055036-combined_PEDataRelease.hdf5"
+},
+"GW231029_111508": {
+"gps": 1382613326.8,
+"det": [
+"L1"
+],
+"url": "https://zenodo.org/records/17014085/files/IGWN-GWTC4p0-1a206db3d_721-GW231029_111508-combined_PEDataRelease.hdf5"
+}
+}

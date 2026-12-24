@@ -1,0 +1,14 @@
+all 15                 200000 catalogues: chance of noise 0.951, limits 90/95: 0.48/0.53, expected 95%: 0.63 (0.57-0.72); redrawn noise stretches: 95% limit 0.52 (0.50-0.55); Bayes 90/95%: 0.31/0.37; P(as empty | 1.07) 0.0e+00
+two loudest            200000 catalogues: chance of noise 0.860, limits 90/95: 0.55/0.61, expected 95%: 0.66 (0.61-0.75); redrawn noise stretches: 95% limit 0.61 (0.57-0.63); Bayes 90/95%: 0.37/0.44; P(as empty | 1.07) 0.0e+00
+other 13               200000 catalogues: chance of noise 0.885, limits 90/95: 0.69/0.77, expected 95%: 0.89 (0.81-1.04); redrawn noise stretches: 95% limit 0.77 (0.73-0.80); Bayes 90/95%: 0.54/0.63; P(as empty | 1.07) 6.0e-05
+reference size 0.30: 90/95% limit 0.43/0.48, expected 95% 0.65, chance of noise 0.983
+reference size 0.45: 90/95% limit 0.43/0.49, expected 95% 0.64, chance of noise 0.988
+reference size 0.60: 90/95% limit 0.46/0.50, expected 95% 0.63, chance of noise 0.986
+reference size 0.80: 90/95% limit 0.48/0.53, expected 95% 0.63, chance of noise 0.951
+reference size 1.07: 90/95% limit 0.56/0.61, expected 95% 0.63, chance of noise 0.714
+reference size 1.40: 90/95% limit 0.67/0.73, expected 95% 0.68, chance of noise 0.279
+statistic = Bayes factor flat 0-2: 0.134, chance of noise 0.982, 90/95% limit 0.46/0.50, expected 95% 0.63
+share of the mean separation of 0.8 from noise: {'GW231123': 0.66, 'GW231028': 0.18, 'GW230922': 0.01, 'GW230601': 0.02, 'GW231001': 0.01, 'GW251031': 0.03, 'GW251013': 0.01, 'GW250912': 0.0, 'GW230814': 0.01, 'GW231005': 0.01, 'GW241125': 0.01, 'GW251021': 0.01, 'GW250629': 0.01, 'GW231029': 0.01}
+spread among events needed? ln L at 1.07 per event: {'GW231123': -4.4, 'GW231028': -3.4, 'GW230922': -0.9, 'GW230601': -1.6, 'GW231001': -0.3, 'GW251031': -1.4, 'GW251013': -0.7, 'GW250912': -0.8, 'GW230814': 0.9, 'GW231005': -0.3, 'GW241125': -0.2, 'GW251021': -0.7, 'GW250629': -0.1, 'GW231029': -0.3}
+sizes drawn from an exponential with mean mu (flat prior 0-2): mu 95% below 0.68; ln evidence at mu=1.07 against no echo -4.5
+share of heavy mergers with an echo of 1.07: 95% below 0.40 (Bayes, flat)

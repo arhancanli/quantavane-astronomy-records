@@ -1,0 +1,21 @@
+Thu Dec 24 14:10:54 +04 2026
+84133b9c0a42e208882e2c5311d0fe4718e04243acfcd6f3f3db3b61be28926f  RULE_HEAVY.md
+amendment 1:
+Thu Dec 24 14:17:45 +04 2026
+373be9f5a9f5560444f35ce15ae129f0ca6663d35bf08f530a47805abac4033e  AMENDMENT_HEAVY.md
+783659c3b573bc745e22cecd5e832dd5cc274fb61a0da1b86508731ecdd5ca1e  code/hq_claim.py
+amendment 2:
+Thu Dec 24 14:21:13 +04 2026
+196afd12a3db7560794b56ec4dde29fede37fcaa84cc28d8d51bc3ad6d8333d9  AMENDMENT_HEAVY.md
+6cf64f4de0c1b945ba2578dcb9f383f32fb3cc3bcb8fdaefa34ddbc21d50b5e0  code/hq_claim.py
+programs before the power of the test was read (planted sizes 1.4 and 2.0 added to measure limits above 1.07):
+Thu Dec 24 14:23:40 +04 2026
+90cf6f20bd9902eb3ed3b314b6556aee8d22d8fbec4591b0222d91fa48cb1c8e  code/hq_claim.py
+7200f4fc36748e01b3cedf604cadf32dea6afd1cb668cd4e416d6597c94a55dd  code/hq_sum.py
+11911b07b0af1b458ba39e43819725796db66b44ef2fa46383b21a9d8627aa15  code/hq_prog2.py
+power and programs, before opening (hq_claim.py: only one more array is saved; hq_prog2.py: print repaired, reference size 0.4 printed = 0.8, summing part added, 14:30):
+Thu Dec 24 15:40:51 +04 2026
+20c8d7531045358f24f470d031189665907435b3cfec294d926d1efe84c59944  POWER_HEAVY.md
+0cf760c1d00a893d47d6df63004060691f0cb2459742a020e14ee456ed23e185  code/hq_claim.py
+7200f4fc36748e01b3cedf604cadf32dea6afd1cb668cd4e416d6597c94a55dd  code/hq_sum.py
+28d701b15421605f431b5ed3c1646be9b287b7b6db619c41db8728ce1969d843  code/hq_prog2.py

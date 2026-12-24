@@ -1,0 +1,4 @@
+claim's noise recipe, masses 50-200
+GW190521, sign +1, f_low 20, 1108 samples of C01:IMRPhenomXPHM: distance free: Bayes factor 3.80, A 1.00 (0.32-1.48), first echo at 1.278 s (0.866-1.322), log10 Lambda 10.2 (-4.1-12.7) | Planck length: Bayes factor 0.48, A 0.45 (0.02-1.16) | loudness of a full first echo 3.2, both 4.0
+RESULT open done 1
+same, H1 and L1 only are not in the claim; f_low 20
