@@ -1,12 +1,12 @@
 \documentclass[10pt,a4paper]{article}
-\usepackage[T1]{fontenc}\usepackage{newtxtext,newtxmath}\usepackage[margin=1.95cm]{geometry}\usepackage{graphicx,booktabs,natbib,xcolor,microtype}
+\usepackage[T1]{fontenc}\usepackage{newtxtext,newtxmath}\usepackage[margin=1.8cm]{geometry}\usepackage{graphicx,booktabs,natbib,xcolor,microtype}
 \usepackage[colorlinks,allcolors=blue!50!black]{hyperref}
 \bibpunct{(}{)}{;}{a}{}{,}
 \setlength{\parskip}{2pt}
 \makeatletter\newcommand{\rawinput}[1]{\@@input #1 }\makeatother
 \title{\bfseries 195 heartbeat star candidates from Gaia DR4 orbits\\ and TESS light curves}
 \author{Arhan Canli\\[2pt]\normalsize Quantavane, Dubai, United Arab Emirates\\\normalsize\href{mailto:arhan@quantavane.com}{arhan@quantavane.com}}
-\date{Version 1, 24 December 2026. Preprint, not peer reviewed.}
+\date{Version 1.1, 24 December 2026. Preprint, not peer reviewed.\\[3pt]\small New since version 1 of the same day: velocities from the ground for four stars (Section~\ref{sec:limits}).\\ No star changed its class, and no number of the catalogue changed.}
 \begin{document}
 \maketitle
 \begin{abstract}\noindent
@@ -40,7 +40,7 @@ The light curves are those of the TESS mission \citep{Ricker2014} made from the 
 
 \paragraph{What was changed after results were seen.} The rule for this work was written before any light curve of the new stars was looked at, but it was amended twice after results had been seen: once because the first look had failed, and once for two side questions that gave no result we could rely on. The last conditions for class A were fixed when nearly all results were known. They made the class smaller: of the 224 stars that had been in it, 31 left, and 2 of the five late stars came in. All rules, amendments and reasons are in the files.
 
-\begin{figure}[t]\centering\includegraphics[width=0.74\textwidth]{fig1_curves.pdf}
+\begin{figure}[t]\centering\includegraphics[width=0.68\textwidth]{fig1_curves.pdf}
 \caption{Twelve candidates: the strongest pulses among the plain ones (Section~\ref{sec:cand}) that are in no list we could check and for which both tests show a tide. Blue: TESS brightness, medians in 50 steps of phase over all passages, with their errors. Only a straight line was taken off each stretch of data; no model was used. Orange, moved upwards: the tide for the period, eccentricity, time and angle of the Gaia orbit, with only its height, its tilt and the small effect of the velocity matched. TIC 200398115 also has an eclipse, near phase $-0.25$.}\label{fig:curves}\end{figure}
 
 \section{How many could be wrong}\label{sec:wrong}
@@ -83,7 +83,7 @@ Not all pulses are easy to see. In the table a pulse is called plain if $z$ is 5
 \begin{tabular}{rlrrrrrr}\toprule TIC & Gaia DR4 & $G$ & $P$ (d) & $e$ & $T_0$ & $A$ & $z$\\\midrule
 \rawinput{tab_twelve.tex}\bottomrule\end{tabular}\end{table}
 
-\begin{figure}[t]\centering\includegraphics[width=0.55\textwidth]{fig5_period_ecc.pdf}
+\begin{figure}[t]\centering\includegraphics[width=0.50\textwidth]{fig5_period_ecc.pdf}
 \caption{Period and eccentricity of the candidates and of all tested stars.}\label{fig:pe}\end{figure}
 
 \paragraph{Possible pulsations.} In some heartbeat stars the tide keeps an oscillation going at an exact multiple of the orbital frequency \citep{Fuller2017}. In 11 candidates the first and the third program find a signal at the same multiple, between 9 and 19 times the orbital frequency. They are candidates for such pulsations and no more. In the third program, frequencies moved away from the multiples gave 32 false signals in 1,130 trials. Two of the 11 have another ready explanation: TIC 332516661 (HD 78198) is listed as a delta Scuti star, which pulsates by itself, and the signal of TIC 209708399, with a period of 1.062 days, could be the light of a fainter neighbour that is listed as an eclipsing binary with a period of 1.054 days.
@@ -108,7 +108,13 @@ Some lists could not be checked. One deposit that may hold some of our stars was
 \section{Relation to the first paper}
 The first paper \citep{Canli2026} tested the first 230 stars, and this one the next 8,266. No star is in both. Class A has 61 stars there and 195 here, 256 together. These are stars with a pulse at the predicted time and not a count of new discoveries: both lists contain stars that others had found. The first paper had no third program, and its test of light and heat was a single one, so its numbers of stars with a shown tide should not be added to those given here.
 
-\section{Limits}
+\section{Limits}\label{sec:limits}
+\paragraph{Ground velocities.} A first comparison with public velocities from telescopes on the ground covers part of the list. It took no account of the quality of the spectra, so we give no result from it. Among the stars for which it seemed to contradict the Gaia orbit, four have three or more nights. These we checked one by one, with velocities of APOGEE \citep{Majewski2017,Abdurrouf2022} and LAMOST \citep{Cui2012,Luo2026}. All four stay candidates.
+TIC 81755546: two good LAMOST nights agree with the Gaia orbit, a change of 49 km\,s$^{-1}$. A third night, at full moon and with a signal to noise of 3, shows the moonlight and was left out.
+TIC 117771474: three APOGEE velocities of 2011 and 2012 lie 10 to 20 km\,s$^{-1}$ above the Gaia orbit and do not show its motion. The lines are very broad. Either a third star or a wrong size of the orbit is possible; the pulse in the light does come at the Gaia period. A spectrum is needed.
+TIC 39832354: four velocities do not show the Gaia orbit (two of them are flagged as unsure, and the lines are broad). The pulse comes at the Gaia period, but its nature and the size of the orbit are open, and in a later fit the shape of a tide is less certain. By our rule, which we do not change, the star stays among the 131 and the 119; without it the numbers would be 130 and 118.
+TIC 396021058 (HD 192304): two stars of almost equal brightness, which APOGEE could not separate, so its velocities cannot test the orbit. The orbit gives each star at least 2.2 solar masses. The tidal fit alone asks for an inclination of about 33 degrees, which would mean 14 solar masses each, far too heavy for stars of about 9,900 K. So we see the orbit more from the side, and heating must be part of the pulse.
+No other star has been checked in this way in this version. A comparison of all candidates is planned.
 \begin{itemize}\setlength{\itemsep}{0pt}
 \item All three programs and all looks were made by one AI system. They are separate, but they can share blind spots. No person has looked at the light curves yet. A look by a specialist at the 18 stars where both tests allow light and heat would be the best next check.
 \item The first two programs come from the same work, and the classes were set by the same system that ran the programs.
@@ -122,15 +128,17 @@ The first paper \citep{Canli2026} tested the first 230 stars, and this one the n
 All data are public: Gaia DR4 (ESA archive) and TESS light curves and pixel data (MAST; \href{https://doi.org/10.17909/t9-wpz1-8s54}{doi:10.17909/t9-wpz1-8s54}, \href{https://doi.org/10.17909/t9-r086-e880}{doi:10.17909/t9-r086-e880}). The table of the 195 candidates, the table of all 399 stars with the reason for each class, the folded light curves, the results for all 8,393 stars, the rules with their checksums and amendments, the pictures, marks and keys of the looks, the programs, and a script that checks the numbers in this text are at \url{https://github.com/arhancanli/quantavane-astronomy-records} in the folder heartbeat-candidates-195.
 
 \section*{Acknowledgements}
-This work has made use of data from the European Space Agency (ESA) mission {\it Gaia} \citep{Gaia2016} (\url{https://www.cosmos.esa.int/gaia}), processed by the {\it Gaia} Data Processing and Analysis Consortium (DPAC, \url{https://www.cosmos.esa.int/web/gaia/dpac/consortium}). Funding for the DPAC has been provided by national institutions, in particular the institutions participating in the {\it Gaia} Multilateral Agreement. This paper includes data collected with the TESS mission, obtained from the MAST data archive at the Space Telescope Science Institute (STScI). Funding for the TESS mission is provided by the NASA Explorer Program. STScI is operated by the Association of Universities for Research in Astronomy, Inc., under NASA contract NAS 5--26555. This research has made use of the SIMBAD database and the VizieR catalogue access tool, CDS, Strasbourg, France, and of the International Variable Star Index (VSX) database, operated at AAVSO, Cambridge, Massachusetts, USA.
+{\footnotesize This work has made use of data from the European Space Agency (ESA) mission {\it Gaia} \citep{Gaia2016} (\url{https://www.cosmos.esa.int/gaia}), processed by the {\it Gaia} Data Processing and Analysis Consortium (DPAC, \url{https://www.cosmos.esa.int/web/gaia/dpac/consortium}). Funding for the DPAC has been provided by national institutions, in particular the institutions participating in the {\it Gaia} Multilateral Agreement. This paper includes data collected with the TESS mission, obtained from the MAST data archive at the Space Telescope Science Institute (STScI). Funding for the TESS mission is provided by the NASA Explorer Program. STScI is operated by the Association of Universities for Research in Astronomy, Inc., under NASA contract NAS 5--26555. This research has made use of the SIMBAD database and the VizieR catalogue access tool, CDS, Strasbourg, France, and of the International Variable Star Index (VSX) database, operated at AAVSO, Cambridge, Massachusetts, USA. Funding for the Sloan Digital Sky Survey IV has been provided by the Alfred P. Sloan Foundation, the U.S. Department of Energy Office of Science, and the Participating Institutions. LAMOST is a National Major Scientific Project built by the Chinese Academy of Sciences, funded by the National Development and Reform Commission, and operated by the National Astronomical Observatories, Chinese Academy of Sciences.
 
-The work was done with the help of Claude (Anthropic), an AI system, which carried out the search, wrote all programs, made the blind looks at the light curves, and made the figures and the draft of the text, under the author's direction. The author is responsible for the content.
+The work was done with the help of Claude (Anthropic), an AI system, which carried out the search, wrote all programs, made the blind looks at the light curves, and made the figures and the draft of the text, under the author's direction. The author is responsible for the content.\par}
 
 \begin{thebibliography}{}\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}\footnotesize
+\bibitem[Abdurro'uf et~al.(2022)]{Abdurrouf2022} Abdurro'uf, Accetta, K., Aerts, C., et~al. 2022, ApJS, 259, 35
 \bibitem[Caldwell et~al.(2020)]{Caldwell2020} Caldwell, D. A., Tenenbaum, P., Twicken, J. D., et~al. 2020, RNAAS, 4, 201
 \bibitem[Callahan et~al.(2025)]{Callahan2025} Callahan, J., Rowan, D. M., Kochanek, C. S., et~al. 2025, The Open Journal of Astrophysics, 8, doi:10.33232/001c.142226 (arXiv:2506.14869)
 \bibitem[Callahan et~al.(2026)]{Callahan2026} Callahan, J., Rowan, D. M., Kochanek, C. S., \& Fausnaugh, M. M. 2026, The Open Journal of Astrophysics, 9, doi:10.33232/001c.175687 (arXiv:2608.12474)
 \bibitem[Canli(2026)]{Canli2026} Canli, A. 2026, New heartbeat stars at the periastron times predicted by Gaia DR4, version 3, Zenodo, doi:10.5281/zenodo.25583146
+\bibitem[Cui et~al.(2012)]{Cui2012} Cui, X.-Q., Zhao, Y.-H., Chu, Y.-Q., et~al. 2012, Research in Astronomy and Astrophysics, 12, 1197
 \bibitem[Damerdji et~al.(2026)]{Damerdji2026} Damerdji, Y., Gosset, E., Delchambre, L., et~al. 2026, Gaia DR4: Single-lined spectroscopic binaries and multiple systems, arXiv:2612.07386
 \bibitem[Elbehidy(2026)]{Elbehidy2026} Elbehidy, S. A. A. 2026, Recovery of the Predicted Secondary-Eclipse Phase in Gaia DR4 Single-Lined Spectroscopic Binaries: A Photometric Test of 209 Eccentric Orbits against TESS Light Curves, Zenodo, doi:10.5281/zenodo.25501288
 \bibitem[Flanagan(2026a)]{Flanagan2026a} Flanagan, R. 2026a, 183 heartbeat star candidates with orbits of 29 to 872 days from Gaia DR4, 82 of them confirmed by ASAS-SN, Zenodo, doi:10.5281/zenodo.25091874
@@ -149,6 +157,8 @@ The work was done with the help of Claude (Anthropic), an AI system, which carri
 \bibitem[Li et~al.(2024a)]{Li2024b} Li, M.-Y., Qian, S.-B., Zhou, A.-Y., et~al. 2024a, ApJ, 974, 278
 \bibitem[Li et~al.(2024b)]{Li2024} Li, M.-Y., Qian, S.-B., Zhou, A.-Y., et~al. 2024b, MNRAS, 534, 281
 \bibitem[Li et~al.(2025)]{Li2025} Li, M.-Y., Qian, S.-B., Zhou, A.-Y., et~al. 2025, ApJ, 993, 64
+\bibitem[Luo et~al.(2026)]{Luo2026} Luo, A.-L., et~al. 2026, LAMOST DR11 catalogs, VizieR catalogue V/162
+\bibitem[Majewski et~al.(2017)]{Majewski2017} Majewski, S. R., Schiavon, R. P., Frinchaboy, P. M., et~al. 2017, AJ, 154, 94
 \bibitem[Pawlak et~al.(2026)]{Pawlak2026} Pawlak, M., Mazeh, T., Ratajczak, M., et~al. 2026, Gaia Data Release 4. Search for binaries with compact companions through large-amplitude ellipsoidal modulation, arXiv:2612.27483
 \bibitem[Pr\v{s}a et~al.(2022)]{Prsa2022} Pr\v{s}a, A., Kochoska, A., Conroy, K. E., et~al. 2022, ApJS, 258, 16
 \bibitem[Ricker et~al.(2014)]{Ricker2014} Ricker, G. R., Winn, J. N., Vanderspek, R., et~al. 2014, Proc. SPIE, 9143, 914320

@@ -1,6 +1,6 @@
 # 195 heartbeat star candidates from Gaia DR4 orbits and TESS light curves
 
-Preprint: [paper.pdf](paper.pdf), version 1, 24 December 2026, not peer reviewed. Author: Arhan Canli (Quantavane, Dubai).
+Preprint: [paper.pdf](paper.pdf), version 1.1, 24 December 2026, not peer reviewed. Author: Arhan Canli (Quantavane, Dubai).
 
 Heartbeat stars are pairs of stars on stretched orbits. At closest approach tides squeeze them, and the light shows a short pulse. Gaia DR4 says when the pulse is due; TESS shows whether it comes. The first paper (doi:10.5281/zenodo.25583146) tested 230 orbits. This one tests the next 8,266.
 
@@ -15,6 +15,19 @@ For the other 64 of the 195 the pulse is real, but its nature is open. About 5 p
 
 One of the 195, HD 181793, is a published heartbeat star (Uronen et al. 2024). Twelve are candidates of others (R. Flanagan, R. Kadlec), and ten more were measured by Kadlec and not accepted there. The table names the source for each.
 
+## Version 1.1
+
+New since version 1 of the same day: velocities from the ground for four stars, a column `remark` in both star tables, and the files `results/ground_velocities.csv` and `results/ground_orbits.csv`. No star changed its class, and no number of the catalogue changed.
+
+A first comparison with public ground velocities (it took no account of the quality of the spectra, so no result is given from it) seemed to contradict the Gaia orbit for some stars. Four of these have three or more nights and were checked one by one with APOGEE and LAMOST. All four stay candidates:
+
+- **TIC 81755546**: Two good LAMOST nights agree with the Gaia orbit, a change of 49 km/s.
+- **TIC 117771474**: Three APOGEE velocities of 2011 and 2012 lie 10 to 20 km/s above the Gaia orbit and do not show its motion. The lines are very broad. Either a third star or a wrong size of the orbit is possible; the pulse in the light does come at the Gaia period. A spectrum is needed.
+- **TIC 39832354**: Four velocities from the ground do not show the Gaia orbit (two of them are flagged as unsure, the lines are broad). The pulse comes at the Gaia period, but its nature and the size of the orbit are open. The shape of a tide is less certain too. By the rule it stays among the 131 and the 119; without it the numbers would be 130 and 118.
+- **TIC 396021058** (HD 192304): Two stars of almost equal brightness; APOGEE could not separate them, its velocities cannot test the orbit. The orbit gives each star at least 2.2 solar masses, so we see it nearly from the side; the tidal fit alone asks for about 33 degrees, so heating must be part of the pulse.
+
+No other star has been checked in this way in this version. A comparison of all candidates is planned.
+
 ## Files
 
 - `candidates_195.csv`: one line for each candidate.
@@ -22,10 +35,10 @@ One of the 195, HD 181793, is a published heartbeat star (Uronen et al. 2024). T
 - `folded_195.csv`: the light curves of the 195, folded on the orbit. 50 steps of phase; phase 0 is the closest approach. `flux_ppm` is the median over all passages after a straight line was taken off each stretch of data (no model used), `scatter_ppm` the scatter from passage to passage, `passages` the number of passages in this step. 17 steps have no data and are empty.
 - `check_numbers.py`: counts every number of the paper again from the tables. Run `python check_numbers.py`; it needs no packages. It should end with `wrong: 0` and `not covered: 0`.
 - `paper/`: text, figures, tables, and the programs that make them (`python paper/figures.py`, `python paper/tables.py`).
-- `results/`: single results. `tested_8393.csv` all stars of the run; `scrambled_700.csv` light curves with the orbit of another star; `second_program_459.csv` and `third_program_1197.csv` the two other programs, true and false orbits; `looks.csv` all marks of the three looks; `positions.csv` place of the pulse in single sectors; `other_causes_399.csv` strength of other explanations; `multiples.csv` signals at multiples of the orbital frequency; `false_passes_29.csv` and `wrong_direction.json` for section 4 of the paper; `orbit_list_counts.json`; `first_paper_96.csv` stars of the first paper.
+- `results/`: single results. `tested_8393.csv` all stars of the run; `scrambled_700.csv` light curves with the orbit of another star; `second_program_459.csv` and `third_program_1197.csv` the two other programs, true and false orbits; `looks.csv` all marks of the three looks; `positions.csv` place of the pulse in single sectors; `other_causes_399.csv` strength of other explanations; `multiples.csv` signals at multiples of the orbital frequency; `false_passes_29.csv` and `wrong_direction.json` for section 4 of the paper; `orbit_list_counts.json`; `first_paper_96.csv` stars of the first paper; `ground_velocities.csv` the velocities of APOGEE and LAMOST for four stars beside the Gaia orbit, `ground_orbits.csv` the elements of these orbits.
 - `rule/`: the rules with their checksums and amendments, unchanged. `RULE.md` and its two amendments belong to the search (the amendments were written after results had been seen). `REF_RULE.md` belongs to the third program; in it "lane" means the first two programs and "referee" the later check. `STRENGTH_RULE.md` belongs to the column `strength`. The rules also name tests that are not part of the paper: whether the orbits turn (not measured) and how many pairs show a pulse (no number is given, because the rule misses too many pulses).
 - `looks/`: pictures, marks and keys of the blind looks. Look 1 failed (28 of 60 scrambled curves called clear); one page is kept as an example.
-- `programs/`: the programs as they were run, with paths shortened. They read light curves that they fetch from the public archives, so they show how the work was done and are not a finished package. `first/` search, positions and first two looks; `second/` the second program; `third/` the third program, third look and final classes; `lists/` comparison with the lists of others; `tables/` the program that made the tables.
+- `programs/`: the programs as they were run, with paths shortened. They read light curves that they fetch from the public archives, so they show how the work was done and are not a finished package. `first/` search, positions and first two looks; `second/` the second program; `third/` the third program, third look and final classes; `lists/` comparison with the lists of others; `ground/` ground velocities; `tables/` the program that made the tables.
 
 ## Classes
 
@@ -42,6 +55,7 @@ A: candidate. B: clear, but eclipses rule the light curve. C: doubtful. none: re
 | `strength` | `plain` if `strength_z` is 5 or more, else `weak`; says how easily the pulse is seen, nothing more |
 | `tide_shown_by_both` | `yes` if both tests prefer a tide to light and heat of the companion and the angle can be measured |
 | `marks` | h1, h2: light and heat of the companion fit about as well in the first (h1) or third (h2) program; d: the angle says little (`sin2i_light` below 0.25); m: on the star only after the motion of the image was fitted; w: the third look was not sure; s: plain waves fit somewhat better; g: flagged as variable by Gaia DR4 without a type; p: possible pulsation. Given for class A only |
+| `remark` | words about single stars, so far only on the ground velocities of four stars |
 | `heartbeat_source` | who named the star as a heartbeat star or candidate before |
 | `known_as` | type and source where the star is listed as variable or eclipsing |
 | `vsx_entry_is_fainter_neighbour` | 1 if the VSX entry is more than 3 magnitudes fainter, so it probably belongs to another star nearby |
@@ -66,5 +80,5 @@ A: candidate. B: clear, but eclipses rule the light curve. C: doubtful. none: re
 
 ## Data and licence
 
-Gaia DR4 (ESA/Gaia/DPAC) and TESS (NASA, MAST archive) are public. Table, figures and text: CC BY 4.0. Programs: MIT.
+Gaia DR4 (ESA/Gaia/DPAC), TESS (NASA, MAST archive), APOGEE (SDSS, Data Release 17) and LAMOST (Data Release 11) are public. Table, figures and text: CC BY 4.0. Programs: MIT.
 The work was done with the help of Claude (Anthropic), an AI system, under the author's direction; see the acknowledgements in the paper.
