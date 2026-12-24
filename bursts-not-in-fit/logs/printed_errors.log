@@ -1,0 +1,2 @@
+RESULT printed_errors | the 68 | n 68, draws 200 | outside the middle 90 percent: median 17, 5 to 95 percent of draws 7 to 27, expected 6.8 | averaged chance 0.072 | averaged location p 0.182
+RESULT printed_errors | strict 60 | n 60, draws 200 | outside the middle 90 percent: median 13, 5 to 95 percent of draws 5 to 23, expected 6.0 | averaged chance 0.128 | averaged location p 0.137

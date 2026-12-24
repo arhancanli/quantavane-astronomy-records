@@ -1,0 +1,92 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}\usepackage{newtxtext,newtxmath}\usepackage[margin=2.1cm]{geometry}\usepackage{graphicx,booktabs,natbib,xcolor,microtype}
+\usepackage[colorlinks,allcolors=blue!50!black]{hyperref}
+\bibpunct{(}{)}{;}{a}{}{,}
+\usepackage{titlesec,multicol,titling}\titleformat{\section}{\normalfont\large\bfseries}{\thesection}{.7em}{}\titlespacing*{\section}{0pt}{9pt plus 2pt}{3pt}
+\setlength{\droptitle}{-1.6cm}\setlength{\parskip}{1pt}\setlength{\textfloatsep}{9pt plus 2pt}\setlength{\abovecaptionskip}{4pt}
+\title{\bfseries The missing ordinary matter, counted again with 68 radio bursts that were not in the 2025 fit}
+\author{Arhan Canli\\[2pt]\normalsize Quantavane, Dubai, United Arab Emirates\\\normalsize\href{mailto:arhan@quantavane.com}{arhan@quantavane.com}}
+\date{24 December 2026. Preprint, not peer reviewed.}
+\begin{document}
+\maketitle
+\begin{abstract}\noindent
+Most of the ordinary matter of the Universe is not in stars but in thin gas that is hard to see. Fast radio bursts count it, because every free electron on the way delays the lower radio frequencies a little. With 69 bursts, \citet{Connor2025} found that 0.91 of the ordinary matter is such gas. We ask the same question of 68 bursts with known host galaxies that were not in that fit. On their own they give a share of 1.00~$\pm$~0.12 after a correction with artificial samples, and at least about 0.8 at 95\% confidence, in agreement with the published value. With other assumptions about missed bursts the limit lies between 0.71 and 0.94. With these assumptions a share of 0.70 is excluded: of 200 artificial samples with this share none is fitted as high as the real one, and one in the least favourable case. If the host galaxies' part grows much faster with redshift, the exclusion is weaker. Before the correction the fit gives $1.10^{+0.11}_{-0.12}$. A share above 1 is impossible; such values come from the model and the sample. The content of this result is known from fits that join old and new bursts. New, as far as we found, is only that the new bursts are kept apart from the first fit. Three results of our own first run did not survive a check, and we say why.
+\end{abstract}
+
+\section{The question}
+Stars, cold gas and the hot gas in clusters add up to only a small part of the ordinary matter that must exist according to the cosmic microwave background. The rest should be thin ionised gas between and around the galaxies. The dispersion of a fast radio burst is the number of free electrons in a column from the source to us, and \citet{Macquart2020} showed with a handful of bursts that the expected amount is there. \citet{Connor2025} used 69 bursts and also split the gas: a share of 0.76 lies between the halos of galaxies and 0.15 in halos on the way, together 0.91.
+
+Many more bursts have been traced to their galaxies since. The natural test of a fit is data that it has not seen. We therefore ask: \emph{which share of the ordinary matter is diffuse gas according only to bursts that were not in the fit of 2025?}
+
+\section{The bursts}\label{sec:bursts}
+We start from the list of 161 bursts with redshifts by \citet{Konietzka2026a}; 92 of them are not in the fit. The rule for the choice was written before their dispersions were compared with any model. A burst is used if its host redshift comes from a spectrum, the host is secure and was not chosen with the help of the dispersion, and the host galaxy was not public before 19~June 2024, the date in the public program of \citet{Connor2025}. The redshift must lie between 0.0125 and 1.5, and the disc of the Milky Way may give at most 40\% of the dispersion. One burst with extreme dispersion near its source is left out, as such bursts were in 2025. This leaves 70.
+
+Two of these, 20230930A and 20230506C, lie behind the Andromeda galaxy, which adds 26 to 239 and 51 to 366~pc\,cm$^{-3}$ according to their discovery paper \citep{AnnaThomas2025}. Our rule had missed this. We take them out and use 68 bursts: 25 from CHIME, 22 from ASKAP, 13 from DSA-110 and 8 from MeerKAT, at redshifts from 0.02 to 1.33 (median 0.20). Dispersions and redshifts were typed again from the source papers wherever we could reach them \citep{Rajwade2024,Eftekhari2024,CHIME2025,Shannon2025,Gordon2025,Hussaini2025,Pastor2025,Dong2026,Verdi2026,McCarty2026,Balzan2026,Dial2026}. For three bursts, 20240114A, 20241228A and 20251130A, we have only the values of the list.
+
+``Not in the fit'' does not mean ``later''. Thirteen of the bursts, from ASKAP and MeerKAT, were public in July and August 2024, before the 2025 paper was posted; we found no reason given for leaving them out. Five CHIME bursts come from a paper that looked for small host galaxies \citep{Dong2026}, so the hosts are not a fair draw. For seven bursts a cluster of galaxies is known in front, and one, 20240114A, has a persistent radio source beside it, a sign of dense gas near the burst. Without these eight we have a \emph{strict list} of 60. The table in the files gives all 92 bursts with values, sources, flags and the reason why each is in or out.
+
+\section{The model}
+The dispersion is the sum of four parts: disc and halo of the Milky Way, the gas on the way, and the host galaxy. If all ordinary matter were diffuse and ionised, the mean of the third part would be
+\begin{equation}
+g(z)=\frac{3c\,\Omega_{\rm b}H_0}{8\pi G m_{\rm p}}\,\chi_{\rm e}\int_0^z\frac{(1+x)\,{\rm d}x}{\sqrt{\Omega_{\rm m}(1+x)^3+1-\Omega_{\rm m}}}\,,
+\end{equation}
+with the values of \citet{Planck2020} and $\chi_{\rm e}=0.8785$ electrons per baryon. We fit the mean as $f g(z)$, so that the share $f$ has the same meaning at every redshift. Single sight lines scatter around the mean, and we describe this with the one-parameter form of \citet{Macquart2020}, in which the width falls as $F z^{-1/2}$. The host part is a log-normal with free median and width. It may grow with redshift: simulations and data suggest that it does \citep{Konietzka2026a,MasRibas2026}, so we multiply it by $(1+z)^a$ in the frame of the host.
+
+All six numbers are free with flat ranges: $f$ from 0.1 to 1.6, $F$ from 0.1 to 0.5, median and width of the host part, $a$ from 0 to 1.5, and the halo of the Milky Way from 10 to 60~pc\,cm$^{-3}$. For the disc we use NE2001 \citep{Cordes2002,Ocker2024} with an error of 10\% plus 15~pc\,cm$^{-3}$ in quadrature. The probability is cut at the largest dispersion searched for (1,500 for DSA-110, 2,000 for the others). Two programs in different languages, with their own sums and their own random walks, do the fit; they share the table of bursts.
+
+\section{The result}
+\begin{figure}[t]\centering\includegraphics[width=0.90\linewidth]{../figures/fig2_bursts.pdf}
+\caption{Left: the bursts, with the mean dispersion of the gas on the way for shares of 1.0 and 0.70. Bursts lie above the lines because of their host galaxies, and scatter because the gas is clumpy. Right: artificial samples with losses and growing host parts. Grey: 200 samples for each true share; blue: median and the range of 90\%; dashed: fitted equals true; red: the real sample.}\label{fig:bursts}\end{figure}
+The 68 bursts give $f=$ $1.10^{+0.11}_{-0.12}$ (68\% range); the second program gives $1.08^{+0.12}_{-0.11}$, which agrees within the noise of the random walks. The strict list gives $1.04^{+0.13}_{-0.12}$. Most of the probability (79\%) lies above 1. Because no more than all matter can be gas, such values come from the model and the sample: bursts that are missed, host galaxies that change with redshift, a wrong width of the gas, and chance.
+
+We therefore made artificial samples with a known share at the redshifts of the real bursts and fitted them in the same way (Fig.~\ref{fig:bursts}, right). Their gas has the scatter of one simulation of the IllustrisTNG project \citep{Nelson2019} in the form published by \citet{Connor2025}. They include three kinds of losses: bursts smeared by dispersion and therefore missed by each telescope, faint hosts missed at larger distance, and half of the very dispersed bursts missed in the search for the host. The host part grows as $(1+z)^{1.08}$. The fit returns 0.80, 0.90, 1.02 and 1.10 for true shares of 0.70, 0.80, 0.90 and 1.00, so it reads too high by about 0.10. Corrected for this, the bursts give
+\begin{equation}
+f=1.00\pm0.12\,,\qquad f\gtrsim0.8\ \hbox{(95\%)}\,.
+\end{equation}
+The error is the width of the fit. The artificial samples scatter less, by 0.09 in the fitted share. The lower limit is 0.79 with the width of the fit and 0.85 with the scatter of the samples; we state the weaker one, rounded. The strict list gives 0.94~$\pm$~0.12, with limits of 0.75 and 0.79.
+
+\emph{The test of 0.70.} Of 200 samples with a true share of 0.70, none is fitted at 1.10 or higher; the highest reaches 0.99. With a true share of 0.80 it is two of 200, with 0.90 it is 34, and with 1.00 it is 103. For the strict list, two of 200 samples with a share of 0.70 reach the fitted value. So, with these assumptions, the bursts alone exclude that 30\% of the ordinary matter is missing from the diffuse gas, while the published 0.91 is well within reach. The difference between 1.00 and 0.91 is well inside the error.
+
+\begin{table}[t]\centering\small
+\caption{The correction depends on what is assumed about the bursts that are missed. For each case, 200 artificial samples with a true share of 0.90; the last two columns are what the 68 bursts give when corrected with that case. The value in the text for all losses and growth uses five true shares instead of one; the small difference is the noise of 200 samples.}\label{tab:cor}\vspace{3pt}
+\begin{tabular}{@{}lcccc@{}}\toprule
+assumption & fitted (median) & scatter & corrected share & 95\% lower limit\\\midrule
+nothing lost, host part constant & 0.90 & 0.08 & 1.11 & 0.90\\
+dispersed bursts lost in the search & 0.89 & 0.09 & 1.11 & 0.91\\
+the same, three times as strong & 0.86 & 0.08 & 1.14 & 0.94\\
+faint and dispersed hosts lost & 0.96 & 0.09 & 1.04 & 0.84\\
+all losses & 0.92 & 0.09 & 1.08 & 0.87\\
+host part grows, nothing lost & 0.97 & 0.10 & 1.03 & 0.82\\
+all losses and growth & 1.02 & 0.08 & 0.98 & 0.77\\
+same, less gas in halos & 1.08 & 0.09 & 0.92 & 0.71\\
+same, more gas in halos & 0.86 & 0.09 & 1.14 & 0.93\\
+nothing lost, published host part & 0.86 & 0.08 & 1.14 & 0.94\\
+all, published host part & 0.97 & 0.08 & 1.03 & 0.82\\
+\bottomrule\end{tabular}\end{table}
+
+\section{What it depends on}
+\begin{figure}[t]\centering\includegraphics[width=0.70\linewidth]{../figures/fig1_share.pdf}
+\caption{The share by treatment. Red: corrected with artificial samples; blue and grey: as fitted, not corrected. The grey region is not possible. Dashed: 0.91; dotted: 0.70. The error of the 2025 value is the one of its partition-free estimate.}\label{fig:share}\end{figure}
+\emph{What is assumed.} Table~\ref{tab:cor} gives the correction for other assumptions. With nothing lost and a constant host part the fit returns the true share (0.90 for 0.90). So the whole correction comes from the assumed losses, the assumed growth and the scatter of the gas. Dispersed bursts missed by the telescopes change little (0.89), as \citet{Sharma2025} found with other models. Growth of the host part alone gives 0.97. If less of the gas sits in halos, the scatter is smaller and the fit reads higher still. Over the rows of the table the corrected share runs from 0.92 to 1.14, and its lower limit from 0.71 to 0.94. The value we state belongs to the case with all losses and growth. In the least favourable case, with less gas in halos, one of 200 samples with a true share of 0.70 reaches the fitted value of the real bursts, and 14 of 200 with a share of 0.80.
+
+\emph{Model and sample.} Figure~\ref{fig:share} shows the fitted shares. With the scatter of the one simulation instead of a free $F$ we get $1.06^{+0.09}_{-0.11}$, and $1.08^{+0.08}_{-0.09}$ with $F=0.3$. If $F$ may go up to 1, the fit reads $1.21^{+0.15}_{-0.16}$. With the formulas printed by \citet{Connor2025} and a halo of 30 it is $1.12^{+0.08}_{-0.09}$, and with their partition-free estimate $0.91\pm0.05$ ($0.86\pm0.04$ for the strict list). NE2025 \citep{Ocker2026} for the disc gives $1.10^{+0.12}_{-0.13}$ and a Hubble constant of 73 with the same matter per volume $1.18^{+0.12}_{-0.14}$. If the host part may grow faster, with $a$ up to 3, the fit gives $1.02^{+0.15}_{-0.17}$, its lower limit falls to 0.74, and a probability of 3\% is left below 0.70, all before the correction; \citet{MasRibas2026} finds a best value of 1.6 with a wide error, so this cannot be ruled out, and the exclusion of 0.70 is weaker there. Bursts beyond redshift 0.2 alone read $1.24^{+0.12}_{-0.16}$, nearer ones $0.69^{+0.35}_{-0.34}$. The eight MeerKAT bursts pull upwards; without them the fit gives $0.98^{+0.13}_{-0.12}$. CHIME alone ($0.99^{+0.22}_{-0.24}$) and ASKAP alone ($0.92^{+0.21}_{-0.19}$) cannot exclude 0.70. The 59 bursts that pass the cuts of the 2025 paper give $0.94\pm0.12$ in the same fit, before any correction.
+
+\section{What did not survive}
+Our first run followed the rule and gave three results that we do not repeat. (1) A share of 1.03 with an error of 0.06. The halo, the growth of the host part and the scatter of the gas had been fixed, and the artificial samples had been drawn with the formulas of the fit. The honest error is larger. (2) ``The host part of the published model does not fit the new bursts'' (probability 0.0005). We had summed in steps of 13~pc\,cm$^{-3}$. With fine steps the same test gives 0.06 to 0.39, depending on details of the calculation. In the published distribution, 16 of the 68 bursts lie outside the middle 90\%, where 7 are expected, but if the printed errors of the published numbers are included, the averaged probability is 0.07. For the strict list the first test gives 0.007 with the numbers held fixed, and 0.14 on average with their errors. We see no clear conflict. (3) All ratios of probability between the published shares and others. They changed sign when the host part was held fixed, so they did not measure the gas. By the letter of the rule the first verdict had been ``supports the share, not the whole model''; the second half is withdrawn.
+
+\section{What is known already}
+The message is not new. \citet{LiuZhang2025} fitted 124 bursts, old and new together, and found a share above 0.967 (68\%) when values above 1 are not allowed; their fit is pushed to the same edge as ours. The recent work on 128 bursts by \citet{Konietzka2026a,Konietzka2026b}, with an author of the 2025 paper, also joins old and new bursts. It assumes 0.783 electrons per baryon for one purpose and allows 0.70 to 0.88 for the other, which is a share of 0.80 to 1.00; it tests how clumpy the gas is, not how much there is. We went through the full text of these papers and of \citet{Sharma2025} and \citet{MasRibas2026} for this question. None holds the numbers of 2025 fixed or keeps the other bursts apart, and none gives a share that contradicts ours. Among the abstracts of 163 papers that cite \citet{Connor2025}, and among public data records and programs, we found no such test either. This is a statement about our search only.
+
+\section{Limits}
+The correction rests on losses that we assumed, not measured, and on one simulation for the scatter of the gas. A share near 1 cannot be told from 0.9 with these bursts. The bursts are public, so the rule was fixed before the comparison but not in ignorance of the data. We used the public lists, the published model and published dispersions; this note is a repetition with other bursts, not a new method.
+
+\section*{Data and programs}
+The files contain the table of the 92 bursts, every fit, the artificial samples, both programs, the rule with its checksum and the list of changes, and a script that compares the numbers of this text with the results. Some steps need two files from the public repository of \citet{Connor2025}, which we do not copy.
+
+\section*{Acknowledgements}
+We thank the CHIME/FRB, CRAFT, Deep Synoptic Array and MeerTRAP teams and all authors who published bursts with redshifts, and L.~Connor and co-authors for making their data and program public. This work used astropy \citep{Astropy2022}, numpy \citep{Harris2020}, scipy \citep{Virtanen2020}, matplotlib and mwprop.
+
+The work was done with the help of Claude (Anthropic), an AI system, which carried out the searches, wrote the programs, made the checks and the figures and the draft of the text, under the author's direction. The author is responsible for the content.
+
+{\footnotesize\begin{multicols}{2}\input{bib.tex}\end{multicols}}
+\end{document}

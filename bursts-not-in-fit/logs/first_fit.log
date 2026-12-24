@@ -1,0 +1,8 @@
+RESULT direct | the 68 | n 68 | share 0.913 (0.861 to 0.964)
+RESULT direct | strict 60 | n 60 | share 0.862 (0.822 to 0.902)
+RESULT direct | 2025 fit 59 | n 59 | share 0.926 (0.880 to 0.972)
+RESULT places | the 68 | n 68 | below 0.05: 9, above 0.95: 7 | location p 0.231, KS p 0.271
+RESULT places | strict 60 | n 60 | below 0.05: 9, above 0.95: 3 | location p 0.007, KS p 0.072
+RESULT places | 2025 fit 59 | n 59 | below 0.05: 0, above 0.95: 5 | location p 0.012, KS p 0.032
+RESULT printed | the 68 | n 68 | share 1.116 (1.028 to 1.201), 5 percent mark 0.971, chance below 0.70 1.3e-06 | host mu 4.08 sigma 1.05
+RESULT free | the 68, ne2001 | n 68 | share 1.076 (0.963 to 1.201), 5 percent mark 0.898, chance below 0.70 0.0002, below 0.80 0.0054 | scatter F 0.34, host mu 4.46 sigma 0.92, halo 28, growth 0.83 | halves 1.081 1.072 | best ln L -421.20 | 28 s

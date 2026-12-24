@@ -1,0 +1,8 @@
+quantity,value,remark
+share of the first run,1.025,"withdrawn: 68 percent range 0.961 to 1.088, 70 bursts, halo, host growth and gas scatter fixed"
+location p,0.0005,"withdrawn: sums in steps of 13.4 pc per cubic cm"
+KS p,0.0048,"withdrawn: same"
+location p with fine steps,0.0557 to 0.3918,"70 bursts, depending on details of the calculation"
+KS p with fine steps,0.0964 to 0.3369,"70 bursts, depending on details of the calculation"
+T against gas kept in halos,20.87,"withdrawn; -5.16 with the host numbers held fixed"
+T against a share of 0.70,26.36,"withdrawn; -1.48 with the host numbers held fixed"

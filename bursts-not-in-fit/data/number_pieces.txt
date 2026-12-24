@@ -1,0 +1,80 @@
+ that fit. On their own they give a share of 	c68	~$\pm$~
+~$\pm$~	c68e	 after a correction with artif
+s about missed bursts the limit lies between 	lmin	 and 
+ and 	lmax	. With these assumptions a sha
+d: of 200 artificial samples with this share 	n70	 is fitted as high as the real
+ is fitted as high as the real one, and 	ns70	 in the least favourable case.
+ weaker. Before the correction the fit gives 	main	. A share above 1 is impossibl
+ts with redshifts by \citet{Konietzka2026a}; 	nlist	 of them are not in the fit. T
+le had missed this. We take them out and use 	n68	 bursts: 
+ bursts: 	nchime	 from CHIME, 
+ from CHIME, 	naskap	 from ASKAP, 
+ from ASKAP, 	ndsa	 from DSA-110 and 
+ from DSA-110 and 	nmeer	 from MeerKAT, at redshifts fr
+ from MeerKAT, at redshifts from 	zmin	 to 
+ to 	zmax	 (median 
+ (median 	zmed	). Dispersions and redshifts w
+ these eight we have a \emph{strict list} of 	n60	. The table in the files gives
+. The table in the files gives all 	nlist	 bursts with values, sources, 
+l sample.}\label{fig:bursts}\end{figure} The 	n68	 bursts give $f=$ 
+ bursts give $f=$ 	main	 (68\% range); the second prog
+ (68\% range); the second program gives 	free68	, which agrees within the nois
+e of the random walks. The strict list gives 	strict	. Most of the probability (
+. Most of the probability (	p1	\%) lies above 1. Because no m
+art grows as $(1+z)^{1.08}$. The fit returns 	l70	, 
+, 	l80	, 
+, 	l90	 and 
+ and 	l100	 for true shares of 0.70, 0.80
+0.90 and 1.00, so it reads too high by about 	shift	. Corrected for this, the burs
+for this, the bursts give \begin{equation} f=	c68	\pm
+\pm	c68e	\,,\qquad f\gtrsim0.8\ \hbox{(
+fit. The artificial samples scatter less, by 	sc	 in the fitted share. The lowe
+ in the fitted share. The lower limit is 	llfit	 with the width of the fit and
+ with the width of the fit and 	llsmp	 with the scatter of the sampl
+e weaker one, rounded. The strict list gives 	cst	~$\pm$~
+~$\pm$~	cste	, with limits of 
+, with limits of 	stfit	 and 
+ and 	stsmp	. \emph{The test of 0.70.} Of
+.} Of 200 samples with a true share of 0.70, 	n70	 is fitted at 
+ is fitted at 	mshort	 or higher; the highest reache
+ or higher; the highest reaches 	h70	. With a true share of 0.80 it
+. With a true share of 0.80 it is 	n80	 of 200, with 0.90 it is 
+ of 200, with 0.90 it is 	n90	, and with 1.00 it is 
+, and with 1.00 it is 	n100	. For the strict list, 
+. For the strict list, 	sn70	 of 200 samples with a share o
+is well within reach. The difference between 	c68	 and 0.91 is well inside the e
+e of 0.90; the last two columns are what the 	n68	 bursts give when corrected wi
+corrected share & 95\% lower limit\\\midrule 	rows	 \bottomrule\end{tabular}\end{
+nt host part the fit returns the true share (	s_none	 for 0.90). So the whole corre
+rsts missed by the telescopes change little (	s_tel	), as \citet{Sharma2025} found
+ models. Growth of the host part alone gives 	s_growth	. If less of the gas sits in h
+s of the table the corrected share runs from 	smin	 to 
+ to 	smax	, and its lower limit from 
+, and its lower limit from 	lmin	 to 
+ to 	lmax	. The value we state belongs t
+ast favourable case, with less gas in halos, 	ns70	 of 200 samples with a true sh
+hes the fitted value of the real bursts, and 	ns80	 of 200 with a share of 0.80. 
+ one simulation instead of a free $F$ we get 	simfree	, and 
+, and 	F3	 with $F=0.3$. If $F$ may go u
+F=0.3$. If $F$ may go up to 1, the fit reads 	F1	. With the formulas printed by
+by \citet{Connor2025} and a halo of 30 it is 	pr68	, and with their partition-fre
+, and with their partition-free estimate 	di68	 (
+ (	dist	 for the strict list). NE2025 
+ NE2025 \citep{Ocker2026} for the disc gives 	ne25	 and a Hubble constant of 73 w
+nstant of 73 with the same matter per volume 	h73	. If the host part may grow fa
+grow faster, with $a$ up to 3, the fit gives 	growth3	, its lower limit falls to 
+, its lower limit falls to 	lg3	, and a probability of 
+, and a probability of 	pg3	\% is left below 0.70, all bef
+there. Bursts beyond redshift 0.2 alone read 	far	, nearer ones 
+, nearer ones 	near	. The eight MeerKAT bursts pul
+sts pull upwards; without them the fit gives 	nomeer	. CHIME alone (
+. CHIME alone (	chime	) and ASKAP alone (
+) and ASKAP alone (	askap	) cannot exclude 0.70. The 59 
+ts that pass the cuts of the 2025 paper give 	old	 in the same fit, before any c
+ calculation. In the published distribution, 	nout	 of the 
+ of the 	n68	 bursts lie outside the middle
+ bursts lie outside the middle 90\%, where 	nexp	 are expected, but if the prin
+rs are included, the averaged probability is 	pfold	. For the strict list the firs
+. For the strict list the first test gives 	ploc60	 with the numbers held fixed, 
+ with the numbers held fixed, and 	plf60	 on average with their errors.
+programs} The files contain the table of the 	nlist	 bursts, every fit, the artifi
