@@ -1,5 +1,8 @@
 # No echo from a warm surface just outside black holes: limits from 10^-48 m to one metre, with 42 mergers
 
+**Correction, 24 December 2026 (a corrected version of the paper follows).** The paper compares our limit of 0.14, with the distance free in each merger, with the 0.4 of arXiv:2301.00025. The two numbers are not in the same unit. We had taken the unit from the printed formula of that study. Its public code makes echoes half as large as the formula, because it keeps only the positive frequencies and then takes the real part. We checked this with the authors' own lines and with a small separate program (ratio 0.50). **In our unit their 0.4 is therefore probably about 0.2, and our limit is about 1.4 times tighter, not almost three times.** For the same reason the echo fitted in GW190521, 1.07 in the unit of that code, is about 0.53 in ours; the 0.77 of doi:10.5281/zenodo.25396992 is in the printed unit and must not be set beside 1.07. This was our mistake, not theirs: every number in their papers can be used as it stands, in the unit of their code. Our own limits, and the comparison with 0.183 and 0.187, do not change.
+
+
 If the horizon of a black hole were replaced by a surface that reflects like a warm body, the merger of two black holes would be followed by an echo. The delay of the echo tells how far from the horizon the surface lies. We look for the first echo in the public data of 42 mergers (2015 to November 2025), for every distance from 10^-48 m to one metre, the same in all mergers.
 
 **What is seen.** No echo at any of these distances.
