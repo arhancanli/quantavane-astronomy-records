@@ -1,0 +1,18 @@
+without G n=612 chi2 none 1429 nii 1429 abs 1068 | v_abs -317+-65 EWabs 8.6 A tau 1.6 sig 159 | FWHM 2000 (none 2400) vb 32 | n/b 1.58 EW [731, 777, 881] nii 0.00
+without GG n=612 chi2 none 1164 nii 1097 abs 772 | v_abs -283+-71 EWabs 10.5 A tau 2.2 sig 163 | FWHM 1360 (none 880) vb 22 | n/b 1.07 EW [827, 770, 841] nii 90667514083439896817331553173504.00
+without L n=612 chi2 none 1308 nii 1308 abs 786 | v_abs -275+-67 EWabs 10.5 A tau 2.1 sig 168 | FWHM 1320 (none 1700) vb 22 | n/b 0.86 EW [1136, 1043, 1167] nii 0.00
+without E n=612 chi2 none 1236 nii 1236 abs 788 | v_abs -287+-74 EWabs 9.7 A tau 2.2 sig 151 | FWHM 1020 (none 1260) vb 33 | n/b 0.93 EW [768, 749, 825] nii 0.00
+with G n=640 chi2 none 1803 nii 1803 abs 1251 | v_abs -348+-17 EWabs 8.8 A tau 1.2 sig 191 | FWHM 1860 (none 2240) vb 24 | n/b 0.35 EW [414, 406, 433] nii 0.00
+with GG n=640 chi2 none 1377 nii 1361 abs 903 | v_abs -299+-19 EWabs 10.2 A tau 1.6 sig 191 | FWHM 1380 (none 900) vb 15 | n/b 0.29 EW [537, 495, 525] nii 0.04
+with L n=640 chi2 none 1560 nii 1560 abs 918 | v_abs -278+-19 EWabs 10.5 A tau 1.5 sig 201 | FWHM 1260 (none 1600) vb 14 | n/b 0.24 EW [787, 710, 765] nii 0.00
+with E n=640 chi2 none 1465 nii 1465 abs 928 | v_abs -282+-18 EWabs 9.9 A tau 1.6 sig 188 | FWHM 1020 (none 1220) vb 29 | n/b 0.27 EW [518, 487, 519] nii 0.00
+nosky G n=606 chi2 none 1299 nii 1299 abs 1045 | v_abs -412+-27 EWabs 5.4 A tau 1.0 sig 136 | FWHM 2020 (none 2320) vb 30 | n/b 0.56 EW [479, 507, 576] nii 0.00
+nosky GG n=606 chi2 none 1026 nii 973 abs 763 | v_abs -329+-127 EWabs 8.7 A tau 1.5 sig 164 | FWHM 1380 (none 860) vb 18 | n/b 0.74 EW [740, 688, 751] nii 12305677165581.33
+nosky L n=606 chi2 none 1130 nii 1130 abs 778 | v_abs -313+-128 EWabs 8.9 A tau 1.5 sig 170 | FWHM 1320 (none 1600) vb 18 | n/b 0.62 EW [1037, 949, 1061] nii 0.00
+nosky E n=606 chi2 none 1072 nii 1072 abs 779 | v_abs -343+-123 EWabs 7.4 A tau 1.5 sig 145 | FWHM 1020 (none 1220) vb 30 | n/b 0.53 EW [655, 637, 702] nii 0.00
+476515065 without GG chi2 none 412 nii 362 abs 320 n 191 v_abs -159+-21210 EWabs 14.1 fwhm 2040
+483315065 without GG chi2 none 309 nii 306 abs 231 n 211 v_abs -300+-109 EWabs 9.5 fwhm 1320
+483415065 without GG chi2 none 277 nii 262 abs 198 n 210 v_abs -239+-96 EWabs 13.1 fwhm 1580
+476515065 with GG chi2 none 640 nii 640 abs 387 n 206 v_abs -243+-30 EWabs 12.6 fwhm 1280
+483315065 with GG chi2 none 360 nii 355 abs 272 n 217 v_abs -309+-30 EWabs 9.4 fwhm 1300
+483415065 with GG chi2 none 305 nii 302 abs 224 n 217 v_abs -331+-38 EWabs 9.9 fwhm 1520

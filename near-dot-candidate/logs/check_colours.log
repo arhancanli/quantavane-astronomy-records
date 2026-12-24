@@ -1,0 +1,15 @@
+A E(B-V) 0.140 g-z 2.23 W1-W2 1.32 W2-W3 3.84 W3-W4 2.62 psf-kron r -0.13
+B E(B-V) 0.044 g-z 1.94 W1-W2 1.18 W2-W3 3.39 W3-W4 2.90 psf-kron r -
+J1022 E(B-V) 0.056 g-z 1.84 W1-W2 1.24 W2-W3 3.71 W3-W4 2.83 psf-kron r -0.13
+J1717 E(B-V) 0.068 g-z 1.37 W1-W2 1.37 W2-W3 3.60 W3-W4 2.58 psf-kron r 0.00
+J1025 E(B-V) 0.067 g-z 1.44 W1-W2 0.93 W2-W3 3.88 W3-W4 2.10 psf-kron r -0.05
+A slope of f_lambda between u and g (rest 291-393 nm): 0.3 +- 0.8, u-g 0.76
+J1022 slope of f_lambda between u and g (rest 289-390 nm): -1.0 +- 0.5, u-g 0.31
+J1717 slope of f_lambda between u and g (rest 296-399 nm): -0.9 +- 0.2, u-g 0.35
+J1025 slope of f_lambda between u and g (rest 322-433 nm): 0.7 +- 0.4, u-g 0.87
+B z-Y 0.14 J-K B 1.41 J1022 1.43
+B minus J1022, dust removed: [(0.48, 0.01), (0.63, -0.18), (0.77, -0.03), (0.9, -0.08), (0.98, -0.08), (1.25, -0.16), (1.63, -0.18), (2.15, -0.15), (3.37, -0.08), (4.62, -0.03), (12.08, 0.29), (22.2, 0.22)]
+  scatter without the 22 micron band 0.13 mag, neighbour steps up to 0.32 (all)  mean -0.06
+W1 visits 22 mean 14.84 chi2 28 for 21, 10.5 years
+W2 visits 22 mean 13.58 chi2 13 for 21, 10.5 years
+A: H-alpha flux 3.1e-14 erg/s/cm2, luminosity 4.2e+42 erg/s (Gaia width times z-band light)
