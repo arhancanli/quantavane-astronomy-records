@@ -86,11 +86,9 @@
 "8400": "=60|np.median(s/u)",
 "14\\,079": "=0.1|al['2']",
 "40\\,634": "=0.1|al['1']",
-"0.00": "=0.005|S['control_speed'][0]",
-"0.22": "=0.005|S['control_speed'][1]",
 "0.80": "first program before the repair, control pairs, pole term free",
 "0.50": "first program before the repair, control pairs, pole term free",
-"0.1": "second program on the old close pairs: +0.1 +- 0.4 and rule: R < 0.1",
+"0.1": "rule: R < 0.1",
 "3.9": "=0.12|R[\"old\"][\"pole_both\"][3]",
 "3\\times10^{-12}": "out/test_orbits.txt",
 "2\\times10^{-13}": "out/test_orbits.txt",
@@ -106,5 +104,9 @@
 "0.014": "literature: Suarez 2026, record 10.5281/zenodo.24798411",
 "0.21": "literature: Suarez 2026, record 10.5281/zenodo.24798411",
 "-0.014": "literature: Suarez 2026, record 10.5281/zenodo.24798411",
-"24798411": "literature: Suarez 2026, record 10.5281/zenodo.24798411"
+"24798411": "literature: Suarez 2026, record 10.5281/zenodo.24798411",
+"80": "rule_frozen.md, note 3: part of the close pairs that the neighbour table lists",
+"90": "rule_frozen.md, note 3: part of the close pairs that the neighbour table lists",
+"1.41": "square root of 2, escape speed",
+"0.22": "=0.006|json.load(open(O+\"second_template.json\"))[\"ratio_e_odd\"][1][0]"
 }

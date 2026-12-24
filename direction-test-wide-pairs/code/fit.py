@@ -1,4 +1,4 @@
-"""Real pairs: the frozen estimator with the repaired template, calibration from the artificial skies, controls, splits.  Writes out/result.json."""
+"""Real pairs (version 2: without stars that have a binary solution in DR4): the frozen estimator with the repaired template, calibration from the artificial skies, controls, splits.  Writes out/result.json."""
 import sys,json
 from direction import *
 NS=int(sys.argv[1]) if len(sys.argv)>1 else 2000;QK=NS/2000 if NS<200 else 1;NQ=lambda n:max(8,int(n*QK));R={};out=open(os.path.join(O,'fit.txt'),'w')
@@ -16,12 +16,18 @@ W=read('wide');N=len(W['u']);T=template('main');A,S=both(W,T,NS,3);s=S.std(0);R[
 say('wide pairs',N,'raw amplitudes');[say(f'  {n:28s} {a:+.3f} +- {e:.3f}') for n,a,e in zip(NM,A,s)];say('  correlation speed/direction',R['raw'][2:])
 c0,ce,cs=cal('main',.25);nw=cal('newton',.25);R['cal']=c0.tolist();R['cal_err']=ce.tolist();R['newton_mock']=[nw[0].tolist(),nw[1].tolist()];R['mock_scatter']=cs.tolist();say('calibration factors (QUMOND skies, 25% hidden companions)',c0.round(3),'+-',ce.round(3),'Newton skies',nw[0].round(3),'+-',nw[1].round(3))
 R['main']=final(A,s,c0);show('MAIN thermal, 25% hidden',R['main'])
-# before the repair: first template and its factors, same pairs
-z=np.load(os.path.join(O,'template_old.npz'));Told=Template(z['d'],z['e']);B,Sb=both(W,Told,NS,3);R['old']=final(B,Sb.std(0),np.array([.657,.730,.657,.730,1,1]));show('BEFORE the repair',R['old']);co=cal('main',.25,'old');R['cal_old_template']=co[0].tolist();R['oldT_newcal']=final(B,Sb.std(0),co[0]);show('old template, repaired skies',R['oldT_newcal'])
+# version 1: the same rows with the binaries left in, its own calibration (out/result_v1.json), and before the repair: first template and its factors
+V=json.load(open(os.path.join(O,'result_v1.json')));Wv=read('wide',binaries=True);Av,Sv=both(Wv,T,NS,3);R['v1']=dict(N=len(Wv['u']),**final(Av,Sv.std(0),np.array(V['cal'])));show('VERSION 1',R['v1']);say('  largest difference to the published values',max(abs(R['v1'][k][0]-V['main'][k][0]) for k in V['main']))
+z=np.load(os.path.join(O,'template_old.npz'));Told=Template(z['d'],z['e']);B,Sb=both(Wv,Told,NS,3);R['old']=final(B,Sb.std(0),np.array([.657,.730,.657,.730,1,1]));show('BEFORE the repair',R['old']);B,Sb=both(W,Told,NS,3);co=cal('main',.25,'old');R['cal_old_template']=co[0].tolist();R['oldT_newcal']=final(B,Sb.std(0),co[0]);show('old template, repaired skies',R['oldT_newcal'])
 # four numbers together
 cv=np.array([c0[2],c0[3],c0[2],c0[3]]);X=A[2:]/cv;C=np.cov((S[:,2:]/cv).T);Ci=np.linalg.inv(C)
 from scipy.stats import chi2
 R['chi2']={h:[float((X-v)@Ci@(X-v)),float(chi2.sf((X-v)@Ci@(X-v),4))] for h,v in dict(newton=np.array([0,0,0,0.]),qumond=np.array([1,1,0,0.])).items()};R['pole_term']=[float(X[2]),float(C[2,2]**.5),float(X[3]),float(C[3,3]**.5)];say('four numbers against theory (chi2, p; 4 degrees of freedom)',R['chi2'],'pole term',np.round(R['pole_term'],2),'correlation with A',np.corrcoef(S[:,2],S[:,4])[0,1].round(2))
+# share of hidden companions: (a) 25% counted before the binaries were taken out, (b) what the speeds themselves prefer
+fb=1-N/R['v1']['N'];fl_=(.25-fb)/(1-fb);x=[0,.1,.25,.4];ca=np.array([cal('main',f)[0] for f in x]);cl=np.array([np.interp(fl_,x,ca[:,i]) for i in range(6)]);o=final(A,s,cl);H_=np.array([np.load(os.path.join(O,f'mock_main_{f:g}.npz'))['hist'] for f in x]);g_=np.linspace(0,2,11);bf={}
+tl=H_[:,7:].sum(1)                                                                          # part of the pairs above 1.4 v_N: two bound stars without a companion cannot be faster than 2**.5
+for nm,q in (('v1',Wv),('v2',W)): t_=float((q['vt']>1.4).mean());bf[nm]=[float(np.interp(t_,tl,x)),t_,float((t_*(1-t_)/len(q['vt']))**.5)]
+R['share']=dict(removed=float(fb),left=float(fl_),cal=cl.tolist(),speeds=bf,tail_mock=tl.tolist(),**o);show(f'share left {100*fl_:.0f}% hidden',{k:v for k,v in o.items()});say('pairs above 1.4 v_N: share of hidden companions that gives as many, part of the pairs, error',bf,'skies 0, 10, 25, 40%',np.round(R['share']['tail_mock'],4))
 # range of fair choices
 R['choices']={}
 for pop,lab in dict(main='thermal births',su='births f(e)~e^1.5',qu='births without speed-up',turn='field turning in 220 Myr',fl='flat eccentricities',mix='fully mixed',simple='simple function',two_q1='two-body force, equal masses',two_q05='two-body force, 2:1').items():
@@ -50,6 +56,17 @@ for nm,k in {'u 0.5-1.4':W['u']<1.4,'u 1.4-3':(W['u']>=1.4)&(W['u']<3),'u above 
 r=[];t=[]
 for i in range(20): q=read('wide',2000+i);a,e=both(q,T,NQ(40),i);r.append(a);t.append(e.std(0))
 r=np.array(r);t=np.mean(t,0);R['draws']=dict(n=20,mean=r.mean(0).tolist(),scatter=r.std(0,ddof=1).tolist(),err=t.tolist(),N=len(q['u']),**final(r.mean(0),t,c0));say('20 other draws: raw mean',r.mean(0).round(3),'scatter',r.std(0,ddof=1).round(3));show('mean of 20 draws',R['draws'])
+# the neighbour cut of version 1 left out (more pairs); the pairs with a binary star alone
+r=[];t=[];r3=[];t3=[]
+for i in range(10):
+    q=read('wide',2000+i);q3=read('neighbour',2000+i);Q={k:np.concatenate([q[k],q3[k]]) for k in q};a,e=both(Q,T,NQ(40),i);r.append(a);t.append(e.std(0))
+r=np.array(r);R['no_neighbour_cut']=dict(N=len(Q['u']),**final(r.mean(0),np.mean(t,0),c0));show(f'neighbour cut left out N={len(Q["u"])}',R['no_neighbour_cut'])
+def column(c):
+    with gzip.open(os.path.join(H,'..','data','pairs.csv.gz'),'rt') as h: next(h);return [np.array([[float(x) for x in r.split(',')[3:10]] for r in h_ if r[0]==c]) for h_ in [h]][0]
+q0,q3=column('0'),column('3');qq=np.concatenate([q0,q3]);cut=np.r_[np.zeros(len(q0),bool),np.ones(len(q3),bool)];k,el,eb=axes(qq[:,0],qq[:,1]);g=field_dir(k,qq[:,2]);p=np.deg2rad(qq[:,6]);n=np.sin(p)[:,None]*el+np.cos(p)[:,None]*eb;e1=frame(dict(g=g,k=k))[0];c=2*(n*e1).sum(1)**2-1
+sh=lambda x,e:[[float(cut[i].mean()),float(cut[i].std()/i.sum()**.5),int(i.sum())] for a_,b_ in zip(e[:-1],e[1:]) for i in [(x>=a_)&(x<b_)]]
+R['neighbour']=dict(removed=int(cut.sum()),of=len(cut),angle=sh(c,[-1,-.8,-.3,.3,.8,1.01]),u=sh(qq[:,5],EU),latitude=sh(abs(qq[:,1]),[0,10,20,30,45,60,91]));say('neighbour cut: part removed by cos 2phi',np.round(R['neighbour']['angle'],4).tolist(),'by u',np.round(R['neighbour']['u'],3).tolist(),'by latitude',np.round(R['neighbour']['latitude'],3).tolist())
+rm_=sub(Wv,~np.isin(Wv['row'],W['row']));a,t=both(rm_,T,NQ(400),5);R['removed']=dict(N=len(rm_['u']),**final(a,t.std(0),c0));show(f'removed pairs alone N={len(rm_["u"])}',R['removed'])
 # positions alone: excess of pairs along an axis, h = sum sb cos2phi / sum sb^2
 def shape(Q,a,lo=0): sb=1-(Q['k']*a).sum(1)**2;p=a-(Q['k']*a).sum(1)[:,None]*Q['k'];p=p/np.sqrt(sb)[:,None];c=2*(Q['n']*p).sum(1)**2-1;k=Q['s']>lo;return float((sb*c)[k].sum()/(sb*sb)[k].sum()),float(np.sqrt((sb*sb)[k].sum()/2)/(sb*sb)[k].sum()),int(k.sum())
 R['shape']=dict(pole_wide10=shape(W,np.broadcast_to(ez,W['k'].shape),1e4),pole_wide=shape(W,np.broadcast_to(ez,W['k'].shape)),field_wide=shape(W,W['g']));Q=read('control');R['shape']['pole_control']=shape(Q,np.broadcast_to(ez,Q['k'].shape));R['shape']['field_control']=shape(Q,Q['g']);say('positions: excess along an axis, error, pairs',R['shape'])

@@ -1,7 +1,7 @@
 """From Gaia DR4 rows to the columns of pairs.csv.gz (measured motion, error ellipse, mass, u, cuts).
 L: dict with a, b = arrays (one row for each pair, for star 1 and star 2) with the columns ra, dec, parallax, parallax_error, pmra, pmra_error, pmdec, pmdec_error,
 pmra_pmdec_corr, phot_g_mean_mag, bp_rp, ruwe, radial_velocity, radial_velocity_error, ipd_frac_multi_peak, tentative_parallax_bias (gaiadr4.gaia_source);
-nss = True if one of the stars is in gaiadr4.nss_multiplicity; R = R_chance_align and ids = source_id of both stars from the catalogue of El-Badry et al. (2021).
+nss = True if one of the stars is in gaiadr4.nss_multiplicity (another star within 4 arcseconds; not a table of binary stars, see binary_stars.py for those); R = R_chance_align and ids = source_id of both stars from the catalogue of El-Badry et al. (2021).
 Pairs taken from the catalogue: binary_type MSMS, parallax1 > 1.4, both G < 18, 200 < sep_AU < 60000, R_chance_align < 0.1, expected error of the velocity < 0.26 v_N."""
 import numpy as np
 from direction import axes,RG,GMs,A0,AU

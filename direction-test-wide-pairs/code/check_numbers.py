@@ -10,7 +10,7 @@ used=set(re.findall(r'\\nn\{([^}]*)\}',tex))
 for k in used:
     if k not in N: fail('macro without value',k)
 def num(s): return [float(x) for x in re.findall(r'[-+]?\d+\.?\d*',s.replace('\\,','').replace('\\pm',' '))]
-P=dict(M='main',O='old',T='oldT_newcal',V='draws',J='jack',C='control',K='close',L='controls_joined');n=0
+P=dict(M='main',O='old',T='oldT_newcal',V='draws',J='jack',C='control',K='close',L='controls_joined',Z='no_neighbour_cut',B='removed',H='share');n=0
 for p,q in list(P.items())+[('S',None)]:
     o=R[q] if q else S
     for b,l in (('N','nopole'),('P','pole')):
@@ -19,15 +19,21 @@ for p,q in list(P.items())+[('S',None)]:
             if q and not (abs((1-v[0])/v[1]-v[3])<1e-6 and abs(v[0]/v[1]-v[2])<1e-6): ok=False
             n+=1
             if not ok: fail(p+b+c,N[p+b+c],v)
+V1,SV=J('result_v1.json'),J('second_v1.json')
+for p,o in (('Y',V1['main']),('U',SV)):
+    for b,l in (('N','nopole'),('P','pole')):
+        for c,d in (('s','speed'),('d','direction'),('b','both')): v=o[f'{l}_{d}'];x=num(N[p+b+c]);n+=1;(abs(x[0]-v[0])<=.0051 and abs(x[1]-v[1])<=.0051 and abs(float(N[p+b+c+'Q'])-abs(v[3]))<=.051) or fail(p+b+c,N[p+b+c],v)
+for l in V1['main']: n+=1;abs(V1['main'][l][0]-R['v1'][l][0])<.02 or fail('version 1 made again from the table',l,V1['main'][l],R['v1'][l])
 # combined values recomputed from the channels
 for q in P.values():
     for l in ('nopole','pole'): a,b=R[q][l+'_speed'],R[q][l+'_direction'];w=np.array([a[1]**-2,b[1]**-2]);x=(w@[a[0],b[0]])/w.sum();e=w.sum()**-.5;n+=1;(abs(x-R[q][l+'_both'][0])<1e-9 and abs(e-R[q][l+'_both'][1])<1e-9) or fail('combination',q,l)
 # 2. the released table and hashes
-with gzip.open(os.path.join(H,'..','data','pairs.csv.gz'),'rt') as h: next(h);rows=[r.split(',') for r in h]
-fz={c:sum(r[0]==c and r[17]=='1' for r in rows) for c in '012'};al={c:sum(r[0]==c for r in rows) for c in '012'}
+with gzip.open(os.path.join(H,'..','data','pairs.csv.gz'),'rt') as h: next(h);rows=[r.rstrip().split(',') for r in h]
+ok_=lambda r:r[17]=='1' and r[21]=='0';fz={c:sum(r[0]==c and ok_(r) for r in rows) for c in '012'};v1n=sum(r[0]=='0' and r[17]=='1' for r in rows);al={c:sum(r[0]==c for r in rows) for c in '012'}
 for c,q in (('0','N'),('1','NC'),('2','NK')):
     if fz[c]!=num(N[q])[0]: fail('pairs',c,fz[c],N[q])
-s=np.array([float(r[6]) for r in rows if r[0]=='0' and r[17]=='1']);u=np.array([float(r[8]) for r in rows if r[0]=='0' and r[17]=='1']);D=np.array([float(r[5]) for r in rows if r[0]=='0' and r[17]=='1']);M=np.array([float(r[7]) for r in rows if r[0]=='0' and r[17]=='1'])
+if v1n!=num(N['NY'])[0] or v1n-fz['0']!=num(N['NB'])[0]: fail('version 1 pairs',v1n,N['NY'],N['NB'])
+s,u,D,M=[np.array([float(r[i]) for r in rows if r[0]=='0' and ok_(r)]) for i in (6,8,5,7)]
 for a,b,t in ((np.median(s),num(N['medS'])[0],1),(np.median(D),num(N['medD'])[0],1),((u>1.4).sum(),num(N['nT'])[0],.5),((u>3).sum(),num(N['nTh'])[0],.5),(np.percentile(s,16),num(N['loS'])[0],60),(np.percentile(s,84),num(N['hiS'])[0],60)):
     if abs(a-b)>t: fail('sample',a,b)
 for f,h0 in (('rule_frozen.md','314a65b8'),('sealed_result.json','1381aba4')):
@@ -39,7 +45,7 @@ for a,b in ((se['speed']/.657,R['old']['pole_speed'][0]),(se['direction']/.730,R
 # 3. numerals written by hand
 LIT=json.load(open(os.path.join(H,'literals.json')));body=tex[tex.index('\\begin{abstract}'):tex.index('\\section*{Acknow')]
 body=re.sub(r'\\begin\{figure\}\[t\]\\centering\\includegraphics\[[^\]]*\]\{[^}]*\}','',body)
-for pat in (r'\\nn\{[^}]*\}',r'\\cite[tp]?\*?(\[[^\]]*\])*\{[^}]*\}',r'\\citealt\{[^}]*\}',r'\\(ref|label|rawinput|setlength|begin|end|texttt)\{[^}]*\}(\{[^}]*\})?',r'\\multicolumn\{\d\}\{c\}'): body=re.sub(pat,' ',body)
+for pat in (r'\\nn\{[^}]*\}',r'\\cite[tp]?\*?(\[[^\]]*\])*\{[^}]*\}',r'\\citealt\{[^}]*\}',r'\\(ref|label|rawinput|setlength|begin|end|texttt)\{[^}]*\}(\{[^}]*\})?',r'\\multicolumn\{\d\}\{c\}',r'\\parbox\{[^}]*\}',r'\\cline\{[^}]*\}'): body=re.sub(pat,' ',body)
 num_=sorted(set(re.findall(r'\d[\d\\,]*\.?\d*(?:\\times10\^\{-?\d+\})?',body)));m=0
 for x in num_:
     y=x.rstrip('\\,.');m+=1

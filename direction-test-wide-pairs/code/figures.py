@@ -7,7 +7,7 @@ F=os.path.join(H,'..','paper','');os.makedirs(F,exist_ok=True);R=json.load(open(
 f,a=P.subplots(1,2,figsize=(7,2.75));u=np.geomspace(.6,12,200);E8=np.array([.12,.3,.5,.8,1.3,2.,3.2,6.,14.]);U8=np.sqrt(E8[1:]*E8[:-1]);r=np.array(tables('main','r'));m,e=r.mean(0),r.std(0,ddof=1)/len(r)**.5
 z=json.load(open(os.path.join(O,'second_template.json')))
 for i,(x,nm) in enumerate(((a[0],'d'),(a[1],'e'))):
-    x.plot(u,getattr(To,nm)(u),c=Gr,ls='--',lw=1.3,label='first version');x.plot(u,getattr(T,nm)(u),c=Rd,lw=1.6,label='repaired');x.plot(u,getattr(T2,nm)(u),c=B,lw=1,ls=':',label='two-body force')
+    x.plot(u,getattr(To,nm)(u),c=Gr,ls='--',lw=1.3,label='first simulation');x.plot(u,getattr(T,nm)(u),c=Rd,lw=1.6,label='repaired');x.plot(u,getattr(T2,nm)(u),c=B,lw=1,ls=':',label='two-body force')
     x.errorbar(U8*.97,m[:,i],e[:,i],fmt='o',ms=3.5,c=Rd,lw=.9);x.errorbar(U8*1.03,z[nm],z[nm+'_err'],fmt='s',ms=3.5,mfc='w',c='k',lw=.9,label='second program');x.set_xscale('log');x.axhline(0,c='k',lw=.5);x.set_xlabel('separation $u=s/r_{\\rm M}$');x.set_xticks([.2,.5,1,2,5,10]);x.set_xticklabels(['0.2','0.5','1','2','5','10']);x.set_xlim(.15,14)
 a[0].set_ylabel('$d(u)$, speed channel');a[1].set_ylabel('$e(u)$, velocity direction');a[0].legend(frameon=False,fontsize=7.5,loc='upper left');P.tight_layout(pad=.5);P.savefig(F+'fig_template.pdf');P.close()
 # 2 the data: amplitude in bins of the angle between pair and field
@@ -20,9 +20,9 @@ Y=Z['e']*sb*(np.cos(2*(Z['ph']+Z['psi']))-Z['c']*np.cos(2*Z['ph']));V=(Z['e']*sb
 a[1].set_xlim(0,90);a[1].set_xlabel('angle between pair and field on the sky (deg)');a[1].set_ylabel('velocity direction / QUMOND size');P.tight_layout(pad=.5);P.savefig(F+'fig_data.pdf');P.close()
 json.dump(dict(sel=int(len(W['u'])),bins=D.tolist()),open(os.path.join(O,'fig2.json'),'w'))
 # 3 summary
-S=json.load(open(os.path.join(O,'second.json')));L=[('speed, no pole term',R['main']['nopole_speed'],'k'),('velocity direction, no pole term',R['main']['nopole_direction'],'k'),('both, no pole term',R['main']['nopole_both'],Rd),('both, pole term free',R['main']['pole_both'],Rd),None,
- ('before the repair, no pole term',R['old']['nopole_both'],Gr),('before the repair, pole term free',R['old']['pole_both'],Gr),None,('second program, no pole term',S['nopole_both'],B),('second program, pole term free',S['pole_both'],B),None,('new close pairs, no pole term',R['control']['nopole_both'],G),('new close pairs, pole term free',R['control']['pole_both'],G)]
-f,x=P.subplots(figsize=(5.6,3.1));y=0;tk=[];tl=[]
+S=json.load(open(os.path.join(O,'second.json')));R1=json.load(open(os.path.join(O,'result_v1.json')))['main'];L=[('speed, no pole term',R['main']['nopole_speed'],'k'),('velocity direction, no pole term',R['main']['nopole_direction'],'k'),('both, no pole term',R['main']['nopole_both'],Rd),('both, pole term free',R['main']['pole_both'],Rd),None,
+ ('version 1, no pole term',R1['nopole_both'],'0.35'),('version 1, pole term free',R1['pole_both'],'0.35'),None,('before the repair, no pole term',R['old']['nopole_both'],Gr),('before the repair, pole term free',R['old']['pole_both'],Gr),None,('second program, no pole term',S['nopole_both'],B),('second program, pole term free',S['pole_both'],B),None,('new close pairs, no pole term',R['control']['nopole_both'],G),('new close pairs, pole term free',R['control']['pole_both'],G)]
+f,x=P.subplots(figsize=(5.6,3.5));y=0;tk=[];tl=[]
 for q in L:
     if q is None: y-=.5;continue
     x.errorbar(q[1][0],y,xerr=q[1][1],fmt='o',ms=4,c=q[2],lw=1.2);tk.append(y);tl.append(q[0]);y-=1

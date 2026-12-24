@@ -1,55 +1,62 @@
-wide pairs 59544 raw amplitudes
-  speed, no pole term          +0.286 +- 0.201
-  direction, no pole term      +0.031 +- 0.336
-  speed, pole term free        -0.069 +- 0.244
-  direction, pole term free    -0.022 +- 0.406
-  pole term in speed           -0.584 +- 0.222
-  pole term in direction       -0.085 +- 0.379
-  correlation speed/direction [0.016392062648365294, 0.021132204032467804]
-calibration factors (QUMOND skies, 25% hidden companions) [ 0.666  0.701  0.673  0.69   0.011 -0.018] +- [0.01  0.018 0.013 0.022 0.011 0.019] Newton skies [-0.014 -0.03  -0.011 -0.044  0.005 -0.022] +- [0.01  0.018 0.012 0.022 0.011 0.019]
-MAIN thermal, 25% hidden           nopole_speed +0.43+-0.30 (1.9 from Q) | nopole_direction +0.04+-0.48 (2.0 from Q) | nopole_both +0.32+-0.25 (2.7 from Q) | pole_speed -0.10+-0.36 (3.0 from Q) | pole_direction -0.03+-0.59 (1.8 from Q) | pole_both -0.08+-0.31 (3.5 from Q)
+wide pairs 57979 raw amplitudes
+  speed, no pole term          +0.323 +- 0.205
+  direction, no pole term      +0.062 +- 0.338
+  speed, pole term free        -0.014 +- 0.247
+  direction, pole term free    +0.028 +- 0.408
+  pole term in speed           -0.555 +- 0.226
+  pole term in direction       -0.055 +- 0.375
+  correlation speed/direction [0.031395421691882114, -0.009383548184023165]
+calibration factors (QUMOND skies, 25% hidden companions) [ 0.662  0.703  0.649  0.701 -0.02  -0.003] +- [0.01  0.018 0.012 0.023 0.012 0.02 ] Newton skies [ 0.008  0.011 -0.     0.024 -0.013  0.022] +- [0.011 0.018 0.013 0.022 0.012 0.021]
+MAIN thermal, 25% hidden           nopole_speed +0.49+-0.31 (1.7 from Q) | nopole_direction +0.09+-0.48 (1.9 from Q) | nopole_both +0.37+-0.26 (2.4 from Q) | pole_speed -0.02+-0.38 (2.7 from Q) | pole_direction +0.04+-0.58 (1.6 from Q) | pole_both -0.00+-0.32 (3.1 from Q)
+VERSION 1                          nopole_speed +0.43+-0.30 (1.9 from Q) | nopole_direction +0.04+-0.48 (2.0 from Q) | nopole_both +0.32+-0.25 (2.7 from Q) | pole_speed -0.10+-0.36 (3.0 from Q) | pole_direction -0.03+-0.59 (1.8 from Q) | pole_both -0.08+-0.31 (3.5 from Q)
+  largest difference to the published values 6.7307270867900115e-15
 BEFORE the repair                  nopole_speed +0.44+-0.32 (1.8 from Q) | nopole_direction -0.01+-0.33 (3.0 from Q) | nopole_both +0.22+-0.23 (3.4 from Q) | pole_speed -0.12+-0.39 (2.9 from Q) | pole_direction -0.10+-0.41 (2.7 from Q) | pole_both -0.11+-0.28 (4.0 from Q)
-old template, repaired skies       nopole_speed +0.41+-0.30 (2.0 from Q) | nopole_direction -0.01+-0.47 (2.2 from Q) | nopole_both +0.29+-0.25 (2.8 from Q) | pole_speed -0.11+-0.36 (3.1 from Q) | pole_direction -0.14+-0.57 (2.0 from Q) | pole_both -0.12+-0.30 (3.7 from Q)
-four numbers against theory (chi2, p; 4 degrees of freedom) {'newton': [9.127319424350555, 0.05799470307894127], 'qumond': [14.226418740028127, 0.006606403650895829]} pole term [-0.87  0.33 -0.12  0.55] correlation with A 0.57
-thermal births, 0% hidden          nopole_speed +0.36+-0.25 (2.5 from Q) | nopole_direction +0.04+-0.42 (2.3 from Q) | nopole_both +0.27+-0.22 (3.4 from Q) | pole_speed -0.09+-0.31 (3.5 from Q) | pole_direction -0.03+-0.51 (2.0 from Q) | pole_both -0.07+-0.26 (4.1 from Q)
-thermal births, 10% hidden         nopole_speed +0.38+-0.27 (2.3 from Q) | nopole_direction +0.04+-0.44 (2.2 from Q) | nopole_both +0.29+-0.23 (3.1 from Q) | pole_speed -0.09+-0.32 (3.4 from Q) | pole_direction -0.03+-0.54 (1.9 from Q) | pole_both -0.07+-0.28 (3.9 from Q)
-thermal births, 25% hidden         nopole_speed +0.43+-0.30 (1.9 from Q) | nopole_direction +0.04+-0.48 (2.0 from Q) | nopole_both +0.32+-0.25 (2.7 from Q) | pole_speed -0.10+-0.36 (3.0 from Q) | pole_direction -0.03+-0.59 (1.8 from Q) | pole_both -0.08+-0.31 (3.5 from Q)
-thermal births, 40% hidden         nopole_speed +0.49+-0.34 (1.5 from Q) | nopole_direction +0.05+-0.52 (1.8 from Q) | nopole_both +0.36+-0.29 (2.2 from Q) | pole_speed -0.12+-0.41 (2.7 from Q) | pole_direction -0.03+-0.64 (1.6 from Q) | pole_both -0.09+-0.35 (3.1 from Q)
-births f(e)~e^1.5, 25% hidden      nopole_speed +0.38+-0.27 (2.3 from Q) | nopole_direction +0.04+-0.39 (2.5 from Q) | nopole_both +0.27+-0.22 (3.3 from Q) | pole_speed -0.09+-0.33 (3.3 from Q) | pole_direction -0.02+-0.47 (2.2 from Q) | pole_both -0.07+-0.27 (4.0 from Q)
-births f(e)~e^1.5, 40% hidden      nopole_speed +0.45+-0.31 (1.8 from Q) | nopole_direction +0.04+-0.42 (2.3 from Q) | nopole_both +0.30+-0.25 (2.8 from Q) | pole_speed -0.11+-0.38 (2.9 from Q) | pole_direction -0.03+-0.51 (2.0 from Q) | pole_both -0.08+-0.30 (3.5 from Q)
-births without speed-up, 25% hidden nopole_speed +0.37+-0.26 (2.4 from Q) | nopole_direction +0.03+-0.36 (2.7 from Q) | nopole_both +0.25+-0.21 (3.5 from Q) | pole_speed -0.09+-0.31 (3.5 from Q) | pole_direction -0.02+-0.43 (2.4 from Q) | pole_both -0.07+-0.25 (4.2 from Q)
-births without speed-up, 40% hidden nopole_speed +0.43+-0.30 (1.9 from Q) | nopole_direction +0.04+-0.39 (2.5 from Q) | nopole_both +0.28+-0.24 (3.0 from Q) | pole_speed -0.10+-0.36 (3.0 from Q) | pole_direction -0.03+-0.48 (2.2 from Q) | pole_both -0.07+-0.29 (3.7 from Q)
-field turning in 220 Myr, 25% hidden nopole_speed +0.44+-0.31 (1.8 from Q) | nopole_direction +0.05+-0.50 (1.9 from Q) | nopole_both +0.33+-0.27 (2.5 from Q) | pole_speed -0.11+-0.38 (2.9 from Q) | pole_direction -0.03+-0.63 (1.6 from Q) | pole_both -0.09+-0.33 (3.3 from Q)
-field turning in 220 Myr, 40% hidden nopole_speed +0.51+-0.36 (1.4 from Q) | nopole_direction +0.05+-0.56 (1.7 from Q) | nopole_both +0.38+-0.30 (2.1 from Q) | pole_speed -0.12+-0.43 (2.6 from Q) | pole_direction -0.04+-0.70 (1.5 from Q) | pole_both -0.10+-0.37 (3.0 from Q)
-flat eccentricities, 25% hidden    nopole_speed +0.53+-0.37 (1.3 from Q) | nopole_direction +0.07+-0.78 (1.2 from Q) | nopole_both +0.45+-0.34 (1.7 from Q) | pole_speed -0.13+-0.46 (2.5 from Q) | pole_direction -0.05+-1.00 (1.0 from Q) | pole_both -0.12+-0.42 (2.7 from Q)
-fully mixed, 25% hidden            nopole_speed +0.53+-0.37 (1.3 from Q) | nopole_direction +0.79+-8.52 (0.0 from Q) | nopole_both +0.53+-0.37 (1.3 from Q) | pole_speed -0.13+-0.45 (2.5 from Q) | pole_direction -0.54+-10.14 (0.2 from Q) | pole_both -0.13+-0.45 (2.5 from Q)
-simple function, 25% hidden        nopole_speed +0.48+-0.34 (1.5 from Q) | nopole_direction +0.04+-0.46 (2.1 from Q) | nopole_both +0.33+-0.27 (2.5 from Q) | pole_speed -0.11+-0.40 (2.8 from Q) | pole_direction -0.03+-0.55 (1.9 from Q) | pole_both -0.08+-0.32 (3.4 from Q)
-two-body force, equal masses, 25% hidden nopole_speed +0.40+-0.28 (2.2 from Q) | nopole_direction +0.04+-0.41 (2.4 from Q) | nopole_both +0.28+-0.23 (3.1 from Q) | pole_speed -0.09+-0.34 (3.3 from Q) | pole_direction -0.03+-0.50 (2.1 from Q) | pole_both -0.07+-0.28 (3.9 from Q)
-two-body force, 2:1, 25% hidden    nopole_speed +0.39+-0.27 (2.2 from Q) | nopole_direction +0.04+-0.44 (2.2 from Q) | nopole_both +0.29+-0.23 (3.0 from Q) | pole_speed -0.09+-0.32 (3.4 from Q) | pole_direction -0.03+-0.55 (1.9 from Q) | pole_both -0.07+-0.28 (3.9 from Q)
-null direction ecl speed -0.49 direction +0.49 (sigma, pole free); -0.10 +0.52 (alone)
-null direction xy speed +0.08 direction -0.77 (sigma, pole free); +0.08 -0.77 (alone)
-null direction xz speed +0.40 direction +0.51 (sigma, pole free); +0.42 +0.51 (alone)
-null direction yz speed -0.56 direction +0.47 (sigma, pole free); -0.53 +0.47 (alone)
-CONTROL control N=40485            nopole_speed -0.01+-0.37 (2.7 from Q) | nopole_direction +0.57+-0.63 (0.7 from Q) | nopole_both +0.14+-0.32 (2.7 from Q) | pole_speed -0.02+-0.45 (2.2 from Q) | pole_direction +0.39+-0.74 (0.8 from Q) | pole_both +0.09+-0.39 (2.3 from Q)
-    pole term [-0.02  0.42]
-CONTROL close N=14079              nopole_speed +0.51+-0.61 (0.8 from Q) | nopole_direction -0.30+-0.98 (1.3 from Q) | nopole_both +0.29+-0.52 (1.4 from Q) | pole_speed +1.13+-0.70 (-0.2 from Q) | pole_direction +0.22+-1.19 (0.7 from Q) | pole_both +0.89+-0.61 (0.2 from Q)
-    pole term [1.12 0.68]
-CONTROL both                       nopole_speed +0.13+-0.29 (3.0 from Q) | nopole_direction +0.34+-0.48 (1.4 from Q) | nopole_both +0.19+-0.25 (3.3 from Q) | pole_speed +0.33+-0.36 (1.9 from Q) | pole_direction +0.34+-0.62 (1.1 from Q) | pole_both +0.33+-0.31 (2.2 from Q)
-twelve axes, value/error: speed [-2.4 -2.1 -1.1 -0.7 -0.9  0.6  0.4  0.9  1.4  1.2  1.9  1.6] rms 1.4 direction [-0.3 -0.3  0.3 -1.   0.6  0.7 -0.6 -0.  -0.1  0.7  0.4 -0.7] rms 0.55
-errors raised by this scatter      nopole_speed +0.43+-0.42 (1.4 from Q) | nopole_direction +0.04+-0.48 (2.0 from Q) | nopole_both +0.26+-0.32 (2.3 from Q) | pole_speed -0.10+-0.51 (2.2 from Q) | pole_direction -0.03+-0.59 (1.8 from Q) | pole_both -0.07+-0.38 (2.8 from Q)
-u 0.5-1.4 N=42420                  nopole_both +0.17+-0.56 (1.5 from Q) | pole_both -0.56+-0.71 (2.2 from Q)
-u 1.4-3 N=12579                    nopole_both +0.69+-0.40 (0.8 from Q) | pole_both +0.37+-0.50 (1.3 from Q)
-u above 3 N=4545                   nopole_both -0.04+-0.40 (2.6 from Q) | pole_both -0.35+-0.51 (2.6 from Q)
-nearer than 350 pc N=21878         nopole_both +0.12+-0.36 (2.5 from Q) | pole_both -0.00+-0.40 (2.5 from Q)
-farther N=37666                    nopole_both +0.55+-0.33 (1.4 from Q) | pole_both -0.03+-0.41 (2.5 from Q)
-latitude above 30 N=23962          nopole_both +0.11+-0.33 (2.7 from Q) | pole_both +0.06+-0.35 (2.7 from Q)
-latitude below 30 N=35582          nopole_both +0.42+-0.40 (1.5 from Q) | pole_both -0.39+-0.51 (2.7 from Q)
-north N=29044                      nopole_both +1.03+-0.33 (-0.1 from Q) | pole_both +0.41+-0.42 (1.4 from Q)
-south N=30500                      nopole_both -0.36+-0.36 (3.8 from Q) | pole_both -0.54+-0.44 (3.5 from Q)
-error below 0.2 N=45106            nopole_both +0.18+-0.29 (2.8 from Q) | pole_both -0.25+-0.37 (3.4 from Q)
-20 other draws: raw mean [ 0.291  0.09  -0.044  0.11  -0.551  0.031] scatter [0.064 0.073 0.07  0.12  0.065 0.125]
-mean of 20 draws                   mean +0.29+-0.09 (0.1 from Q) | scatter +0.06+-0.07 (0.1 from Q) | err +0.18+-0.34 (0.4 from Q) | nopole_speed +0.44+-0.28 (2.0 from Q) | nopole_direction +0.13+-0.48 (1.8 from Q) | nopole_both +0.36+-0.24 (2.7 from Q) | pole_speed -0.07+-0.34 (3.1 from Q) | pole_direction +0.16+-0.57 (1.5 from Q) | pole_both -0.01+-0.29 (3.4 from Q)
-positions: excess along an axis, error, pairs {'pole_wide10': (-0.026825875040277777, 0.006107801658539446, 21738), 'pole_wide': (-0.007437132016773454, 0.003718594318708624, 59544), 'field_wide': (0.0072200129960418675, 0.004071290878365642, 59544), 'pole_control': (0.0020889959853294055, 0.004467104306989281, 40485), 'field_control': (-0.011696306467201312, 0.0049605672877130235, 40485)}
-errors from 40 sky regions         nopole_speed +0.43+-0.30 (1.9 from Q) | nopole_direction +0.04+-0.49 (1.9 from Q) | nopole_both +0.33+-0.25 (2.7 from Q) | pole_speed -0.10+-0.33 (3.3 from Q) | pole_direction -0.03+-0.68 (1.5 from Q) | pole_both -0.09+-0.30 (3.6 from Q)
-D statistic, error, pairs, expected QUMOND, Newton [4.5000e-02 2.5000e-02 2.2963e+04 5.4000e-02 1.0000e-03]
+old template, repaired skies       nopole_speed +0.47+-0.31 (1.7 from Q) | nopole_direction +0.04+-0.49 (2.0 from Q) | nopole_both +0.35+-0.26 (2.5 from Q) | pole_speed -0.03+-0.38 (2.7 from Q) | pole_direction -0.05+-0.59 (1.8 from Q) | pole_both -0.04+-0.32 (3.2 from Q)
+four numbers against theory (chi2, p; 4 degrees of freedom) {'newton': [8.64958885436859, 0.07048042117540275], 'qumond': [11.820246362836464, 0.018739237014899664]} pole term [-0.85  0.35 -0.08  0.54] correlation with A 0.56
+share left 23% hidden              nopole_speed +0.48+-0.30 (1.7 from Q) | nopole_direction +0.09+-0.48 (1.9 from Q) | nopole_both +0.37+-0.26 (2.5 from Q) | pole_speed -0.02+-0.37 (2.7 from Q) | pole_direction +0.04+-0.58 (1.7 from Q) | pole_both -0.00+-0.31 (3.2 from Q)
+pairs above 1.4 v_N: share of hidden companions that gives as many, part of the pairs, error {'v1': [0.2885874547611283, 0.055286846701598814, 0.0009365735494302736], 'v2': [0.285387739212673, 0.054847444764483694, 0.0009455702414872596]} skies 0, 10, 25, 40% [0.0199 0.0316 0.05   0.0706]
+thermal births, 0% hidden          nopole_speed +0.41+-0.26 (2.3 from Q) | nopole_direction +0.08+-0.43 (2.1 from Q) | nopole_both +0.32+-0.22 (3.1 from Q) | pole_speed -0.02+-0.32 (3.2 from Q) | pole_direction +0.04+-0.53 (1.8 from Q) | pole_both -0.00+-0.27 (3.7 from Q)
+thermal births, 10% hidden         nopole_speed +0.43+-0.27 (2.1 from Q) | nopole_direction +0.08+-0.45 (2.0 from Q) | nopole_both +0.34+-0.23 (2.8 from Q) | pole_speed -0.02+-0.34 (3.0 from Q) | pole_direction +0.04+-0.55 (1.7 from Q) | pole_both -0.00+-0.29 (3.5 from Q)
+thermal births, 25% hidden         nopole_speed +0.49+-0.31 (1.7 from Q) | nopole_direction +0.09+-0.48 (1.9 from Q) | nopole_both +0.37+-0.26 (2.4 from Q) | pole_speed -0.02+-0.38 (2.7 from Q) | pole_direction +0.04+-0.58 (1.6 from Q) | pole_both -0.00+-0.32 (3.1 from Q)
+thermal births, 40% hidden         nopole_speed +0.58+-0.37 (1.1 from Q) | nopole_direction +0.10+-0.54 (1.7 from Q) | nopole_both +0.43+-0.30 (1.9 from Q) | pole_speed -0.03+-0.45 (2.3 from Q) | pole_direction +0.05+-0.65 (1.5 from Q) | pole_both -0.00+-0.37 (2.7 from Q)
+births f(e)~e^1.5, 25% hidden      nopole_speed +0.43+-0.27 (2.1 from Q) | nopole_direction +0.07+-0.38 (2.5 from Q) | nopole_both +0.31+-0.22 (3.1 from Q) | pole_speed -0.02+-0.34 (3.0 from Q) | pole_direction +0.03+-0.46 (2.1 from Q) | pole_both -0.00+-0.27 (3.7 from Q)
+births f(e)~e^1.5, 40% hidden      nopole_speed +0.52+-0.33 (1.5 from Q) | nopole_direction +0.08+-0.42 (2.2 from Q) | nopole_both +0.35+-0.26 (2.5 from Q) | pole_speed -0.02+-0.40 (2.5 from Q) | pole_direction +0.04+-0.51 (1.9 from Q) | pole_both -0.00+-0.32 (3.2 from Q)
+births without speed-up, 25% hidden nopole_speed +0.42+-0.27 (2.1 from Q) | nopole_direction +0.06+-0.35 (2.7 from Q) | nopole_both +0.29+-0.21 (3.3 from Q) | pole_speed -0.02+-0.33 (3.1 from Q) | pole_direction +0.03+-0.42 (2.3 from Q) | pole_both -0.00+-0.26 (3.9 from Q)
+births without speed-up, 40% hidden nopole_speed +0.51+-0.33 (1.5 from Q) | nopole_direction +0.07+-0.39 (2.4 from Q) | nopole_both +0.33+-0.25 (2.7 from Q) | pole_speed -0.02+-0.40 (2.6 from Q) | pole_direction +0.03+-0.47 (2.1 from Q) | pole_both +0.00+-0.30 (3.3 from Q)
+field turning in 220 Myr, 25% hidden nopole_speed +0.50+-0.32 (1.6 from Q) | nopole_direction +0.09+-0.49 (1.9 from Q) | nopole_both +0.38+-0.27 (2.3 from Q) | pole_speed -0.02+-0.39 (2.6 from Q) | pole_direction +0.04+-0.59 (1.6 from Q) | pole_both -0.00+-0.33 (3.1 from Q)
+field turning in 220 Myr, 40% hidden nopole_speed +0.60+-0.38 (1.0 from Q) | nopole_direction +0.10+-0.55 (1.6 from Q) | nopole_both +0.44+-0.31 (1.8 from Q) | pole_speed -0.03+-0.46 (2.2 from Q) | pole_direction +0.05+-0.66 (1.4 from Q) | pole_both -0.00+-0.38 (2.6 from Q)
+flat eccentricities, 25% hidden    nopole_speed +0.58+-0.37 (1.1 from Q) | nopole_direction +0.14+-0.74 (1.2 from Q) | nopole_both +0.50+-0.33 (1.5 from Q) | pole_speed -0.03+-0.45 (2.3 from Q) | pole_direction +0.06+-0.88 (1.1 from Q) | pole_both -0.01+-0.40 (2.5 from Q)
+fully mixed, 25% hidden            nopole_speed +0.58+-0.37 (1.1 from Q) | nopole_direction +0.82+-4.46 (0.0 from Q) | nopole_both +0.58+-0.37 (1.1 from Q) | pole_speed -0.03+-0.46 (2.2 from Q) | pole_direction +0.37+-5.26 (0.1 from Q) | pole_both -0.03+-0.46 (2.2 from Q)
+simple function, 25% hidden        nopole_speed +0.56+-0.35 (1.3 from Q) | nopole_direction +0.08+-0.44 (2.1 from Q) | nopole_both +0.37+-0.28 (2.3 from Q) | pole_speed -0.02+-0.44 (2.3 from Q) | pole_direction +0.04+-0.53 (1.8 from Q) | pole_both +0.00+-0.34 (3.0 from Q)
+two-body force, equal masses, 25% hidden nopole_speed +0.46+-0.29 (1.8 from Q) | nopole_direction +0.07+-0.40 (2.3 from Q) | nopole_both +0.32+-0.24 (2.9 from Q) | pole_speed -0.02+-0.36 (2.8 from Q) | pole_direction +0.03+-0.47 (2.1 from Q) | pole_both -0.00+-0.29 (3.5 from Q)
+two-body force, 2:1, 25% hidden    nopole_speed +0.44+-0.28 (2.0 from Q) | nopole_direction +0.08+-0.43 (2.1 from Q) | nopole_both +0.34+-0.24 (2.8 from Q) | pole_speed -0.02+-0.34 (3.0 from Q) | pole_direction +0.04+-0.52 (1.9 from Q) | pole_both -0.00+-0.28 (3.5 from Q)
+null direction ecl speed -0.81 direction +0.32 (sigma, pole free); -0.41 +0.35 (alone)
+null direction xy speed +0.08 direction -0.71 (sigma, pole free); +0.08 -0.71 (alone)
+null direction xz speed -0.00 direction +0.86 (sigma, pole free); +0.01 +0.86 (alone)
+null direction yz speed -0.83 direction +0.49 (sigma, pole free); -0.80 +0.50 (alone)
+CONTROL control N=39058            nopole_speed -0.01+-0.36 (2.8 from Q) | nopole_direction +0.60+-0.63 (0.6 from Q) | nopole_both +0.15+-0.31 (2.7 from Q) | pole_speed -0.02+-0.45 (2.3 from Q) | pole_direction +0.45+-0.73 (0.8 from Q) | pole_both +0.11+-0.38 (2.3 from Q)
+    pole term [-0.02  0.43]
+CONTROL close N=13209              nopole_speed +0.16+-0.58 (1.4 from Q) | nopole_direction +0.22+-1.05 (0.7 from Q) | nopole_both +0.18+-0.51 (1.6 from Q) | pole_speed +0.87+-0.69 (0.2 from Q) | pole_direction +0.84+-1.23 (0.1 from Q) | pole_both +0.86+-0.60 (0.2 from Q)
+    pole term [1.28 0.7 ]
+CONTROL both                       nopole_speed +0.03+-0.35 (2.8 from Q) | nopole_direction +0.50+-0.50 (1.0 from Q) | nopole_both +0.18+-0.28 (2.9 from Q) | pole_speed +0.26+-0.42 (1.8 from Q) | pole_direction +0.55+-0.60 (0.7 from Q) | pole_both +0.35+-0.34 (1.9 from Q)
+twelve axes, value/error: speed [-2.7 -2.2 -1.7 -0.3 -1.2  0.6  0.8  0.7  1.5  1.4  1.9  1.8] rms 1.55 direction [-0.2 -0.5  0.7 -1.1  0.3  0.8 -0.7  0.1 -0.2  0.5  0.5 -0.5] rms 0.58
+errors raised by this scatter      nopole_speed +0.49+-0.48 (1.1 from Q) | nopole_direction +0.09+-0.48 (1.9 from Q) | nopole_both +0.29+-0.34 (2.1 from Q) | pole_speed -0.02+-0.59 (1.7 from Q) | pole_direction +0.04+-0.58 (1.6 from Q) | pole_both +0.01+-0.41 (2.4 from Q)
+u 0.5-1.4 N=41339                  nopole_both +0.02+-0.59 (1.6 from Q) | pole_both -0.58+-0.67 (2.4 from Q)
+u 1.4-3 N=12225                    nopole_both +0.83+-0.38 (0.5 from Q) | pole_both +0.51+-0.49 (1.0 from Q)
+u above 3 N=4415                   nopole_both +0.08+-0.40 (2.3 from Q) | pole_both -0.23+-0.50 (2.4 from Q)
+nearer than 350 pc N=21156         nopole_both +0.18+-0.40 (2.1 from Q) | pole_both +0.08+-0.45 (2.0 from Q)
+farther N=36823                    nopole_both +0.56+-0.35 (1.3 from Q) | pole_both +0.02+-0.43 (2.3 from Q)
+latitude above 30 N=23404          nopole_both +0.12+-0.37 (2.4 from Q) | pole_both +0.11+-0.40 (2.3 from Q)
+latitude below 30 N=34575          nopole_both +0.59+-0.34 (1.2 from Q) | pole_both -0.22+-0.52 (2.4 from Q)
+north N=28279                      nopole_both +1.10+-0.37 (-0.3 from Q) | pole_both +0.57+-0.43 (1.0 from Q)
+south N=29700                      nopole_both -0.27+-0.36 (3.5 from Q) | pole_both -0.49+-0.45 (3.3 from Q)
+error below 0.2 N=43721            nopole_both +0.29+-0.31 (2.3 from Q) | pole_both -0.14+-0.38 (3.0 from Q)
+20 other draws: raw mean [ 0.333  0.113  0.018  0.152 -0.52   0.063] scatter [0.065 0.076 0.072 0.121 0.065 0.126]
+mean of 20 draws                   mean +0.33+-0.11 (0.2 from Q) | scatter +0.06+-0.08 (0.1 from Q) | err +0.20+-0.33 (0.4 from Q) | nopole_speed +0.50+-0.31 (1.6 from Q) | nopole_direction +0.16+-0.46 (1.8 from Q) | nopole_both +0.40+-0.26 (2.4 from Q) | pole_speed +0.03+-0.37 (2.7 from Q) | pole_direction +0.22+-0.58 (1.4 from Q) | pole_both +0.08+-0.31 (3.0 from Q)
+neighbour cut left out N=65827     nopole_speed +0.50+-0.27 (1.9 from Q) | nopole_direction -0.14+-0.45 (2.5 from Q) | nopole_both +0.33+-0.23 (2.9 from Q) | pole_speed +0.02+-0.35 (2.8 from Q) | pole_direction +0.15+-0.55 (1.5 from Q) | pole_both +0.06+-0.29 (3.2 from Q)
+neighbour cut: part removed by cos 2phi [[0.1241, 0.0027, 14643.0], [0.1179, 0.0027, 14179.0], [0.1203, 0.0028, 13793.0], [0.1173, 0.0027, 14430.0], [0.1207, 0.0027, 14789.0]] by u [[0.117, 0.002, 21190.0], [0.12, 0.002, 17528.0], [0.12, 0.003, 12078.0], [0.124, 0.003, 8948.0], [0.123, 0.004, 6541.0], [0.126, 0.005, 3681.0], [0.113, 0.007, 1868.0]] by latitude [[0.288, 0.003, 17653.0], [0.136, 0.003, 15754.0], [0.056, 0.002, 12289.0], [0.035, 0.002, 12765.0], [0.023, 0.002, 7888.0], [0.015, 0.002, 5485.0]]
+removed pairs alone N=1565         nopole_speed -0.26+-1.22 (1.0 from Q) | nopole_direction -1.13+-2.66 (0.8 from Q) | nopole_both -0.41+-1.11 (1.3 from Q) | pole_speed -0.31+-1.49 (0.9 from Q) | pole_direction -1.79+-3.41 (0.8 from Q) | pole_both -0.55+-1.36 (1.1 from Q)
+positions: excess along an axis, error, pairs {'pole_wide10': (-0.02561903286182927, 0.00621965608607752, 21008), 'pole_wide': (-0.006837955463734693, 0.0037710268944752736, 57979), 'field_wide': (0.007092970442945033, 0.004124800195334566, 57979), 'pole_control': (0.002647996597159705, 0.004552318459616823, 39058), 'field_control': (-0.011948587229936903, 0.005049087234527948, 39058)}
+errors from 40 sky regions         nopole_speed +0.49+-0.29 (1.7 from Q) | nopole_direction +0.09+-0.51 (1.8 from Q) | nopole_both +0.39+-0.25 (2.4 from Q) | pole_speed -0.02+-0.35 (3.0 from Q) | pole_direction +0.04+-0.69 (1.4 from Q) | pole_both -0.01+-0.31 (3.3 from Q)
+D statistic, error, pairs, expected QUMOND, Newton [4.1000e-02 2.6000e-02 2.2197e+04 5.6000e-02 1.0000e-03]
 RESULT fit done

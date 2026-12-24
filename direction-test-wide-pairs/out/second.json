@@ -1,3 +1,57 @@
-{"note":"second program, its own reading of the Gaia rows, thermal births, 27% hidden companions; value, error, distance from Newton, from QUMOND","N":50572,
- "nopole_speed":[0.27,0.25,1.1,2.9],"nopole_direction":[0.14,0.37,0.4,2.3],"nopole_both":[0.23,0.21,1.1,3.7],"pole_speed":[-0.11,0.30,-0.4,3.7],"pole_direction":[0.26,0.44,0.6,1.7],"pole_both":[0.00,0.25,0.0,4.0],
- "range_nopole":[3.0,3.7],"range_pole":[3.5,4.0],"control_speed":[0.00,0.22],"control_n":40634,"b_pole_wide":[-0.022,0.011],"b_pole_control":[-0.010,0.012]}
+{
+ "note": "second program, its own reading of the Gaia rows, thermal births, 27% hidden companions, stars with a binary solution in DR4 left out; value, error, distance from Newton, from QUMOND",
+ "N": 49244,
+ "nopole_speed": [
+  0.3180905470633834,
+  0.2505372169131326,
+  1.2696339130073167,
+  2.7217890473056996
+ ],
+ "nopole_direction": [
+  0.19800824245343987,
+  0.4613580321810082,
+  0.4291856403092897,
+  1.7383283732056245
+ ],
+ "nopole_both": [
+  0.2907433653043646,
+  0.2201683397280166,
+  1.320550291942667,
+  3.2214288192925946
+ ],
+ "pole_speed": [
+  -0.02318318242208444,
+  0.3004953922403164,
+  -0.07714987657296275,
+  3.4049879260837717
+ ],
+ "pole_direction": [
+  0.3481022013170829,
+  0.5559567320216403,
+  0.6261318215381071,
+  1.1725693046514676
+ ],
+ "pole_both": [
+  0.06076114159793104,
+  0.2643520819447721,
+  0.22984930230519288,
+  3.552984532946833
+ ],
+ "range_nopole": [
+  2.199710804534041,
+  3.2214288192925946
+ ],
+ "range_pole": [
+  2.6698103449152275,
+  3.552984532946833
+ ],
+ "control_speed": [
+  -0.04713722673430651,
+  0.22172577606002694
+ ],
+ "control_n": 39178,
+ "calibration": [
+  0.7754978634942865,
+  0.6711342907949305
+ ]
+}

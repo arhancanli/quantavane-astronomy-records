@@ -1,0 +1,139 @@
+{
+ "stars": 251748,
+ "asked_by_table": 64000,
+ "disagree": 0,
+ "flag": 4175,
+ "binary_stars": 4297,
+ "added_to_flag": 122,
+ "types": {
+  "asked nss_two_body_orbit:OrbitalAlternative": 203,
+  "asked nss_two_body_orbit:SB1": 445,
+  "asked nss_two_body_orbit_supp:AstroSpectroSB1": 6,
+  "asked nss_acceleration_astro:JerkColour": 385,
+  "asked nss_two_body_orbit:EclipsingBinary": 73,
+  "asked nss_two_body_orbit_supp:OrbitalAlternative": 23,
+  "asked nss_two_body_orbit_supp:Orbital": 8,
+  "asked nss_two_body_orbit:EclipsingSpectroSB1": 22,
+  "asked nss_multiple_orbits_supp:OrbitalAlternativeAcceleration": 5,
+  "asked nss_two_body_orbit:SB2": 55,
+  "asked nss_two_body_orbit:Orbital": 5,
+  "asked nss_multiple_orbits_supp:OrbitalAlternativeJerk": 1,
+  "asked nss_acceleration_astro_supp:JerkColour": 6,
+  "asked nss_two_body_orbit:EclipsingSpectroSB2": 5,
+  "asked nss_two_body_orbit:SB1ScanAngleK1": 3,
+  "asked nss_multiple_orbits:SB2SB1": 1,
+  "whole nss_two_body_orbit_supp:OrbitalAlternative": 86,
+  "whole nss_two_body_orbit_supp:Orbital": 29,
+  "whole nss_two_body_orbit_supp:AstroSpectroSB1": 14,
+  "whole nss_two_body_orbit_supp:OrbitalPoorlyConstrained": 3,
+  "whole nss_two_body_orbit_supp:AstroSpectroSB2": 1,
+  "whole nss_acceleration_astro_supp:JerkColour": 23,
+  "whole nss_multiple_orbits_supp:OrbitalAlternativeJerk": 5,
+  "whole nss_multiple_orbits_supp:OrbitalAlternativeAcceleration": 9
+ },
+ "largest_difference_to_ordinary_solution": [
+  0.0,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "empty_ruwe_wide": 8587,
+ "no_ruwe_wide": 9609,
+ "wide_downloaded": 89917,
+ "origin_of_stars_without_ruwe": {
+  "nss_acceleration_astro": 4092,
+  "gaia_source_environment": 1092,
+  "nss_two_body_orbit": 4713,
+  "nss_multiple_orbits": 90,
+  "nss_vim_fl": 7
+ },
+ "origin": {
+  "all_source_astrometry": 251748
+ },
+ "rv_origin": {
+  "all_source_rvs": 246035,
+  "nss_two_body_orbit": 1747,
+  "none": 3956,
+  "nss_multiple_orbits": 4,
+  "rvs_two_body_orbit": 5,
+  "nss_non_linear_spectro": 1
+ },
+ "pipeline": {
+  "3": 64000
+ },
+ "unreliable": {
+  "false": 251548,
+  "true": 200
+ },
+ "sb2": {
+  "false": 247579,
+  "null": 3954,
+  "true": 215
+ },
+ "flags": {
+  "0": 227221,
+  "8": 20352,
+  "1": 1358,
+  "2": 1680,
+  "4": 237,
+  "9": 566,
+  "3": 198,
+  "6": 18,
+  "13": 1,
+  "12": 19,
+  "11": 22,
+  "10": 75,
+  "5": 1
+ },
+ "pairs": {
+  "0": {
+   "pairs": 59544,
+   "binary": 1565,
+   "wider": 1670,
+   "both_stars": 22,
+   "bit1": 557,
+   "bit2": 985,
+   "bit4": 159
+  },
+  "0x": {
+   "pairs": 3665,
+   "binary": 88,
+   "wider": 94,
+   "both_stars": 1,
+   "bit1": 60,
+   "bit2": 17,
+   "bit4": 14
+  },
+  "1": {
+   "pairs": 40485,
+   "binary": 1427,
+   "wider": 1476,
+   "both_stars": 16,
+   "bit1": 736,
+   "bit2": 717,
+   "bit4": 86
+  },
+  "1x": {
+   "pairs": 149,
+   "binary": 6,
+   "wider": 6,
+   "both_stars": 0,
+   "bit1": 4,
+   "bit2": 2,
+   "bit4": 0
+  },
+  "2": {
+   "pairs": 14079,
+   "binary": 870,
+   "wider": 882,
+   "both_stars": 48,
+   "bit1": 768,
+   "bit2": 134,
+   "bit4": 21
+  },
+  "3": {
+   "pairs": 8625,
+   "binary": 268
+  }
+ }
+}

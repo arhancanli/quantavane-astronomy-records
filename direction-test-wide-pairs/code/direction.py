@@ -15,17 +15,19 @@ def field_dir(k,D):
     g=np.stack([233.**2/R*X/R,233.**2/R*Y/R,-np.sign(z)*2*np.pi*4.30091e-3*S],-1);return g/np.linalg.norm(g,axis=1)[:,None]
 def axes(l,b):
     l,b=np.deg2rad(l),np.deg2rad(b);k=np.stack([np.cos(b)*np.cos(l),np.cos(b)*np.sin(l),np.sin(b)],-1);return k,np.stack([-np.sin(l),np.cos(l),0*l],-1),np.stack([-np.sin(b)*np.cos(l),-np.sin(b)*np.sin(l),np.cos(b)],-1)
-def read(sample,seed=None):
-    """pairs.csv.gz -> arrays.  sample = wide | control (new close pairs, 0.12<u<0.42) | close (200-1000 AU).
+def read(sample,seed=None,binaries=False):
+    """pairs.csv.gz -> arrays.  sample = wide | control (new close pairs, 0.12<u<0.42) | close (200-1000 AU) | neighbour (wide pairs with another star within 4 arcseconds).
+    Pairs in which a star has an orbit, an acceleration or a velocity trend in Gaia DR4 (column dr4_binary) are left out; binaries=True keeps them, which is the sample of version 1.
     seed=None: the values of the frozen analysis.  seed=integer: a new random draw of the noise that makes the error ellipse round, then the same cuts."""
-    c=dict(wide='0',control='1',close='2')[sample];f=lambda x:float(x) if x.strip() else np.nan
+    c=dict(wide='0',control='1',close='2',neighbour='3')[sample];f=lambda x:float(x) if x.strip() else np.nan
     with gzip.open(os.path.join(H,'..','data','pairs.csv.gz'),'rt') as h: next(h);a=np.array([[f(x) for x in r.split(',')[3:]] for r in h if r[0]==c])
-    l,b,D,s,M,u,ps,v1,v2,c1,c2,c3,rv,R,fz,vt,et,pv=a.T;k,el,eb=axes(l,b);d=lambda p:np.sin(np.deg2rad(p))[:,None]*el+np.cos(np.deg2rad(p))[:,None]*eb;n=d(ps);vN=29.785*np.sqrt(M/s)
+    l,b,D,s,M,u,ps,v1,v2,c1,c2,c3,rv,R,fz,vt,et,pv,bi=a.T;k,el,eb=axes(l,b);d=lambda p:np.sin(np.deg2rad(p))[:,None]*el+np.cos(np.deg2rad(p))[:,None]*eb;n=d(ps);vN=29.785*np.sqrt(M/s)
     if seed is None: w=d(np.nan_to_num(pv));ok=fz==1
     else:
         g=np.random.default_rng(seed).normal(size=len(l));q=.5*(c1+c2);h=np.hypot(.5*(c1-c2),c3);t=.5*np.arctan2(c3,.5*(c1-c2))+np.pi/2;x=v1+g*np.sqrt(2*h)*np.cos(t);y=v2+g*np.sqrt(2*h)*np.sin(t)       # noise along the short axis
         v=np.hypot(x,y);w=(x/v)[:,None]*n+(y/v)[:,None]*np.cross(k,n);vt=v/vN;et=np.sqrt(q+h+rv**2/2)/vN;ok=(et<.4)&(vt>.05)&(vt<2)
-    P=dict(k=k,D=D,s=s,M=M,u=u,vt=vt,et=et,n=n,w=w,R=R,g=field_dir(k,D),vpar=v1,vperp=v2,C1=c1,C2=c2,C3=c3,rv=rv);return {q:P[q][ok] for q in P}
+    if not binaries: ok=ok&(bi==0)
+    P=dict(k=k,D=D,s=s,M=M,u=u,vt=vt,et=et,n=n,w=w,R=R,g=field_dir(k,D),row=np.arange(len(l)),vpar=v1,vperp=v2,C1=c1,C2=c2,C3=c3,rv=rv);return {q:P[q][ok] for q in P}
 def sub(P,m): return {c:P[c][m] for c in P}
 # ---- template functions from the simulated tables
 def tables(nm,key,only=None):
