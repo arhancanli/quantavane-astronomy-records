@@ -1,0 +1,11 @@
+H 14.0 days in sight a year for 1 per cubic au: mine 3.675e+05 (+- 0.3%), theirs 3.74e+05, ratio 1.018 | days weighted with the finding chance: 1.117
+    theirs/mine by V [(10.0, 1.11), (17.0, 1.13), (18.0, 1.09), (18.5, 1.08), (19.0, 1.06), (19.5, 1.02), (20.0, 1.0), (20.5, 1.02), (21.0, 1.04), (21.5, 1.0), (22.0, 0.99)] by speed [1.01 1.01 1.04 1.17 1.07 1.59 1.99 5.26] by elongation [1.03 1.01 1.   1.03 1.03 1.01] by declination [0.96 1.   1.04 1.03 1.05 1.02]
+H 17.0 days in sight a year for 1 per cubic au: mine 3.895e+04 (+- 0.3%), theirs 3.994e+04, ratio 1.025 | days weighted with the finding chance: 1.014
+    theirs/mine by V [(17.0, 0.87), (18.0, 0.94), (18.5, 1.06), (19.0, 1.05), (19.5, 1.07), (20.0, 1.02), (20.5, 0.99), (21.0, 1.01), (21.5, 1.02), (22.0, 1.05)] by speed [1.04 1.05 1.02 1.   1.   0.9  1.33 1.79] by elongation [1.02 1.04 1.04 1.01 1.01 1.03] by declination [1.03 1.06 1.   1.01 1.02 1.04]
+H 19.0 days in sight a year for 1 per cubic au: mine 7259 (+- 0.5%), theirs 7360, ratio 1.014 | days weighted with the finding chance: 0.930
+    theirs/mine by V [(19.0, 1.03), (19.5, 0.98), (20.0, 0.99), (20.5, 1.04), (21.0, 1.0), (21.5, 1.02), (22.0, 1.02)] by speed [0.92 1.02 1.01 1.03 1.   1.02 0.95 0.78] by elongation [1.02 1.02 1.02 1.03 1.   0.99] by declination [1.03 1.04 1.04 0.98 1.   0.98]
+H 20.0 days in sight a year for 1 per cubic au: mine 2659 (+- 0.4%), theirs 2665, ratio 1.002 | days weighted with the finding chance: 0.982
+    theirs/mine by V [(19.0, 0.92), (19.5, 0.98), (20.0, 0.93), (20.5, 1.01), (21.0, 0.99), (21.5, 1.0), (22.0, 1.02)] by speed [1.21 1.05 1.01 0.98 1.01 0.97 1.14 1.09] by elongation [1.01 1.02 0.99 1.   0.98 1.01] by declination [1.01 1.01 0.99 1.   0.98 1.03]
+H 22.1 days in sight a year for 1 per cubic au: mine 134.9 (+- 1.4%), theirs 131, ratio 0.971 | days weighted with the finding chance: 0.983
+    theirs/mine by V [(18.5, 1.08), (19.0, 1.49), (19.5, 1.08), (20.0, 1.1), (20.5, 0.99), (21.0, 0.91), (21.5, 0.95), (22.0, 0.98)] by speed [0.82 0.81 0.87 1.03 0.99 0.94 1.   1.12] by elongation [1.1  0.92 1.   0.97 0.98 0.96] by declination [0.94 0.97 0.97 0.94 1.02 1.  ]
+RESULT iso done

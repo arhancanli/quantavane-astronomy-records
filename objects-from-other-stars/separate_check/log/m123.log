@@ -1,0 +1,31 @@
+lane: multiplier 122.9, constants ATLAS 0.0194 Catalina 0.1870 -> real visits counted as 2.4 and 23.0 visits, years 9.56
+nights a year with 3+ exposures, sky mean: ATLAS all units 106.1, G96 4.2, 703 20.4; share of nights with any Catalina visit 0.064 | by hand: G96 5.0 deg2 x 200 fields x 0.55 of 365 nights / 41253 = 4.9; 703 19.4 deg2: 18.9
+simulated finds at H 19 to 22 in 2023 (real 398) from the pointings of ATLAS and Catalina alone:
+   m    1.0: 157
+   m    3.6: 246
+   m   10.0: 303
+   m   30.0: 349
+   m  122.9: 398
+   m 1000.0: 468
+   m 100000.0: 613
+   every visit worth exactly one visit (both constants 1): 295; 0.7: 275
+   constants 0.7 plus Pan-STARRS by hand, limit 21.6: 505 by size [46, 171, 288, 399, 360] fast [19, 57, 81, 112, 104] real [55, 135, 208, 253, 388] | multiplier on (0.7, 0.7) of the two alone that gives as many: 561.7
+   constants 0.7 plus Pan-STARRS by hand, limit 21.9: 627 by size [54, 210, 362, 513, 484] fast [22, 71, 108, 148, 145] real [55, 135, 208, 253, 388] | multiplier on (0.7, 0.7) of the two alone that gives as many: 27373.7
+   constants 0.7 plus Pan-STARRS by hand, limit 22.2: 787 by size [66, 260, 461, 677, 674] fast [26, 92, 144, 203, 205] real [55, 135, 208, 253, 388] | multiplier on (0.7, 0.7) of the two alone that gives as many: 3762300.9
+mean chance a day at more than 90 degrees from the Sun, dec -25 to 50, speed below 1 deg/day: route 2 with 123 | same with constants 0.7 + Pan-STARRS by hand | known asteroids (last-seen dates), any survey
+   V 17.0-18.0  0.482 | 0.450 | 0.488   (373 object-days)
+   V 18.0-18.5  0.482 | 0.443 | 0.646   (536 object-days)
+   V 18.5-19.0  0.462 | 0.395 | 0.263   (1513 object-days)
+   V 19.0-19.5  0.346 | 0.263 | 0.180   (2537 object-days)
+   V 19.5-20.0  0.177 | 0.133 | 0.087   (5035 object-days)
+   V 20.0-20.5  0.054 | 0.073 | 0.049   (10518 object-days)
+   V 20.5-21.0  0.031 | 0.058 | 0.053   (17903 object-days)
+   V 21.0-21.5  0.019 | 0.045 | 0.037   (29356 object-days)
+   V 21.5-22.0  0.006 | 0.019 | 0.019   (48362 object-days)
+   V 22.0-22.5  0.000 | 0.001 | 0.008   (74734 object-days)
+REACH lane route 2 (123) {12: 17500.0, 14: 6910.0, 16: 2100.0, 17: 1130.0, 18: 510.0, 19: 201.0, 20: 71.1, 21: 20.9, 22.1: 5.31, 23: 1.47, 24: 0.229, 25: 0.0599} expected [18.06  9.31  6.63  3.68  2.66] none ['0.00016', '0.0032', '0.011', '0.053', '0.1']
+REACH constants 0.7 only {12: 15000.0, 14: 5680.0, 16: 1670.0, 17: 868.0, 18: 368.0, 19: 132.0, 20: 45.9, 21: 13.1, 22.1: 3.13, 23: 0.84, 24: 0.116, 25: 0.0285} expected [14.14  6.9   4.75  2.46  1.69] none ['0.00055', '0.0094', '0.028', '0.12', '0.21']
+REACH constants 0.7 + Pan-STARRS by hand {12: 24200.0, 14: 9110.0, 16: 2850.0, 17: 1530.0, 18: 744.0, 19: 335.0, 20: 124.0, 21: 38.1, 22.1: 9.18, 23: 2.63, 24: 0.504, 25: 0.0929} expected [26.35 14.01 10.23  6.02  4.53] none ['1.8e-05', '0.00058', '0.0022', '0.014', '0.032']
+REACH same, limit 21.6 {12: 20900.0, 14: 8000.0, 16: 2460.0, 17: 1320.0, 18: 623.0, 19: 268.0, 20: 94.4, 21: 28.4, 22.1: 6.77, 23: 1.91, 24: 0.339, 25: 0.0634} expected [22.04 11.51  8.28  4.71  3.45] none ['5.4e-05', '0.0014', '0.005', '0.029', '0.061']
+REACH same, limit 22.2 {12: 27500.0, 14: 10400.0, 16: 3340.0, 17: 1810.0, 18: 896.0, 19: 419.0, 20: 164.0, 21: 52.5, 22.1: 12.9, 23: 3.76, 24: 0.772, 25: 0.145} expected [31.48 17.25 12.83  7.87  6.09] none ['5.5e-06', '0.00021', '0.00086', '0.006', '0.014']
+RESULT 123 done

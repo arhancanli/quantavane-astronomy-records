@@ -1,0 +1,14 @@
+neo 17,19,3000,0 object-days in cells 528740 objects 2327 4 s
+neo 17,19,3000,1 object-days in cells 533767 objects 2927 10 s
+neo 19,20,6000,0 object-days in cells 519293 objects 3505 14 s
+neo 19,20,6000,1 object-days in cells 525116 objects 5530 20 s
+neo 20,21,8000,0 object-days in cells 282204 objects 2847 23 s
+neo 20,21,8000,1 object-days in cells 293079 objects 6109 28 s
+neo 21,22,10000,0 object-days in cells 133024 objects 1839 33 s
+neo 21,22,10000,1 object-days in cells 129780 objects 5319 38 s
+neo 22,23,20000,0 object-days in cells 83502 objects 1704 45 s
+neo 23,24,30000,0 object-days in cells 41062 objects 1251 56 s
+neo 24,25,50000,0 object-days in cells 16036 objects 797 71 s
+neo 25,26,70000,0 object-days in cells 6451 objects 469 89 s
+neo 26,27,90000,0 object-days in cells 1816 objects 220 110 s
+neo 27,28,100000,0 object-days in cells 637 objects 112 145 s

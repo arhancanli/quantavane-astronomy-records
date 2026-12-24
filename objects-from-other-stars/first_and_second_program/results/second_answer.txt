@@ -1,0 +1,13 @@
+H 14.0 active 0: program 2 5450 / 8560, program 1 5588 / 8706, ratio 0.98 0.98
+H 16.0 active 0: program 2 1730 / 2850, program 1 1743 / 2873, ratio 0.99 0.99
+H 18.0 active 0: program 2 386 / 731, program 1 412.6 / 775.1, ratio 0.94 0.94
+H 20.0 active 0: program 2 55.8 / 123, program 1 52.6 / 117.2, ratio 1.06 1.05
+H 21.0 active 0: program 2 13.3 / 32.1, program 1 15.67 / 37.26, ratio 0.85 0.86
+H 22.1 active 0: program 2 3.03 / 8.03, program 1 2.979 / 7.738, ratio 1.02 1.04
+H 9.0 active 1: program 2 1.01e+04 / 1.46e+04, program 1 9722 / 1.414e+04, ratio 1.04 1.03
+H 11.0 active 1: program 2 4990 / 7380, program 1 4916 / 7367, ratio 1.01 1.00
+q 2.5, H 16-24, expected since Oct 2017 at 0.1: program 2 12.39, program 1 12.63; before 1I 6.26, 6.42
+q 2.8, H 16-24, expected since Oct 2017 at 0.1: program 2 9.28, program 1 9.40; before 1I 4.53, 4.63
+q 3.0, H 16-24, expected since Oct 2017 at 0.1: program 2 7.83, program 1 7.88; before 1I 3.72, 3.78
+q 3.5, H 16-24, expected since Oct 2017 at 0.1: program 2 5.68, program 1 5.59; before 1I 2.51, 2.51
+q 4.0, H 16-24, expected since Oct 2017 at 0.1: program 2 4.90, program 1 4.66; before 1I 2.01, 1.96

@@ -1,0 +1,5 @@
+survey,constant_set_by,constant,calculated_H_below_22,real_H_below_22,calculated_H_above_22,real_H_above_22,interstellar_since_1I_q2.5,interstellar_since_1I_q2.8,interstellar_since_1I_q3,interstellar_since_1I_q3.5,interstellar_since_1I_q4
+ATLAS,total finds,0.08,47,18,59,88,6.548,2.83,1.785,0.7445,0.4255
+Catalina,total finds,30.0,287,98,723,919,15.39,7.83,5.521,3.0,2.134
+ATLAS,finds with H < 22,0.02,18,18,19,88,4.19,1.589,0.922,0.3195,0.1582
+Catalina,finds with H < 22,0.19,98,98,161,919,8.032,3.47,2.219,0.9894,0.6131

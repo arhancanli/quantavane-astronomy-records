@@ -1,0 +1,17 @@
+K4 artificial skies: 1I-like density put in, median density got back, share of skies whose 68 and 95 percent ranges hold the truth
+  0.02 -> mean 0.020; 0.98, 0.98
+  0.10 -> mean 0.100; 0.91, 0.98
+  0.30 -> mean 0.304; 0.84, 0.98
+  1.00 -> mean 1.000; 0.78, 0.97
+size law laid over 2010.5-2026.98: density n(Hr<=22) from 1 inert find [95%], from 3 finds of any kind [95%], and Rubin ten years with the printed 514n...58.6n
+  q 2.5: 0.0024 [0.0001-0.013] -> Rubin 1.2 [0.03-6.9]; three: 0.0073 [0.0015-0.021] -> Rubin 3.7 [0.8-10.9]; (from 1I alone up to Oct 2017 0.007)
+  q 2.8: 0.0046 [0.0001-0.026] -> Rubin 1.1 [0.03-6.3]; three: 0.0139 [0.0029-0.040] -> Rubin 3.4 [0.7-9.9]; (from 1I alone up to Oct 2017 0.013)
+  q 3.0: 0.0064 [0.0002-0.035] -> Rubin 1.1 [0.03-6.0]; three: 0.0191 [0.0039-0.056] -> Rubin 3.2 [0.7-9.4]; (from 1I alone up to Oct 2017 0.019)
+  q 3.5: 0.0105 [0.0003-0.059] -> Rubin 0.9 [0.02-5.1]; three: 0.0316 [0.0065-0.092] -> Rubin 2.8 [0.6-8.1]; (from 1I alone up to Oct 2017 0.034)
+  q 4.0: 0.0127 [0.0003-0.071] -> Rubin 0.7 [0.02-4.1]; three: 0.0380 [0.0078-0.111] -> Rubin 2.2 [0.5-6.5]; (from 1I alone up to Oct 2017 0.043)
+same test with the volume law PRINTED by Do et al. (Pan-STARRS 1 alone, x = size against 1I, H 22.1 at x=1), n(H<=22)=0.1: finds a year, finds in 9.18 years since 1I
+  q 2.5: 62.28 a year, 571.7 since 1I, chance of none 5e-249, of two or fewer 8e-244
+  q 2.8: 14.24 a year, 130.7 since 1I, chance of none 2e-57, of two or fewer 1e-53
+  q 3.0: 6.45 a year, 59.2 since 1I, chance of none 2e-26, of two or fewer 3e-23
+  q 3.5: 2.02 a year, 18.6 since 1I, chance of none 9e-09, of two or fewer 2e-06
+  q 4.0: 1.47 a year, 13.5 since 1I, chance of none 1e-06, of two or fewer 0.0001

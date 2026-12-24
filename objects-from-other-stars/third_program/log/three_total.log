@@ -1,0 +1,9 @@
+1I V at the find 19.8, brightest 19.6 | summed chance (f = 1) to the find 0.75, over the whole passage 1.08
+2I V at the find 18.5, brightest 16.9 | summed chance (f = 1) to the find 1.44, over the whole passage 13.99
+3I V at the find 18.5, brightest 15.2 | summed chance (f = 1) to the find 5.21, over the whole passage 168.71
+f = 0.25 (all): at the find [0.19 0.36 1.31] sum 1.86 | whole passage [ 0.27  3.52 42.42] | mean expected for an object that is found [0.13 0.89 1.  ] sum 2.02 | chance that 1I is found at all 0.24
+   68 per cent of such trios have a sum between 0.8 and 3.2; share below the real one 0.53
+f = 0.36 (fast): at the find [0.27 0.52 1.89] sum 2.69 | whole passage [ 0.39  5.09 61.38] | mean expected for an object that is found [0.18 0.97 1.  ] sum 2.15 | chance that 1I is found at all 0.32
+   68 per cent of such trios have a sum between 0.9 and 3.4; share below the real one 0.72
+best f from the three with the cut-off: 0.28 values within half a unit of ln likelihood 0.11 to 0.54
+RESULT three total done

@@ -1,0 +1,8 @@
+near-Earth asteroids in JPL list 43486 found per year 2019-2026 [2476, 2971, 3122, 3226, 2916, 3125, 3244, 2899]
+['a', 'e', 'inc', 'Omega', 'argPeri', 'meanAnomaly', 'epoch', 'H', 'MOID', 'objId', 'g', 'sed_filename']
+H 15-18 population 1078 unknown 0.04: linked on three nights 260, new 11 (2893 simulated)
+H 18-20 population 4265 unknown 0.14: linked on three nights 600, new 81 (1687 simulated)
+H 20-22 population 20304 unknown 0.67: linked on three nights 1049, new 706 (620 simulated)
+H 22-24 population 134006 unknown 0.94: linked on three nights 1597, new 1493 (143 simulated)
+H 24-26 population 1099215 unknown 0.99: linked on three nights 1374, new 1360 (15 simulated)
+{"(3, 'all', 'all')": 4880, "(3, 'all', 'new')": 3651, "(3, 'to Sep 2025', 'all')": 1106, "(3, 'to Sep 2025', 'new')": 766, "(4, 'all', 'all')": 2087, "(4, 'all', 'new')": 1484, "(4, 'to Sep 2025', 'all')": 731, "(4, 'to Sep 2025', 'new')": 494}

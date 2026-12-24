@@ -1,0 +1,7 @@
+q 2.5 all 19.5 (11.8-32.2) none 0.0001 | >2 km active 6.3 0.013 | >0.8 km active 2.5 0.114 | two 0.0024 | density limit 0.019 | Rubin 9.9 printed 51.4 | share above 2 km 0.68
+q 2.8 all 9.7 (5.9-15.9) none 0.0028 | >2 km active 4.8 0.027 | >0.8 km active 2.3 0.127 | two 0.0379 | density limit 0.039 | Rubin 9.5 printed 24.4 | share above 2 km 0.50
+q 3.0 all 6.7 (4.1-11.0) none 0.0104 | >2 km active 4.1 0.040 | >0.8 km active 2.2 0.137 | two 0.1045 | density limit 0.056 | Rubin 9.4 printed 16.8 | share above 2 km 0.38
+q 3.5 all 3.5 (2.1-5.8) none 0.0581 | >2 km active 2.9 0.086 | >0.8 km active 2.0 0.161 | two 0.3496 | density limit 0.107 | Rubin 9.3 printed 8.7 | share above 2 km 0.17
+q 4.0 all 2.5 (1.5-4.1) none 0.1165 | >2 km active 2.3 0.130 | >0.8 km active 1.9 0.177 | two 0.5278 | density limit 0.152 | Rubin 8.9 printed 5.9 | share above 2 km 0.06
+slope limit with all above 2 km active 3.12 | smallest chance with all above 0.8 km active 0.107
+RESULT table done

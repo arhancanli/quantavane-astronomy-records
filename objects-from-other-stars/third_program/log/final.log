@@ -1,0 +1,69 @@
+===== MAIN (Amendments 2 to 4): fast asteroids; pointings scaled so that all finds at H 19 to 22 come right
+composite of the repaired second program since 1I (E1 before correction) {12.0: 24900.0, 14.0: 8360.0, 16.0: 2250.0, 17.0: 1170.0, 18.0: 520.0, 19.0: 202.0, 20.0: 57.3, 21.0: 13.6, 22.1: 3.8, 23.0: 1.15, 24.0: 0.277, 25.0: 0.0606}
+closure, fitted/true {12.0: 1.08, 14.0: 0.95, 16.0: 0.86, 17.0: 0.91, 18.0: 0.94, 19.0: 1.02, 20.0: 1.04, 21.0: 1.24, 22.1: 1.01, 23.0: 0.66, 24.0: 0.77, 25.0: 0.58}
+neighbouring fits differ by [1.   1.   1.   1.   1.   1.09 1.12 1.31 1.37 1.   1.59 1.  ] simulated finds [ 476  889 1102 1166 1054 1021  770  465  290  151   44   24] known to 30 percent [ True  True  True  True  True  True  True False False  True False  True]
+E1 corrected {12.0: 23100.0, 14.0: 8840.0, 16.0: 2600.0, 17.0: 1290.0, 18.0: 551.0, 19.0: 197.0, 20.0: 55.0, 21.0: 13.6, 22.1: 3.8, 23.0: 1.74, 24.0: 0.277, 25.0: 0.104}
+E2 real pointings of ATLAS and Catalina, scaled {12.0: 17500.0, 14.0: 6910.0, 16.0: 2100.0, 17.0: 1130.0, 18.0: 510.0, 19.0: 201.0, 20.0: 71.1, 21.0: 20.9, 22.1: 5.31, 23.0: 1.47, 24.0: 0.229, 25.0: 0.0599}
+final reach {12.0: 20100.0, 14.0: 7820.0, 16.0: 2340.0, 17.0: 1210.0, 18.0: 530.0, 19.0: 199.0, 20.0: 62.5, 21.0: 16.9, 22.1: 4.5, 23.0: 1.6, 24.0: 0.252, 25.0: 0.079}
+error of the reach: rms over fits and routes 1.24, half distance of the routes 1.08, mismatch explained: False -> factor 1.65
+q | all inert: expected (68%), none | active above 2 km: expected, none | active above 0.8 km: expected, none | two or fewer of any kind | density limit 95% | Rubin ten years at the limit | printed at 0.1
+2.5 | 19.47 (11.80-32.13) 0.00011 | 6.27 0.013 | 2.50 0.11 | 0.0025 | 0.019 (0.060, 0.150) | 9.9 | 51.4 | routes 21.16 18.06
+2.8 | 9.65 (5.85-15.92) 0.0028 | 4.84 0.027 | 2.35 0.13 | 0.038 | 0.039 (0.078, 0.160) | 9.5 | 24.4 | routes 10.10 9.31
+3.0 | 6.69 (4.06-11.04) 0.01 | 4.12 0.04 | 2.24 0.14 | 0.1 | 0.056 (0.091, 0.168) | 9.5 | 16.8 | routes 6.83 6.63
+3.5 | 3.52 (2.13-5.81) 0.058 | 2.92 0.086 | 2.03 0.16 | 0.35 | 0.107 (0.129, 0.186) | 9.3 | 8.7 | routes 3.41 3.68
+4.0 | 2.47 (1.50-4.08) 0.12 | 2.31 0.13 | 1.90 0.18 | 0.53 | 0.152 (0.163, 0.198) | 8.9 | 5.9 | routes 2.32 2.66
+slope where the chance is 0.05: none inert [3.43] highest 0.151 | two or fewer [2.85] | none, active above 2 km [3.12] highest 0.156 | above 0.8 km [] highest 0.18
+1I size: exposure since 1I 4.50; chance of none at 0.2: 0.40, at 0.1: 0.62
+Engelhardt window (Feb 2005 to 2013, H<19.1, q 3.5): this paper 164, E1 uncorrected 165, E1 corrected 174, E2 155 au^3; printed 96
+===== LOWER VARIANT (Amendment 3)
+composite of the repaired second program since 1I (E1 before correction) {12.0: 24900.0, 14.0: 8360.0, 16.0: 2250.0, 17.0: 1170.0, 18.0: 520.0, 19.0: 202.0, 20.0: 57.3, 21.0: 13.6, 22.1: 3.8, 23.0: 1.15, 24.0: 0.277, 25.0: 0.0606}
+closure, fitted/true {12.0: 1.08, 14.0: 0.95, 16.0: 0.86, 17.0: 0.91, 18.0: 0.94, 19.0: 1.02, 20.0: 1.04, 21.0: 1.24, 22.1: 1.01, 23.0: 0.66, 24.0: 0.77, 25.0: 0.58}
+neighbouring fits differ by [1.   1.   1.   1.   1.   1.09 1.12 1.31 1.37 1.   1.59 1.  ] simulated finds [ 476  889 1102 1166 1054 1021  770  465  290  151   44   24] known to 30 percent [ True  True  True  True  True  True  True False False  True False  True]
+E1 corrected {12.0: 23100.0, 14.0: 8840.0, 16.0: 2600.0, 17.0: 1290.0, 18.0: 551.0, 19.0: 197.0, 20.0: 55.0, 21.0: 13.6, 22.1: 3.8, 23.0: 1.74, 24.0: 0.277, 25.0: 0.104}
+E2 real pointings of ATLAS and Catalina, scaled {12.0: 14200.0, 14.0: 5400.0, 16.0: 1480.0, 17.0: 747.0, 18.0: 315.0, 19.0: 107.0, 20.0: 36.2, 21.0: 9.68, 22.1: 1.73, 23.0: 0.5, 24.0: 0.0666, 25.0: 0.018}
+final reach {12.0: 18100.0, 14.0: 6910.0, 16.0: 1960.0, 17.0: 981.0, 18.0: 416.0, 19.0: 145.0, 20.0: 44.6, 21.0: 11.5, 22.1: 2.57, 23.0: 0.934, 24.0: 0.136, 25.0: 0.0433}
+error of the reach: rms over fits and routes 1.33, half distance of the routes 1.38, mismatch explained: False -> factor 1.65
+q | all inert: expected (68%), none | active above 2 km: expected, none | active above 0.8 km: expected, none | two or fewer of any kind | density limit 95% | Rubin ten years at the limit | printed at 0.1
+2.5 | 16.29 (9.87-26.88) 0.00028 | 4.66 0.03 | 1.72 0.2 | 0.0055 | 0.023 (0.081, 0.219) | 11.9 | 51.4 | routes 21.16 12.55
+2.8 | 7.71 (4.67-12.72) 0.0065 | 3.54 0.057 | 1.59 0.22 | 0.073 | 0.049 (0.106, 0.236) | 11.9 | 24.4 | routes 10.10 5.90
+3.0 | 5.19 (3.14-8.56) 0.022 | 2.97 0.083 | 1.51 0.24 | 0.18 | 0.073 (0.127, 0.249) | 12.2 | 16.8 | routes 6.83 3.95
+3.5 | 2.53 (1.54-4.18) 0.11 | 2.02 0.16 | 1.33 0.28 | 0.51 | 0.149 (0.186, 0.283) | 12.9 | 8.7 | routes 3.41 1.90
+4.0 | 1.67 (1.01-2.75) 0.21 | 1.54 0.24 | 1.22 0.31 | 0.71 | 0.226 (0.245, 0.309) | 13.2 | 5.9 | routes 2.32 1.22
+slope where the chance is 0.05: none inert [3.19] highest 0.273 | two or fewer [2.74] | none, active above 2 km [2.73] highest 0.281 | above 0.8 km [] highest 0.318
+1I size: exposure since 1I 2.57; chance of none at 0.2: 0.58, at 0.1: 0.76
+Engelhardt window (Feb 2005 to 2013, H<19.1, q 3.5): this paper 132, E1 uncorrected 165, E1 corrected 174, E2 100 au^3; printed 96
+===== VARIANT (Amendment 2, linear scaling)
+composite of the repaired second program since 1I (E1 before correction) {12.0: 24900.0, 14.0: 8360.0, 16.0: 2250.0, 17.0: 1170.0, 18.0: 520.0, 19.0: 202.0, 20.0: 57.3, 21.0: 13.6, 22.1: 3.8, 23.0: 1.15, 24.0: 0.277, 25.0: 0.0606}
+closure, fitted/true {12.0: 1.08, 14.0: 0.95, 16.0: 0.86, 17.0: 0.91, 18.0: 0.94, 19.0: 1.02, 20.0: 1.04, 21.0: 1.24, 22.1: 1.01, 23.0: 0.66, 24.0: 0.77, 25.0: 0.58}
+neighbouring fits differ by [1.   1.   1.   1.   1.   1.09 1.12 1.31 1.37 1.   1.59 1.  ] simulated finds [ 476  889 1102 1166 1054 1021  770  465  290  151   44   24] known to 30 percent [ True  True  True  True  True  True  True False False  True False  True]
+E1 corrected {12.0: 23100.0, 14.0: 8840.0, 16.0: 2600.0, 17.0: 1290.0, 18.0: 551.0, 19.0: 197.0, 20.0: 55.0, 21.0: 13.6, 22.1: 3.8, 23.0: 1.74, 24.0: 0.277, 25.0: 0.104}
+E2 real pointings of ATLAS and Catalina, scaled {12.0: 42300.0, 14.0: 15100.0, 16.0: 3640.0, 17.0: 1770.0, 18.0: 691.0, 19.0: 216.0, 20.0: 68.0, 21.0: 17.9, 22.1: 2.36, 23.0: 0.683, 24.0: 0.0931, 25.0: 0.0231}
+final reach {12.0: 31300.0, 14.0: 11600.0, 16.0: 3080.0, 17.0: 1510.0, 18.0: 617.0, 19.0: 207.0, 20.0: 61.1, 21.0: 15.6, 22.1: 3.0, 23.0: 1.09, 24.0: 0.161, 25.0: 0.0491}
+error of the reach: rms over fits and routes 1.35, half distance of the routes 1.25, mismatch explained: False -> factor 1.65
+q | all inert: expected (68%), none | active above 2 km: expected, none | active above 0.8 km: expected, none | two or fewer of any kind | density limit 95% | Rubin ten years at the limit | printed at 0.1
+2.5 | 26.31 (15.95-43.42) 1.9e-05 | 6.70 0.01 | 2.32 0.13 | 0.00054 | 0.014 (0.056, 0.162) | 7.4 | 51.4 | routes 21.16 33.13
+2.8 | 11.91 (7.22-19.66) 0.0012 | 5.02 0.024 | 2.13 0.15 | 0.019 | 0.032 (0.075, 0.176) | 7.7 | 24.4 | routes 10.10 14.26
+3.0 | 7.80 (4.73-12.87) 0.0062 | 4.17 0.039 | 2.01 0.16 | 0.071 | 0.048 (0.090, 0.187) | 8.1 | 16.8 | routes 6.83 9.05
+3.5 | 3.59 (2.17-5.92) 0.056 | 2.76 0.095 | 1.74 0.2 | 0.34 | 0.105 (0.136, 0.216) | 9.1 | 8.7 | routes 3.41 3.88
+4.0 | 2.24 (1.36-3.70) 0.14 | 2.03 0.16 | 1.56 0.23 | 0.58 | 0.168 (0.185, 0.241) | 9.8 | 5.9 | routes 2.32 2.26
+slope where the chance is 0.05: none inert [3.46] highest 0.199 | two or fewer [2.94] | none, active above 2 km [3.12] highest 0.208 | above 0.8 km [] highest 0.247
+1I size: exposure since 1I 3.00; chance of none at 0.2: 0.54, at 0.1: 0.72
+Engelhardt window (Feb 2005 to 2013, H<19.1, q 3.5): this paper 202, E1 uncorrected 165, E1 corrected 174, E2 234 au^3; printed 96
+===== AS FIRST FROZEN (with Amendment 1)
+composite of the repaired second program since 1I (E1 before correction) {12.0: 15600.0, 14.0: 5020.0, 16.0: 1470.0, 17.0: 845.0, 18.0: 415.0, 19.0: 175.0, 20.0: 59.1, 21.0: 17.9, 22.1: 6.19, 23.0: 2.08, 24.0: 0.533, 25.0: 0.147}
+closure, fitted/true {12.0: 1.18, 14.0: 1.02, 16.0: 0.94, 17.0: 0.94, 18.0: 0.97, 19.0: 1.02, 20.0: 1.09, 21.0: 1.17, 22.1: 1.23, 23.0: 1.26, 24.0: 1.65, 25.0: 0.87}
+neighbouring fits differ by [1.   1.   1.   1.   1.   1.02 1.06 1.4  1.47 1.   2.5  1.  ] simulated finds [ 476  889 1102 1166 1054 1021  770  465  290  151   44   24] known to 30 percent [ True  True  True  True  True  True  True False False  True False  True]
+E1 corrected {12.0: 13200.0, 14.0: 4920.0, 16.0: 1570.0, 17.0: 902.0, 18.0: 430.0, 19.0: 172.0, 20.0: 54.0, 21.0: 17.9, 22.1: 6.19, 23.0: 1.65, 24.0: 0.533, 25.0: 0.169}
+E2 real pointings of ATLAS and Catalina, scaled {12.0: 60600.0, 14.0: 24100.0, 16.0: 6960.0, 17.0: 3680.0, 18.0: 1660.0, 19.0: 649.0, 20.0: 223.0, 21.0: 63.9, 22.1: 9.77, 23.0: 2.86, 24.0: 0.432, 25.0: 0.128}
+final reach {12.0: 28300.0, 14.0: 10900.0, 16.0: 3300.0, 17.0: 1820.0, 18.0: 844.0, 19.0: 334.0, 20.0: 110.0, 21.0: 33.8, 22.1: 7.78, 23.0: 2.17, 24.0: 0.48, 25.0: 0.147}
+error of the reach: rms over fits and routes 1.73, half distance of the routes 2.04, mismatch explained: False -> factor 2.04
+q | all inert: expected (68%), none | active above 2 km: expected, none | active above 0.8 km: expected, none | two or fewer of any kind | density limit 95% | Rubin ten years at the limit | printed at 0.1
+2.5 | 29.10 (14.27-59.31) 0.00021 | 10.39 0.0073 | 4.42 0.054 | 0.0032 | 0.016 (0.044, 0.104) | 8.1 | 51.4 | routes 14.32 59.51
+2.8 | 14.92 (7.32-30.42) 0.0025 | 8.11 0.014 | 4.13 0.061 | 0.026 | 0.031 (0.057, 0.111) | 7.5 | 24.4 | routes 7.57 29.80
+3.0 | 10.59 (5.19-21.58) 0.0069 | 6.93 0.021 | 3.94 0.067 | 0.06 | 0.043 (0.066, 0.117) | 7.3 | 16.8 | routes 5.51 20.71
+3.5 | 5.82 (2.85-11.86) 0.031 | 4.95 0.043 | 3.53 0.081 | 0.19 | 0.079 (0.093, 0.130) | 6.9 | 8.7 | routes 3.26 10.70
+4.0 | 4.15 (2.04-8.46) 0.061 | 3.93 0.067 | 3.26 0.092 | 0.3 | 0.111 (0.117, 0.141) | 6.5 | 5.9 | routes 2.51 7.13
+slope where the chance is 0.05: none inert [3.81] highest 0.081 | two or fewer [2.95] | none, active above 2 km [3.64] highest 0.083 | above 0.8 km [] highest 0.097
+1I size: exposure since 1I 7.78; chance of none at 0.2: 0.25, at 0.1: 0.45
+Engelhardt window (Feb 2005 to 2013, H<19.1, q 3.5): this paper 253, E1 uncorrected 123, E1 corrected 125, E2 510 au^3; printed 96
+RESULT final done

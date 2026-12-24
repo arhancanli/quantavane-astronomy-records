@@ -1,0 +1,15 @@
+near-Earth asteroids in JPL list 43486 found per year 2019-2026 [2476, 2971, 3122, 3226, 2916, 3125, 3244, 2899]
+['a', 'e', 'inc', 'Omega', 'argPeri', 'meanAnomaly', 'epoch', 'H', 'MOID', 'objId', 'g', 'sed_filename']
+H bin   true pop   known 2023   predicted/yr   found/yr 2023-2025   ratio
+17-19       2041     1991           22           15           1.48   with plain point filter 1.47  (5361 sim. finds)
+19-20       2925     2142          175           50           3.51   with plain point filter 3.38  (2693 sim. finds)
+20-21       6381     2806          406          119           3.40   with plain point filter 3.10  (1356 sim. finds)
+21-22      13923     2867          539          206           2.62   with plain point filter 2.27  (572 sim. finds)
+22-23      38368     3008          657          271           2.42   with plain point filter 1.93  (218 sim. finds)
+23-24      95639     3632          512          414           1.24   with plain point filter 0.85  (188 sim. finds)
+24-25     238397     4323          366          517           0.71   with plain point filter 0.34  (52 sim. finds)
+25-26     860818     3909          300          539           0.56   with plain point filter 0.23  (12 sim. finds)
+26-27    2722146     3067          119          440           0.27   with plain point filter 0.04  (1 sim. finds)
+27-28    8608182     1789           26          296           0.09   with plain point filter 0.00  (0 sim. finds)
+by survey, predicted new per year: {'PS1': 1037, 'PS2': 1099, 'G96': 400, 'V703': 50, 'ATN': 110, 'ATS': 107, 'ZTF': 318, 'all': 3121}
+real, CNEOS mean 2023-2025: Catalina 1019, Pan-STARRS 1255, ATLAS 152 (first finder only)

@@ -1,0 +1,26 @@
+n_17 rows 273962 objects 1884 4 s
+h_17 rows 532352 objects 2918 10 s
+n_19 rows 254394 objects 2403 13 s
+h_19 rows 512502 objects 5526 18 s
+n_20 rows 138644 objects 1786 21 s
+h_20 rows 282255 objects 6047 29 s
+n_21 rows 80608 objects 1271 32 s
+h_21 rows 152555 objects 6199 40 s
+n_22 rows 50570 objects 1162 46 s
+n_23 rows 26024 objects 849 54 s
+n_24 rows 10449 objects 535 62 s
+n_25 rows 3594 objects 278 74 s
+n_26 rows 1155 objects 138 87 s
+n_27 rows 416 objects 65 106 s
+i_12 rows 210955 objects 949 109 s
+i_14 rows 476029 objects 1838 112 s
+i_16 rows 464258 objects 3052 116 s
+i_17 rows 441012 objects 3914 120 s
+i_18 rows 374075 objects 4699 125 s
+i_19 rows 403779 objects 7419 131 s
+i_20 rows 326348 objects 9853 139 s
+i_21 rows 160540 objects 7277 150 s
+i_22.1 rows 90047 objects 6642 171 s
+i_23 rows 49864 objects 5448 197 s
+i_24 rows 26027 objects 4504 235 s
+RESULT simulation done 235 s

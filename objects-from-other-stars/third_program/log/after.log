@@ -1,0 +1,28 @@
+main                                         expected [19.47  9.65  6.69  3.52  2.47] none ['0.00011', '0.0028', '0.01', '0.058', '0.12'] two ['0.0025', '0.038', '0.1', '0.35', '0.53'] Rubin [9.9 9.5 9.5 9.3 8.9] slope none, two [3.43] [2.85]
+main, error 1.23 only                        expected [19.47  9.65  6.69  3.52  2.47] none ['3.2e-07', '0.00024', '0.0024', '0.035', '0.091'] two ['2.8e-05', '0.0084', '0.051', '0.32', '0.55'] Rubin [8.2 7.9 7.8 7.7 7.4] slope none, two [3.63] [3.0]
+main / Engelhardt: 1.71
+main lowered to Engelhardt                   expected [11.37  5.63  3.91  2.06  1.44] none ['0.0015', '0.018', '0.046', '0.16', '0.25'] two ['0.022', '0.15', '0.3', '0.62', '0.77'] Rubin [17.  16.3 16.2 15.9 15.3] slope none, two [3.02] [2.6]
+stars of type M (reach x 0.85)               expected [16.55  8.2   5.69  2.99  2.1 ] none ['0.00026', '0.0052', '0.017', '0.082', '0.15'] two ['0.0052', '0.062', '0.15', '0.43', '0.61'] Rubin [11.7 11.2 11.1 11.  10.5] slope none, two [3.29] [2.76]
+young stars (reach x 1.2)                    expected [23.36 11.58  8.03  4.22  2.96] none ['3.9e-05', '0.0014', '0.0056', '0.038', '0.083'] two ['0.001', '0.021', '0.065', '0.27', '0.44'] Rubin [8.3 7.9 7.9 7.8 7.4] slope none, two [3.63] [2.95]
+lower variant (Amendment 3)                  expected [16.29  7.71  5.19  2.53  1.67] none ['0.00028', '0.0065', '0.022', '0.11', '0.21'] two ['0.0055', '0.073', '0.18', '0.51', '0.71'] Rubin [11.9 11.9 12.2 12.9 13.2] slope none, two [3.19] [2.74]
+linear scaling (Amendment 2)                 expected [26.31 11.91  7.8   3.59  2.24] none ['1.9e-05', '0.0012', '0.0062', '0.056', '0.14'] two ['0.00054', '0.019', '0.071', '0.34', '0.58'] Rubin [7.4 7.7 8.1 9.1 9.8] slope none, two [3.46] [2.94]
+as first frozen                              expected [29.1  14.92 10.59  5.82  4.15] none ['0.00021', '0.0025', '0.0069', '0.031', '0.061'] two ['0.0032', '0.026', '0.06', '0.19', '0.3'] Rubin [8.1 7.5 7.3 6.9 6.5] slope none, two [3.81] [2.95]
+second program before the repair             expected [12.44  6.19  4.52  2.84  2.32] none ['0.00099', '0.013', '0.032', '0.09', '0.13'] two ['0.016', '0.13', '0.24', '0.46', '0.56'] Rubin [15.6 14.8 14.  11.5  9.5] slope none, two [3.15] [2.63]
+two: Engelhardt and stars of type M          expected [9.66 4.79 3.32 1.75 1.23] none ['0.0028', '0.028', '0.066', '0.2', '0.3'] two ['0.038', '0.21', '0.38', '0.69', '0.82'] Rubin [20.  19.2 19.  18.8 18. ] slope none, two [2.93] [2.53]
+two: Amendment 3 and stars of type M         expected [13.85  6.55  4.41  2.15  1.42] none ['0.00061', '0.011', '0.034', '0.15', '0.26'] two ['0.011', '0.11', '0.25', '0.6', '0.77'] Rubin [14.  14.  14.3 15.2 15.6] slope none, two [3.09] [2.67]
+two: Amendment 3 and a third lost            expected [10.86  5.14  3.46  1.69  1.11] none ['0.0018', '0.023', '0.06', '0.21', '0.34'] two ['0.026', '0.19', '0.36', '0.7', '0.85'] Rubin [17.8 17.9 18.3 19.4 19.8] slope none, two [2.95] [2.58]
+two: Engelhardt and Amendment 3              expected [9.51 4.5  3.03 1.48 0.97] none ['0.003', '0.032', '0.08', '0.25', '0.38'] two ['0.04', '0.24', '0.42', '0.76', '0.88'] Rubin [20.3 20.4 20.9 22.2 22.6] slope none, two [2.89] [2.53]
+pointings alone, constant 0.7                expected [14.14  6.9   4.75  2.46  1.69] none ['0.00055', '0.0094', '0.028', '0.12', '0.21'] two ['0.0099', '0.097', '0.22', '0.53', '0.7'] Rubin [13.7 13.3 13.3 13.3 13. ] slope none, two [3.15] [2.69]
+last-seen dates, fast finds                  expected [18.96  9.13  6.36  3.51  2.58] none ['0.00013', '0.0035', '0.012', '0.058', '0.11'] two ['0.0028', '0.045', '0.12', '0.35', '0.51'] Rubin [10.2 10.1  9.9  9.3  8.5] slope none, two [3.42] [2.82]
+last-seen dates, all finds                   expected [16.3   7.54  5.14  2.71  1.94] none ['0.00028', '0.007', '0.023', '0.098', '0.17'] two ['0.0055', '0.077', '0.19', '0.48', '0.64'] Rubin [11.9 12.2 12.3 12.1 11.4] slope none, two [3.21] [2.73]
+density limit: none since 1I | 1I and the years before counted | all finds since 1I: [[0.019, 0.023, 0.045], [0.039, 0.047, 0.091], [0.056, 0.068, 0.132], [0.107, 0.128, 0.25], [0.152, 0.183, 0.357]]
+share of the expected finds from objects above about 2 km [0.68 0.5  0.38 0.17 0.06] above 0.8 km [0.87 0.76 0.66 0.42 0.23] brighter than H 12 [0.21 0.09 0.05 0.01 0.  ]
+main alone since 1I at 0.1: ATLAS [4.19, 1.59, 0.92, 0.32, 0.16] Catalina [8.03, 3.47, 2.22, 0.99, 0.61]
+frozen alone since 1I at 0.1: ATLAS [6.55, 2.83, 1.79, 0.74, 0.43] Catalina [15.39, 7.83, 5.52, 3.0, 2.13]
+1I size: density today 0.158
+Rubin limit over the eight versions ['7.4-17.0', '7.5-16.3', '7.3-16.2', '6.9-15.9', '6.5-15.3'] | none at q 3: ['0.01', '0.046', '0.017', '0.0056', '0.022', '0.0062', '0.0069', '0.032'] at 3.5 ['0.058', '0.16', '0.082', '0.038', '0.11', '0.056', '0.031', '0.09']
+Rubin in ten years without a size law: 95 per cent limit on the old finds 3.76; {'main': '5.7 to 14.1', 'last seen': '4.4 to 12.4', 'lowered': '9.8 to 24.2'} sizes H [12.0, 14.0, 15.0, 16.0, 17.0, 18.0, 19.0, 20.0, 21.0, 22.0, 23.0, 24.0]
+groups: none at q 2.8 / 3 | eight 0.018 / 0.006 to 0.046 | two changes 0.032 / 0.034 to 0.080; slope limits eight 3.02 to 3.81, two 2.89 to 3.09; Rubin eight 6.5 to 17.0, two 14.0 to 22.6
+main q 3, large ones active above 2 km, 0.8 km: [(4.12, 0.04), (2.24, 0.137)]
+last seen, fast q 3, large ones active above 2 km, 0.8 km: [(4.04, 0.042), (2.47, 0.117)]
+RESULT after done

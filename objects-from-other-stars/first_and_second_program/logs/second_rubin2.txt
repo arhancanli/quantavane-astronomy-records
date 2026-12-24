@@ -1,0 +1,2 @@
+program 2 Rubin all H 18.0 active 0: three nights 39.8, four nights 13.3 (18 of 2411)
+program 2 Rubin all H 9.0 active 1: three nights 1.14e+03, four nights 450 (33 of 1164)

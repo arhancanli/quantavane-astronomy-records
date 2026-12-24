@@ -1,0 +1,142 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}\usepackage{newtxtext,newtxmath}\usepackage[margin=2.1cm]{geometry}\usepackage{graphicx,booktabs,natbib,xcolor,microtype,multicol}
+\usepackage[colorlinks,allcolors=blue!50!black]{hyperref}
+\bibpunct{(}{)}{;}{a}{}{,}\setlength{\parskip}{2pt}\setlength{\belowcaptionskip}{5pt}\emergencystretch=1em
+\makeatletter\newcommand{\rawinput}[1]{\@@input #1 }\makeatother
+\title{\bfseries Nine years without another inert object from another star:\\ a limit on the sizes, and on how many Rubin will find}
+\author{Arhan Canli\\[2pt]\normalsize Quantavane, Dubai, United Arab Emirates\\\normalsize\href{mailto:arhan@quantavane.com}{arhan@quantavane.com}}
+\date{24 December 2026. Preprint, not peer reviewed.}
+\begin{document}
+\maketitle
+\begin{abstract}\noindent
+Since 1I/\textquoteleft Oumuamua passed in October 2017, no other inert object from another star has been found. The two later visitors, 2I/Borisov and 3I/ATLAS, both had a coma. We ask what this absence says about how many such objects there are of each size. We follow simulated objects past the Sun and count how many the asteroid surveys should have found. How far the surveys reach is taken from the asteroids they really found and from 221,853 real exposures of ATLAS and Catalina in 2023. Suppose that 0.1 inert objects per cubic au are brighter than absolute magnitude 22, and that their diameters follow one power law $D^{-q}$. Then 19, 9.6, 6.7, 3.5 and 2.5 finds were expected since 1I for $q=2.5$, 2.8, 3, 3.5 and 4. With an error of a factor 1.65 on the reach, the chance of finding none is 0.0001, 0.003, 0.010, 0.058 and 0.12. At 95 per cent this excludes slopes flatter than 3.4. When we change one choice at a time the limit moves between 3.0 and 3.8, and with two unfavourable changes together it can fall to 2.9. So $q=2.8$ and flatter is excluded in every version, $q=3$ in all eight versions with one change at a time, and 3.5 and 4 are not excluded. All this holds only if the law means inert objects of every size. If 2I and 3I are counted as well, only slopes flatter than 2.6 to 2.95 are excluded, and if everything larger than about 0.8\,km is active, nothing is. One forecast for the Rubin Observatory uses such laws. With its own factors, our limit leaves at most about 10 inert finds in ten years (6.5 to 17 with one change, up to 23 with two), where its flattest law gives 51. The test was not blind: the counts were known.
+\end{abstract}
+
+\section{The question}
+Three objects from other stars have been seen in the Solar System. 1I/\textquoteleft Oumuamua was found on 19 October 2017 by Pan-STARRS, was about 100\,m across and showed no coma \citep{Meech2017}. 2I/Borisov, found by G.~Borisov on 30 August 2019, and 3I/ATLAS, found by the ATLAS survey on 1 July 2025 \citep{Seligman2025}, were active comets. On 24 December 2026 the small-body database of the Jet Propulsion Laboratory (JPL) lists seven orbits with an eccentricity above 1.02, and only these three belong to objects from other stars. A/2026~T3, listed without a coma, is unbound by a hair ($e=1.0011$). That is usual for bodies from the Oort cloud, not for visitors from another star.
+
+From the one find of 1I a number density of 0.1 to 0.2 per cubic au was derived for objects of its size or larger \citep{Do2018,Levine2021}. If sizes follow a power law, the same density also fixes how many larger objects there are. Larger objects are rarer but visible from much farther away. For a flat law they dominate what a survey finds. So a law that is drawn through 1I predicts finds of all sizes, and in the nine years since then no inert object of any size has come. We turn this into a limit on the slope.
+
+\section{Earlier work}
+The idea is not new. \citet{Engelhardt2017} gave limits on the density for a grid of slopes and sizes, from real pointings of three surveys and no find at all, before 1I. \citet{Levine2021} and \citet{Hoover2022} used 0.1 instead of the 0.2 of \citet{Do2018} because nothing had followed 1I. \citet{Seligman2025} called it ``somewhat unexpected'' that 2I and 3I were found while the more numerous smaller objects were not. \citet{Hui2026}, in their section 4.2, made a rough version of the test for the years before 1I: the chance that no object like 3I was seen from the mid-1990s to 2017 is below 0.003 for $q=3$ and 0.5 to 0.6 for $q=4$, which ``may imply a steep size distribution''. \citet{Albornoz2026} give the density that each slope needs for one find by Pan-STARRS, and see agreement with $q>4$. \citet{Marceta2023} simulated Rubin finds for several slopes, with 0.1 per cubic au for objects larger than 100\,m, which our limit does not touch. \citet{Rice2019} matched a density of 0.2 with $q=4.09$, for debris thrown out of young planetary systems; that is not touched either. \citet{Flekkoy2023} derived what one find says about the next, without a size law. \citet{Aldred2026} computes, from published depths, the volumes in which surveys can see an object of 1I's size. We looked for other work up to 24 December 2026. The search index of arXiv returned nothing for December, although papers of that month exist, so for December we searched the titles of the arXiv numbers registered at DataCite and found no other test of this kind.
+
+What we add is a version for inert objects after 1I, with the reach of the surveys measured on real asteroids and on real pointings, and what it means for Rubin. The law we test comes from one forecast. \citet{Dorsey2025} drew five slopes through 0.1 objects per cubic au with $H_r<22$, simulated them as inert, and expected 6 to 51 finds by Rubin in ten years, or 14 to 123 with a density of 0.24. The sum of their forecast runs over $H_r$ from 5 to 23. They warn that the density ``has a large uncertainty'', that slope and density cannot be told apart by the number of finds alone, and that earlier surveys may have missed objects.
+
+\section{Method}
+\textbf{Objects.} Far from the Sun the objects are spread evenly, with the velocities of old disc stars (dispersions 31, 23 and 16\,km\,s$^{-1}$) relative to the moving Sun, whose attraction is included. They reflect light like dark asteroids ($G=0.15$). The law runs from $H_r=5$ to 23, the range over which the forecast is summed; we add 0.25\,mag to go from the $r$ to the $V$ band. With an albedo of 0.05 to 0.1, $H=17$ is about 2\,km and $H=19$ about 0.8\,km.
+
+\textbf{Reach.} The reach is the volume a survey has searched for objects of a given size, in cubic au, summed over the years. Finds expected are density times reach. We determine it in two ways, and check it in a third (Section~\ref{sec:check}).
+
+\emph{Route 1, from finds.} We took the 5,335 near-Earth asteroids of 2025 and 2026 whose first night is known well enough, carried their orbits back to that night, and fitted a chance of discovery per day in cells of brightness, speed on the sky, distance from the Sun on the sky, and declination, so that a simulated population \citep{Harris2021,Nesvorny2024} gives the real finds. Weather, Moon, trailing and follow-up are inside these chances. Objects from other stars are then sent through the same cells. Other years are scaled by the yearly number of asteroid finds.
+
+\emph{Route 2, from pointings.} The CATCH service of the Small-Bodies Node lists the archived exposures of the four ATLAS telescopes and of the Catalina Sky Survey \citep{Tonry2018,Seaman2022}. We asked it for all exposures of 2023 at 412 places 10 degrees apart: 221,853 exposures, with limiting magnitudes for ATLAS. A night counts where one telescope took three or more. For Catalina, whose limits are not listed, we used 21.3 and 19.6\,mag in dark sky for its two telescopes and the loss by moonlight seen in ATLAS. These pointings stand for all surveys, with one multiplier on every chance (it is large, see Section~\ref{sec:check}), set so that the simulated finds of asteroids with $H$ from 19 to 22 are the real 398 of 2023.
+
+The adopted reach is the geometric mean of both routes. Route 1 was also tried on the finds of the simulated ATLAS and Catalina, where the true reach is known. It came back within 14 per cent for $H$ from 12 to 20 and at 1I's size, and 24 per cent too high at $H=21$. Where this factor was known well we divided by it.
+
+\textbf{Chances.} The number of finds is a Poisson number. The error of the reach is folded in as a log-normal factor. We call a slope excluded if the chance of the real count, or of fewer, is below 0.05 after that.
+
+\section{Asteroids as a control}
+\begin{figure}[t]\centering\includegraphics[width=.95\textwidth]{../figures/asteroids.pdf}
+\caption{The control. Left: calculated over real finds of near-Earth asteroids, with chances fitted on small ones ($H$ 22 to 28). The grey band was the condition for calling the mismatch explained; the first point of the blue line misses it. Right: share of finds with fast orbits. $U$ is the speed of encounter with the Earth, in units of the Earth's own speed.}\label{fig:ast}\end{figure}
+
+At first the control failed. Chances fitted on small asteroids predicted 1.9 to 2.5 times too many finds at $H$ from 19 to 23 (Figure~\ref{fig:ast}, left). The real pointings did not cure this: with one efficiency per survey, set by its total finds, ATLAS should have been first to find 47 asteroids with $H<22$ in 2023 and Catalina 287, where JPL credits them with 18 and 98. So the missing pointings were not the cause.
+
+Two things account for most of it. The first was a mistake in our second program. It decided whether a simulated asteroid was already known before 2025 from the past of a different simulated asteroid. The second lies in the asteroids. Of the real finds of 2025 and 2026 at $H$ from 19 to 20, 47 per cent move fast relative to the Earth ($U>0.6$), but only 9 per cent at $H$ from 24 to 25. In the simulation, whose orbits are those of large asteroids, the share is 36 and 32 per cent (Figure~\ref{fig:ast}, right). Either small asteroids really have slower orbits, or fast small ones are missed more often than their trails explain; a strong selection by speed is known \citep{Heinze2021}. In both cases, fits on small asteroids credit the surveys with too much. Objects from other stars are always fast. The main version therefore uses only fast asteroids for route 1. With them the ratio of calculated to real finds is 0.52, 0.85, 0.88 and 1.34 at $H$ from 19 to 23. By the condition we had written down, 0.7 to 1.4 in all four, the first value keeps us from calling the mismatch explained.
+
+\textbf{Error.} The two routes differ by at most 17 per cent in the expected finds, and all fits scatter by a factor of 1.24. Because the mismatch is not fully explained we keep the larger error of 1.65 (one sigma). 
+
+\textbf{Outside comparison.} For the years 2005 to 2013, $H<19.1$ and $q=3.5$, the limit of \citet{Engelhardt2017} corresponds to a reach of 96 cubic au for three surveys. Ours for all surveys is 164. Catalina and Pan-STARRS made 65 per cent of the finds of large asteroids in 2005 to 2012, which leaves 107, larger by a factor of 1.1. (This share includes Catalina's southern telescope, which they did not use, so 107 is if anything too high.) They also count objects as lost that nobody would follow up, about a third of the detectable ones in their comet-like case. As a cautious version we divide our reach by the full 1.7.
+
+\section{Checks without the multiplier}\label{sec:check}
+\textbf{The multiplier} of route 2 is 123 and has no meaning of its own. It acts on two small constants, 0.02 for ATLAS and 0.19 for Catalina, so that a real visit counts as 2.4 and 23 visits and stands in for telescopes we have no list of, above all Pan-STARRS. The number of finds hardly depends on it: a multiplier of 10 gives 303 asteroids, 123 gives the real 398, and 1000 gives 468. We therefore also did without it. With a constant of 0.7 for both surveys, for gaps and lost detections, and nothing added, they find 275 of the 398 asteroids. Then 4.7 inert objects are expected at $q=3$, the chance of none is 0.028 and the limit lies at 3.15. This is probably too low, because it leaves out Pan-STARRS and finds too few asteroids; the constant of 0.7 is our choice.
+
+\textbf{Last-seen dates.} For a critical check of this work a separate program was written that uses no survey limits, no pointings and no list of discoveries. JPL gives the date on which each numbered asteroid was last observed. For 3,077 near-Earth asteroids, 1,904 of these last nights fall in the past two years and in our range of brightness. Followed backwards in time they give the chance per day that somebody observes an asteroid of known orbit, in the same cells as route 1. A new object must also be noticed and followed. This is one number, set by the new asteroids with $H$ from 19 to 22: 0.36 if the fast ones are used, 0.25 with all. For $q=3$ this gives 6.4 and 5.1 expected finds and chances of 0.012 and 0.023 for none (Table~\ref{tab:ver}, Figure~\ref{fig:ch}). The main version gives 6.7. The check still shares our simulated asteroids and visitors. The visitors were tested without following orbits, from their density in space and speed: the days in sight agree within 3 per cent for $H$ from 14 to 22.1.
+
+\textbf{The three real objects.} The same chances can be added up along the real paths of 1I, 2I and 3I until the day each was found. With 0.36 the sums are 0.27, 0.52 and 1.9, together 2.7. If the chances are right, three found objects with these paths should reach 2.2 on average, and 68 per cent of such trios lie between 0.9 and 3.4. (The mean would be one for each if they stayed in sight for ever; 1I faded within weeks and could collect only 0.39.) With 0.25 the sum is 1.9, where 2.0 is expected. Three objects fix the reach only to a factor of two to three, but this is the only test on visitors from other stars themselves.
+
+\section{Result}
+\begin{table}[t]\centering\small\setlength{\tabcolsep}{4.4pt}
+\caption{Finds since 19 October 2017 for 0.1 objects per cubic au with $H_r<22$. ``None'': chance of no inert find. ``Two'': chance of two or fewer finds of any kind, the real count with 2I and 3I. Limit: 95 per cent upper limit on the density of inert objects with $H_r<22$, per cubic au. Rubin: inert finds in ten years at that limit, and as printed by \citet{Dorsey2025} for 0.1.}\label{tab:main}
+\begin{tabular}{lcc@{\hskip 11pt}cc@{\hskip 11pt}cc@{\hskip 11pt}c@{\hskip 11pt}ccc}\toprule
+ & \multicolumn{2}{c}{all sizes inert} & \multicolumn{2}{c}{$>2$\,km active} & \multicolumn{2}{c}{$>0.8$\,km active} & any kind & limit & \multicolumn{2}{c}{Rubin, ten years}\\
+$q$ & expected (68\%) & none & expected & none & expected & none & two & & limit & printed\\\midrule
+\rawinput{tab_main.tex}\bottomrule\end{tabular}\end{table}
+
+\begin{table}[t]\centering\small\setlength{\tabcolsep}{4.4pt}
+\caption{Versions of the calculation. Expected inert finds for $q=3$; chance of no inert find for five slopes; the slope below which the chance is under 0.05, for no inert find and for two or fewer of any kind; Rubin's inert finds in ten years at the 95 per cent limit for $q=3$. The amendments are those of the rule (Section~\ref{sec:free}).}\label{tab:ver}
+\begin{tabular}{lccccccccr}\toprule & expected & \multicolumn{5}{c}{chance of no inert find at $q$} & \multicolumn{2}{c}{excluded below} & Rubin\\
+version & $q=3$ & 2.5 & 2.8 & 3 & 3.5 & 4 & inert & any kind & $q=3$\\\midrule
+\rawinput{tab_versions.tex}\bottomrule\end{tabular}\end{table}
+
+Table~\ref{tab:main} and Figure~\ref{fig:ch} (left) give the result. For $q=3$ the surveys should have found 6.7 inert objects since 1I, with a range of 4.1 to 11, and found none; the chance is 0.010. In the main version slopes flatter than $q=3.43$ are excluded. The first eight lines of Table~\ref{tab:ver} hold this version and seven that change one thing or go back to an earlier stage of the work. \textbf{In all eight, slopes of 3 and flatter are excluded at 95 per cent}, with chances from 0.006 to 0.046 at $q=3$; the limit lies between 3.02 and 3.81. The margin is thin: when two unfavourable changes come together, the chance at $q=3$ is 0.034 to 0.080 and the limit falls to between 2.89 and 3.09. \textbf{A slope of 2.8 or flatter is excluded in every version}, with a chance of at most 0.032. At $q=3.5$ six of the eight versions allow the law, and all allow $q=4$.
+
+\textbf{Both counts.} The inert count is the right one if the density of 0.1 is read as it was obtained, from an inert object. \citet{Dorsey2025} mean all objects and simulate them as inert, as the faintest case. For their law as it stands the fair count is two, and since activity only adds finds, the chance is an upper bound. Then $q=2.5$ (0.002) and 2.8 (0.038) are excluded in the main version and $q=3$ (0.10) is not. Over the eight versions the limit lies between 2.60 and 2.95.
+
+\textbf{Activity.} A flat law is excluded mostly by large objects that did not come. At $q=2.5$, 68 per cent of the expected finds are larger than about 2\,km, at $q=3$ it is 38 per cent. If all objects above that size have a coma, they cannot be missing from the inert count, and the limit in the main version drops to $q=3.12$. If this is so for all above about 0.8\,km, no slope is excluded: the chance is 0.11 to 0.18. 2I and 3I were both active, so this cannot be dismissed.
+
+\textbf{1I itself.} For objects of exactly 1I's size the reach since 1I is only 4.5 cubic au. A density of 0.2 predicts 0.9 more finds, and the chance of none is 0.40. The density of \citet{Do2018} is not in question; its extension to larger objects by a flat law is. If 1I and the years before it are counted too, the density limits rise by about 20 per cent.
+
+\textbf{Single surveys.} At $q=3$ and 0.1 per cubic au ATLAS alone should have been first to find 0.9 to 1.8 inert objects since 1I, and Catalina 2.2 to 5.5, depending on how each is calibrated.
+
+\section{What it means for Rubin}
+\begin{figure}[t]\centering\includegraphics[width=.95\textwidth]{../figures/chance.pdf}
+\caption{Left: chance of the real count since 1I for 0.1 objects per cubic au. The band covers the eight versions of Table~\ref{tab:ver} for the thick line, the lighter one two changes together; diamonds: last-seen dates. Right: inert finds of Rubin in ten years, as printed for two densities \citep{Dorsey2025}, and the 95 per cent limit from the absence of inert finds so far, with the same two bands.}\label{fig:ch}\end{figure}
+
+The printed forecast is proportional to the density: 514, 244, 168, 87.1 and 58.6 finds in ten years, times the density, for the five slopes. With our density limits instead of 0.1, Rubin finds at most 9.9, 9.5, 9.5, 9.3 and 8.9 inert objects (Figure~\ref{fig:ch}, right). Over the eight versions the limits run from 6.5 to 17, with two changes together up to 23. \textbf{A yield of about 10 or fewer thus replaces a range that went up to 51}, and up to 123 for the larger density. It hardly depends on the slope, because the old surveys and Rubin draw on similar objects. For $q=3.5$ and 4 the printed 8.7 and 5.9 are not touched. As a check of these factors, our first program, run on the project's simulated survey, gives 3 to 32 per cent more. The limit says nothing about active objects, which are easier to see and may come in larger numbers.
+
+\textbf{Without a size law.} Old surveys and Rubin can also be compared size by size. For inert objects of any one size with $H$ from 12 to 24, and so for any mixture of them, the absence of finds since 1I leaves Rubin at most 14 in ten years. With the reach from last-seen dates it is 12, with our reach divided by 1.7 it is 24. This uses our own simulation of Rubin's planned visits, with an object counted once it is seen on three nights, and no power law at all.
+
+Rubin itself has not found one yet. This carries no weight so far. M.~Juri\'c of the project wrote on 21 September 2026 that ``the searches so far have not been exhaustive'', with near-Earth objects ``likely being the least well searched'' \citep{Juric2026}.
+
+\section{What could be wrong}
+\textbf{Two routes, common ground.} The routes share the orbits, the law of reflection, the population of asteroids and the estimate of which of these were already known, and both are tied to the finds of large asteroids. Their agreement tests the pointings, not these inputs.
+
+\textbf{Few asteroids per cell.} Bright and slow asteroids are rare, so some cells of route 1 rest on one or two finds. The table used for $H$ up to 20 gives 3I a summed chance of 9.3 before its find, which would be a case of one in 10,000; its neighbours give 0.3. Between the fits the total reach differs by a factor of up to 2.5 at $H=12$ and 2 at $H=17$. This matters for $q=2.5$ more than for $q=3$.
+
+\textbf{Milky Way.} If the surveys work at 30 per cent within 10 degrees of the Galactic plane and for objects slower than 0.25 degrees a day, the reach falls by about 9 per cent for $H=16$ and fainter, by 19 per cent at $H=12$, and the chance at $q=3$ becomes 0.015.
+
+\textbf{Large objects.} At $q=2.5$, 21 per cent of the expected finds are brighter than $H=12$. They can be seen almost as far out as Saturn, where no near-Earth asteroid can test the reach. At $q=3$ it is 5 per cent.
+
+\textbf{One power law.} A break in the law, for example many objects of 1I's size and few above it, escapes the test. So does a different source for 1I and for large objects.
+
+\textbf{Velocities.} For speeds like those of young stars the reach is about 1.2 times larger for large objects, for stars of type M 0.85 times. Both are in Table~\ref{tab:ver}.
+
+\section{How free we were, and what went wrong}\label{sec:free}
+This was not a blind test. That there was no inert find and that there were two active ones was known before we began. The size-law test itself was added to the first rule by an amendment, after part of the reach had been computed. We first read its result as ruling out $q=3.5$ even at half the reach, which was wrong.
+
+\textbf{The numbers moved during the work.} The first program expected 26 to 5.6 finds for $q$ from 2.5 to 4, because it took the reach about twice too large; the second, measured on asteroids, expected 12.7 to 3.5, but held the mistake named in Section~4. With the repair, the fast asteroids, the real pointings and a law that ends at $H_r=23$ we now have 19 to 2.5.
+
+For this paper a second rule was written and hashed before the pointings were used. It says what would be quoted, and it was amended five times. The first four amendments repair the known-asteroid mistake, restrict the fit to fast asteroids, stop one object from being found twice, and set the multiplier. We wrote them before the expected finds were computed, which cannot be proved from the files; the reach per year had been seen for the last two of them, and the fourth raises it. The fifth came after a second critical check, with all results known. That check found that we had run the law to $H_r=25$, had printed the multiplier without its constants, and had compared all surveys with the three of Engelhardt et al. Both critical checks were made within this project, not by outside specialists. The rule as first written gives stronger limits, with the larger error of 2.04 that its two routes require. The other versions, the pairs of changes and the checks of Section~\ref{sec:check} were computed after the main table had been seen. Five slopes, two counts and three splits by activity are all printed. We rest the claim on what holds when one choice at a time is changed, and say where it ends.
+
+\section{Conclusion}
+If inert objects of every size share one power law through 0.1 per cubic au at $H_r<22$, then its slope is steeper than about 3, at 95 per cent (2.9 to 3.8, depending on the version). This fits the rough estimate of \citet{Hui2026} and the steep laws named by others. It is a statement about large inert objects, not about the density at 1I's size, and it vanishes if objects near one kilometre are always active. For Rubin it means about ten inert finds at most in ten years. If Rubin finds clearly more, either the law bends or large objects without a coma do exist and the older surveys missed them.
+
+{\small\textbf{Files.} The three programs and the separate check, their output, the list of exposures, both rules with their hashes (SHA-256, beginning 898aeddbf381d81e and 4950f2fc11d78267 with all amendments), all tables, and a script that checks the numbers of this text against the files are deposited with this paper.}
+
+\section*{Acknowledgements}
+{\small This work used the Small-Body Database of the Solar System Dynamics group and the discovery statistics of the Center for Near Earth Object Studies, both at the Jet Propulsion Laboratory, California Institute of Technology. It used CATCH, a service of the Small-Bodies Node of NASA's Planetary Data System at the University of Maryland (\url{https://catch.astro.umd.edu}), with data of the ATLAS project and the Catalina Sky Survey, and a public forum of the Rubin Observatory. It used NumPy, SciPy and Matplotlib.
+
+The work was done with the help of Claude (Anthropic), an AI system, which carried out the search, wrote the programs, and made the figures and the draft of the text, under the author's direction. The author is responsible for the content.\par}
+
+\begin{multicols}{2}\begin{thebibliography}{}\footnotesize\raggedright\setlength{\itemsep}{0pt}
+\bibitem[Albornoz-Montenegro \& Fuentes(2026)]{Albornoz2026} Albornoz-Montenegro, R., \& Fuentes, C. 2026, arXiv:2609.25488
+\bibitem[Aldred(2026)]{Aldred2026} Aldred, W. A. 2026, Zenodo, doi:10.5281/zenodo.24193837
+\bibitem[Do et~al.(2018)]{Do2018} Do, A., Tucker, M. A., \& Tonry, J. 2018, ApJL, 855, L10
+\bibitem[Dorsey et~al.(2025)]{Dorsey2025} Dorsey, R. C., Hopkins, M. J., Bannister, M. T., et~al. 2025, PSJ, 6, 214 (arXiv:2502.16741)
+\bibitem[Engelhardt et~al.(2017)]{Engelhardt2017} Engelhardt, T., Jedicke, R., Vere\v{s}, P., et~al. 2017, AJ, 153, 133
+\bibitem[Flekk{\o}y \& Toussaint(2023)]{Flekkoy2023} Flekk{\o}y, E. G., \& Toussaint, R. 2023, MNRAS Letters, 523, L9
+\bibitem[Harris \& Chodas(2021)]{Harris2021} Harris, A. W., \& Chodas, P. W. 2021, Icarus, 365, 114452 
+\bibitem[Heinze et~al.(2021)]{Heinze2021} Heinze, A. N., Denneau, L., Tonry, J. L., et~al. 2021, PSJ, 2, 12
+\bibitem[Hoover et~al.(2022)]{Hoover2022} Hoover, D. J., Seligman, D. Z., \& Payne, M. J. 2022, PSJ, 3, 71
+\bibitem[Hui et~al.(2026)]{Hui2026} Hui, M.-T., Jewitt, D., Mutchler, M. J., et~al. 2026, ApJL, 999, L37 (arXiv:2601.21569)
+\bibitem[Juri\'c(2026)]{Juric2026} Juri\'c, M. 2026, reply of 21 September in ``Status of the Solar System Processing Searches of Pre-LSST Data/DP2 Data'', Rubin Observatory community forum, \url{https://rubin.community/t/12699}
+\bibitem[Levine et~al.(2021)]{Levine2021} Levine, W. G., Cabot, S. H. C., Seligman, D., \& Laughlin, G. 2021, ApJ, 922, 39
+\bibitem[Mar\v{c}eta \& Seligman(2023)]{Marceta2023} Mar\v{c}eta, D., \& Seligman, D. Z. 2023, PSJ, 4, 230
+\bibitem[Meech et~al.(2017)]{Meech2017} Meech, K. J., Weryk, R., Micheli, M., et~al. 2017, Nature, 552, 378
+\bibitem[Nesvorn\'y et~al.(2024)]{Nesvorny2024} Nesvorn\'y, D., Vokrouhlick\'y, D., Shelly, F., et~al. 2024, Icarus, 417, 116110
+\bibitem[Rice \& Laughlin(2019)]{Rice2019} Rice, M., \& Laughlin, G. 2019, ApJL, 884, L22
+\bibitem[Seaman et~al.(2022)]{Seaman2022} Seaman, R., Christensen, E. J., Gibbs, A., Shelly, F. C., \& Larson, S. 2022, Catalina Sky Survey Bundle V1.0, NASA Planetary Data System, doi:10.26033/80fq-dn90
+\bibitem[Seligman et~al.(2025)]{Seligman2025} Seligman, D. Z., Micheli, M., Farnocchia, D., et~al. 2025, ApJL, 989, L36
+\bibitem[Tonry et~al.(2018)]{Tonry2018} Tonry, J. L., Denneau, L., Heinze, A. N., et~al. 2018, PASP, 130, 064505
+\end{thebibliography}\end{multicols}
+\end{document}

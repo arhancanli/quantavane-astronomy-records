@@ -1,0 +1,17 @@
+young inert H 22.1 before 1I 5.02, after 12.6 au^3, a year now 1.43, ATLAS alone 0.162
+M inert H 22.1 before 1I 2.78, after 7.14 au^3, a year now 0.812, ATLAS alone 0.0929
+young active H 9.0 before 1I 8.02e+03, after 1.12e+04 au^3, a year now 1.24e+03, ATLAS alone 690
+M active H 9.0 before 1I 1.05e+04, after 1.55e+04 au^3, a year now 1.72e+03, ATLAS alone 863
+G inert H 6.0 before 1I 2.94e+05, after 4e+05 au^3, a year now 4.4e+04, ATLAS alone 1.64e+04
+G inert H 8.0 before 1I 1.17e+05, after 1.66e+05 au^3, a year now 1.84e+04, ATLAS alone 6.45e+03
+G inert H 10.0 before 1I 4.4e+04, after 6.35e+04 au^3, a year now 7.04e+03, ATLAS alone 2.47e+03
+G inert H 12.0 before 1I 1.61e+04, after 2.4e+04 au^3, a year now 2.67e+03, ATLAS alone 925
+G inert H 14.0 before 1I 5.59e+03, after 8.71e+03 au^3, a year now 971, ATLAS alone 312
+G inert H 16.0 before 1I 1.74e+03, after 2.87e+03 au^3, a year now 322, ATLAS alone 103
+G active H 8.0 before 1I 1.36e+04, after 1.96e+04 au^3, a year now 2.17e+03, ATLAS alone 1.12e+03
+G active H 9.0 before 1I 9.72e+03, after 1.41e+04 au^3, a year now 1.57e+03, ATLAS alone 793
+G active H 10.0 before 1I 6.92e+03, after 1.02e+04 au^3, a year now 1.13e+03, ATLAS alone 577
+G active H 11.0 before 1I 4.92e+03, after 7.37e+03 au^3, a year now 820, ATLAS alone 409
+G active H 12.0 before 1I 3.44e+03, after 5.22e+03 au^3, a year now 582, ATLAS alone 295
+G active H 13.0 before 1I 2.37e+03, after 3.64e+03 au^3, a year now 407, ATLAS alone 208
+RESULT 25 of 25

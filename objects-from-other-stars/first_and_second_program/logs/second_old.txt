@@ -1,0 +1,7 @@
+program 2 old surveys H 22.1 active 0: before 1I 3.03, after 8.03 au^3 (15102 objects)
+program 2 old surveys H 18.0 active 0: before 1I 386, after 731 au^3 (4784 objects)
+program 2 old surveys H 20.0 active 0: before 1I 55.8, after 123 au^3 (9490 objects)
+program 2 old surveys H 9.0 active 1: before 1I 1.01e+04, after 1.46e+04 au^3 (2423 objects)
+program 2 old surveys H 16.0 active 0: before 1I 1.6e+03, after 2.69e+03 au^3 (1444 objects)
+  PID STAT      TIME
+program 2 old surveys H 21.0 active 0: before 1I 12.7, after 29.4 au^3 (4705 objects)
