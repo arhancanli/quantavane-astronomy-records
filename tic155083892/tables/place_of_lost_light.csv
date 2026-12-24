@@ -1,0 +1,5 @@
+sector,offset_pixels,error_pixels,offset_arcsec
+2,0.022,0.057,0.5
+29,0.153,0.058,3.2
+69,0.079,0.052,1.7
+96,0.096,0.031,2.0

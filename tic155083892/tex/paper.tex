@@ -1,0 +1,102 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}\usepackage{newtxtext,newtxmath}\usepackage[margin=1.9cm]{geometry}\usepackage{graphicx,booktabs,natbib,xcolor,microtype,tabularx}
+\usepackage[colorlinks,allcolors=blue!50!black]{hyperref}
+\bibpunct{(}{)}{;}{a}{}{,}
+\setlength{\parskip}{1pt}\setlength{\textfloatsep}{8pt}\setlength{\intextsep}{8pt}
+\input{numbers.tex}
+\makeatletter\newcommand{\rawinput}[1]{\@@input #1 }\makeatother
+\newcommand{\MJ}{\ensuremath{M_{\rm J}}}\newcommand{\RJ}{\ensuremath{R_{\rm J}}}\newcommand{\Ms}{\ensuremath{M_\odot}}\newcommand{\Rs}{\ensuremath{R_\odot}}\newcommand{\kms}{\ensuremath{\,{\rm km\,s^{-1}}}}
+\title{\vspace{-1.3cm}\bfseries TIC 155083892: a candidate transiting brown dwarf\\from Gaia DR4 velocities and TESS dips}
+\author{Arhan Canli\\[2pt]\normalsize Quantavane, Dubai, United Arab Emirates\\\normalsize\href{mailto:arhan@quantavane.com}{arhan@quantavane.com}}
+\date{24 December 2026. Preprint, not peer reviewed.}
+\begin{document}
+\maketitle
+\begin{abstract}\noindent
+On 19 December 2026 Z. Simon reported transits of the bright star TIC 155083892 (TYC 7506-872-1, $G=11.0$) every 5.97 days in data of the TESS satellite and called the unseen body a hot Saturn candidate; the dips are also in an automatic list of eclipsing binaries of 2024. We combine these transits with the orbit and the 35 single velocities of the star in the fourth Gaia data release (DR4). The star moves back and forth by $\pm\KE$\kms{} at the period and near the phase of the transits. For a star of 1.15 solar masses the companion then has \MassE{} Jupiter masses (68 percent range \MassELo{} to \MassEHi; 99.7 percent range \MassELll{} to \MassEHhh) and a radius of $\RadE\pm\RadEEr$ Jupiter radii. This is the mass of a brown dwarf, not of a Saturn. It remains a candidate for two reasons. The Gaia velocities scatter by about 2.4\kms{} more than their errors allow, and an unseen third star that gives 20 to 40 percent of the light would turn the companion into a very small star. Two spectra taken half an orbit apart would settle the matter; we list the dates.
+\end{abstract}
+
+\section{Who found what}
+The dips were first listed by a machine. \citet{IJspeert2024} searched TESS light curves of hot and warm stars for eclipses; their table of eclipsing binaries contains this star, with periods of 5.974 and 5.967 days from two reductions of the first sector, and without a word on the nature of the companion. \citet{Simon2026} found the dips independently in 5.3 million light curves, joined eleven of them from four sectors into one clock (5.9694073(55) days), measured a radius of 0.85 to 0.90 Jupiter radii and put the object forward as a transiting planet or substellar candidate. The transit is theirs. The orbit is Gaia's: DR4 lists the star as a single-lined binary with a period of 5.96951(33) days and a velocity amplitude of $8.5\pm1.3$\kms, and its table of masses gives a lower limit of 0.051 solar masses (53 Jupiter masses) for the companion \citep{GaiaDR4,Damerdji2026}. New here is only the combination: the two periods are the same, the velocities have the right phase, and together with the transit they give a mass and a radius.
+
+\section{Data}
+The star (right ascension 23$^{\rm h}$05$^{\rm m}$36.2$^{\rm s}$, declination $-30^\circ31'36''$) is an F star at 271 parsec. Gaia gives 1.148 solar masses, 1.283 solar radii and 6210 K; the TESS Input Catalog gives $1.23\pm0.18$, $1.26\pm0.06$ and $6290\pm140$ K \citep{Stassun2019}. We use the Gaia mass and radius with errors widened to 7 and 5 percent. TESS observed it in sectors 2, 29, 69 and 96 (August 2018 to September 2025). We took the public light curves of the TESS-SPOC project \citep{Caldwell2020} for the first three and of the Quick-Look Pipeline \citep{Huang2020} for the last, averaged to 10 minutes (30 in sector 2). Fourteen dips are covered. From Gaia DR4 we took the 35 single velocities (November 2015 to December 2019, median error 1.9\kms).
+
+\section{The clock and the dip}
+The fourteen times of mid-transit follow one clock,
+\[ T_{\rm mid} = {\rm BJD_{TDB}}\ \Tfull(\TzEr)+\Per(\PerEr)\times n , \]
+with a misfit of $\chi^2=9.5$ for 12 degrees of freedom. Odd and even dips are equally deep ($5.57\pm0.16$ and $5.38\pm0.13$ parts per thousand), and there is no dip half way ($0.11\pm0.10$) or at a third of the period, so the period is not half or a third of the true one. A longer true period is excluded by the velocities: searched blind between 0.45 and 50 days they give 5.970 days as the best of 33,160 trial periods, without any use of TESS. The dip lasts $\DurE$ hours. A grazing passage is excluded (misfit larger by 305 in $\chi^2$ for 1004 points). We see no second eclipse deeper than about 0.2 parts per thousand; a brown dwarf or a star at the lower end of the main sequence would not show one.
+
+\begin{figure}[t]\centering\includegraphics[width=.84\textwidth]{../figures/transit.pdf}
+\caption{Left: all fourteen dips laid on top of each other, each with a parabola of slow variation removed. Grey: single 10 minute points; black: means of 15 minutes (without sector 2, whose points last 30 minutes). Right: odd and even orbits apart.}\label{fig:tr}\end{figure}
+
+\section{The mass, step by step}
+{\it From the velocities (Gaia).} With the clock fixed by TESS and a circular orbit the amplitude is $K=6.5\pm0.9$\kms. In 20,000 trials with shuffled velocities the signal was never as strong (4.5 against at most 3.9 sigma). Left alone, the circular fit is out of step with the transit by $0.08\pm0.03$ of an orbit; a stretched orbit removes this.
+{\it From the transit (TESS).} The orbit is seen from the side (inclination $\IncE$ degrees), so the lower limit from the velocities is the mass itself; the dip also gives the ratio of the radii ($\RatE\pm\RatEEr$). Its length limits the stretch.
+{\it From both.} A joint fit with free eccentricity gives $e=\EccE$ (\EccELo{} to \EccEHi) and
+\[ M=\MassE\ (\MassELo\ \hbox{to}\ \MassEHi)\ \MJ,\qquad R=\RadE\pm\RadEEr\ \RJ . \]
+{\it From tables.} The mass of the star enters with the power 2/3 and the radius of the star with the power one; both come from models of the star, not from this orbit.
+
+The mass depends only mildly on the shape of the orbit. A circular orbit gives \MassC{} (\MassCLo{} to \MassCHi) Jupiter masses, but fits worse by \LnGain{} in the logarithm of the likelihood for two numbers fewer, and it needs a star 15 percent smaller than in the Gaia table; the orbit of the Gaia table ($e=0.70\pm0.07$, $K=8.5$\kms) gives 61. A heavier star of $1.25\pm0.10$ solar masses gives \MassH{} (\MassHLo{} to \MassHHi). The dips of sector 96, the only one from the second light curve project, are 13 percent shallower than the others; without them the mean dip is 3 percent deeper and the radius 2 percent larger, while the mass rests on the velocities. Two earlier programs of ours, written separately, gave 60 and 61 with $e=0.34$ and 0.35. If the star is single, the chance that the companion lies above 80 Jupiter masses is \PstE{} percent (about 16 percent for a circular orbit).
+
+\begin{table}[t]\centering\small\caption{Results of the joint fit, and where each number comes from. Errors are 68 percent ranges.}\label{tab:r}
+\begin{tabular}{llll}\toprule
+Quantity & free eccentricity & circular & comes from\\\midrule
+Period (days) & \Per(\PerEr) & same & TESS\\
+Radius ratio & $\RatE\pm\RatEEr$ & $\RatC\pm\RatCEr$ & TESS\\
+Distance of the path from the centre (star radii) & \ImpE{} (\ImpELo{} to \ImpEHi) & \ImpC{} (\ImpCLo{} to \ImpCHi) & TESS, star table\\
+Inclination (degrees) & $\IncE\pm\IncEEr$ & $\IncC\pm\IncCEr$ & TESS, star table\\
+Velocity amplitude $K$ (km s$^{-1}$) & $\KE\pm\KEEr$ & $\KC\pm\KCEr$ & Gaia velocities\\
+Extra scatter of the velocities (km s$^{-1}$) & $\ScatE\pm\ScatEEr$ & $\ScatC\pm\ScatCEr$ & Gaia velocities\\
+Eccentricity & \EccE{} (\EccELo{} to \EccEHi) & 0 & both\\
+Argument of periastron of the star (degrees) & \OmE{} (\OmELo{} to \OmEHi) & -- & both\\
+Mass (Jupiter masses) & \MassE{} (\MassELo{} to \MassEHi) & \MassC{} (\MassCLo{} to \MassCHi) & both, star table\\
+Radius (Jupiter radii) & $\RadE\pm\RadEEr$ & $\RadC\pm\RadCEr$ & TESS, star table\\
+Mean density (g cm$^{-3}$) & \DenE{} (\DenELo{} to \DenEHi) & \DenC{} (\DenCLo{} to \DenCHi) & both, star table\\\bottomrule
+\end{tabular}\end{table}
+
+\begin{figure}[t]\centering\includegraphics[width=.84\textwidth]{../figures/orbit.pdf}
+\caption{Left: the 35 Gaia velocities on the clock of the transits (dotted lines). Thick bars: errors of the catalogue; thin bars: with the extra scatter of the fit. Right: probability of the companion's mass for the three fits, if the star is single. Grey band: 75 to 80 Jupiter masses, where stars begin.}\label{fig:or}\end{figure}
+
+\section{What could be wrong}
+{\bf The velocities scatter too much.} Beyond their errors they need an extra \ScatE\kms{} (\ScatC{} for a circular orbit). This is unusual: of 29 other stars that we fitted with an earlier program only two need more than 2.5\kms. Spots move the lines by about 0.1\kms{} only. We find no trend and no significant second period in what is left. That program gives $75\pm8$ Jupiter masses for TOI-2155, which has an extra scatter of 2.4\kms{} as well; the published mass is $80.6\pm1.1$ \citep{Ahmed2025}. So such a scatter need not spoil the mass, but its cause is unknown, and one possible cause is the next point.
+
+{\bf An unseen third star.} The known neighbours are harmless: the red dwarf at 5.4 arcsec, a companion of the star \citep{ElBadry2021}, gives 0.25 percent of the red light and could not make a dip of 0.5 percent even by vanishing, and in the TESS images the light is lost within 0.02 to 0.15 pixel (3 arcsec) of the star. A closer star is a different matter. If the eclipsed star gave only half of the light, its lines would really move by twice the measured amount, the companion would have about 120 Jupiter masses, and such a star has 1.4 Jupiter radii, while the dip would then demand 1.06: this case fails. At 60 to 80 percent, however, the companion would have 104 to 80 Jupiter masses and the radii (1.0 and 0.93, against 1.2 and 0.90 in the models of \citealt{Baraffe2015}) disagree little or not at all. (These masses come from a simpler calculation around the best single fit, which gives 65 Jupiter masses without hidden light, not 58; scaled to 58 they would be about a tenth lower, so that 20 percent of hidden light would leave the companion just below the stars.) Gaia sees no sign of a third star (RUWE 1.01, no double peaks, no second set of lines), but does not exclude it. The object could then be a very small star.
+
+{\bf The orbit failed one of our own tests.} We found the star in a search with rules fixed beforehand. One rule compares the length of the dip with the longest that the orbit in the Gaia table allows. With $e=0.70$ that is 2.0 hours, and the dip lasts 2.8, so the star failed, and we looked at it again only afterwards. An eccentricity of 0.46 allows 2.9 hours. We conclude that Gaia's eccentricity is too high, but the exception was made after seeing the data.
+
+{\bf A remark on the spin.} The star's light varies with a period of 3.0 days, which fits its line width of $19.5\pm1.3$\kms{} (expected 21.7 for this radius, seen from the side). Tides push a star on a stretched orbit towards a spin faster than the orbit \citep{Hut1981}; 3.0 days is the preferred value for $e=0.39$. This fits a massive companion on a stretched orbit, but a young star may spin as fast by itself.
+
+\section{What one or two spectra would settle}
+Between the two extremes the star's velocity changes by about \TwoK\kms{} if we are right, by less than 3 if the companion is a planet below 13 Jupiter masses, and by more than about 16 if it is a star above 80. The star is bright ($V=11.2$): an echelle spectrograph on a 1 to 2 metre telescope reaches 0.2\kms{} in well under an hour. {\it Two} spectra near the two extremes fix the amplitude; their line shapes show a third star with more than a few percent of the light; a third spectrum at another phase fixes the eccentricity. Even {\it one} good spectrum tests the hidden star and gives a better mass of the host. Table~\ref{tab:d} lists the dates. The star is low in the evening in January, behind the Sun until April, and well placed from May on. All transits and extremes to the end of June, with errors, are in \texttt{dates\_2027.csv}.
+
+\begin{table}[t]\centering\footnotesize\caption{Dates after 1 January 2027, universal time as seen from the Earth. ``Approach'' and ``recession'' are the moments of extreme velocity for the fit with free eccentricity; the next column holds the time if the orbit is circular. The error of the transits is the spread between our clock, an earlier one of ours and that of \citet{Simon2026}. Last column: large observatories where the star stands above 30 degrees with the Sun more than 12 degrees below the horizon, within 1.7 hours of a transit or 7 hours of an extreme. January dates that none of them can see, and all later ones, are in the file.}\label{tab:d}
+\begin{tabularx}{\textwidth}{lllll>{\raggedright\arraybackslash}X}\toprule
+Date (UTC) & event & error & if circular & \multicolumn{2}{l}{seen in the dark from (time)}\\\midrule
+\rawinput{dates.tex}\bottomrule\end{tabularx}\end{table}
+
+\section{What we looked up, and what we could not}
+We searched for the star by its TESS, Gaia, Tycho and 2MASS (J23053617$-$3031359) names and by position: the lists of TESS objects of interest and of community candidates and a copy of the public observers' notes (22 and 23 December), SIMBAD (a plain star, no spectral type, not one paper), VizieR (all catalogues, by position), \NDep{} recent deposits on Zenodo on Gaia DR4 orbits and TESS transits including their files, about 80 papers and reports in full text, and arXiv by title and abstract for 2024 to 2026, among them the newest list of known transiting brown dwarfs \citep{Hewitt2026}. Nobody names the companion a brown dwarf there; only \citet{IJspeert2024} and \citet{Simon2026} list the dips. Not asked: the page of the star on ExoFOP, which is closed to programs. Of the Zenodo deposits of December we read those closest to the subject, not all. An observer may already have spectra of it.
+
+\paragraph{Data and code.} All data are public: Gaia DR4 (ESA archive), TESS light curves and images (MAST; \href{https://doi.org/10.17909/t9-wpz1-8s54}{doi:10.17909/t9-wpz1-8s54}, \href{https://doi.org/10.17909/t9-r086-e880}{doi:10.17909/t9-r086-e880}). The light curve, the velocities, the draws of the fits, every number of this note and the programs come with this note.
+
+\paragraph{Acknowledgements.} We thank Z. Simon for making the transit table public. This work has made use of data from the European Space Agency (ESA) mission {\it Gaia} \citep{Gaia2016} (\url{https://www.cosmos.esa.int/gaia}), processed by the {\it Gaia} Data Processing and Analysis Consortium (DPAC, \url{https://www.cosmos.esa.int/web/gaia/dpac/consortium}). Funding for the DPAC has been provided by national institutions, in particular the institutions participating in the {\it Gaia} Multilateral Agreement. This paper includes data collected with the TESS mission, obtained from the MAST data archive at the Space Telescope Science Institute (STScI). Funding for US Institutions for the TESS mission is provided by the NASA Explorer Program. STScI is operated by the Association of Universities for Research in Astronomy, Inc., under NASA contract NAS 5--26555. This research has made use of the SIMBAD database \citep{Wenger2000} and the VizieR catalogue access tool, CDS, Strasbourg, France.
+
+The work was done with the help of Claude (Anthropic), an AI system, which carried out the searches, wrote the analysis code including the checks, and made the figures and the draft of the text, under the author's direction. The author is responsible for the content.
+
+\begin{thebibliography}{}\setlength{\itemsep}{-1pt}\footnotesize
+\bibitem[Ahmed et~al.(2025)]{Ahmed2025} Ahmed, M. R., Daylan, T., Carmichael, T. W., et~al. 2025, TOI-2155 b: a massive brown dwarf or a very low-mass star?, arXiv:2509.18503
+\bibitem[Baraffe et~al.(2015)]{Baraffe2015} Baraffe, I., Homeier, D., Allard, F., \& Chabrier, G. 2015, A\&A, 577, A42
+\bibitem[Caldwell et~al.(2020)]{Caldwell2020} Caldwell, D. A., Tenenbaum, P., Twicken, J. D., et~al. 2020, RNAAS, 4, 201
+\bibitem[Damerdji et~al.(2026)]{Damerdji2026} Damerdji, Y., Gosset, E., Delchambre, L., et~al. 2026, Gaia DR4: Single-lined spectroscopic binaries and multiple systems, arXiv:2612.07386
+\bibitem[El-Badry et~al.(2021)]{ElBadry2021} El-Badry, K., Rix, H.-W., \& Heintz, T. M. 2021, MNRAS, 506, 2269
+\bibitem[Gaia Collaboration et~al.(2016)]{Gaia2016} Gaia Collaboration, Prusti, T., de Bruijne, J. H. J., et~al. 2016, A\&A, 595, A1
+\bibitem[Gaia Collaboration et~al.(2026)]{GaiaDR4} Gaia Collaboration, Brown, A. G. A., Vallenari, A., et~al. 2026, Gaia Data Release 4: Content and properties, arXiv:2612.06191
+\bibitem[Hewitt \& Carmichael(2026)]{Hewitt2026} Hewitt, M., \& Carmichael, T. W. 2026, arXiv:2612.27380
+\bibitem[Huang et~al.(2020)]{Huang2020} Huang, C. X., Vanderburg, A., P\'al, A., et~al. 2020, RNAAS, 4, 204
+\bibitem[Hut(1981)]{Hut1981} Hut, P. 1981, A\&A, 99, 126
+\bibitem[IJspeert et~al.(2024)]{IJspeert2024} IJspeert, L. W., Tkachenko, A., Johnston, C., \& Aerts, C. 2024, A\&A, 691, A242 (arXiv:2409.20540; VizieR J/A+A/691/A242)
+\bibitem[Simon(2026)]{Simon2026} Simon, Z. 2026, ASTRA-EXO, Zenodo, version 3.0, doi:10.5281/zenodo.25401874, and version 6.0, doi:10.5281/zenodo.25424238 (19 December 2026)
+\bibitem[Stassun et~al.(2019)]{Stassun2019} Stassun, K. G., Oelkers, R. J., Paegert, M., et~al. 2019, AJ, 158, 138
+\bibitem[Wenger et~al.(2000)]{Wenger2000} Wenger, M., Ochsenbein, F., Egret, D., et~al. 2000, A\&AS, 143, 9
+\end{thebibliography}
+\end{document}

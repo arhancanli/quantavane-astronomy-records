@@ -1,0 +1,24 @@
+quantity,value,error,source
+gaia_dr4_number,6605015662312457216,,Gaia DR4 gaia_source
+tic_number,155083892,,TESS Input Catalog 8.2
+right_ascension_deg_2017,346.4008852,,Gaia DR4
+declination_deg_2017,-30.5266247,,Gaia DR4
+G_mag,10.996,,Gaia DR4
+BP_mag,11.262,,Gaia DR4
+RP_mag,10.564,,Gaia DR4
+T_mag,10.617,0.008,TESS Input Catalog 8.2
+parallax_mas,3.683,0.008,Gaia DR4
+ruwe,1.009,,Gaia DR4
+double_peaks_percent,0,,Gaia DR4 ipd_frac_multi_peak
+line_width_km_s,19.5,1.3,Gaia DR4 vbroad
+temperature_K_gspphot,6208,,Gaia DR4 GSP-Phot
+temperature_K_tic,6293,137,TESS Input Catalog 8.2
+mass_msun_flame,1.148,0.025,Gaia DR4 FLAME
+radius_rsun_flame,1.283,0.035,Gaia DR4 FLAME
+mass_msun_tic,1.230,0.181,TESS Input Catalog 8.2
+radius_rsun_tic,1.259,0.060,TESS Input Catalog 8.2
+gaia_orbit_period_d,5.969508,0.000334,Gaia DR4 nss_two_body_orbit (SB1)
+gaia_orbit_K_km_s,8.460,1.272,Gaia DR4 nss_two_body_orbit (SB1)
+gaia_orbit_eccentricity,0.699,0.071,Gaia DR4 nss_two_body_orbit (SB1)
+gaia_orbit_omega_deg,52.6,21.8,Gaia DR4 nss_two_body_orbit (SB1)
+gaia_lower_limit_companion_msun,0.05106,,Gaia DR4 nss_masses (m2_lower)
