@@ -1,0 +1,5 @@
+dips and velocities only (tilt free)   effective 1200 | tilt [2.574, 7.013, 12.947] | Jan time [4413.75, 4413.77, 4413.79] depth [2.094, 4.768, 7.749] | Mar time [4491.68, 4491.69, 4491.69] depth [2.714, 2.968, 3.055]
+plus ASAS-SN, bad frame out            effective  223 | tilt [0.83, 1.671, 2.773] | Jan time [4413.75, 4413.76, 4413.78] depth [2.156, 2.754, 3.257] | Mar time [4491.69, 4491.69, 4491.69] depth [2.782, 2.978, 3.064]
+plus ASAS-SN, both nights out          effective  222 | tilt [0.83, 1.638, 2.74] | Jan time [4413.75, 4413.76, 4413.78] depth [2.082, 2.613, 3.192] | Mar time [4491.69, 4491.69, 4491.69] depth [2.82, 2.985, 3.068]
+plus eclipse shapes (as printed)       effective    9 | tilt [1.197, 1.533, 1.805] | Jan time [4413.75, 4413.76, 4413.78] depth [2.411, 2.593, 2.816] | Mar time [4491.68, 4491.69, 4491.69] depth [2.782, 2.874, 2.967]
+END

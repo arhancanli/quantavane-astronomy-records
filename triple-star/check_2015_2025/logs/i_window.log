@@ -1,0 +1,14 @@
+swing H 0.193 d aA 1.60 ao 102.5
+clock of the published model on this scale: -0.134
+2+ frames, without 2473.555            n 1973: best clocks (P, z, time, size) [(77.614, 5.5, -0.15, 0.86), (77.872, 5.1, -26.03, 0.82), (78.192, 5.1, 30.93, 1.23)] TESS cell on top
+      at 77.613 d: published clock 5.4 sigma, 502 other clocks sd 0.94 max 4.21
+all visits                             n 2189: best clocks (P, z, time, size) [(77.614, 6.1, -0.15, 0.93), (77.872, 5.1, -26.03, 0.82), (78.19, 5.0, 30.87, 1.15)] TESS cell on top
+      at 77.613 d: published clock 5.9 sigma, 502 other clocks sd 0.95 max 3.98
+all but 2473.555                       n 2188: best clocks (P, z, time, size) [(77.614, 5.5, -0.15, 0.84), (77.872, 5.1, -26.03, 0.82), (78.19, 5.0, 30.87, 1.15)] TESS cell on top
+      at 77.613 d: published clock 5.4 sigma, 502 other clocks sd 0.95 max 3.98
+2+ frames, without both deep nights    n 1972: best clocks (P, z, time, size) [(77.872, 5.1, -26.03, 0.82), (78.192, 5.1, 30.93, 1.23), (77.614, 4.9, -0.15, 0.79)] TESS cell NOT on top
+      at 77.613 d: published clock 4.9 sigma, 502 other clocks sd 0.94 max 4.21
+and without the TESS night             n 1971: best clocks (P, z, time, size) [(77.872, 5.1, -26.03, 0.82), (78.192, 5.1, 30.93, 1.23), (78.022, 4.8, -21.52, 0.82)] TESS cell NOT on top
+      at 77.613 d: published clock 4.5 sigma, 502 other clocks sd 0.94 max 4.21
+shuffled 1500 times: best clock falls on the TESS clock (+-0.006 d, +-0.13 d) in 0 ; max z over 5.5 in 112
+END

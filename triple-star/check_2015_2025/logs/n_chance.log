@@ -1,0 +1,9 @@
+quiet visits |z|>5: with 1 frame 2 of 189 ; 2+ frames 1 of 1707 ; |z|>4 with 2+: 6
+without the bad frame                  clip 99: 5.7 sd of random, as high 0 of 2000000  = 4.9 sigma one-sided
+without the bad frame                  clip  4: 5.8 sd of random, as high 0 of 2000000  = 4.9 sigma one-sided
+without the bad frame and TESS night   clip 99: 5.3 sd of random, as high 0 of 2000000  = 4.9 sigma one-sided
+without the bad frame and TESS night   clip  4: 5.4 sd of random, as high 0 of 2000000  = 4.9 sigma one-sided
+without both nights                    clip 99: 5.0 sd of random, as high 7 of 2000000  = 4.5 sigma one-sided
+without both nights                    clip  4: 5.1 sd of random, as high 2 of 2000000  = 4.8 sigma one-sided
+without both and TESS night            clip 99: 4.6 sd of random, as high 28 of 2000000  = 4.2 sigma one-sided
+without both and TESS night            clip  4: 4.7 sd of random, as high 3 of 2000000  = 4.7 sigma one-sided

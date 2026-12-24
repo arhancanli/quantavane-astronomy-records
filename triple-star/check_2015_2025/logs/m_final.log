@@ -1,0 +1,29 @@
+frame 2473.2566 bp_326525 y -0.016 err 0.023 limit 15.8 q 0 | [('0', -0.031), ('1', -0.025), ('2', -0.053), ('3', -0.009)]
+frame 2473.2579 bp_326526 y -0.013 err 0.024 limit 15.8 q 0 | [('0', 0.006), ('1', 0.034), ('2', -0.086), ('3', -0.026)]
+frame 2473.2594 bp_326527 y +0.025 err 0.023 limit 15.8 q 0 | [('0', 0.029), ('1', 0.033), ('2', 0.011), ('3', -0.043)]
+frame 2473.2995 bp_326558 y -0.010 err 0.023 limit 15.8 q 0 | [('0', -0.004), ('1', 0.015), ('2', 0.006), ('3', 0.018)]
+frame 2473.3008 bp_326559 y -0.017 err 0.024 limit 15.8 q 0 | [('0', -0.055), ('1', -0.001), ('2', 0.048), ('3', -0.031)]
+frame 2473.5553 bj_431973 y -0.126 err 0.058 limit 14.9 q 192 | [('0', None), ('1', None), ('2', 0.166), ('3', None)]
+frame 3870.5815 bH_692451 y -0.027 err 0.019 limit 16.0 q 0 | [('0', 0.002), ('1', 0.098), ('2', 0.053), ('3', 0.191)]
+frame 3870.5828 bH_692452 y -0.086 err 0.020 limit 16.1 q 0 | [('0', 0.02), ('1', 0.01), ('2', 0.022), ('3', 0.206)]
+frame 3870.5841 bH_692453 y -0.074 err 0.019 limit 16.1 q 0 | [('0', 0.074), ('1', -0.036), ('2', 0.073), ('3', 0.192)]
+frame 3870.5827 bj_873060 y -0.031 err 0.033 limit 15.5 q 192 | [('0', None), ('1', None), ('2', 0.062), ('3', None)]
+quality-192 frames outside eclipses n 44 scatter 0.039 std 0.038 lowest [-0.083 -0.074 -0.069 -0.056] ; bj normal frames scatter 0.035
+January side (dip comes early)   all but the bad frame  A 1.06+-0.22 (4.7) visits 9 passages 8
+January side (dip comes early)   without both nights    A 1.06+-0.22 (4.7) visits 9 passages 8
+TESS side (dip comes late)       all but the bad frame  A 0.62+-0.22 (2.9) visits 4 passages 4
+TESS side (dip comes late)       without both nights    A 0.62+-0.22 (2.9) visits 4 passages 4
+between                          all but the bad frame  A 1.49+-0.42 (3.5) visits 3 passages 2
+between                          without both nights    A 1.12+-0.88 (1.3) visits 1 passages 1
+phi of January: 0.35 | visits below -0.5%: 17, fainter 16, passages 14
+random quiet visits put into the dips (without bad frame): true 43.8, random sd 7.67 -> 5.6 sd, as high 67 of 1000000
+random quiet visits put into the dips (without both nights): true 37.0, random sd 7.32 -> 4.9 sd, as high 449 of 1000000
+samples with eclipse-shape chi2 0..12: n 12, ASAS-SN gain with size 1: median 33.7 (31.4..34.2), size 0.80..0.96, tilt median 2.7
+samples with eclipse-shape chi2 12..40: n 6, ASAS-SN gain with size 1: median 32.7 (32.2..33.7), size 0.79..0.88, tilt median 2.8
+samples with eclipse-shape chi2 40..150: n 49, ASAS-SN gain with size 1: median 10.6 (-77.9..32.9), size 0.34..1.25, tilt median 6.2
+samples with eclipse-shape chi2 150..1e+09: n 39, ASAS-SN gain with size 1: median -102.4 (-603.0..16.6), size 0.15..1.26, tilt median 13.0
+backward chain chi2 590.1: [3094.63, 2.82, 4103.63, 2.92, 4414.17, 3.44, 4491.71, 3.18] ASAS-SN size 0.35+-0.19
+backward chain chi2 606.6: [3094.63, 2.85, 4103.63, 2.87, 4414.16, 3.24, 4491.71, 3.04] ASAS-SN size 0.35+-0.18
+backward chain chi2 619.1: [3094.63, 2.89, 4103.63, 2.93, 4414.18, 3.28, 4491.71, 3.12] ASAS-SN size 0.28+-0.17
+backward chain chi2 622.7: [3094.63, 2.88, 4103.63, 2.88, 4414.16, 3.67, 4491.7, 3.09] ASAS-SN size 0.31+-0.17
+backward chain chi2 625.1: [3094.63, 2.82, 4103.63, 2.84, 4414.16, 3.05, 4491.71, 2.97] ASAS-SN size 0.36+-0.18
