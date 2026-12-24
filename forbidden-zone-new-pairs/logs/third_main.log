@@ -1,0 +1,15 @@
+laws {'zone': (12566, 369), 'smooth': (13180, 369), 'none': (300, 369)} 2 s
+injections used 37784 with m1>30: 30491 fit residual rms 1.52 slope of lnV with lnMc at 30: 2.03
+heavy pairs 42 rows 736780 2 s
+SENS fit zone-none +5.65  zone-smooth +0.26  ess zone 8385 of 12566, smooth 1437 of 13180 | weight of smooth draws with hard end below 50: 0.56, 50-57: 0.05, above 57: 0.38, above 75: 0.35 | zone against smooth with end <50 -1.09, >57 +0.95, >75 +0.74, >100 +0.30
+  four separate quarters of the draws: [0.28 0.27 0.24 0.24]
+  leave one out zone-smooth -0.16 to 0.36
+  edge, far side 113: 44.6 (39.3 to 54.8), peak 43
+  edge, no far side: 44.6 (39.3 to 54.8), peak 43
+SENS 5/3 zone-none +5.58  zone-smooth -1.09  ess zone 4012 of 12566, smooth 622 of 13180 | weight of smooth draws with hard end below 50: 0.78, 50-57: 0.06, above 57: 0.16, above 75: 0.14 | zone against smooth with end <50 -2.77, >57 +0.48, >75 +0.32, >100 -0.11
+  edge, far side 113: 46.8 (41.1 to 60.5), peak 46
+  edge, no far side: 46.7 (41.1 to 60.3), peak 45
+SENS 2.5 zone-none +7.21  zone-smooth -0.18  ess zone 5892 of 12566, smooth 708 of 13180 | weight of smooth draws with hard end below 50: 0.75, 50-57: 0.04, above 57: 0.21, above 75: 0.19 | zone against smooth with end <50 -1.82, >57 +1.11, >75 +0.90, >100 +0.43
+  edge, far side 113: 43.8 (39.1 to 51.7), peak 43
+  edge, no far side: 43.7 (39.0 to 51.6), peak 43
+RESULT main done 16 s

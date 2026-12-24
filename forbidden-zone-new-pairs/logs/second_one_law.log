@@ -1,0 +1,30 @@
+old 153 PE 103
+False 100 acc 0.35 max lnL -2976.2 med -2982.5 5 s
+False 200 acc 0.32 max lnL -2975.8 med -2978.5 10 s
+False 300 acc 0.31 max lnL -2973.7 med -2976.9 14 s
+False 400 acc 0.30 max lnL -2973.4 med -2976.9 19 s
+False 500 acc 0.29 max lnL -2973.9 med -2977.6 23 s
+False 600 acc 0.28 max lnL -2973.7 med -2977.0 27 s
+False 700 acc 0.28 max lnL -2974.1 med -2977.4 32 s
+False 800 acc 0.28 max lnL -2973.8 med -2976.0 36 s
+False 900 acc 0.27 max lnL -2972.3 med -2977.2 40 s
+False 1000 acc 0.27 max lnL -2973.4 med -2976.6 45 s
+posterior pure ordering alpha1_m1 0.80(-1.42,1.81), alpha2_m1 3.43(2.21,5.17), mb_m1 36.72(25.78,54.14), lam_m1_0 0.31(0.14,0.54), lam_m1_1 0.52(0.32,0.65), mu1_m1 8.86(8.45,9.23), sigma1_m1 0.94(0.48,1.59), mu2_m1 30.68(27.76,32.92), sigma2_m1 4.63(1.49,7.81), mmin_m1 3.75(3.09,4.89), delta_m1 1.88(0.34,5.72), lamb 1.03(0.26,2.05), beta 0.00(0.00,0.00)
+True 100 acc 0.37 max lnL -2950.6 med -2960.7 6 s
+True 200 acc 0.32 max lnL -2947.3 med -2953.4 11 s
+True 300 acc 0.30 max lnL -2947.3 med -2951.5 15 s
+True 400 acc 0.28 max lnL -2944.7 med -2949.5 19 s
+True 500 acc 0.27 max lnL -2944.5 med -2948.9 23 s
+True 600 acc 0.26 max lnL -2944.3 med -2948.3 27 s
+True 700 acc 0.25 max lnL -2938.9 med -2946.5 31 s
+True 800 acc 0.25 max lnL -2938.0 med -2946.8 36 s
+True 900 acc 0.25 max lnL -2938.7 med -2945.4 40 s
+True 1000 acc 0.24 max lnL -2940.0 med -2944.8 44 s
+posterior free q power alpha1_m1 1.44(0.99,2.06), alpha2_m1 3.22(1.63,5.51), mb_m1 47.68(33.26,54.52), lam_m1_0 0.49(0.31,0.67), lam_m1_1 0.38(0.25,0.50), mu1_m1 8.94(8.40,9.35), sigma1_m1 0.62(0.20,1.71), mu2_m1 31.33(28.02,34.05), sigma2_m1 5.66(1.99,11.20), mmin_m1 3.80(3.09,5.21), delta_m1 2.59(0.34,6.63), lamb 0.80(0.13,1.91), beta 2.28(1.51,3.34)
+nogap 2500 all -3376.95 (ess 3) >=28 -2226.18 (ess 34) cond>=44 -431.70 (ess 2246)
+gap 2500 all -3374.94 (ess 8) >=28 -2221.60 (ess 41) cond>=44 -425.81 (ess 1339)
+pairing 2500 all -3370.40 (ess 2) >=28 -2217.92 (ess 8) cond>=44 -425.71 (ess 166)
+LVK_broken 2500 all -3373.02 (ess 3) >=28 -2223.13 (ess 58) cond>=44 -431.71 (ess 2223)
+pure 2500 all -3391.87 (ess 14) >=28 -2235.95 (ess 16) cond>=44 -435.64 (ess 671)
+q 2500 all -3357.25 (ess 25) >=28 -2218.23 (ess 152) cond>=44 -428.24 (ess 1724)
+RESULT zone against (all, >=28, cond >=44): {'nogap': [2.01, 4.58, 5.88], 'pairing': [-4.55, -3.68, -0.11], 'LVK_broken': [-1.92, 1.53, 5.9], 'pure': [16.93, 14.35, 9.82], 'q': [-17.69, -3.37, 2.43]}

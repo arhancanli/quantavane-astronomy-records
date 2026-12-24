@@ -1,0 +1,7 @@
+edge, events >= 28 44 (38 to 55)
+  smooth fall from new alone: half-way 43 (36 to 61), power 19 (6 to 40)
+edge, events >= 44 45 (39 to 57)
+  smooth fall from new alone: half-way 44 (37 to 66), power 21 (5 to 40)
+spin change from new alone, sensitivity slope 0.0 : 48 (43 to 55)
+spin change from new alone, sensitivity slope 1.6 : 49 (44 to 56)
+RESULT edge done

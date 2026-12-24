@@ -1,0 +1,3 @@
+fall fitted to old heavy events: best [30.   8.   3.5] mean m0 36 s 10 b 2.6
+RESULT new heavy events: zone against steep fall 1.40, steep fall against no gap 3.68
+RESULT fall done (python fall.py sims draws catalogues from this law too)

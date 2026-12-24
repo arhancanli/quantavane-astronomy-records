@@ -1,0 +1,7 @@
+GW240515_005301 12153 m2 median all 18.51, middle 4000 18.39 (random 4000: +-0.08) by eighths [19.6, 17.8, 20.0, 18.2, 18.0, 19.4, 19.0, 17.1] | zone/no zone middle -0.10 all -0.10 | zone/pairing 0.28 0.28 18MB
+GW240519_012815 17114 m2 median all 40.13, middle 4000 40.78 (random 4000: +-0.16) by eighths [38.7, 40.5, 39.3, 39.9, 41.4, 38.9, 39.8, 42.0] | zone/no zone middle 0.30 all 0.27 | zone/pairing 0.19 0.14 41MB
+GW241230_233618 14283 m2 median all 47.64, middle 4000 47.58 (random 4000: +-0.17) by eighths [48.9, 47.5, 47.3, 48.7, 46.5, 48.2, 48.3, 46.2] | zone/no zone middle -0.08 all -0.08 | zone/pairing -0.01 -0.01 67MB
+GW250208_112702 16210 m2 median all 51.91, middle 4000 52.92 (random 4000: +-0.20) by eighths [51.6, 52.5, 50.6, 53.0, 52.9, 51.2, 51.6, 51.7] | zone/no zone middle -0.31 all -0.23 | zone/pairing -0.19 -0.13 94MB
+GW250927_152448 18220 m2 median all 47.67, middle 4000 48.33 (random 4000: +-0.15) by eighths [47.1, 48.3, 47.2, 47.4, 49.2, 46.4, 47.7, 47.9] | zone/no zone middle -0.25 all -0.17 | zone/pairing -0.11 -0.05 126MB
+GW251031_185915 15829 m2 median all 34.88, middle 4000 35.97 (random 4000: +-0.13) by eighths [37.4, 34.9, 33.1, 37.5, 34.6, 34.6, 34.9, 33.1] | zone/no zone middle 0.91 all 0.96 | zone/pairing 0.51 0.52 153MB
+RESULT sum over six: zone/no zone middle 0.47 all 0.65; zone/pairing middle 0.67 all 0.74

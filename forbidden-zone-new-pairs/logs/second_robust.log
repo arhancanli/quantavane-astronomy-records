@@ -1,0 +1,22 @@
+main                                       n=42 | zone(spin fit)-nogap 5.91 zone-nogap 5.98 | zone-pairing -0.34 | cutoff-pairing(both without GW231123) -0.40 | pairing-nogap 6.32
+  leave one out: zone-nogap 4.91 to 6.42 (least without GW251031_185915, most without GW250701_231746); zone-pairing -0.85 to -0.19 (GW250701_231746, GW240705_053215)
+  without the three most telling (['GW251031_185915', 'GW251018_152547', 'GW241127_061008']): zone-nogap 3.55 zone-pairing -0.87
+listed heavier mass >= 38                  n=69 | zone(spin fit)-nogap 6.62 zone-nogap 6.92 | zone-pairing -1.01 | cutoff-pairing(both without GW231123) -1.03 | pairing-nogap 7.93
+listed heavier mass >= 50                  n=29 | zone(spin fit)-nogap 4.69 zone-nogap 4.60 | zone-pairing 0.71 | cutoff-pairing(both without GW231123) 0.64 | pairing-nogap 3.89
+listed heavier mass >= 55                  n=21 | zone(spin fit)-nogap 4.15 zone-nogap 4.27 | zone-pairing 0.93 | cutoff-pairing(both without GW231123) 0.67 | pairing-nogap 3.34
+listed heavier mass >= 60                  n=19 | zone(spin fit)-nogap 3.50 zone-nogap 3.64 | zone-pairing 1.06 | cutoff-pairing(both without GW231123) 0.79 | pairing-nogap 2.58
+other waveform for ten                     n=42 | zone(spin fit)-nogap 5.64 zone-nogap 5.70 | zone-pairing -0.10 | cutoff-pairing(both without GW231123) -0.17 | pairing-nogap 5.80
+false alarm <= 0.25 a year                 n=36 | zone(spin fit)-nogap 5.91 zone-nogap 5.93 | zone-pairing 0.09 | cutoff-pairing(both without GW231123) 0.16 | pairing-nogap 5.84
+false alarm <= 0.01 a year                 n=27 | zone(spin fit)-nogap 4.72 zone-nogap 4.65 | zone-pairing 0.21 | cutoff-pairing(both without GW231123) 0.34 | pairing-nogap 4.44
+spin prior replaced by a bell of 0.15      n=42 | zone(spin fit)-nogap 6.08 zone-nogap 6.15 | zone-pairing -0.30 | cutoff-pairing(both without GW231123) -0.34 | pairing-nogap 6.45
+heavier mass flat in the logarithm         n=42 | zone(spin fit)-nogap 10.23 zone-nogap 10.39 | zone-pairing 0.78 | cutoff-pairing(both without GW231123) 1.26 | pairing-nogap 9.61
+heavier mass flat                          n=42 | zone(spin fit)-nogap 12.39 zone-nogap 12.72 | zone-pairing 0.98 | cutoff-pairing(both without GW231123) 1.68 | pairing-nogap 11.74
+sensitivity Mc^0.0                         n=42 | zone(spin fit)-nogap 2.47 zone-nogap 3.43 | zone-pairing -3.39 | cutoff-pairing(both without GW231123) -4.20 | pairing-nogap 6.82
+sensitivity Mc^2.5                         n=42 | zone(spin fit)-nogap 7.52 zone-nogap 7.69 | zone-pairing -0.38 | cutoff-pairing(both without GW231123) -0.45 | pairing-nogap 8.08
+sensitivity Mc^1.7                         n=42 | zone(spin fit)-nogap 5.63 zone-nogap 5.99 | zone-pairing -1.21 | cutoff-pairing(both without GW231123) -1.57 | pairing-nogap 7.20
+tables, weight as in the lane (m1 m2)      n=42 | zone(spin fit)-nogap 9.84 zone-nogap 9.69 | zone-pairing 1.33 | cutoff-pairing(both without GW231123) 1.56 | pairing-nogap 8.36
+tables, right weight for posterior medians n=42 | zone(spin fit)-nogap 9.85 zone-nogap 9.73 | zone-pairing 1.54 | cutoff-pairing(both without GW231123) 1.94 | pairing-nogap 8.19
+truth gap share of simulated catalogues (n=42) with zone/pairing <= observed -0.34: 0.12 ; zone/no gap >= observed 5.98: 0.75
+truth pairing share of simulated catalogues (n=42) with zone/pairing <= observed -0.34: 0.85 ; zone/no gap >= observed 5.98: 0.17
+truth nogap share of simulated catalogues (n=42) with zone/pairing <= observed -0.34: 0.72 ; zone/no gap >= observed 5.98: 0.00
+RESULT robust done

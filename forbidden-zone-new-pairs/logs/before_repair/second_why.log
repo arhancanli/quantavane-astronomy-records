@@ -1,0 +1,19 @@
+P1 tables 9.06  P1 samples 5.33
+P2 tables, own V 11.42
+P2 tables, V of P1 9.05
+P2 P1 pseudo tables, V of P1 9.11
+P2 samples, own V 7.47
+P2 samples, V of P1 5.88
+largest differences table - samples by event:
+   GW250927_152448 P2 table 0.14 P1 table 0.13 samples P2 -0.30 P1 -0.34 | table m1 70+25-14 m2 47+14-21 | samples m1 68 (55,91) m2 48 (31,61) corr -0.52 table corr -0.58
+   GW250629_055036 P2 table 0.25 P1 table 0.29 samples P2 -0.04 P1 -0.07 | table m1 72+35-18 m2 46+20-24 | samples m1 70 (53,103) m2 47 (25,66) corr -0.35 table corr -0.42
+   GW240824_205609 P2 table 0.45 P1 table 0.46 samples P2 0.18 P1 0.17 | table m1 70+32-24 m2 37+20-17 | samples m1 65 (44,95) m2 36 (20,56) corr -0.13 table corr -0.10
+   GW251031_185915 P2 table 1.11 P1 table 1.08 samples P2 0.85 P1 0.83 | table m1 74+14-17 m2 35+13-13 | samples m1 73 (56,88) m2 36 (23,49) corr -0.48 table corr -0.46
+   GW251013_024414 P2 table 0.37 P1 table 0.37 samples P2 0.13 P1 0.09 | table m1 63+18-15 m2 41+13-14 | samples m1 61 (48,75) m2 43 (30,56) corr -0.06 table corr -0.25
+   GW250208_112702 P2 table -0.08 P1 table -0.05 samples P2 -0.32 P1 -0.36 | table m1 77+33-20 m2 52+23-23 | samples m1 77 (56,105) m2 53 (31,76) corr -0.08 table corr -0.09
+   GW240519_012815 P2 table 0.50 P1 table 0.51 samples P2 0.27 P1 0.24 | table m1 65+19-16 m2 39+13-16 | samples m1 64 (51,79) m2 41 (24,54) corr -0.37 table corr -0.34
+   GW241225_082815 P2 table 0.17 P1 table 0.17 samples P2 0.45 P1 0.42 | table m1 56+11-8 m2 42+8-9 | samples m1 58 (48,70) m2 37 (25,46) corr -0.38 table corr -0.10
+   GW251021_032215 P2 table 0.28 P1 table 0.29 samples P2 0.08 P1 0.04 | table m1 68+24-17 m2 44+18-17 | samples m1 64 (49,86) m2 44 (29,61) corr -0.02 table corr -0.07
+   GW240618_071627 P2 table 0.36 P1 table 0.33 samples P2 0.14 P1 0.12 | table m1 65+24-19 m2 40+17-15 | samples m1 62 (45,87) m2 40 (25,57) corr -0.02 table corr 0.02
+   GW250629_121304 P2 table 0.28 P1 table 0.31 samples P2 0.09 P1 0.06 | table m1 72+35-19 m2 45+19-21 | samples m1 70 (52,98) m2 45 (26,65) corr -0.15 table corr -0.21
+   GW250711_032725 P2 table 0.72 P1 table 0.74 samples P2 0.54 P1 0.52 | table m1 81+45-27 m2 27+23-12 | samples m1 73 (52,100) m2 29 (18,49) corr -0.48 table corr -0.38

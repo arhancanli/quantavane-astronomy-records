@@ -1,0 +1,20 @@
+old 143 PE 96
+False 100 acc 0.37 max lnL -2791.0 med -2795.7 8 s
+False 200 acc 0.33 max lnL -2789.3 med -2793.6 19 s
+False 300 acc 0.32 max lnL -2788.8 med -2792.2 27 s
+False 400 acc 0.30 max lnL -2787.4 med -2791.5 35 s
+False 500 acc 0.29 max lnL -2786.5 med -2790.5 44 s
+posterior pure ordering alpha1_m1 1.36(-0.05,2.54), alpha2_m1 3.73(1.87,5.82), mb_m1 40.99(27.41,54.07), lam_m1_0 0.42(0.21,0.64), lam_m1_1 0.45(0.22,0.66), mu1_m1 8.62(7.61,9.22), sigma1_m1 0.95(0.36,1.76), mu2_m1 31.08(27.95,33.36), sigma2_m1 4.36(1.25,8.48), mmin_m1 4.27(3.24,5.62), delta_m1 2.44(0.35,6.47), lamb 1.68(0.53,2.84), beta 0.00(0.00,0.00)
+True 100 acc 0.36 max lnL -2761.8 med -2767.8 12 s
+True 200 acc 0.31 max lnL -2756.6 med -2765.9 20 s
+True 300 acc 0.29 max lnL -2753.4 med -2763.9 27 s
+True 400 acc 0.28 max lnL -2752.5 med -2763.2 33 s
+True 500 acc 0.26 max lnL -2755.3 med -2762.5 40 s
+posterior free q power alpha1_m1 1.38(0.36,2.22), alpha2_m1 3.54(1.53,6.69), mb_m1 44.30(32.56,54.23), lam_m1_0 0.50(0.32,0.70), lam_m1_1 0.39(0.22,0.57), mu1_m1 8.88(8.40,9.25), sigma1_m1 0.57(0.21,1.20), mu2_m1 30.47(26.39,33.24), sigma2_m1 6.99(2.31,11.34), mmin_m1 4.39(3.21,5.57), delta_m1 3.45(0.51,7.11), lamb 1.15(0.20,2.33), beta 2.56(1.90,4.17)
+nogap 2500 all -3376.33 (ess 5) >=28 -2226.67 (ess 29) cond>=44 -432.49 (ess 2329)
+gap 2500 all -3373.63 (ess 20) >=28 -2221.00 (ess 30) cond>=44 -426.27 (ess 1506)
+pairing 2500 all -3368.72 (ess 1) >=28 -2217.48 (ess 5) cond>=44 -426.46 (ess 191)
+LVK_broken 2500 all -3371.47 (ess 2) >=28 -2223.20 (ess 63) cond>=44 -432.50 (ess 2319)
+pure 2400 all -3388.66 (ess 14) >=28 -2232.92 (ess 48) cond>=44 -434.96 (ess 286)
+q 2400 all -3357.83 (ess 40) >=28 -2216.76 (ess 84) cond>=44 -429.05 (ess 1223)
+RESULT zone against (all, >=28, cond >=44): {'nogap': [2.7, 5.66, 6.22], 'pairing': [-4.91, -3.53, 0.18], 'LVK_broken': [-2.16, 2.2, 6.22], 'pure': [15.03, 11.92, 8.69], 'q': [-15.8, -4.24, 2.77]}

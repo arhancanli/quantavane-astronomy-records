@@ -1,0 +1,15 @@
+new 171 PE 130 >=28 107 >=44 42
+inj found 37234
+m2>=5: 171
+VT fit rms pull 1.15
+nogap           m1>=28 -2227.25 (ess 60) | cond m1>=44 -432.01 (ess 3594) | mean var 0.1 | 29 s
+gap             m1>=28 -2222.46 (ess 62) | cond m1>=44 -426.15 (ess 2146) | mean var 0.1 | 32 s
+LVK_broken      m1>=28 -2224.09 (ess 118) | cond m1>=44 -432.03 (ess 3555) | mean var 0.1 | 29 s
+LVK_broken_gap  m1>=28 -2220.78 (ess 50) | cond m1>=44 -426.26 (ess 1893) | mean var 0.1 | 31 s
+pairing         m1>=28 -2217.18 (ess 9) | cond m1>=44 -426.06 (ess 780) | mean var 0.1 | 71 s
+RESULT relative to SP2P no gap:
+  nogap           +0.00 +0.00
+  gap             +4.79 +5.87
+  LVK_broken      +3.17 -0.02
+  LVK_broken_gap  +6.47 +5.75
+  pairing         +10.07 +5.96

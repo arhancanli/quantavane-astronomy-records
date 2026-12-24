@@ -1,0 +1,5 @@
+tilt draw: bell at cos=1.0 width 2.08, largest density 0.5260 (file 0.5261)
+stored chi_eff rebuilt: median miss 0.0428, 90 per cent within 0.1275
+m1 25 to 90: n 6746 slope of ln sensitivity with chi_eff 1.58 +- 0.13
+m1 25 to 44: n 2750 slope of ln sensitivity with chi_eff 1.43 +- 0.17
+m1 44 to 90: n 3996 slope of ln sensitivity with chi_eff 1.61 +- 0.17

@@ -1,0 +1,23 @@
+# RULE: do the black holes found since the claim obey the forbidden zone? Written 24 Dec 2026, 01:2x +04, BEFORE any mass or spin of the new events was listed here.
+## What was known when this was written (honest limits)
+Read before: the abstract and gap passages of the LVK population paper of GWTC-6.0 (arXiv 2612.23189: all 303 events together, "peak and drop of the lighter mass above 33", "some models infer an extended gap", wide spins above 45), abstracts of GWTC-5.0 studies (2606.14472: transition near 45 persists; 2612.23941). So the direction of the answer is partly foreseeable. Number of new events and their false alarm rates counted, no masses. One sample file opened for its format (GW250202_184902: prior range of its chirp mass seen, 22 to 123).
+## The claim, untouched
+Tong et al. (arXiv 2509.04151, their data deposit of 17 March 2026, zenodo 18222409, before GWTC-5.0 of 26 May 2026 and GWTC-6.0 of 16 Dec 2026): lighter black holes avoid 44 (+5 -4) to about 113 suns; at the SAME mass the spins of binaries change from a narrow bell (mean 0.03, width 0.08) to flat between -0.47 and +0.47. Antonini et al. (2509.04637): 44.3 (+5.9 -3.5), same spins. Own forecast of Tong et al.: in 300 events at most 4.5 with BOTH in the zone (90 per cent), 53 (+25 -20) with only the heavier one in it.
+Models = the two released fits to the old 153 events: GAP (powerlaw1peak2_m2gap_fixed_identical) and NO GAP (powerlaw1peak2_nogap), 1,000 random draws each, no refit.
+## New events
+Open catalogue tables GWTC-5.0 (April 2024 to January 2025) and GWTC-6.0 (January to November 2025), false alarm rate at most 1 per year (the claim's own cut), lighter mass above 3. None was in the claim's data. HEAVY set D: listed heavier mass 44 or more. SPIN set S: listed heavier mass 28 or more. Nothing dropped by hand. Samples: official files; NRSur7dq4 if present, else SEOBNRv5PHM (the LVK's choice), else IMRPhenomXPHM-SpinTaylor; 4,000 neighbouring rows of each. An event whose file cannot be read enters with its table medians and errors.
+## (a) Masses: one statistic
+A = ln of the odds (GAP against NO GAP) that the lighter masses of set D come out as they did, given the heavier masses. Program code/gapcore.py (oddsA, joint). Prior of the samples divided out (flat detector masses, source-frame volume), sensitivity to the lighter mass from the official O4 injections. An event with no sample outside the zone counts as half a sample outside.
+Count for the layman: n50 = events of D with more than 50 per cent chance (NO GAP model) that the lighter hole lies in 44 to 113, against the number expected from simulated catalogues with and without gap.
+## (b) Spins: one statistic
+B = ln of the odds, set S: claim (change at the edge, Eq. 7 of Tong et al.) against the SAME two shapes mixed without regard to mass, the share of the wide one as in the old events (43 of 97). Spin prior of the samples divided out.
+## Reading (same for A and B)
+OBEYS: +3 or more (20 to 1) and at least 5 per cent of simulated catalogues with the claimed change score as low. AGAINST: -3 or less and at least 5 per cent of catalogues without it score as high. Between: UNDECIDED.
+A second warning for (a): if n50 exceeds the 95 per cent point of the simulated gap catalogues the zone is not empty, whatever A says.
+## Marks before opening
+T1 old events give the claim back: DONE before 01:21, edge 45 (38 to 54; published 45 +7 -6), A = 8.3 (published for the same mass law: see lit, garbled in the text copy), B = 7.3 against mass-blind, 9.3 against one bell curve (published above 9). In-sample, so only a check of the program.
+T2 catalogues without gap: A of +3 or more in at most 5 per cent; same for B. T3 power: A of +3 or more in at least 50 per cent of gap catalogues of the real size, else "not decidable".
+## Reported whatever they give
+Event by event sum; O4b and O4c apart; without the most telling event; far cut 0.25; all masses for B; one bell curve; new edge from new events alone (flat prior, code of old_control.py); share of D with only the heavier in the zone against 53 per 300.
+## Program 2 (code/prog2.py, written before opening)
+Separate code: table medians and errors only (no sample files), sums on a grid of the two masses, sensitivity as a plain power of the chirp mass (2.5) instead of the injections, model parameters as a coarse table of the released fits. Gives A2, B2 and n50. Mark: same class (OBEYS, UNDECIDED, AGAINST) or A and A2 within 2 of each other. Extra, no mark: rival STEEP FALL, the lighter mass falls smoothly above a mass fitted to the old events, no zone (the claim's own caveat).

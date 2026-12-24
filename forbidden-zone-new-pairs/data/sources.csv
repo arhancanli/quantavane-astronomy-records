@@ -1,0 +1,244 @@
+folder,event,url,table,rows_in_file,rows_used
+pe,GW240414_054515,https://zenodo.org/records/20348005/files/IGWN-GWTC5p0-29ebe06b7_25-GW240414_054515-combined_PEDataRelease.hdf5,C00:NRSur7dq4,15153,8 blocks of 500
+pe,GW240420_175625,https://zenodo.org/records/20348005/files/IGWN-GWTC5p0-29ebe06b7_25-GW240420_175625-combined_PEDataRelease.hdf5,C00:NRSur7dq4,12184,8 blocks of 500
+pe,GW240426_031451,https://zenodo.org/records/20348005/files/IGWN-GWTC5p0-29ebe06b7_25-GW240426_031451-combined_PEDataRelease.hdf5,C00:NRSur7dq4,14213,all
+pe,GW240501_033534,https://zenodo.org/records/20348005/files/IGWN-GWTC5p0-29ebe06b7_25-GW240501_033534-combined_PEDataRelease.hdf5,C00:NRSur7dq4,17454,8 blocks of 500
+pe,GW240505_133552,https://zenodo.org/records/20348005/files/IGWN-GWTC5p0-29ebe06b7_25-GW240505_133552-combined_PEDataRelease.hdf5,C00:NRSur7dq4,13556,8 blocks of 500
+pe,GW240507_041632,https://zenodo.org/records/20348005/files/IGWN-GWTC5p0-29ebe06b7_25-GW240507_041632-combined_PEDataRelease.hdf5,C00:SEOBNRv5PHM,18397,8 blocks of 500
+pe,GW240511_031507,https://zenodo.org/records/20348005/files/IGWN-GWTC5p0-29ebe06b7_25-GW240511_031507-combined_PEDataRelease.hdf5,C00:NRSur7dq4,14419,8 blocks of 500
+pe,GW240514_121713,https://zenodo.org/records/20348005/files/IGWN-GWTC5p0-29ebe06b7_25-GW240514_121713-combined_PEDataRelease.hdf5,C00:NRSur7dq4,17929,all
+pe,GW240515_005301,https://zenodo.org/records/20348005/files/IGWN-GWTC5p0-29ebe06b7_25-GW240515_005301-combined_PEDataRelease.hdf5,C00:NRSur7dq4,12153,8 blocks of 500
+pe,GW240519_012815,https://zenodo.org/records/20348005/files/IGWN-GWTC5p0-29ebe06b7_25-GW240519_012815-combined_PEDataRelease.hdf5,C00:NRSur7dq4,17114,all
+pe,GW240525_031210,https://zenodo.org/records/20348005/files/IGWN-GWTC5p0-29ebe06b7_25-GW240525_031210-combined_PEDataRelease.hdf5,C00:SEOBNRv5PHM,47427,8 blocks of 500
+pe,GW240527_183429,https://zenodo.org/records/20348005/files/IGWN-GWTC5p0-29ebe06b7_25-GW240527_183429-combined_PEDataRelease.hdf5,C00:NRSur7dq4,16545,all
+pe,GW240531_075248,https://zenodo.org/records/20348005/files/IGWN-GWTC5p0-29ebe06b7_25-GW240531_075248-combined_PEDataRelease.hdf5,C00:NRSur7dq4,16769,8 blocks of 500
+pe,GW240601_061200,https://zenodo.org/records/20348005/files/IGWN-GWTC5p0-29ebe06b7_25-GW240601_061200-combined_PEDataRelease.hdf5,C00:NRSur7dq4,19826,all
+pe,GW240612_081540,https://zenodo.org/records/20348005/files/IGWN-GWTC5p0-29ebe06b7_25-GW240612_081540-combined_PEDataRelease.hdf5,C00:SEOBNRv5PHM,42035,all
+pe,GW240615_113620,https://zenodo.org/records/20348005/files/IGWN-GWTC5p0-29ebe06b7_25-GW240615_113620-combined_PEDataRelease.hdf5,C00:NRSur7dq4,15884,8 blocks of 500
+pe,GW240615_160735,https://zenodo.org/records/20348005/files/IGWN-GWTC5p0-29ebe06b7_25-GW240615_160735-combined_PEDataRelease.hdf5,C00:NRSur7dq4,15357,8 blocks of 500
+pe,GW240618_071627,https://zenodo.org/records/20348005/files/IGWN-GWTC5p0-29ebe06b7_25-GW240618_071627-combined_PEDataRelease.hdf5,C00:NRSur7dq4,14863,all
+pe,GW240621_195059,https://zenodo.org/records/20348005/files/IGWN-GWTC5p0-29ebe06b7_25-GW240621_195059-combined_PEDataRelease.hdf5,C00:NRSur7dq4,15749,8 blocks of 500
+pe,GW240621_200935,https://zenodo.org/records/20348005/files/IGWN-GWTC5p0-29ebe06b7_25-GW240621_200935-combined_PEDataRelease.hdf5,C00:NRSur7dq4,13233,8 blocks of 500
+pe,GW240621_214041,https://zenodo.org/records/20348005/files/IGWN-GWTC5p0-29ebe06b7_25-GW240621_214041-combined_PEDataRelease.hdf5,C00:NRSur7dq4,16177,all
+pe,GW240630_101703,https://zenodo.org/records/20348005/files/IGWN-GWTC5p0-29ebe06b7_25-GW240630_101703-combined_PEDataRelease.hdf5,C00:NRSur7dq4,15596,8 blocks of 500
+pe,GW240703_191355,https://zenodo.org/records/20348005/files/IGWN-GWTC5p0-29ebe06b7_25-GW240703_191355-combined_PEDataRelease.hdf5,C00:NRSur7dq4,15434,8 blocks of 500
+pe,GW240705_053215,https://zenodo.org/records/20348005/files/IGWN-GWTC5p0-29ebe06b7_25-GW240705_053215-combined_PEDataRelease.hdf5,C00:NRSur7dq4,16355,all
+pe,GW240716_034900,https://zenodo.org/records/20348005/files/IGWN-GWTC5p0-29ebe06b7_25-GW240716_034900-combined_PEDataRelease.hdf5,C00:NRSur7dq4,20091,8 blocks of 500
+pe,GW240824_205609,https://zenodo.org/records/20348005/files/IGWN-GWTC5p0-29ebe06b7_25-GW240824_205609-combined_PEDataRelease.hdf5,C00:NRSur7dq4,16860,all
+pe,GW240907_153833,https://zenodo.org/records/20348005/files/IGWN-GWTC5p0-29ebe06b7_25-GW240907_153833-combined_PEDataRelease.hdf5,C00:NRSur7dq4,16100,8 blocks of 500
+pe,GW240908_082628,https://zenodo.org/records/20348005/files/IGWN-GWTC5p0-29ebe06b7_25-GW240908_082628-combined_PEDataRelease.hdf5,C00:NRSur7dq4,16074,8 blocks of 500
+pe,GW240908_125134,https://zenodo.org/records/20348005/files/IGWN-GWTC5p0-29ebe06b7_25-GW240908_125134-combined_PEDataRelease.hdf5,C00:NRSur7dq4,16104,all
+pe,GW240919_061559,https://zenodo.org/records/20348005/files/IGWN-GWTC5p0-29ebe06b7_25-GW240919_061559-combined_PEDataRelease.hdf5,C00:NRSur7dq4,15483,8 blocks of 500
+pe,GW240920_124024,https://zenodo.org/records/20348005/files/IGWN-GWTC5p0-29ebe06b7_25-GW240920_124024-combined_PEDataRelease.hdf5,C00:NRSur7dq4,19436,8 blocks of 500
+pe,GW240921_201835,https://zenodo.org/records/20348005/files/IGWN-GWTC5p0-29ebe06b7_25-GW240921_201835-combined_PEDataRelease.hdf5,C00:SEOBNRv5PHM,48429,8 blocks of 500
+pe,GW240923_204006,https://zenodo.org/records/20348005/files/IGWN-GWTC5p0-29ebe06b7_25-GW240923_204006-combined_PEDataRelease.hdf5,C00:NRSur7dq4,16781,all
+pe,GW240924_000316,https://zenodo.org/records/20348005/files/IGWN-GWTC5p0-29ebe06b7_25-GW240924_000316-combined_PEDataRelease.hdf5,C00:NRSur7dq4,13350,all
+pe,GW240930_234614,https://zenodo.org/records/20348005/files/IGWN-GWTC5p0-29ebe06b7_25-GW240930_234614-combined_PEDataRelease.hdf5,C00:NRSur7dq4,18340,8 blocks of 500
+pe,GW241002_030559,https://zenodo.org/records/20348005/files/IGWN-GWTC5p0-29ebe06b7_25-GW241002_030559-combined_PEDataRelease.hdf5,C00:NRSur7dq4,13544,8 blocks of 500
+pe,GW241007_082943,https://zenodo.org/records/20348005/files/IGWN-GWTC5p0-29ebe06b7_25-GW241007_082943-combined_PEDataRelease.hdf5,C00:NRSur7dq4,17064,8 blocks of 500
+pe,GW241009_022835,https://zenodo.org/records/20348005/files/IGWN-GWTC5p0-29ebe06b7_25-GW241009_022835-combined_PEDataRelease.hdf5,C00:NRSur7dq4,16523,8 blocks of 500
+pe,GW241009_220455,https://zenodo.org/records/20348005/files/IGWN-GWTC5p0-29ebe06b7_25-GW241009_220455-combined_PEDataRelease.hdf5,C00:NRSur7dq4,18830,8 blocks of 500
+pe,GW241101_220523,https://zenodo.org/records/20348005/files/IGWN-GWTC5p0-29ebe06b7_25-GW241101_220523-combined_PEDataRelease.hdf5,C00:NRSur7dq4,16729,8 blocks of 500
+pe,GW241102_144729,https://zenodo.org/records/20348005/files/IGWN-GWTC5p0-29ebe06b7_25-GW241102_144729-combined_PEDataRelease.hdf5,C00:NRSur7dq4,19231,all
+pe,GW241109_033317,https://zenodo.org/records/20348005/files/IGWN-GWTC5p0-29ebe06b7_25-GW241109_033317-combined_PEDataRelease.hdf5,C00:NRSur7dq4,17413,8 blocks of 500
+pe,GW241114_024711,https://zenodo.org/records/20348005/files/IGWN-GWTC5p0-29ebe06b7_25-GW241114_024711-combined_PEDataRelease.hdf5,C00:NRSur7dq4,18991,all
+pe,GW241116_151753,https://zenodo.org/records/20348005/files/IGWN-GWTC5p0-29ebe06b7_25-GW241116_151753-combined_PEDataRelease.hdf5,C00:SEOBNRv5PHM,40413,all
+pe,GW241124_024914,https://zenodo.org/records/20348005/files/IGWN-GWTC5p0-29ebe06b7_25-GW241124_024914-combined_PEDataRelease.hdf5,C00:NRSur7dq4,16836,8 blocks of 500
+pe,GW241125_010116,https://zenodo.org/records/20348005/files/IGWN-GWTC5p0-29ebe06b7_25-GW241125_010116-combined_PEDataRelease.hdf5,C00:NRSur7dq4,15138,all
+pe,GW241127_061008,https://zenodo.org/records/20348005/files/IGWN-GWTC5p0-29ebe06b7_25-GW241127_061008-combined_PEDataRelease.hdf5,C00:NRSur7dq4,17487,all
+pe,GW241129_021832,https://zenodo.org/records/20348005/files/IGWN-GWTC5p0-29ebe06b7_25-GW241129_021832-combined_PEDataRelease.hdf5,C00:NRSur7dq4,18149,8 blocks of 500
+pe,GW241130_034908,https://zenodo.org/records/20348005/files/IGWN-GWTC5p0-29ebe06b7_25-GW241130_034908-combined_PEDataRelease.hdf5,C00:NRSur7dq4,16387,8 blocks of 500
+pe,GW241201_055758,https://zenodo.org/records/20348006/files/IGWN-GWTC5p0-29ebe06b7_25-GW241201_055758-combined_PEDataRelease.hdf5,C00:NRSur7dq4,17301,all
+pe,GW241210_060606,https://zenodo.org/records/20348006/files/IGWN-GWTC5p0-29ebe06b7_25-GW241210_060606-combined_PEDataRelease.hdf5,C00:NRSur7dq4,18023,8 blocks of 500
+pe,GW241210_120900,https://zenodo.org/records/20348006/files/IGWN-GWTC5p0-29ebe06b7_25-GW241210_120900-combined_PEDataRelease.hdf5,C00:NRSur7dq4,15700,8 blocks of 500
+pe,GW241225_082815,https://zenodo.org/records/20348006/files/IGWN-GWTC5p0-29ebe06b7_25-GW241225_082815-combined_PEDataRelease.hdf5,C00:NRSur7dq4,15664,all
+pe,GW241229_155844,https://zenodo.org/records/20348006/files/IGWN-GWTC5p0-29ebe06b7_25-GW241229_155844-combined_PEDataRelease.hdf5,C00:NRSur7dq4,15770,all
+pe,GW241230_084504,https://zenodo.org/records/20348006/files/IGWN-GWTC5p0-29ebe06b7_25-GW241230_084504-combined_PEDataRelease.hdf5,C00:NRSur7dq4,14624,8 blocks of 500
+pe,GW241230_233618,https://zenodo.org/records/20348006/files/IGWN-GWTC5p0-29ebe06b7_25-GW241230_233618-combined_PEDataRelease.hdf5,C00:NRSur7dq4,14283,all
+pe,GW250101_011205,https://zenodo.org/records/20348006/files/IGWN-GWTC5p0-29ebe06b7_25-GW250101_011205-combined_PEDataRelease.hdf5,C00:NRSur7dq4,16295,8 blocks of 500
+pe,GW250104_015122,https://zenodo.org/records/20348006/files/IGWN-GWTC5p0-29ebe06b7_25-GW250104_015122-combined_PEDataRelease.hdf5,C00:NRSur7dq4,16154,all
+pe,GW250108_152221,https://zenodo.org/records/20348006/files/IGWN-GWTC5p0-29ebe06b7_25-GW250108_152221-combined_PEDataRelease.hdf5,C00:NRSur7dq4,15746,all
+pe,GW250109_010541,https://zenodo.org/records/20348006/files/IGWN-GWTC5p0-29ebe06b7_25-GW250109_010541-combined_PEDataRelease.hdf5,C00:NRSur7dq4,18086,8 blocks of 500
+pe,GW250109_074552,https://zenodo.org/records/20348006/files/IGWN-GWTC5p0-29ebe06b7_25-GW250109_074552-combined_PEDataRelease.hdf5,C00:NRSur7dq4,18018,8 blocks of 500
+pe,GW250114_082203,https://zenodo.org/records/20348006/files/IGWN-GWTC5p0-29ebe06b7_25-GW250114_082203-combined_PEDataRelease.hdf5,C00:NRSur7dq4,17253,8 blocks of 500
+pe,GW250116_015318,https://zenodo.org/records/20348006/files/IGWN-GWTC5p0-29ebe06b7_25-GW250116_015318-combined_PEDataRelease.hdf5,C00:SEOBNRv5PHM,42688,8 blocks of 500
+pe,GW250118_023225,https://zenodo.org/records/20348006/files/IGWN-GWTC5p0-29ebe06b7_25-GW250118_023225-combined_PEDataRelease.hdf5,C00:NRSur7dq4,16413,all
+pe,GW250118_170523,https://zenodo.org/records/20348006/files/IGWN-GWTC5p0-29ebe06b7_25-GW250118_170523-combined_PEDataRelease.hdf5,C00:NRSur7dq4,16436,8 blocks of 500
+pe,GW250119_025138,https://zenodo.org/records/20348006/files/IGWN-GWTC5p0-29ebe06b7_25-GW250119_025138-combined_PEDataRelease.hdf5,C00:NRSur7dq4,15233,8 blocks of 500
+pe,GW250202_184902,https://zenodo.org/records/24406113/files/IGWN-GWTC6p0-31a88669f_20-GW250202_184902-combined_PEDataRelease.hdf5,C00:SEOBNRv5PHM:Bilby,13572,all
+pe,GW250205_215215,https://zenodo.org/records/24406113/files/IGWN-GWTC6p0-31a88669f_20-GW250205_215215-combined_PEDataRelease.hdf5,C00:NRSur7dq4:Bilby,15611,8 blocks of 500
+pe,GW250207_115645,https://zenodo.org/records/24406113/files/IGWN-GWTC6p0-31a88669f_20-GW250207_115645-combined_PEDataRelease.hdf5,C00:NRSur7dq4:Bilby,20000,8 blocks of 500
+pe,GW250208_035106,https://zenodo.org/records/24406113/files/IGWN-GWTC6p0-31a88669f_20-GW250208_035106-combined_PEDataRelease.hdf5,C00:NRSur7dq4:Bilby,14444,all
+pe,GW250208_112702,https://zenodo.org/records/24406113/files/IGWN-GWTC6p0-31a88669f_20-GW250208_112702-combined_PEDataRelease.hdf5,C00:SEOBNRv5PHM:Bilby,16210,all
+pe,GW250211_043543,https://zenodo.org/records/24406113/files/IGWN-GWTC6p0-31a88669f_20-GW250211_043543-combined_PEDataRelease.hdf5,C00:SEOBNRv5PHM:Bilby,20000,all
+pe,GW250226_224838,https://zenodo.org/records/24406113/files/IGWN-GWTC6p0-31a88669f_20-GW250226_224838-combined_PEDataRelease.hdf5,C00:NRSur7dq4:Bilby,14629,8 blocks of 500
+pe,GW250227_001245,https://zenodo.org/records/24406113/files/IGWN-GWTC6p0-31a88669f_20-GW250227_001245-combined_PEDataRelease.hdf5,C00:NRSur7dq4:Bilby,14722,8 blocks of 500
+pe,GW250319_062536,https://zenodo.org/records/24406113/files/IGWN-GWTC6p0-31a88669f_20-GW250319_062536-combined_PEDataRelease.hdf5,C00:SEOBNRv5PHM:Bilby,19354,all
+pe,GW250326_015406,https://zenodo.org/records/24406113/files/IGWN-GWTC6p0-31a88669f_20-GW250326_015406-combined_PEDataRelease.hdf5,C00:NRSur7dq4:Bilby,14977,8 blocks of 500
+pe,GW250629_055036,https://zenodo.org/records/24406113/files/IGWN-GWTC6p0-31a88669f_20-GW250629_055036-combined_PEDataRelease.hdf5,C00:SEOBNRv5PHM:Bilby,15823,all
+pe,GW250629_121304,https://zenodo.org/records/24406113/files/IGWN-GWTC6p0-31a88669f_20-GW250629_121304-combined_PEDataRelease.hdf5,C00:NRSur7dq4:Bilby,14870,all
+pe,GW250701_203440,https://zenodo.org/records/24406113/files/IGWN-GWTC6p0-31a88669f_20-GW250701_203440-combined_PEDataRelease.hdf5,C00:NRSur7dq4:Bilby,15751,8 blocks of 500
+pe,GW250701_231746,https://zenodo.org/records/24406113/files/IGWN-GWTC6p0-31a88669f_20-GW250701_231746-combined_PEDataRelease.hdf5,C00:NRSur7dq4:Bilby,15152,all
+pe,GW250702_133200,https://zenodo.org/records/24406113/files/IGWN-GWTC6p0-31a88669f_20-GW250702_133200-combined_PEDataRelease.hdf5,C00:SEOBNRv5PHM:Bilby,19012,8 blocks of 500
+pe,GW250711_032725,https://zenodo.org/records/24406113/files/IGWN-GWTC6p0-31a88669f_20-GW250711_032725-combined_PEDataRelease.hdf5,C00:SEOBNRv5PHM:Bilby,19152,all
+pe,GW250712_142532,https://zenodo.org/records/24406113/files/IGWN-GWTC6p0-31a88669f_20-GW250712_142532-combined_PEDataRelease.hdf5,C00:NRSur7dq4:Bilby,16873,8 blocks of 500
+pe,GW250717_090104,https://zenodo.org/records/24406113/files/IGWN-GWTC6p0-31a88669f_20-GW250717_090104-combined_PEDataRelease.hdf5,C00:NRSur7dq4:Bilby,14417,8 blocks of 500
+pe,GW250725_040944,https://zenodo.org/records/24406113/files/IGWN-GWTC6p0-31a88669f_20-GW250725_040944-combined_PEDataRelease.hdf5,C00:SEOBNRv5PHM:Bilby,16377,8 blocks of 500
+pe,GW250725_042050,https://zenodo.org/records/24406113/files/IGWN-GWTC6p0-31a88669f_20-GW250725_042050-combined_PEDataRelease.hdf5,C00:SEOBNRv5PHM:Bilby,19400,8 blocks of 500
+pe,GW250726_082815,https://zenodo.org/records/24406113/files/IGWN-GWTC6p0-31a88669f_20-GW250726_082815-combined_PEDataRelease.hdf5,C00:NRSur7dq4:Bilby,16008,all
+pe,GW250727_180329,https://zenodo.org/records/24406113/files/IGWN-GWTC6p0-31a88669f_20-GW250727_180329-combined_PEDataRelease.hdf5,C00:NRSur7dq4:Bilby,20000,8 blocks of 500
+pe,GW250727_200148,https://zenodo.org/records/24406113/files/IGWN-GWTC6p0-31a88669f_20-GW250727_200148-combined_PEDataRelease.hdf5,C00:NRSur7dq4:Bilby,13124,8 blocks of 500
+pe,GW250813_021200,https://zenodo.org/records/24406113/files/IGWN-GWTC6p0-31a88669f_20-GW250813_021200-combined_PEDataRelease.hdf5,C00:NRSur7dq4:Bilby,17948,8 blocks of 500
+pe,GW250827_012757,https://zenodo.org/records/24406113/files/IGWN-GWTC6p0-31a88669f_20-GW250827_012757-combined_PEDataRelease.hdf5,C00:NRSur7dq4:Bilby,16211,8 blocks of 500
+pe,GW250830_032709,https://zenodo.org/records/24406113/files/IGWN-GWTC6p0-31a88669f_20-GW250830_032709-combined_PEDataRelease.hdf5,C00:NRSur7dq4:Bilby,15607,all
+pe,GW250904_033307,https://zenodo.org/records/24406113/files/IGWN-GWTC6p0-31a88669f_20-GW250904_033307-combined_PEDataRelease.hdf5,C00:NRSur7dq4:Bilby,17667,8 blocks of 500
+pe,GW250904_102208,https://zenodo.org/records/24406113/files/IGWN-GWTC6p0-31a88669f_20-GW250904_102208-combined_PEDataRelease.hdf5,C00:NRSur7dq4:Bilby,14656,8 blocks of 500
+pe,GW250912_064008,https://zenodo.org/records/24406113/files/IGWN-GWTC6p0-31a88669f_20-GW250912_064008-combined_PEDataRelease.hdf5,C00:NRSur7dq4:Bilby,13640,all
+pe,GW250927_152448,https://zenodo.org/records/24406113/files/IGWN-GWTC6p0-31a88669f_20-GW250927_152448-combined_PEDataRelease.hdf5,C00:SEOBNRv5PHM:Bilby,18220,all
+pe,GW250927_173041,https://zenodo.org/records/24406113/files/IGWN-GWTC6p0-31a88669f_20-GW250927_173041-combined_PEDataRelease.hdf5,C00:NRSur7dq4:Bilby,18213,8 blocks of 500
+pe,GW250929_002732,https://zenodo.org/records/24406113/files/IGWN-GWTC6p0-31a88669f_20-GW250929_002732-combined_PEDataRelease.hdf5,C00:NRSur7dq4:Bilby,13910,8 blocks of 500
+pe,GW251013_024414,https://zenodo.org/records/24406113/files/IGWN-GWTC6p0-31a88669f_20-GW251013_024414-combined_PEDataRelease.hdf5,C00:NRSur7dq4:Bilby,15696,all
+pe,GW251018_152547,https://zenodo.org/records/24406113/files/IGWN-GWTC6p0-31a88669f_20-GW251018_152547-combined_PEDataRelease.hdf5,C00:NRSur7dq4:Bilby,18145,all
+pe,GW251021_032215,https://zenodo.org/records/24406113/files/IGWN-GWTC6p0-31a88669f_20-GW251021_032215-combined_PEDataRelease.hdf5,C00:NRSur7dq4:Bilby,14315,all
+pe,GW251031_185915,https://zenodo.org/records/24406113/files/IGWN-GWTC6p0-31a88669f_20-GW251031_185915-combined_PEDataRelease.hdf5,C00:NRSur7dq4:Bilby,15829,all
+pe,GW251103_220526,https://zenodo.org/records/24406113/files/IGWN-GWTC6p0-31a88669f_20-GW251103_220526-combined_PEDataRelease.hdf5,C00:SEOBNRv5PHM:Bilby,16863,8 blocks of 500
+pe,GW251105_125919,https://zenodo.org/records/24406113/files/IGWN-GWTC6p0-31a88669f_20-GW251105_125919-combined_PEDataRelease.hdf5,C00:NRSur7dq4:Bilby,14980,8 blocks of 500
+pe,GW251108_191328,https://zenodo.org/records/24406113/files/IGWN-GWTC6p0-31a88669f_20-GW251108_191328-combined_PEDataRelease.hdf5,C00:NRSur7dq4:Bilby,16638,8 blocks of 500
+pe,GW251116_232221,https://zenodo.org/records/24406113/files/IGWN-GWTC6p0-31a88669f_20-GW251116_232221-combined_PEDataRelease.hdf5,C00:NRSur7dq4:Bilby,13971,8 blocks of 500
+pe,GW251117_213833,https://zenodo.org/records/24406113/files/IGWN-GWTC6p0-31a88669f_20-GW251117_213833-combined_PEDataRelease.hdf5,C00:NRSur7dq4:Bilby,13579,8 blocks of 500
+pe2,GW240519_012815,https://zenodo.org/records/20348005/files/IGWN-GWTC5p0-29ebe06b7_25-GW240519_012815-combined_PEDataRelease.hdf5,C00:SEOBNRv5PHM,,8 blocks of 500
+pe2,GW241230_233618,https://zenodo.org/records/20348006/files/IGWN-GWTC5p0-29ebe06b7_25-GW241230_233618-combined_PEDataRelease.hdf5,C00:SEOBNRv5PHM,,8 blocks of 500
+pe2,GW250208_112702,https://zenodo.org/records/24406113/files/IGWN-GWTC6p0-31a88669f_20-GW250208_112702-combined_PEDataRelease.hdf5,C00:IMRPhenomXPHM-SpinTaylor:Bilby,,8 blocks of 500
+pe2,GW250629_055036,https://zenodo.org/records/24406113/files/IGWN-GWTC6p0-31a88669f_20-GW250629_055036-combined_PEDataRelease.hdf5,C00:IMRPhenomXPHM-SpinTaylor:Bilby,,8 blocks of 500
+pe2,GW250629_121304,https://zenodo.org/records/24406113/files/IGWN-GWTC6p0-31a88669f_20-GW250629_121304-combined_PEDataRelease.hdf5,C00:SEOBNRv5PHM:Bilby,,8 blocks of 500
+pe2,GW250912_064008,https://zenodo.org/records/24406113/files/IGWN-GWTC6p0-31a88669f_20-GW250912_064008-combined_PEDataRelease.hdf5,C00:SEOBNRv5PHM:Bilby,,8 blocks of 500
+pe2,GW250927_152448,https://zenodo.org/records/24406113/files/IGWN-GWTC6p0-31a88669f_20-GW250927_152448-combined_PEDataRelease.hdf5,C00:IMRPhenomXPHM-SpinTaylor:Bilby,,8 blocks of 500
+pe2,GW251013_024414,https://zenodo.org/records/24406113/files/IGWN-GWTC6p0-31a88669f_20-GW251013_024414-combined_PEDataRelease.hdf5,C00:SEOBNRv5PHM:Bilby,,8 blocks of 500
+pe2,GW251021_032215,https://zenodo.org/records/24406113/files/IGWN-GWTC6p0-31a88669f_20-GW251021_032215-combined_PEDataRelease.hdf5,C00:SEOBNRv5PHM:Bilby,,8 blocks of 500
+pe2,GW251031_185915,https://zenodo.org/records/24406113/files/IGWN-GWTC6p0-31a88669f_20-GW251031_185915-combined_PEDataRelease.hdf5,C00:SEOBNRv5PHM:Bilby,,8 blocks of 500
+pe_newlow,GW240428_225440,https://zenodo.org/records/20348005/files/IGWN-GWTC5p0-29ebe06b7_25-GW240428_225440-combined_PEDataRelease.hdf5,C00:SEOBNRv5PHM,18754,3 blocks of 500
+pe_newlow,GW240513_183302,https://zenodo.org/records/20348005/files/IGWN-GWTC5p0-29ebe06b7_25-GW240513_183302-combined_PEDataRelease.hdf5,C00:SEOBNRv5PHM,37410,3 blocks of 500
+pe_newlow,GW240527_230910,https://zenodo.org/records/20348005/files/IGWN-GWTC5p0-29ebe06b7_25-GW240527_230910-combined_PEDataRelease.hdf5,C00:SEOBNRv5PHM,43985,3 blocks of 500
+pe_newlow,GW240531_040326,https://zenodo.org/records/20348005/files/IGWN-GWTC5p0-29ebe06b7_25-GW240531_040326-combined_PEDataRelease.hdf5,C00:SEOBNRv5PHM,45919,3 blocks of 500
+pe_newlow,GW240622_004008,https://zenodo.org/records/20348005/files/IGWN-GWTC5p0-29ebe06b7_25-GW240622_004008-combined_PEDataRelease.hdf5,C00:SEOBNRv5PHM,38272,3 blocks of 500
+pe_newlow,GW240902_143306,https://zenodo.org/records/20348005/files/IGWN-GWTC5p0-29ebe06b7_25-GW240902_143306-combined_PEDataRelease.hdf5,C00:SEOBNRv5PHM,40938,3 blocks of 500
+pe_newlow,GW240920_073424,https://zenodo.org/records/20348005/files/IGWN-GWTC5p0-29ebe06b7_25-GW240920_073424-combined_PEDataRelease.hdf5,C00:SEOBNRv5PHM,36561,3 blocks of 500
+pe_newlow,GW240930_035959,https://zenodo.org/records/20348005/files/IGWN-GWTC5p0-29ebe06b7_25-GW240930_035959-combined_PEDataRelease.hdf5,C00:SEOBNRv5PHM,33980,3 blocks of 500
+pe_newlow,GW241006_015333,https://zenodo.org/records/20348005/files/IGWN-GWTC5p0-29ebe06b7_25-GW241006_015333-combined_PEDataRelease.hdf5,C00:SEOBNRv5PHM,28899,3 blocks of 500
+pe_newlow,GW241011_233834,https://zenodo.org/records/20348005/files/IGWN-GWTC5p0-29ebe06b7_25-GW241011_233834-combined_PEDataRelease.hdf5,C00:SEOBNRv5PHM,17708,3 blocks of 500
+pe_newlow,GW241110_124123,https://zenodo.org/records/20348005/files/IGWN-GWTC5p0-29ebe06b7_25-GW241110_124123-combined_PEDataRelease.hdf5,C00:SEOBNRv5PHM,41590,3 blocks of 500
+pe_newlow,GW241111_111552,https://zenodo.org/records/20348005/files/IGWN-GWTC5p0-29ebe06b7_25-GW241111_111552-combined_PEDataRelease.hdf5,C00:SEOBNRv5PHM,32853,3 blocks of 500
+pe_newlow,GW241113_163507,https://zenodo.org/records/20348005/files/IGWN-GWTC5p0-29ebe06b7_25-GW241113_163507-combined_PEDataRelease.hdf5,C00:SEOBNRv5PHM,48999,3 blocks of 500
+pe_newlow,GW250204_055259,https://zenodo.org/records/24406113/files/IGWN-GWTC6p0-31a88669f_20-GW250204_055259-combined_PEDataRelease.hdf5,C00:SEOBNRv5PHM:Bilby,20000,3 blocks of 500
+pe_newlow,GW250304_014131,https://zenodo.org/records/24406113/files/IGWN-GWTC6p0-31a88669f_20-GW250304_014131-combined_PEDataRelease.hdf5,C00:SEOBNRv5PHM:Bilby,16552,3 blocks of 500
+pe_newlow,GW250304_062245,https://zenodo.org/records/24406113/files/IGWN-GWTC6p0-31a88669f_20-GW250304_062245-combined_PEDataRelease.hdf5,C00:SEOBNRv5PHM:Bilby,20000,3 blocks of 500
+pe_newlow,GW250331_013448,https://zenodo.org/records/24406113/files/IGWN-GWTC6p0-31a88669f_20-GW250331_013448-combined_PEDataRelease.hdf5,C00:SEOBNRv5PHM:Bilby,16772,3 blocks of 500
+pe_newlow,GW250818_020858,https://zenodo.org/records/24406113/files/IGWN-GWTC6p0-31a88669f_20-GW250818_020858-combined_PEDataRelease.hdf5,C00:SEOBNRv5PHM:Bilby,18365,3 blocks of 500
+pe_newlow,GW250827_224940,https://zenodo.org/records/24406113/files/IGWN-GWTC6p0-31a88669f_20-GW250827_224940-combined_PEDataRelease.hdf5,C00:SEOBNRv5PHM:Bilby,16128,3 blocks of 500
+pe_newlow,GW250901_185941,https://zenodo.org/records/24406113/files/IGWN-GWTC6p0-31a88669f_20-GW250901_185941-combined_PEDataRelease.hdf5,C00:SEOBNRv5PHM:Bilby,15947,3 blocks of 500
+pe_newlow,GW250904_134952,https://zenodo.org/records/24406113/files/IGWN-GWTC6p0-31a88669f_20-GW250904_134952-combined_PEDataRelease.hdf5,C00:SEOBNRv5PHM:Bilby,14563,3 blocks of 500
+pe_newlow,GW250908_143428,https://zenodo.org/records/24406113/files/IGWN-GWTC6p0-31a88669f_20-GW250908_143428-combined_PEDataRelease.hdf5,C00:SEOBNRv5PHM:Bilby,20000,3 blocks of 500
+pe_newlow,GW251014_113323,https://zenodo.org/records/24406113/files/IGWN-GWTC6p0-31a88669f_20-GW251014_113323-combined_PEDataRelease.hdf5,C00:SEOBNRv5PHM:Bilby,15412,3 blocks of 500
+pe_old,GW190413_052954,https://zenodo.org/records/6513631/files/IGWN-GWTC2p1-v2-GW190413_052954_PEDataRelease_mixed_cosmo.h5,C01:Mixed,27700,3 blocks of 500
+pe_old,GW190413_134308,https://zenodo.org/records/6513631/files/IGWN-GWTC2p1-v2-GW190413_134308_PEDataRelease_mixed_cosmo.h5,C01:Mixed,23732,3 blocks of 500
+pe_old,GW190421_213856,https://zenodo.org/records/6513631/files/IGWN-GWTC2p1-v2-GW190421_213856_PEDataRelease_mixed_cosmo.h5,C01:Mixed,30870,3 blocks of 500
+pe_old,GW190503_185404,https://zenodo.org/records/6513631/files/IGWN-GWTC2p1-v2-GW190503_185404_PEDataRelease_mixed_cosmo.h5,C01:Mixed,24159,3 blocks of 500
+pe_old,GW190513_205428,https://zenodo.org/records/6513631/files/IGWN-GWTC2p1-v2-GW190513_205428_PEDataRelease_mixed_cosmo.h5,C01:Mixed,13281,3 blocks of 500
+pe_old,GW190517_055101,https://zenodo.org/records/6513631/files/IGWN-GWTC2p1-v2-GW190517_055101_PEDataRelease_mixed_cosmo.h5,C01:Mixed,15688,3 blocks of 500
+pe_old,GW190519_153544,https://zenodo.org/records/6513631/files/IGWN-GWTC2p1-v2-GW190519_153544_PEDataRelease_mixed_cosmo.h5,C01:Mixed,11339,3 blocks of 500
+pe_old,GW190521_074359,https://zenodo.org/records/6513631/files/IGWN-GWTC2p1-v2-GW190521_074359_PEDataRelease_mixed_cosmo.h5,C01:Mixed,8111,3 blocks of 500
+pe_old,GW190527_092055,https://zenodo.org/records/6513631/files/IGWN-GWTC2p1-v2-GW190527_092055_PEDataRelease_mixed_cosmo.h5,C01:Mixed,13819,3 blocks of 500
+pe_old,GW190602_175927,https://zenodo.org/records/6513631/files/IGWN-GWTC2p1-v2-GW190602_175927_PEDataRelease_mixed_cosmo.h5,C01:Mixed,34485,3 blocks of 500
+pe_old,GW190620_030421,https://zenodo.org/records/6513631/files/IGWN-GWTC2p1-v2-GW190620_030421_PEDataRelease_mixed_cosmo.h5,C01:Mixed,8895,3 blocks of 500
+pe_old,GW190630_185205,https://zenodo.org/records/6513631/files/IGWN-GWTC2p1-v2-GW190630_185205_PEDataRelease_mixed_cosmo.h5,C01:Mixed,16770,3 blocks of 500
+pe_old,GW190701_203306,https://zenodo.org/records/6513631/files/IGWN-GWTC2p1-v2-GW190701_203306_PEDataRelease_mixed_cosmo.h5,C01:Mixed,22577,3 blocks of 500
+pe_old,GW190706_222641,https://zenodo.org/records/6513631/files/IGWN-GWTC2p1-v2-GW190706_222641_PEDataRelease_mixed_cosmo.h5,C01:Mixed,6316,3 blocks of 500
+pe_old,GW190719_215514,https://zenodo.org/records/6513631/files/IGWN-GWTC2p1-v2-GW190719_215514_PEDataRelease_mixed_cosmo.h5,C01:Mixed,20337,3 blocks of 500
+pe_old,GW190727_060333,https://zenodo.org/records/6513631/files/IGWN-GWTC2p1-v2-GW190727_060333_PEDataRelease_mixed_cosmo.h5,C01:Mixed,11530,3 blocks of 500
+pe_old,GW190731_140936,https://zenodo.org/records/6513631/files/IGWN-GWTC2p1-v2-GW190731_140936_PEDataRelease_mixed_cosmo.h5,C01:Mixed,5529,3 blocks of 500
+pe_old,GW190803_022701,https://zenodo.org/records/6513631/files/IGWN-GWTC2p1-v2-GW190803_022701_PEDataRelease_mixed_cosmo.h5,C01:Mixed,20702,3 blocks of 500
+pe_old,GW190805_211137,https://zenodo.org/records/6513631/files/IGWN-GWTC2p1-v2-GW190805_211137_PEDataRelease_mixed_cosmo.h5,C01:Mixed,6196,3 blocks of 500
+pe_old,GW190828_063405,https://zenodo.org/records/6513631/files/IGWN-GWTC2p1-v2-GW190828_063405_PEDataRelease_mixed_cosmo.h5,C01:Mixed,42966,3 blocks of 500
+pe_old,GW190910_112807,https://zenodo.org/records/6513631/files/IGWN-GWTC2p1-v2-GW190910_112807_PEDataRelease_mixed_cosmo.h5,C01:Mixed,17857,3 blocks of 500
+pe_old,GW190915_235702,https://zenodo.org/records/6513631/files/IGWN-GWTC2p1-v2-GW190915_235702_PEDataRelease_mixed_cosmo.h5,C01:Mixed,21302,3 blocks of 500
+pe_old,GW190929_012149,https://zenodo.org/records/6513631/files/IGWN-GWTC2p1-v2-GW190929_012149_PEDataRelease_mixed_cosmo.h5,C01:Mixed,30673,3 blocks of 500
+pe_old,GW191109_010717,https://zenodo.org/records/8177023/files/IGWN-GWTC3p0-v2-GW191109_010717_PEDataRelease_mixed_cosmo.h5,C01:Mixed,32415,3 blocks of 500
+pe_old,GW191127_050227,https://zenodo.org/records/8177023/files/IGWN-GWTC3p0-v2-GW191127_050227_PEDataRelease_mixed_cosmo.h5,C01:Mixed,7811,3 blocks of 500
+pe_old,GW191222_033537,https://zenodo.org/records/8177023/files/IGWN-GWTC3p0-v2-GW191222_033537_PEDataRelease_mixed_cosmo.h5,C01:Mixed,8528,3 blocks of 500
+pe_old,GW191230_180458,https://zenodo.org/records/8177023/files/IGWN-GWTC3p0-v2-GW191230_180458_PEDataRelease_mixed_cosmo.h5,C01:Mixed,7026,3 blocks of 500
+pe_old,GW200112_155838,https://zenodo.org/records/8177023/files/IGWN-GWTC3p0-v2-GW200112_155838_PEDataRelease_mixed_cosmo.h5,C01:Mixed,4323,3 blocks of 500
+pe_old,GW200128_022011,https://zenodo.org/records/8177023/files/IGWN-GWTC3p0-v2-GW200128_022011_PEDataRelease_mixed_cosmo.h5,C01:Mixed,6638,3 blocks of 500
+pe_old,GW200129_065458,https://zenodo.org/records/8177023/files/IGWN-GWTC3p0-v2-GW200129_065458_PEDataRelease_mixed_cosmo.h5,C01:Mixed,1993,3 blocks of 500
+pe_old,GW200208_130117,https://zenodo.org/records/8177023/files/IGWN-GWTC3p0-v2-GW200208_130117_PEDataRelease_mixed_cosmo.h5,C01:Mixed,14981,3 blocks of 500
+pe_old,GW200209_085452,https://zenodo.org/records/8177023/files/IGWN-GWTC3p0-v2-GW200209_085452_PEDataRelease_mixed_cosmo.h5,C01:Mixed,9015,3 blocks of 500
+pe_old,GW200216_220804,https://zenodo.org/records/8177023/files/IGWN-GWTC3p0-v2-GW200216_220804_PEDataRelease_mixed_cosmo.h5,C01:Mixed,6038,3 blocks of 500
+pe_old,GW200219_094415,https://zenodo.org/records/8177023/files/IGWN-GWTC3p0-v2-GW200219_094415_PEDataRelease_mixed_cosmo.h5,C01:Mixed,9991,3 blocks of 500
+pe_old,GW200224_222234,https://zenodo.org/records/8177023/files/IGWN-GWTC3p0-v2-GW200224_222234_PEDataRelease_mixed_cosmo.h5,C01:Mixed,11459,3 blocks of 500
+pe_old,GW200302_015811,https://zenodo.org/records/8177023/files/IGWN-GWTC3p0-v2-GW200302_015811_PEDataRelease_mixed_cosmo.h5,C01:Mixed,18183,3 blocks of 500
+pe_old,GW200311_115853,https://zenodo.org/records/8177023/files/IGWN-GWTC3p0-v2-GW200311_115853_PEDataRelease_mixed_cosmo.h5,C01:Mixed,20276,3 blocks of 500
+pe_old,GW230601_224134,https://zenodo.org/records/17014085/files/IGWN-GWTC4p0-1a206db3d_721-GW230601_224134-combined_PEDataRelease.hdf5,C00:Mixed,43314,3 blocks of 500
+pe_old,GW230606_004305,https://zenodo.org/records/17014085/files/IGWN-GWTC4p0-1a206db3d_721-GW230606_004305-combined_PEDataRelease.hdf5,C00:Mixed,41712,3 blocks of 500
+pe_old,GW230608_205047,https://zenodo.org/records/17014085/files/IGWN-GWTC4p0-1a206db3d_721-GW230608_205047-combined_PEDataRelease.hdf5,C00:Mixed,40584,3 blocks of 500
+pe_old,GW230609_064958,https://zenodo.org/records/17014085/files/IGWN-GWTC4p0-1a206db3d_721-GW230609_064958-combined_PEDataRelease.hdf5,C00:Mixed,39057,3 blocks of 500
+pe_old,GW230628_231200,https://zenodo.org/records/17014085/files/IGWN-GWTC4p0-1a206db3d_721-GW230628_231200-combined_PEDataRelease.hdf5,C00:Mixed,43473,3 blocks of 500
+pe_old,GW230630_125806,https://zenodo.org/records/17014085/files/IGWN-GWTC4p0-1a206db3d_721-GW230630_125806-combined_PEDataRelease.hdf5,C00:Mixed,46248,3 blocks of 500
+pe_old,GW230702_185453,https://zenodo.org/records/17014085/files/IGWN-GWTC4p0-1a206db3d_721-GW230702_185453-combined_PEDataRelease.hdf5,C00:Mixed,45345,3 blocks of 500
+pe_old,GW230704_021211,https://zenodo.org/records/17014085/files/IGWN-GWTC4p0-1a206db3d_721-GW230704_021211-combined_PEDataRelease.hdf5,C00:Mixed,38343,3 blocks of 500
+pe_old,GW230704_212616,https://zenodo.org/records/17014085/files/IGWN-GWTC4p0-1a206db3d_721-GW230704_212616-combined_PEDataRelease.hdf5,C00:Mixed,38906,3 blocks of 500
+pe_old,GW230707_124047,https://zenodo.org/records/17014085/files/IGWN-GWTC4p0-1a206db3d_721-GW230707_124047-combined_PEDataRelease.hdf5,C00:Mixed,41034,3 blocks of 500
+pe_old,GW230708_053705,https://zenodo.org/records/17014085/files/IGWN-GWTC4p0-1a206db3d_721-GW230708_053705-combined_PEDataRelease.hdf5,C00:Mixed,47802,3 blocks of 500
+pe_old,GW230708_230935,https://zenodo.org/records/17014085/files/IGWN-GWTC4p0-1a206db3d_721-GW230708_230935-combined_PEDataRelease.hdf5,C00:Mixed,42063,3 blocks of 500
+pe_old,GW230709_122727,https://zenodo.org/records/17014085/files/IGWN-GWTC4p0-1a206db3d_721-GW230709_122727-combined_PEDataRelease.hdf5,C00:Mixed,36789,3 blocks of 500
+pe_old,GW230712_090405,https://zenodo.org/records/17014085/files/IGWN-GWTC4p0-1a206db3d_721-GW230712_090405-combined_PEDataRelease.hdf5,C00:Mixed,46626,3 blocks of 500
+pe_old,GW230726_002940,https://zenodo.org/records/17014085/files/IGWN-GWTC4p0-1a206db3d_721-GW230726_002940-combined_PEDataRelease.hdf5,C00:Mixed,37473,3 blocks of 500
+pe_old,GW230803_033412,https://zenodo.org/records/17014085/files/IGWN-GWTC4p0-1a206db3d_721-GW230803_033412-combined_PEDataRelease.hdf5,C00:Mixed,30294,3 blocks of 500
+pe_old,GW230805_034249,https://zenodo.org/records/17014085/files/IGWN-GWTC4p0-1a206db3d_721-GW230805_034249-combined_PEDataRelease.hdf5,C00:Mixed,37011,3 blocks of 500
+pe_old,GW230806_204041,https://zenodo.org/records/17014085/files/IGWN-GWTC4p0-1a206db3d_721-GW230806_204041-combined_PEDataRelease.hdf5,C00:Mixed,41553,3 blocks of 500
+pe_old,GW230811_032116,https://zenodo.org/records/17014085/files/IGWN-GWTC4p0-1a206db3d_721-GW230811_032116-combined_PEDataRelease.hdf5,C00:Mixed,35748,3 blocks of 500
+pe_old,GW230814_061920,https://zenodo.org/records/17014085/files/IGWN-GWTC4p0-1a206db3d_721-GW230814_061920-combined_PEDataRelease.hdf5,C00:Mixed,40434,3 blocks of 500
+pe_old,GW230814_230901,https://zenodo.org/records/17014085/files/IGWN-GWTC4p0-1a206db3d_721-GW230814_230901-combined_PEDataRelease.hdf5,C00:Mixed,40311,3 blocks of 500
+pe_old,GW230819_171910,https://zenodo.org/records/17014085/files/IGWN-GWTC4p0-1a206db3d_721-GW230819_171910-combined_PEDataRelease.hdf5,C00:Mixed,30812,3 blocks of 500
+pe_old,GW230820_212515,https://zenodo.org/records/17014085/files/IGWN-GWTC4p0-1a206db3d_721-GW230820_212515-combined_PEDataRelease.hdf5,C00:Mixed,30812,3 blocks of 500
+pe_old,GW230824_033047,https://zenodo.org/records/17014085/files/IGWN-GWTC4p0-1a206db3d_721-GW230824_033047-combined_PEDataRelease.hdf5,C00:Mixed,39618,3 blocks of 500
+pe_old,GW230825_041334,https://zenodo.org/records/17014085/files/IGWN-GWTC4p0-1a206db3d_721-GW230825_041334-combined_PEDataRelease.hdf5,C00:Mixed,41478,3 blocks of 500
+pe_old,GW230831_015414,https://zenodo.org/records/17014085/files/IGWN-GWTC4p0-1a206db3d_721-GW230831_015414-combined_PEDataRelease.hdf5,C00:Mixed,29016,3 blocks of 500
+pe_old,GW230911_195324,https://zenodo.org/records/17014085/files/IGWN-GWTC4p0-1a206db3d_721-GW230911_195324-combined_PEDataRelease.hdf5,C00:Mixed,37190,3 blocks of 500
+pe_old,GW230914_111401,https://zenodo.org/records/17014085/files/IGWN-GWTC4p0-1a206db3d_721-GW230914_111401-combined_PEDataRelease.hdf5,C00:Mixed,45252,3 blocks of 500
+pe_old,GW230920_071124,https://zenodo.org/records/17014085/files/IGWN-GWTC4p0-1a206db3d_721-GW230920_071124-combined_PEDataRelease.hdf5,C00:Mixed,30759,3 blocks of 500
+pe_old,GW230922_020344,https://zenodo.org/records/17014085/files/IGWN-GWTC4p0-1a206db3d_721-GW230922_020344-combined_PEDataRelease.hdf5,C00:Mixed,44625,3 blocks of 500
+pe_old,GW230922_040658,https://zenodo.org/records/17014085/files/IGWN-GWTC4p0-1a206db3d_721-GW230922_040658-combined_PEDataRelease.hdf5,C00:Mixed,42603,3 blocks of 500
+pe_old,GW230924_124453,https://zenodo.org/records/17014085/files/IGWN-GWTC4p0-1a206db3d_721-GW230924_124453-combined_PEDataRelease.hdf5,C00:Mixed,26628,3 blocks of 500
+pe_old,GW230927_043729,https://zenodo.org/records/17014085/files/IGWN-GWTC4p0-1a206db3d_721-GW230927_043729-combined_PEDataRelease.hdf5,C00:Mixed,39444,3 blocks of 500
+pe_old,GW230928_215827,https://zenodo.org/records/17014085/files/IGWN-GWTC4p0-1a206db3d_721-GW230928_215827-combined_PEDataRelease.hdf5,C00:Mixed,53022,3 blocks of 500
+pe_old,GW230930_110730,https://zenodo.org/records/17014085/files/IGWN-GWTC4p0-1a206db3d_721-GW230930_110730-combined_PEDataRelease.hdf5,C00:Mixed,35196,3 blocks of 500
+pe_old,GW231001_140220,https://zenodo.org/records/17014085/files/IGWN-GWTC4p0-1a206db3d_721-GW231001_140220-combined_PEDataRelease.hdf5,C00:Mixed,30458,3 blocks of 500
+pe_old,GW231004_232346,https://zenodo.org/records/17014085/files/IGWN-GWTC4p0-1a206db3d_721-GW231004_232346-combined_PEDataRelease.hdf5,C00:Mixed,29096,3 blocks of 500
+pe_old,GW231005_021030,https://zenodo.org/records/17014085/files/IGWN-GWTC4p0-1a206db3d_721-GW231005_021030-combined_PEDataRelease.hdf5,C00:Mixed,27460,3 blocks of 500
+pe_old,GW231005_091549,https://zenodo.org/records/17014085/files/IGWN-GWTC4p0-1a206db3d_721-GW231005_091549-combined_PEDataRelease.hdf5,C00:Mixed,38706,3 blocks of 500
+pe_old,GW231008_142521,https://zenodo.org/records/17014085/files/IGWN-GWTC4p0-1a206db3d_721-GW231008_142521-combined_PEDataRelease.hdf5,C00:Mixed,50400,3 blocks of 500
+pe_old,GW231028_153006,https://zenodo.org/records/17014085/files/IGWN-GWTC4p0-1a206db3d_721-GW231028_153006-combined_PEDataRelease.hdf5,C00:Mixed,45384,3 blocks of 500
+pe_old,GW231029_111508,https://zenodo.org/records/17014085/files/IGWN-GWTC4p0-1a206db3d_721-GW231029_111508-combined_PEDataRelease.hdf5,C00:Mixed,39900,3 blocks of 500
+pe_old,GW231102_071736,https://zenodo.org/records/17014085/files/IGWN-GWTC4p0-1a206db3d_721-GW231102_071736-combined_PEDataRelease.hdf5,C00:Mixed,45210,3 blocks of 500
+pe_old,GW231113_122623,https://zenodo.org/records/17014085/files/IGWN-GWTC4p0-1a206db3d_721-GW231113_122623-combined_PEDataRelease.hdf5,C00:Mixed,31902,3 blocks of 500
+pe_old,GW231118_071402,https://zenodo.org/records/17014085/files/IGWN-GWTC4p0-1a206db3d_721-GW231118_071402-combined_PEDataRelease.hdf5,C00:Mixed,46446,3 blocks of 500
+pe_old,GW231119_075248,https://zenodo.org/records/17014085/files/IGWN-GWTC4p0-1a206db3d_721-GW231119_075248-combined_PEDataRelease.hdf5,C00:Mixed,37527,3 blocks of 500
+pe_old,GW231123_135430,https://zenodo.org/records/17014085/files/IGWN-GWTC4p0-1a206db3d_721-GW231123_135430-combined_PEDataRelease.hdf5,C00:Mixed,64976,3 blocks of 500
+pe_old,GW231127_165300,https://zenodo.org/records/17014085/files/IGWN-GWTC4p0-1a206db3d_721-GW231127_165300-combined_PEDataRelease.hdf5,C00:Mixed,40593,3 blocks of 500
+pe_old,GW231129_081745,https://zenodo.org/records/17014085/files/IGWN-GWTC4p0-1a206db3d_721-GW231129_081745-combined_PEDataRelease.hdf5,C00:Mixed,28062,3 blocks of 500
+pe_old,GW231206_233134,https://zenodo.org/records/17014085/files/IGWN-GWTC4p0-1a206db3d_721-GW231206_233134-combined_PEDataRelease.hdf5,C00:Mixed,39690,3 blocks of 500
+pe_old,GW231206_233901,https://zenodo.org/records/17014085/files/IGWN-GWTC4p0-1a206db3d_721-GW231206_233901-combined_PEDataRelease.hdf5,C00:Mixed,45102,3 blocks of 500
+pe_old,GW231213_111417,https://zenodo.org/records/17014085/files/IGWN-GWTC4p0-1a206db3d_721-GW231213_111417-combined_PEDataRelease.hdf5,C00:Mixed,43140,3 blocks of 500
+pe_old,GW231221_135041,https://zenodo.org/records/17014085/files/IGWN-GWTC4p0-1a206db3d_721-GW231221_135041-combined_PEDataRelease.hdf5,C00:Mixed,32396,3 blocks of 500
+pe_old,GW231223_032836,https://zenodo.org/records/17014085/files/IGWN-GWTC4p0-1a206db3d_721-GW231223_032836-combined_PEDataRelease.hdf5,C00:Mixed,37644,3 blocks of 500
+pe_old,GW231226_101520,https://zenodo.org/records/17014085/files/IGWN-GWTC4p0-1a206db3d_721-GW231226_101520-combined_PEDataRelease.hdf5,C00:Mixed,30660,3 blocks of 500
+pe_old,GW231230_170116,https://zenodo.org/records/17014085/files/IGWN-GWTC4p0-1a206db3d_721-GW231230_170116-combined_PEDataRelease.hdf5,C00:Mixed,31388,3 blocks of 500
+pe_old,GW240104_164932,https://zenodo.org/records/17014085/files/IGWN-GWTC4p0-1a206db3d_721-GW240104_164932-combined_PEDataRelease.hdf5,C00:Mixed,41034,3 blocks of 500
+pe_old,GW240107_013215,https://zenodo.org/records/17014085/files/IGWN-GWTC4p0-1a206db3d_721-GW240107_013215-combined_PEDataRelease.hdf5,C00:Mixed,35640,3 blocks of 500
+pe_old,GW240109_050431,https://zenodo.org/records/17014085/files/IGWN-GWTC4p0-1a206db3d_721-GW240109_050431-combined_PEDataRelease.hdf5,C00:Mixed,29072,3 blocks of 500
+pe_old,GW150914,https://zenodo.org/records/6513631/files/IGWN-GWTC2p1-v2-GW150914_095045_PEDataRelease_mixed_cosmo.h5,C01:Mixed,,3 blocks of 500
+pe_old,GW170104,https://zenodo.org/records/6513631/files/IGWN-GWTC2p1-v2-GW170104_101158_PEDataRelease_mixed_cosmo.h5,C01:Mixed,,3 blocks of 500
+pe_old,GW170729,https://zenodo.org/records/6513631/files/IGWN-GWTC2p1-v2-GW170729_185629_PEDataRelease_mixed_cosmo.h5,C01:Mixed,,3 blocks of 500
+pe_old,GW170809,https://zenodo.org/records/6513631/files/IGWN-GWTC2p1-v2-GW170809_082821_PEDataRelease_mixed_cosmo.h5,C01:Mixed,,3 blocks of 500
+pe_old,GW170814,https://zenodo.org/records/6513631/files/IGWN-GWTC2p1-v2-GW170814_103043_PEDataRelease_mixed_cosmo.h5,C01:Mixed,,3 blocks of 500
+pe_old,GW170818,https://zenodo.org/records/6513631/files/IGWN-GWTC2p1-v2-GW170818_022509_PEDataRelease_mixed_cosmo.h5,C01:Mixed,,3 blocks of 500
+pe_old,GW170823,https://zenodo.org/records/6513631/files/IGWN-GWTC2p1-v2-GW170823_131358_PEDataRelease_mixed_cosmo.h5,C01:Mixed,,3 blocks of 500

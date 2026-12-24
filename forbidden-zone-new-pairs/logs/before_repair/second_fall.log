@@ -1,0 +1,10 @@
+old 143 PE 96
+O4a injections 20640
+control nogap corr with released lnL 0.34 slope 0.56 spread mine 4.8 released 2.9
+control gap corr with released lnL 0.42 slope 0.61 spread mine 4.8 released 3.3
+scores of base no gap for comparison:
+no gap                 on nogap      old lnBF over base -0.00 (ess 2500) | fall_m 1000000.0 (1000000.0 to 1000000.0), fall_s 2.0 (2.0 to 2.0) | new m1>=28 -2226.42 | new cond -432.07 (ess 2309)
+smooth fall            on nogap      old lnBF over base -0.64 (ess 231) | fall_m 55.9 (37.4 to 85.6), fall_s 6.8 (1.7 to 25.9) | new m1>=28 -2220.85 | new cond -429.08 (ess 42)
+smooth fall            on LVK_broken old lnBF over base -1.25 (ess 113) | fall_m 59.5 (33.9 to 87.1), fall_s 5.9 (1.4 to 22.5) | new m1>=28 -2221.49 | new cond -429.89 (ess 34)
+zone (own weights)     on nogap      old lnBF over base 2.59 (ess 40) | gap_low 47.5 (43.4 to 59.7), gap_width 64.1 (37.3 to 81.1) | new m1>=28 -2221.89 | new cond -426.45 (ess 9)
+RESULT against no gap: {'fall': (5.58, 2.99), 'fall broken': (4.93, 2.18), 'zone': (4.53, 5.62)}

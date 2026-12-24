@@ -1,0 +1,9 @@
+VT fit: found 35423 rms pull 1.33 coef [-5.85  6.25  0.   -0.11  4.43 -0.56 -0.92]
+VT(45,45)/VT(60,30)/VT(80,40)/VT(100,100) [1.01 0.65 0.84 1.32]
+old events 153
+m1>=28: 104 m1>=44: 47
+share above edge among old m1>=28: 0.42
+T1a edge from old events, flat prior: median 45, 90% 38 to 53
+T1b ln odds gap/no gap old D: joint 8.71 ess 399 916, event by event 8.29; K=12.33 n50=11 of 47
+T1c ln odds spin change/mass-blind, old m1>=28: joint 8.52 ess 707 439, by event 8.87; against one Gaussian 10.26
+[('GW231028_153006', 94, 59, 0.97, -1.2), ('GW190521', 98, 57, 0.93, -0.39), ('GW231005_021030', 84, 50, 0.83, 0.07), ('GW230704_212616', 89, 50, 0.78, 0.24), ('GW230922_040658', 76, 51, 0.76, 0.07), ('GW190602_175927', 72, 45, 0.69, 0.4), ('GW191109_010717', 65, 47, 0.69, -0.01), ('GW231123_135430', 137, 101, 0.69, -0.15)]

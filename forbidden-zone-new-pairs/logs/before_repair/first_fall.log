@@ -1,0 +1,4 @@
+fall fitted to old heavy events: best [30.   8.   3.5] mean m0 36 s 8 b 2.6
+RESULT new heavy events: zone against steep fall 1.74, steep fall against no gap 3.59
+truth zone ln odds zone/fall: n=40 med 2.9 (-0.7 to 9.5) >=3 0.47 <=-3 0.00 | n=80 med 8.3 (0.5 to 14.7) >=3 0.85 <=-3 0.00 | n=160 med 17.9 (3.5 to 25.1) >=3 0.97 <=-3 0.00 | n=320 med 35.3 (16.2 to 52.3) >=3 0.97 <=-3 0.00
+truth steep fall ln odds zone/fall: n=40 med -1.9 (-8.3 to 0.8) >=3 0.00 <=-3 0.35 | n=80 med -5.5 (-11.4 to 0.6) >=3 0.03 <=-3 0.70 | n=160 med -9.1 (-18.3 to -2.4) >=3 0.00 <=-3 0.93 | n=320 med -17.2 (-30.7 to -6.6) >=3 0.00 <=-3 1.00

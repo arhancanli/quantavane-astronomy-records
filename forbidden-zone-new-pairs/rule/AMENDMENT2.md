@@ -1,0 +1,2 @@
+# Amendment 2, Thu Dec 24 01:33:17 +04 2026, BEFORE opening
+Simulated catalogues without a gap reach A of +3 in 4 to 10 per cent (mark T2 asked at most 5): the no-gap fit has room for few heavy pairs. Made stricter: OBEYS for (a) needs A of +3 or more AND above the 95 per cent point of the no-gap catalogues (both runs together, nearest size). (b) passes: B of +3 in none. T3 passes: with the gap A of +3 in 89 to 99 per cent, B in 80 to 93 per cent of catalogues of 30 to 60 heavy events.

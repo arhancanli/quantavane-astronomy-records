@@ -1,0 +1,33 @@
+spin magnitude draw density range [0.23 1.34 1.67]
+ln VT against chi_eff: slope 2.75 [0.29 0.49 0.67 1.33 2.38 4.48]
+USED slope 1.9
+=== m1 >= 28.0 old 97 PE 96 new 107 PE 107
+  claim                    old lnZ -11.22 ess 4000 | new 12.95 (>=44: -6.82, <44: 19.41, <28: 0.00) | t 44.41(40.57,49.18), m 0.03(0.01,0.05), s 0.08(0.07,0.10)
+  mass-blind mix           old lnZ -19.47 ess 539 | new 14.51 (>=44: -7.75, <44: 22.59, <28: 0.00) | f 0.26(0.13,0.45), m -0.02(-0.05,0.02), s 0.06(0.03,0.11)
+  mix, share 0.44 as in the lane old lnZ -20.68 ess 4000 | new 3.44 (>=44: -9.90, <44: 12.84, <28: 0.00) | f 0.44(0.36,0.52), m 0.03(0.01,0.05), s 0.08(0.06,0.10)
+  one bell                 old lnZ -22.43 ess 869 | new 8.39 (>=44: -8.93, <44: 19.31, <28: 0.00) | m -0.04(-0.09,0.02), s 0.17(0.11,0.22)
+  smooth widening in m1    old lnZ -15.65 ess 531 | new 15.94 (>=44: -7.34, <44: 23.50, <28: 0.00) | m -0.02(-0.05,0.02), s 0.11(0.06,0.17), b 1.64(0.94,2.72)
+  width and mean by q      old lnZ -22.86 ess 175 | new 11.37 (>=44: -9.29, <44: 19.99, <28: 0.00) | m -0.02(-0.05,0.07), s 0.10(0.05,0.19), b 1.76(-3.93,3.79), k -0.03(-0.70,0.48)
+  mix share changes at t   old lnZ -15.61 ess 29 | new 18.58 (>=44: -6.43, <44: 24.55, <28: 0.00) | t 43.19(38.71,63.40), f 0.08(0.02,0.27), f2 0.85(0.47,0.96), m -0.03(-0.05,0.03), s 0.06(0.03,0.11)
+  bell to wide at t        old lnZ -11.68 ess 232 | new 18.29 (>=44: -6.28, <44: 24.30, <28: 0.00) | t 42.84(39.66,49.13), m -0.01(-0.05,0.03), s 0.06(0.03,0.10)
+  change by total mass     old lnZ -13.18 ess 498 | new 11.89 (>=44: -10.73, <44: 23.76, <28: 0.00) | t 80.74(70.49,100.26), m -0.01(-0.05,0.02), s 0.06(0.03,0.10)
+  leave one out claim minus mass-blind mix min -3.15 without GW250701_231746, max 0.99 without GW240515_005301
+  leave one out bell to wide at t minus mass-blind mix min 2.17 without GW251018_152547, max 6.60 without GW240515_005301
+  leave one out bell to wide at t minus smooth widening in m1 min 1.04 without GW250701_231746, max 2.79 without GW241127_061008
+  leave one out claim minus smooth widening in m1 min -4.31 without GW250701_231746, max -2.56 without GW241127_061008
+RESULT slope 1.9 spins m1>=28: claim against {'mass-blind mix': -1.56, 'mix, share 0.44 as in the lane': 9.51, 'one bell': 4.56, 'smooth widening in m1': -2.99, 'width and mean by q': 1.58, 'mix share changes at t': -5.63, 'bell to wide at t': -5.34, 'change by total mass': 1.05}
+=== m1 >= 15.0 old 117 PE 96 new 130 PE 130
+  claim                    old lnZ -7.30 ess 4000 | new -1.70 (>=44: -7.14, <44: 5.17, <28: -12.41) | t 44.41(40.57,49.18), m 0.03(0.01,0.05), s 0.08(0.07,0.10)
+  mass-blind mix           old lnZ -13.57 ess 372 | new 11.64 (>=44: -9.19, <44: 20.50, <28: -1.06) | f 0.23(0.11,0.39), m 0.00(-0.04,0.03), s 0.06(0.03,0.10)
+  mix, share 0.44 as in the lane old lnZ -14.46 ess 4000 | new 2.34 (>=44: -10.11, <44: 11.92, <28: -0.92) | f 0.44(0.36,0.52), m 0.03(0.01,0.05), s 0.08(0.06,0.10)
+  one bell                 old lnZ -17.35 ess 691 | new 3.52 (>=44: -9.19, <44: 12.37, <28: -3.15) | m -0.01(-0.06,0.03), s 0.15(0.11,0.19)
+  smooth widening in m1    old lnZ -14.52 ess 473 | new -1.68 (>=44: -7.86, <44: 6.69, <28: -8.60) | m 0.01(-0.04,0.04), s 0.12(0.06,0.18), b 1.30(0.40,2.79)
+  width and mean by q      old lnZ -16.52 ess 154 | new 6.73 (>=44: -8.90, <44: 14.72, <28: -5.14) | m 0.04(-0.03,0.10), s 0.10(0.04,0.15), b -1.51(-4.12,3.07), k -0.36(-0.70,0.19)
+  mix share changes at t   old lnZ -10.13 ess 64 | new 12.91 (>=44: -7.36, <44: 19.82, <28: -2.31) | t 48.23(38.76,65.57), f 0.13(0.03,0.28), f2 0.84(0.45,0.98), m 0.01(-0.03,0.04), s 0.06(0.04,0.11)
+  bell to wide at t        old lnZ -9.45 ess 410 | new 4.15 (>=44: -6.63, <44: 10.73, <28: -7.55) | t 46.45(40.45,57.94), m 0.00(-0.04,0.03), s 0.09(0.04,0.13)
+  change by total mass     old lnZ -10.47 ess 437 | new 3.07 (>=44: -9.06, <44: 10.85, <28: -7.26) | t 85.44(73.74,106.41), m 0.00(-0.04,0.03), s 0.10(0.05,0.14)
+  leave one out claim minus mass-blind mix min -14.74 without GW250912_064008, max -8.95 without GW241011_233834
+  leave one out bell to wide at t minus mass-blind mix min -8.84 without GW250912_064008, max -4.09 without GW241011_233834
+  leave one out bell to wide at t minus smooth widening in m1 min 4.59 without GW251018_152547, max 6.92 without GW240515_005301
+  leave one out claim minus smooth widening in m1 min -1.40 without GW251018_152547, max 1.97 without GW241110_124123
+RESULT slope 1.9 spins m1>=15: claim against {'mass-blind mix': -13.33, 'mix, share 0.44 as in the lane': -4.04, 'one bell': -5.22, 'smooth widening in m1': -0.02, 'width and mean by q': -8.43, 'mix share changes at t': -14.61, 'bell to wide at t': -5.85, 'change by total mass': -4.77}
