@@ -1,0 +1,27 @@
+log19 1 draws 640000 effective 154 share that agrees 0.0078 (effective 37, best picture among them -1.4, best of all -0.0) | with |dVr|<1: effective 49 share 0.0127 | along at -31.5 16/50/84 %: 0.40 0.90 1.32
+log19 2 draws 640000 effective 116 share that agrees 0.0213 (effective 13, best picture among them -0.3, best of all -0.1) | with |dVr|<1: effective 125 share 0.0371 | along at -31.5 16/50/84 %: 0.39 0.72 1.21
+log19 3 draws 640000 effective 161 share that agrees 0.0081 (effective 13, best picture among them -0.5, best of all -0.1) | with |dVr|<1: effective 129 share 0.0201 | along at -31.5 16/50/84 %: 0.38 0.53 0.73
+log19 4 draws 640000 effective 94 share that agrees 0.0246 (effective 50, best picture among them -0.8, best of all -0.1) | with |dVr|<1: effective 164 share 0.0545 | along at -31.5 16/50/84 %: 0.30 0.55 0.68
+== log19 all seeds: share 0.0139 (runs 0.0078 to 0.0246); with |dVr|<1 0.0271 (runs 0.0127 to 0.0545)
+   all along at -34.5 [-0.08  0.16  0.35  0.9   1.47]  -31.5 [-0.06  0.37  0.61  1.15  1.52]  across at -31.5 [0.   0.08 0.15 0.24 0.33] at -30 [0.01 0.1  0.18 0.26 0.37]  along<0.05: 0.036
+      distance behind the stream at -31.5, pc [  -4.  213.  344.  673. 1001.]  at -33.7 [-10. 116. 236. 585. 891.]
+   |dVr|<1 along at -34.5 [-0.05  0.16  0.33  0.79  1.5 ]  -31.5 [-0.04  0.41  0.58  1.    1.5 ]  across at -31.5 [0.03 0.09 0.15 0.22 0.32] at -30 [0.04 0.12 0.18 0.24 0.31]  along<0.05: 0.038
+      distance behind the stream at -31.5, pc [  6. 234. 327. 566. 967.]  at -33.7 [ -2. 113. 227. 480. 654.]
+   line: along = +0.0092 +0.1707 mas/yr per 100 pc, scatter 0.033, correlation 0.995 -> spur -26 +- 17 pc behind the stream (motion alone +- 13)
+   stream at -31.5: distance 7.86 kpc, mu1 -13.01, plain geometry mu/d = 0.165 per 100 pc
+   spur 1.15 deg beside, -26 pc behind: out of the orbital plane 156 pc, outside in the plane 36 pc, total 160; r = 14.0 kpc
+   spur 1.15 deg beside, 250 pc behind: out of the orbital plane 51 pc, outside in the plane 286 pc, total 291; r = 14.0 kpc
+modern 1 draws 640000 effective 102 share that agrees 0.0001 (effective 7, best picture among them -4.0, best of all -0.0) | with |dVr|<1: effective 40 share 0.0016 | along at -31.5 16/50/84 %: 0.86 1.14 1.48
+modern 2 draws 640000 effective 8 share that agrees 0.0002 (effective 6, best picture among them -3.1, best of all -0.0) | with |dVr|<1: effective 317 share 0.0020 | along at -31.5 16/50/84 %: 0.81 1.39 1.48
+modern 3 draws 640000 effective 106 share that agrees 0.0000 (effective 4, best picture among them -5.5, best of all -0.0) | with |dVr|<1: effective 27 share 0.0000 | along at -31.5 16/50/84 %: 0.76 1.29 1.70
+modern 4 draws 640000 effective 490 share that agrees 0.0000 (effective 3, best picture among them -9.9, best of all -0.0) | with |dVr|<1: effective 51 share 0.0000 | along at -31.5 16/50/84 %: 0.90 1.20 1.56
+== modern all seeds: share 0.0000 (runs 0.0000 to 0.0002); with |dVr|<1 0.0002 (runs 0.0000 to 0.0020)
+   all along at -34.5 [-0.83  0.58  0.94  1.42  1.85]  -31.5 [-0.46  0.88  1.21  1.57  1.89]  across at -31.5 [-0.24  0.2   0.29  0.39  0.48] at -30 [-0.23  0.21  0.32  0.39  0.48]  along<0.05: 0.035
+      distance behind the stream at -31.5, pc [-326.  514.  733. 1064. 1440.]  at -33.7 [-417.  363.  618.  955. 1390.]
+   |dVr|<1 along at -34.5 [-0.21  0.23  0.5   0.81  1.19]  -31.5 [0.27 0.44 0.81 1.08 1.42]  across at -31.5 [0.07 0.13 0.2  0.27 0.35] at -30 [0.04 0.15 0.19 0.29 0.37]  along<0.05: 0.001
+      distance behind the stream at -31.5, pc [137. 235. 453. 633. 896.]  at -33.7 [ 71. 168. 296. 381. 473.]
+   line: along = +0.0306 +0.1656 mas/yr per 100 pc, scatter 0.077, correlation 0.987 -> spur -40 +- 30 pc behind the stream (motion alone +- 13)
+   stream at -31.5: distance 7.56 kpc, mu1 -12.88, plain geometry mu/d = 0.170 per 100 pc
+   spur 1.15 deg beside, -40 pc behind: out of the orbital plane 154 pc, outside in the plane 25 pc, total 157; r = 13.8 kpc
+   spur 1.15 deg beside, 250 pc behind: out of the orbital plane 43 pc, outside in the plane 283 pc, total 287; r = 13.8 kpc
+RESULT fam2 read

@@ -1,0 +1,11 @@
+DR4 sample 2200 background stars 74
+on stream -60..-54         n= 62 stream stars 60.4  d_mu1 +0.009 +- 0.018  d_mu2 -0.006 +- 0.012 mas/yr  scatter 0.105 0.035
+on stream -54..-48         n=121 stream stars 117.0  d_mu1 +0.008 +- 0.013  d_mu2 -0.007 +- 0.009 mas/yr  scatter 0.102 0.040
+on stream -27..-21         n= 93 stream stars 80.9  d_mu1 +0.008 +- 0.011  d_mu2 +0.003 +- 0.007 mas/yr  scatter 0.060 0.019
+on stream -21..-15         n= 78 stream stars 60.4  d_mu1 +0.003 +- 0.017  d_mu2 +0.006 +- 0.009 mas/yr  scatter 0.092 0.044
+real stream stars moved into real background: mean 0.0034 -0.0078 rms 0.0261 0.0144 claimed err 0.0234 0.0168
+injected zero | amplitude A,B,C mean [0.02 0.03 0.02] rms [0.05 0.08 0.04] | lnL(no kick)-lnL(printed) median [41.9 27.4 43.6] worst [28.6 15.4 33. ]
+injected A | amplitude A,B,C mean [1.01 1.81 0.95] rms [0.05 0.14 0.05] | lnL(no kick)-lnL(printed) median [-45.1 -21.4 -33.7] worst [-28.6 -13.8 -17. ]
+injected B | amplitude A,B,C mean [0.55 1.01 0.52] rms [0.06 0.08 0.05] | lnL(no kick)-lnL(printed) median [ -9.8 -30.5   1.8] worst [  6.5 -20.6  17.9]
+injected C | amplitude A,B,C mean [1.08 1.86 1.02] rms [0.05 0.16 0.04] | lnL(no kick)-lnL(printed) median [-33.7 -11.7 -44.8] worst [-21.6  -2.4 -29.3]
+RESULT mode controls done

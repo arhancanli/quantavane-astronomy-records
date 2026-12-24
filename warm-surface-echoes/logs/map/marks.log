@@ -1,0 +1,30 @@
+events 42 left out [] | N1 scatter weighted 1.001, single 0.99 to 1.01: PASS
+loudness of a full echo, all events: 48.3; spins and masses from posterior samples: 42 of 42
+N2 relativity only, int+, 10^-13 to 10^-5 Planck lengths: n 64 median p 0.48, below 0.1: 0.12, KS 0.698 PASS
+N2 relativity only, int+, 10^-4.5 to 10^4.5 Planck lengths: n 64 median p 0.43, below 0.1: 0.11, KS 0.399 PASS
+N2 relativity only, int+, 10^5 to 10^13 Planck lengths: n 64 median p 0.58, below 0.1: 0.05, KS 0.069 PASS
+N2 relativity only, int+, 10^13.5 to 10^24 Planck lengths: n 64 median p 0.53, below 0.1: 0.14, KS 0.496 PASS
+N2 relativity only, int+, 10^24.5 to 10^35 Planck lengths: n 64 median p 0.51, below 0.1: 0.16, KS 0.803 PASS
+N2 relativity only, int-, 10^-13 to 10^-5 Planck lengths: n 64 median p 0.39, below 0.1: 0.12, KS 0.288 PASS
+N2 relativity only, int-, 10^-4.5 to 10^4.5 Planck lengths: n 64 median p 0.41, below 0.1: 0.08, KS 0.512 PASS
+N2 relativity only, int-, 10^5 to 10^13 Planck lengths: n 64 median p 0.54, below 0.1: 0.08, KS 0.354 PASS
+N2 relativity only, int-, 10^13.5 to 10^24 Planck lengths: n 64 median p 0.47, below 0.1: 0.11, KS 0.286 PASS
+N2 relativity only, int-, 10^24.5 to 10^35 Planck lengths: n 64 median p 0.43, below 0.1: 0.19, KS 0.176 PASS
+N3 coverage int+ k=-13: 0.09: 0.977, 0.11: 0.925, 0.18: 0.895, 0.24: 0.891 PASS
+N3 coverage int+ k=0: 0.09: 0.962, 0.11: 0.925, 0.18: 0.887, 0.24: 0.886 PASS
+N3 coverage int+ k=13: 0.09: 0.965, 0.11: 0.925, 0.18: 0.911, 0.24: 0.913 PASS
+N3 coverage int+ k=25: 0.09: 0.945, 0.11: 0.897, 0.18: 0.880, 0.24: 0.880 PASS
+N3 coverage int+ k=35: 0.09: 0.939, 0.11: 0.901, 0.18: 0.893, 0.24: 0.893 PASS
+EXPECTED int+: k=0 0.096 (0.079-0.117); main range 0.092 to 0.102; wide 0.086 to 0.098; time free 15% 0.122; depth free in each event 0.139
+N3 coverage int- k=-13: 0.09: 0.959, 0.11: 0.906, 0.18: 0.877, 0.24: 0.880 FAIL
+N3 coverage int- k=0: 0.09: 0.986, 0.11: 0.931, 0.18: 0.905, 0.24: 0.905 PASS
+N3 coverage int- k=13: 0.09: 0.962, 0.11: 0.924, 0.18: 0.890, 0.24: 0.893 PASS
+N3 coverage int- k=25: 0.09: 0.955, 0.11: 0.925, 0.18: 0.897, 0.24: 0.901 PASS
+N3 coverage int- k=35: 0.09: 0.942, 0.11: 0.911, 0.18: 0.891, 0.24: 0.889 PASS
+EXPECTED int-: k=0 0.100 (0.089-0.119); main range 0.089 to 0.104; wide 0.084 to 0.096; time free 15% 0.125; depth free in each event 0.140
+N4 echo of 0.3 in raw strain, k=-13: n 16 median found/true 1.03 (68%: 0.75-1.25) PASS
+N4 echo of 0.3 in raw strain, k=0: n 16 median found/true 1.00 (68%: 0.79-1.39) PASS
+N4 echo of 0.3 in raw strain, k=13: n 16 median found/true 0.90 (68%: 0.35-1.20) PASS
+N4 echo of 0.3 in raw strain, k=25: n 16 median found/true 0.82 (68%: 0.65-1.24) FAIL
+N4 echo of 0.3 in raw strain, k=35: n 16 median found/true 0.97 (68%: 0.58-1.07) PASS
+RESULT marks SOME FAIL

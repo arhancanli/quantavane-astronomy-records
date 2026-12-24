@@ -1,0 +1,16 @@
+START
+GW250207_115645 L1 ok 19.9 MB 19 req nan=0.000 dqmin=511 t0-gps=-256.3 len=512.0
+GW230814_230901 L1 ok 19.9 MB 19 req nan=0.000 dqmin=415 t0-gps=-256.8 len=512.0
+GW241127_061008 H1 ok 19.9 MB 19 req nan=0.000 dqmin=511 t0-gps=-256.2 len=512.0
+GW241127_061008 L1 ok 19.9 MB 19 req nan=0.000 dqmin=511 t0-gps=-256.2 len=512.0
+GW190521_074359 H1 ok 18.9 MB 18 req nan=0.000 dqmin=127 t0-gps=-256.4 len=512.0
+GW190521_074359 L1 ok 18.9 MB 18 req nan=0.000 dqmin=127 t0-gps=-256.4 len=512.0
+GW200224_222234 H1 ok 17.0 MB 17 req nan=0.000 dqmin=127 t0-gps=-256.4 len=452.0
+GW200224_222234 L1 ok 17.0 MB 17 req nan=0.000 dqmin=127 t0-gps=-256.4 len=452.0
+GW231102_071736 H1 ok 13.9 MB 16 req nan=0.000 dqmin=511 t0-gps=-256.4 len=350.0
+GW231102_071736 L1 ok 13.4 MB 13 req nan=0.000 dqmin=511 t0-gps=-256.4 len=350.0
+GW230914_111401 H1 ok 18.9 MB 18 req nan=0.000 dqmin=511 t0-gps=-256.7 len=512.0
+GW230914_111401 L1 ok 18.9 MB 18 req nan=0.000 dqmin=511 t0-gps=-256.7 len=512.0
+GW230927_153832 H1 ok 18.9 MB 19 req nan=0.000 dqmin=511 t0-gps=-256.9 len=502.0
+GW230927_153832 L1 ok 18.6 MB 18 req nan=0.000 dqmin=415 t0-gps=-256.9 len=502.0
+RESULT fetch done

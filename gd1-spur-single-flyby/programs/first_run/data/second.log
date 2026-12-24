@@ -1,0 +1,16 @@
+stars 2200
+spur box                     n=40 d_mu1 +0.016 +- 0.027  d_mu2 +0.003 +- 0.012
+background stars expected in the box 1.0 [np.int64(1), np.int64(2), np.int64(0)]
+only phi1<-30                n=27 d_mu1 +0.010 +- 0.032  d_mu2 +0.011 +- 0.017
+half width 0.25              n=24 d_mu1 +0.024 +- 0.025  d_mu2 +0.012 +- 0.019
+half width 0.5               n=63 d_mu1 -0.009 +- 0.017  d_mu2 +0.003 +- 0.009
+G<19                         n=15 d_mu1 -0.009 +- 0.029  d_mu2 +0.005 +- 0.016
+G>=19                        n=25 d_mu1 +0.074 +- 0.042  d_mu2 +0.001 +- 0.026
+wide motion window           n=48 d_mu1 +0.016 +- 0.025  d_mu2 +0.001 +- 0.013
+without the giant G=13.3     n=39 d_mu1 +0.023 +- 0.027  d_mu2 +0.005 +- 0.012
+printed A mildest reading, mean 0.45 : amplitude 0.02 +- 0.05  printed is off by 21.2 sigma
+printed B mildest reading, mean 0.27 : amplitude 0.06 +- 0.08  printed is off by 11.1 sigma
+printed C mildest reading, mean 0.52 : amplitude 0.03 +- 0.04  printed is off by 23.3 sigma
+27 stream stars elsewhere, 300 draws: mean [0.012 0.001] scatter [0.028 0.016]
+DESI spur stars 8 dVr 2.71 +- 1.46 km/s (own scatter 3 assumed) values [-8.1 -4.7 -2.5  1.9  2.7  4.7 11.2 11.6]
+RESULT second program done

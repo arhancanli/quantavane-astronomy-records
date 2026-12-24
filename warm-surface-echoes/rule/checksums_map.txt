@@ -1,0 +1,19 @@
+93a398d705955771473e79252776635eb0db3b1f011c43d1892eec4615468ce2  RULE_MAP.md
+Thu Dec 24 11:24:06 +04 2026
+amendment 1, before the extra simulations:
+Thu Dec 24 12:27:51 +04 2026
+a809a0a53256ab8f416511f688add321f8cc3ccb386b956f0d2c7e63b985d777  AMENDMENT_MAP.md
+count of tests in amendment 1 corrected (28 -> 26), nothing else, before its results:
+Thu Dec 24 12:28:09 +04 2026
+2c85dd0d7cc610450721224e82b0029dd5719c83b50b14b8aab3dcb0107d3049  AMENDMENT_MAP.md
+programs when the marks had passed, before opening:
+Thu Dec 24 12:35:06 +04 2026
+93a398d705955771473e79252776635eb0db3b1f011c43d1892eec4615468ce2  RULE_MAP.md
+2c85dd0d7cc610450721224e82b0029dd5719c83b50b14b8aab3dcb0107d3049  AMENDMENT_MAP.md
+f753339943e228a46e934dbe418f9b87fdb01f4f9d1c9112947c661138835448  code/map/echo_map.py
+d738fa73612afc238339f68bffde0f794a5e82f257323583232596fee867d31b  code/map/echo_map_sum.py
+a0943234598fb6d4c59609bc22c1144a2723726f5cfa8b012218250ee3a6824f  code/map/echo_map2.py
+after opening: GW250114 filtered again only to store its time trace for figure 2 (same random numbers); result compared:
+Thu Dec 24 12:37:26 +04 2026
+e90919ea25f9dd3f1f5825ac957b19a6992c8d3311c95cf1aec39a3c3e2299c8  map/result.json
+e90919ea25f9dd3f1f5825ac957b19a6992c8d3311c95cf1aec39a3c3e2299c8  map/result_first.json

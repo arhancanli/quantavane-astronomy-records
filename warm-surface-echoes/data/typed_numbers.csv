@@ -1,0 +1,76 @@
+number,times,file,words,what
+6.0,1,,,name GWTC-6.0
+2016,2,,,year of the claim (arXiv:1612.00266)
+2015,1,data/events.csv,GW150914,first event
+2025,1,data/events.csv,GW251117_213833,last event
+48,1,data/limits.csv,"-13.0,1.616e-48","lower end of the map, metres"
+26,3,rule/RULE_MAP.md,MAIN range -13 to +13 (the 26 powers of ten left free in arXiv:2301.00025),powers of ten
+26,1,rule/AMENDMENT_MAP.md,Two of the 26 single tests,tests of the marks
+10,2,data/limits.csv,"-13.0,1.616e-48","base of powers of ten, distances (abstract, Planck length)"
+10,2,data/limits.csv,"30.0,1.616e-05",base of powers of ten
+10,1,,,"base of powers of ten, table and text"
+0.4,6,rule/RULE_MAP.md,"Record against 0.4 (arXiv:2301.00025, 47 events)","limit in print, twice in the caption or text"
+0.187,3,rule/RULE_MAP.md,Like for like against 0.183 and 0.187,limit in print
+0.059,3,,,"arXiv:2610.12429, eq. (7)"
+90,5,rule/RULE_MAP.md,90 per cent limit by **CLs from the start**,per cent
+47,1,rule/RULE_MAP.md,"arXiv:2301.00025, 47 events",events of the older study
+66,1,rule/RULE.md,"66 events, Zenodo 25396992",events of the older search
+2.5,1,,,"arXiv:1612.00266, abstract"
+35,1,data/limits.csv,"0.0,1.616e-35",Planck length in metres
+1.6,1,data/limits.csv,"0.0,1.616e-35",Planck length in metres
+34,1,rule/RULE.md,34 of the ringdown lane,events
+512,1,logs/first_opening/fetch.log,len=512.0,seconds of data
+4,1,,,4 kHz strain
+600,1,rule/RULE_MAP.md,600 fake mergers per event,stretches of noise
+4000,1,rule/RULE_MAP.md,4000 artificial catalogues,catalogues
+2100,1,logs/map/post_fetch.log,n 2100 of,rows per event
+0.030,1,logs/first_opening/open.log,UL90 0.030,plain limit of the first look
+0.091,1,logs/first_opening/open.log,expected 0.091,the same from noise alone
+0.09,1,logs/first_opening/post.log,CLs limit 90% 0.089,"first look, sign +"
+0.13,1,logs/first_opening/post.log,CLs limit 90% 0.133,"first look, sign -"
+68,1,,,per cent band of figure 1
+22,1,data/limits.csv,"13.0,1.616e-22",upper end of the main range
+15,1,rule/RULE_MAP.md,between -15 and +17 per cent,freedom of the delay in the older search
+17,1,rule/RULE_MAP.md,between -15 and +17 per cent,freedom of the delay in the older search
+1.5,1,rule/RULE_MAP.md,observed limits within a factor 1.5,agreement of the programs
+30,1,data/prog2_on.json,"""30+""",depth in powers of ten
+0.1,1,,,"arXiv:1612.00266, table II (0.099 and 0.091)"
+0.9,1,,,arXiv:1612.00266 (gamma)
+0.33,1,,,"arXiv:1612.00266, table"
+0.34,1,,,"arXiv:1612.00266, table"
+0.183,4,rule/RULE_MAP.md,Like for like against 0.183 and 0.187,limit in print (doi:10.5281/zenodo.25396992)
+0.3,1,data/events.csv,"GW250114_082203,H1+L1,77.9",23.4 / 77.9
+0.46,1,,,"spin that the first look took from the effective spin (code/first_opening/echo_search.py, remnant); found by the hostile check"
+1.8,1,rule/RULE_MAP.md,ln(1.8 M / m_Planck),constant of the delay
+24,1,,,date
+2026,1,,,date
+1,2,,,A=1; equation (1)
+3,1,,,GM/c^3
+2,3,,,constants in formulas; equation (2)
+20,1,,,estimate: events of the older search whose chances were printed on our screen before the rule was written
+95,1,,,per cent band of figure 2a
+0.045,1,,,"doi:10.5281/zenodo.25396992, table 6"
+0.77,1,,,"doi:10.5281/zenodo.25396992, table 6"
+0.1,2,data/reader2_stat.json,"""int- all Planck"": [0.111",rounded headline: 0.07 to 0.11 over the programs
+0.57,1,,,"arXiv:2201.00047, table"
+0.62,1,,,"arXiv:2201.00047, table"
+1.07,1,,,"arXiv:2201.00047, table"
+8,1,,,"arXiv:2201.00047, abstract (Bayes factor)"
+1.5,1,,,"arXiv:2201.00047, abstract (false detection probability, per cent)"
+9.2,2,,,"arXiv:2301.00025, abstract"
+0.85,1,rule/RULE_MAP.md,true size between 0.85 and 1.15,mark N4
+0.88,1,rule/RULE_MAP.md,covers at least 88 per cent,mark N3
+16,1,logs/map/marks.log,k=25: n 16,simulations
+60,2,code/reader2/r2_stat.py,NT=60000,60 000 catalogues
+000,2,code/reader2/r2_stat.py,NT=60000,60 000 catalogues
+4000,2,rule/RULE_MAP.md,4000 artificial catalogues,catalogues
+030229,1,,,name of the event
+1,2,,,equation (1)
+10,3,,,"bases of powers of ten: title of section 4 (10^-48), 2.5 x 10^-26, 10^-10 m"
+48,1,data/limits.csv,"-13.0,1.616e-48",title of section 4
+2.5,1,,,"arXiv:2506.17215, abstract (2.5e-26 m)"
+26,2,,,"arXiv:2506.17215, abstract; powers of ten without GW241127"
+3,1,,,c^3/GM
+30,1,,,arXiv:2607.19293 (glitch below 30 Hz)
+47,1,,,events of arXiv:2301.00025
+5,1,,,Section 5

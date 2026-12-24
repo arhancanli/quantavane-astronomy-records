@@ -1,0 +1,85 @@
+GW250114_082203    H1+L1 snr 77.9 lag 2.4 a 0.679 M 68.4 (samples) echo time 0.293 s +-1.0% loudness of a full echo 23.4 outside 1.84 flat 44.4 after peak 15.1 after +10 M 7.2 | noise ok 1.00 scatter 1.00
+RESULT events 1 of 42 failed 0
+GW240920_124024    H1+L1 snr 36.8 lag 3.4 a 0.688 M 79.9 (samples) echo time 0.346 s +-3.8% loudness of a full echo 11.8 outside 0.93 flat 23.8 after peak 9.3 after +10 M 4.5 | noise ok 1.00 scatter 0.99
+RESULT events 2 of 42 failed 0
+GW240615_113620    H1+L1 snr 25.6 lag 2.0 a 0.652 M 74.0 (samples) echo time 0.312 s +-4.1% loudness of a full echo 8.2 outside 0.58 flat 14.6 after peak 4.5 after +10 M 2.1 | noise ok 0.99 scatter 1.00
+RESULT events 3 of 42 failed 0
+GW240919_061559    H1+L1 snr 15.9 lag 4.4 a 0.678 M 86.3 (samples) echo time 0.371 s +-6.5% loudness of a full echo 5.1 outside 0.51 flat 9.3 after peak 2.9 after +10 M 1.3 | noise ok 1.00 scatter 1.00
+RESULT events 4 of 42 failed 0
+GW241006_015333    H1+L1 snr 16.9 lag -3.4 a 0.711 M 57.2 (samples) echo time 0.251 s +-6.1% loudness of a full echo 4.3 outside 0.35 flat 8.7 after peak 3.1 after +10 M 1.5 | noise ok 1.00 scatter 1.00
+RESULT events 5 of 42 failed 0
+GW240511_031507    H1+L1 snr 15.7 lag 4.4 a 0.694 M 93.1 (samples) echo time 0.405 s +-7.2% loudness of a full echo 5.2 outside 0.40 flat 10.7 after peak 4.5 after +10 M 2.3 | noise ok 0.98 scatter 1.00
+RESULT events 6 of 42 failed 0
+GW240514_121713    H1+L1 snr 15.9 lag 6.8 a 0.687 M 113.5 (samples) echo time 0.493 s +-7.8% loudness of a full echo 6.0 outside 0.49 flat 11.6 after peak 4.1 after +10 M 1.9 | noise ok 1.00 scatter 1.01
+RESULT events 7 of 42 failed 0
+GW240705_053215    H1+L1 snr 15.0 lag 2.9 a 0.670 M 124.8 (samples) echo time 0.535 s +-8.4% loudness of a full echo 5.8 outside 0.54 flat 9.5 after peak 2.7 after +10 M 1.2 | noise ok 1.00 scatter 1.00
+RESULT events 8 of 42 failed 0
+GW240716_034900    L1    snr 12.8 lag - a 0.653 M 85.8 (samples) echo time 0.363 s +-9.2% loudness of a full echo 4.4 outside 0.30 flat 7.7 after peak 2.4 after +10 M 1.1 | noise ok 1.00 scatter 1.00
+RESULT events 9 of 42 failed 0
+GW241129_021832    H1+L1 snr 16.0 lag 2.9 a 0.726 M 72.2 (samples) echo time 0.322 s +-7.3% loudness of a full echo 4.6 outside 0.41 flat 9.2 after peak 3.4 after +10 M 1.6 | noise ok 0.99 scatter 1.00
+RESULT events 10 of 42 failed 0
+GW241225_082815    H1+L1 snr 17.9 lag -6.3 a 0.627 M 123.7 (samples) echo time 0.516 s +-7.5% loudness of a full echo 7.1 outside 0.54 flat 11.1 after peak 2.9 after +10 M 1.2 | noise ok 1.00 scatter 1.00
+RESULT events 11 of 42 failed 0
+GW250119_025138    H1+L1 snr 14.1 lag 2.0 a 0.713 M 86.8 (samples) echo time 0.384 s +-8.6% loudness of a full echo 4.4 outside 0.45 flat 8.8 after peak 3.1 after +10 M 1.4 | noise ok 1.00 scatter 1.00
+RESULT events 12 of 42 failed 0
+GW150914           H1+L1 snr 23.8 lag 7.3 a 0.685 M 67.7 (samples) echo time 0.292 s +-5.0% loudness of a full echo 7.3 outside 0.50 flat 14.3 after peak 5.0 after +10 M 2.3 | noise ok 1.00 scatter 1.00
+RESULT events 13 of 42 failed 0
+GW231226_101520    H1+L1 snr 34.5 lag -3.9 a 0.671 M 87.9 (samples) echo time 0.376 s +-3.9% loudness of a full echo 11.8 outside 0.86 flat 23.5 after peak 9.6 after +10 M 4.9 | noise ok 1.00 scatter 1.00
+RESULT events 14 of 42 failed 0
+GW250331_013448    H1+L1 snr 23.4 lag -8.3 a 0.683 M 47.2 (samples) echo time 0.202 s +-3.3% loudness of a full echo 5.7 outside 0.44 flat 11.1 after peak 3.7 after +10 M 1.7 | noise ok 1.00 scatter 0.99
+RESULT events 15 of 42 failed 0
+GW250813_021200    H1+L1 snr 21.0 lag -6.8 a 0.633 M 69.2 (samples) echo time 0.288 s +-4.7% loudness of a full echo 7.0 outside 0.46 flat 13.1 after peak 4.7 after +10 M 2.2 | noise ok 1.00 scatter 1.00
+RESULT events 16 of 42 failed 0
+GW251116_232221    H1+L1 snr 18.5 lag 1.0 a 0.686 M 79.2 (samples) echo time 0.342 s +-5.1% loudness of a full echo 6.0 outside 0.49 flat 12.0 after peak 4.8 after +10 M 2.5 | noise ok 1.00 scatter 1.00
+RESULT events 17 of 42 failed 0
+GW250727_180329    H1+L1 snr 15.2 lag 4.9 a 0.707 M 76.9 (samples) echo time 0.338 s +-10.5% loudness of a full echo 4.4 outside 0.44 flat 8.1 after peak 2.6 after +10 M 1.2 | noise ok 1.00 scatter 0.99
+RESULT events 18 of 42 failed 0
+GW251105_125919    H1+L1 snr 12.1 lag -5.4 a 0.672 M 90.3 (samples) echo time 0.387 s +-9.0% loudness of a full echo 4.3 outside 0.33 flat 8.5 after peak 3.6 after +10 M 2.0 | noise ok 1.00 scatter 1.00
+RESULT events 19 of 42 failed 0
+GW251031_185915    H1+L1 snr 13.1 lag -6.3 a 0.602 M 149.2 (samples) echo time 0.616 s +-13.3% loudness of a full echo 5.9 outside 0.43 flat 10.7 after peak 3.3 after +10 M 1.5 | noise ok 1.00 scatter 0.99
+RESULT events 20 of 42 failed 0
+GW250904_102208    H1+L1 snr 12.8 lag -6.8 a 0.700 M 96.3 (samples) echo time 0.422 s +-10.0% loudness of a full echo 4.5 outside 0.35 flat 9.0 after peak 3.6 after +10 M 1.8 | noise ok 1.00 scatter 1.00
+RESULT events 21 of 42 failed 0
+GW251013_024414    H1+L1 snr 11.3 lag -5.4 a 0.684 M 161.6 (samples) echo time 0.702 s +-15.6% loudness of a full echo 4.9 outside 0.47 flat 9.0 after peak 3.0 after +10 M 1.3 | noise ok 1.00 scatter 0.99
+RESULT events 22 of 42 failed 0
+GW250727_200148    H1+L1 snr 9.5 lag 1.0 a 0.711 M 93.6 (samples) echo time 0.413 s +-10.3% loudness of a full echo 3.1 outside 0.34 flat 6.4 after peak 2.7 after +10 M 1.4 | noise ok 1.00 scatter 1.00
+RESULT events 23 of 42 failed 0
+GW251018_152547    H1+L1 snr 12.0 lag -1.5 a 0.819 M 175.1 (samples) echo time 0.882 s +-15.0% loudness of a full echo 4.1 outside 0.53 flat 10.1 after peak 4.5 after +10 M 2.8 | noise ok 1.00 scatter 1.00
+RESULT events 24 of 42 failed 0
+GW250904_134952    H1+L1 snr 11.8 lag 1.5 a 0.729 M 57.7 (samples) echo time 0.258 s +-7.5% loudness of a full echo 3.0 outside 0.26 flat 6.3 after peak 2.5 after +10 M 1.3 | noise ok 1.00 scatter 1.00
+RESULT events 25 of 42 failed 0
+GW250827_012757    H1+L1 snr 12.1 lag 4.9 a 0.644 M 89.8 (samples) echo time 0.377 s +-8.7% loudness of a full echo 4.4 outside 0.31 flat 8.4 after peak 3.0 after +10 M 1.4 | noise ok 1.00 scatter 1.01
+RESULT events 26 of 42 failed 0
+GW250726_082815    H1+L1 snr 11.7 lag -3.4 a 0.692 M 137.0 (samples) echo time 0.598 s +-10.9% loudness of a full echo 4.5 outside 0.45 flat 9.7 after peak 4.5 after +10 M 2.7 | noise ok 1.00 scatter 1.00
+RESULT events 27 of 42 failed 0
+GW250904_033307    H1+L1 snr 10.6 lag -1.5 a 0.713 M 74.6 (samples) echo time 0.329 s +-8.3% loudness of a full echo 3.2 outside 0.28 flat 6.7 after peak 2.8 after +10 M 1.6 | noise ok 1.00 scatter 1.00
+RESULT events 28 of 42 failed 0
+GW250830_032709    H1+L1 snr 11.2 lag 0.5 a 0.694 M 148.8 (samples) echo time 0.651 s +-16.6% loudness of a full echo 4.5 outside 0.36 flat 9.4 after peak 4.4 after +10 M 2.7 | noise ok 1.00 scatter 0.99
+RESULT events 29 of 42 failed 0
+GW250204_055259    H1+L1 snr 11.3 lag -1.5 a 0.670 M 57.9 (samples) echo time 0.246 s +-5.7% loudness of a full echo 3.2 outside 0.23 flat 6.2 after peak 2.3 after +10 M 1.2 | noise ok 1.00 scatter 1.01
+RESULT events 30 of 42 failed 0
+GW250712_142532    H1+L1 snr 10.7 lag -8.8 a 0.713 M 96.8 (samples) echo time 0.428 s +-11.0% loudness of a full echo 3.6 outside 0.37 flat 7.5 after peak 3.2 after +10 M 1.6 | noise ok 1.00 scatter 1.00
+RESULT events 31 of 42 failed 0
+GW250227_001245    H1+L1 snr 11.0 lag -149.9 a 0.711 M 84.4 (samples) echo time 0.372 s +-11.9% loudness of a full echo 3.4 outside 0.35 flat 7.1 after peak 3.0 after +10 M 1.7 | noise ok 1.00 scatter 1.00
+RESULT events 32 of 42 failed 0
+GW250207_115645    L1    snr 47.5 lag - a 0.686 M 65.4 (samples) echo time 0.282 s +-1.1% loudness of a full echo 13.4 outside 1.06 flat 25.7 after peak 8.9 after +10 M 3.9 | noise ok 1.00 scatter 1.00
+RESULT events 33 of 42 failed 0
+GW230814_230901    L1    snr 42.9 lag - a 0.679 M 62.7 (samples) echo time 0.269 s +-2.1% loudness of a full echo 12.1 outside 0.92 flat 23.7 after peak 8.6 after +10 M 4.0 | noise ok 1.00 scatter 1.00
+RESULT events 34 of 42 failed 0
+GW241127_061008    H1+L1 snr 30.5 lag 5.4 a 0.595 M 99.9 (samples) echo time 0.409 s +-7.8% loudness of a full echo 12.2 outside 0.64 flat 22.1 after peak 8.2 after +10 M 4.5 | noise ok 1.00 scatter 1.00
+RESULT events 35 of 42 failed 0
+GW200224_222234    H1+L1 snr 18.1 lag 1.5 a 0.728 M 90.1 (samples) echo time 0.403 s +-8.2% loudness of a full echo 5.8 outside 0.49 flat 10.9 after peak 3.6 after +10 M 1.7 | noise ok 1.00 scatter 1.01
+RESULT events 36 of 42 failed 0
+GW231102_071736    H1+L1 snr 14.9 lag -0.5 a 0.701 M 160.0 (samples) echo time 0.705 s +-10.4% loudness of a full echo 6.3 outside 0.53 flat 11.8 after peak 4.2 after +10 M 1.9 | noise ok 1.00 scatter 0.99
+RESULT events 37 of 42 failed 0
+GW230914_111401    H1+L1 snr 16.2 lag -4.4 a 0.707 M 134.9 (samples) echo time 0.596 s +-12.0% loudness of a full echo 6.0 outside 0.50 flat 9.9 after peak 3.1 after +10 M 1.4 | noise ok 1.00 scatter 1.00
+RESULT events 38 of 42 failed 0
+GW230927_153832    H1+L1 snr 19.9 lag -1.5 a 0.693 M 44.8 (samples) echo time 0.193 s +-2.8% loudness of a full echo 4.4 outside 0.34 flat 8.9 after peak 3.3 after +10 M 1.6 | noise ok 0.99 scatter 0.99
+RESULT events 39 of 42 failed 0
+GW240621_195059    H1+L1 snr 27.3 lag -6.3 a 0.679 M 77.2 (samples) echo time 0.332 s +-3.8% loudness of a full echo 8.8 outside 0.68 flat 15.3 after peak 4.7 after +10 M 2.2 | noise ok 1.00 scatter 1.00
+RESULT events 40 of 42 failed 0
+GW190521_074359    H1+L1 snr 24.5 lag 4.9 a 0.708 M 87.6 (samples) echo time 0.386 s +-6.9% loudness of a full echo 7.6 outside 0.65 flat 14.2 after peak 4.6 after +10 M 2.1 | noise ok 1.00 scatter 1.00
+RESULT events 41 of 42 failed 0
+GW251117_213833    H1+L1 snr 12.8 lag 5.4 a 0.681 M 96.7 (samples) echo time 0.417 s +-9.4% loudness of a full echo 4.6 outside 0.36 flat 8.6 after peak 2.9 after +10 M 1.3 | noise ok 1.00 scatter 1.00
+RESULT events 42 of 42 failed 0
+RESULT events 42 of 42 failed 0

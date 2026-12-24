@@ -1,0 +1,30 @@
+START log19 2 Thu Dec 24 11:44:46 2026
+stage 1 20000 best -12.6 hits lnL>-10: 0 7 s
+stage 1 40000 best -12.6 hits lnL>-10: 0 14 s
+stage 1 60000 best -12.6 hits lnL>-10: 0 21 s
+stage 1 80000 best -12.6 hits lnL>-10: 0 29 s
+stage 1 100000 best -12.6 hits lnL>-10: 0 37 s
+stage 1 120000 best -12.6 hits lnL>-10: 0 45 s
+stage 1 140000 best -5.7 hits lnL>-10: 1 54 s
+stage 1 160000 best -5.7 hits lnL>-10: 1 63 s
+stage 1 180000 best -5.7 hits lnL>-10: 3 72 s
+stage 1 200000 best -5.7 hits lnL>-10: 3 79 s
+stage 1 220000 best -5.7 hits lnL>-10: 3 86 s
+stage 1 240000 best -5.7 hits lnL>-10: 3 94 s
+stage 1 260000 best -5.7 hits lnL>-10: 3 102 s
+stage 1 280000 best -5.1 hits lnL>-10: 4 112 s
+stage 1 300000 best -5.1 hits lnL>-10: 4 120 s
+stage 1 320000 best -5.1 hits lnL>-10: 4 130 s
+stage 1 340000 best -5.1 hits lnL>-10: 4 139 s
+stage 1 360000 best -5.1 hits lnL>-10: 4 146 s
+stage 1 380000 best -5.1 hits lnL>-10: 5 153 s
+stage 1 400000 best -5.1 hits lnL>-10: 5 162 s
+stage 2 step 1 n 430000 ESS 12 best -0.4 largest single share 0.230 182 s
+stage 2 step 2 n 460000 ESS 54 best -0.2 largest single share 0.068 201 s
+stage 2 step 3 n 490000 ESS 21 best -0.1 largest single share 0.158 225 s
+stage 2 step 4 n 520000 ESS 19 best -0.1 largest single share 0.209 244 s
+stage 2 step 5 n 550000 ESS 64 best -0.1 largest single share 0.075 265 s
+stage 2 step 6 n 580000 ESS 128 best -0.1 largest single share 0.071 294 s
+stage 2 step 7 n 610000 ESS 108 best -0.1 largest single share 0.061 318 s
+stage 2 step 8 n 640000 ESS 116 best -0.1 largest single share 0.060 341 s
+RESULT log19 2 n 640000 ESS 116 Thu Dec 24 11:50:31 2026

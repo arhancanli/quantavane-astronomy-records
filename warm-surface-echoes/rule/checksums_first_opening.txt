@@ -1,0 +1,9 @@
+Thu Dec 24 10:18:18 +04 2026
+c4cdfc7411d55446aedd94b5e56071980bc6bf6f144ee4c4d00e63b48b1b3cfa  RULE.md
+30a9c65e04141185bad106226113b5690fcbc528474b097da3a2114c25d6bfd3  code/echo_search.py
+d3ed767112efd095c5ba03a8182187034c7acd4ed7bfe5a43865a3c936eb4e1a  code/echo_open.py
+6b456ccbe18a21b616c9553bead446e93c975fb8826e903f9e3811cafd52027d  code/echo_prog2.py
+7dc8757dc4eae910f8c2d5a63477c58268cacccd202913f1cec951d5f54c1a14  code/kerr_gamma.py
+10:2x: echo_open.py stopped on an indentation error before reading data/sealed; only that line changed:
+Thu Dec 24 10:18:29 +04 2026
+0f4b154c2b9dc8d2c9f869545ecf93f96868459baab3b89d59d73f8b8fe0b014  code/echo_open.py

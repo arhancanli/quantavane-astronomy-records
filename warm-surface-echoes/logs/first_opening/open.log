@@ -1,0 +1,13 @@
+event windows that break the noise rule (look at them first): []
+int+  p 0.863 | UL90 0.030 expected 0.091 (0.043-0.135) | Bayes 0.065 expected 0.109 (0.091-0.135), best fit 0.000, GW250114 alone 0.084, without it 0.097 | lowest p: GW250830_032709 0.0167, GW230914_111401 0.0167, GW250204_055259 0.0725
+int-  p 0.139 | UL90 0.131 expected 0.090 (0.031-0.126) | Bayes 0.134 expected 0.108 (0.092-0.137), best fit 0.085, GW250114 alone 0.136, without it 0.167 | lowest p: GW250830_032709 0.0067, GW230914_111401 0.0150, GW250727_180329 0.0667
+ext+  p 0.935 | UL90 0.241 expected 1.237 (0.551-1.640) | Bayes 0.847 expected 1.541 (1.349-1.969), best fit 0.000, GW250114 alone 1.031, without it 1.306 | lowest p: GW250726_082815 0.0500, GW250227_001245 0.0967, GW241006_015333 0.1288
+R     p 0.950 | UL90 0.009 expected 0.050 (0.020-0.071) | Bayes 0.034 expected 0.060 (0.052-0.075), best fit 0.000, GW250114 alone 0.036, without it 0.068 | lowest p: GW250830_032709 0.0250, GW240705_053215 0.0800, GW230914_111401 0.0817
+copy  p 0.971 | UL90 0.009 expected 0.048 (0.023-0.069) | Bayes 0.032 expected 0.058 (0.050-0.073), best fit 0.000, GW250114 alone 0.035, without it 0.061 | lowest p: GW250830_032709 0.0258, GW200224_222234 0.0675, GW240705_053215 0.0908
+2016 template, GW150914               {'events': 1, 'p': 0.946, 'p_if_claim': 0.0353, 'bayes': 0.0972, 'best': 0.0, 'loudness_of_claim': 2.9907}
+2016 template, GW250114               {'events': 1, 'p': 0.5207, 'p_if_claim': 0.0, 'bayes': 0.0319, 'best': 0.0, 'loudness_of_claim': 10.573}
+2016 template, events after 2017      {'events': 41, 'p': 0.4627, 'p_if_claim': 0.0, 'bayes': 0.032, 'best': 0.0, 'loudness_of_claim': 20.5961}
+template-free {'events': 39, 'p_fisher': 0.8071468232748584, 'lowest': [('GW250904_033307', 0.041666666666666664), ('GW230927_153832', 0.05333333333333334), ('GW240919_061559', 0.16666666666666666), ('GW241225_082815', 0.19)]}
+R, all depths, GW250114 alone {'bayes': 0.10284558232961943, 'expected': [0.06155308300650567, 0.07124961153445909, 0.08317435606102384], 'p': 0.016666666666666666, 'best_depth_and_R': (0.35, 0.08)}
+R, all depths, all {'bayes': 0.06981839112273616, 'expected': [0.052712818836238864, 0.06041539827299713, 0.07242120872804139], 'p': 0.23333333333333334, 'best_depth_and_R': (0.36, 0.055)}
+RESULT opened, events 42

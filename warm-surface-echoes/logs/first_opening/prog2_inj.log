@@ -1,0 +1,14 @@
+GW250114_082203    snr 77.4 dt 0.292 rho1 24.2 n 24 | median limit alone 0.192
+GW240920_124024    snr 36.9 dt 0.337 rho1 12.4 n 15 | median limit alone 0.266
+GW231226_101520    snr 34.4 dt 0.369 rho1 12.5 n 24 | median limit alone 0.265
+GW241127_061008    snr 31.0 dt 0.401 rho1 13.3 n 24 | median limit alone 0.243
+GW240621_195059    snr 28.3 dt 0.334 rho1 9.2 n 24 | median limit alone 0.385
+GW250813_021200    snr 21.5 dt 0.279 rho1 7.7 n 24 | median limit alone 0.382
+GW241225_082815    snr 18.7 dt 0.515 rho1 7.9 n 24 | median limit alone 0.366
+GW251116_232221    snr 18.5 dt 0.346 rho1 6.1 n 22 | median limit alone 0.408
+GW150914           snr 24.1 dt 0.287 rho1 7.8 n 24 | median limit alone 0.367
+GW190521_074359    snr 24.3 dt 0.397 rho1 7.3 n 24 | median limit alone 0.427
+GW200224_222234    snr 18.0 dt 0.410 rho1 5.8 n 23 | median limit alone 0.528
+GW250207_115645    snr 47.1 dt 0.282 rho1 13.4 n 24 | median limit alone 0.242
+GW230814_230901    snr 42.5 dt 0.268 rho1 12.3 n 24 | median limit alone 0.245
+RESULT program 2, off, injected A=0.15: joint limit(s) median 0.173 (68%: 0.150-0.223), n=15, share above injected 0.80

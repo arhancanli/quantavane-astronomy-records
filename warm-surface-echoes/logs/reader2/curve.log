@@ -1,0 +1,6 @@
+int+ Planck 0.076 | within a factor 10: [0.077 0.08  0.076 0.078 0.076] | 26 powers: max 0.156 at k=4.5 median 0.091 min 0.067 | above: max 0.144 at k=27
+int- Planck 0.112 | within a factor 10: [0.084 0.094 0.112 0.125 0.14 ] | 26 powers: max 0.158 at k=2 median 0.084 min 0.073 | above: max 0.128 at k=25
+int+ lane minus mine: median -0.0002, largest -0.0190 at k=30
+int- lane minus mine: median -0.0002, largest 0.0079 at k=27.5
+RESULT curve done
+$PY r2_curve.py  3.72s user 0.23s system 63% cpu 6.217 total

@@ -1,0 +1,18 @@
+DR4 sample 2200 background stars 74
+== dr4 2200
+SPUR                       n= 44 stream stars 32.1  d_mu1 +0.007 +- 0.027  d_mu2 +0.008 +- 0.014 mas/yr  scatter 0.099 0.026
+lnL(best offset)-lnL(no offset) 0.19
+printed A amplitude mu1 0.006 +- 0.048 mu2 0.07; lnL(A=0)-lnL(A=1) = +46.4; best-A1 46.5
+printed B amplitude mu1 0.006 +- 0.085 mu2 0.07; lnL(A=0)-lnL(A=1) = +28.9; best-A1 29.0
+printed C amplitude mu1 0.007 +- 0.047 mu2 0.02; lnL(A=0)-lnL(A=1) = +46.2; best-A1 46.2
+spur -36..-33              n= 11 stream stars 9.1  d_mu1 +0.068 +- 0.061  d_mu2 +0.008 +- 0.068 mas/yr  scatter 0.105 0.140
+spur -33..-30              n= 20 stream stars 14.6  d_mu1 -0.027 +- 0.030  d_mu2 +0.004 +- 0.018 mas/yr  scatter 0.073 0.026
+spur -30..-27              n= 13 stream stars 10.0  d_mu1 +0.047 +- 0.060  d_mu2 -0.007 +- 0.035 mas/yr  scatter 0.106 0.039
+== dr3 1979
+SPUR                       n= 34 stream stars 26.0  d_mu1 -0.034 +- 0.032  d_mu2 -0.027 +- 0.029 mas/yr  scatter 0.064 0.035
+lnL(best offset)-lnL(no offset) 0.97
+printed A amplitude mu1 -0.069 +- 0.058 mu2 -0.29; lnL(A=0)-lnL(A=1) = +27.0; best-A1 28.1
+printed B amplitude mu1 -0.116 +- 0.104 mu2 -0.36; lnL(A=0)-lnL(A=1) = +23.3; best-A1 24.3
+printed C amplitude mu1 -0.062 +- 0.057 mu2 -0.18; lnL(A=0)-lnL(A=1) = +27.0; best-A1 28.1
+RESULT mode open done
+python code/dl_fit.py open  2.17s user 0.10s system 83% cpu 2.736 total

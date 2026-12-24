@@ -1,0 +1,27 @@
+int+  all               10^-48 (k=-13)  limit 0.131 noise alone 0.101  P(T<=obs|noise) 0.920 T 0.655
+int+  all               Planck          limit 0.077 noise alone 0.098  P(T<=obs|noise) 0.068 T -3.527
+int+  all               1.6e-30 (k=5)   limit 0.143 noise alone 0.097  P(T<=obs|noise) 0.971 T 1.910
+int+  all               k=4.5           limit 0.155 noise alone 0.096  P(T<=obs|noise) 0.991 T 3.114
+int+  all               k=2             limit 0.082 noise alone 0.094  P(T<=obs|noise) 0.184 T -2.879
+int+  all               1.6e-8 (k=27)   limit 0.144 noise alone 0.093  P(T<=obs|noise) 0.991 T 2.730
+int+  all               free 15%        limit 0.132 noise alone 0.120  P(T<=obs|noise) 0.693 T -0.207
+int+  all               distance free   limit 0.144 noise alone 0.141  P(T<=obs|noise) 0.597 T -0.322
+int+  without GW250114  Planck          limit 0.104 noise alone 0.134  P(T<=obs|noise) 0.064 T -1.960
+int+  GW250114 alone    Planck          limit 0.102 noise alone 0.109  P(T<=obs|noise) 0.351 T -1.567
+int-  all               10^-48 (k=-13)  limit 0.124 noise alone 0.099  P(T<=obs|noise) 0.882 T 0.260
+int-  all               Planck          limit 0.111 noise alone 0.098  P(T<=obs|noise) 0.744 T -0.547
+int-  all               1.6e-30 (k=5)   limit 0.093 noise alone 0.096  P(T<=obs|noise) 0.430 T -1.945
+int-  all               k=4.5           limit 0.097 noise alone 0.097  P(T<=obs|noise) 0.513 T -1.685
+int-  all               k=2             limit 0.157 noise alone 0.094  P(T<=obs|noise) 0.993 T 3.344
+int-  all               1.6e-8 (k=27)   limit 0.072 noise alone 0.092  P(T<=obs|noise) 0.020 T -4.867
+int-  all               free 15%        limit 0.145 noise alone 0.123  P(T<=obs|noise) 0.829 T 0.307
+int-  all               distance free   limit 0.142 noise alone 0.141  P(T<=obs|noise) 0.559 T -0.374
+int-  without GW250114  Planck          limit 0.160 noise alone 0.140  P(T<=obs|noise) 0.815 T 0.331
+int-  GW250114 alone    Planck          limit 0.115 noise alone 0.111  P(T<=obs|noise) 0.579 T -0.877
+zip planck_plus            own CLs from the 4000 rows in the zip: 0.0723
+zip time_free_15_plus      own CLs from the 4000 rows in the zip: 0.1323
+zip distance_free_plus     own CLs from the 4000 rows in the zip: 0.1438
+zip planck_minus           own CLs from the 4000 rows in the zip: 0.1122
+zip time_free_15_minus     own CLs from the 4000 rows in the zip: 0.1451
+zip distance_free_minus    own CLs from the 4000 rows in the zip: 0.1437
+RESULT stat done, events 42

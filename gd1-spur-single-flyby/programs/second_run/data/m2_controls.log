@@ -1,0 +1,15 @@
+printed A from -36.7 to -31.0 at -34,-33,-32,-31.2: [0.376 0.46  0.542 0.615] [0.066 0.082 0.097 0.111]
+printed B from -38.4 to -28.8 at -34,-33,-32,-31.2: [0.295 0.329 0.358 0.377] [0.068 0.077 0.084 0.089]
+printed C from -38.0 to -29.2 at -34,-33,-32,-31.2: [0.422 0.49  0.555 0.604] [0.097 0.118 0.14  0.162]
+stream track from 648 stars; colour-selected stars without cut on motion 6691
+off-stream stars 3393
+mirror piece of sky, far below the stream: 808 stars
+50 real stream stars, kick none : found along -0.007 across +0.001 scatter 0.017 0.010, true/found number 0.97
+50 real stream stars, kick A : found along +0.414 across +0.071 scatter 0.025 0.011, true/found number 0.97
+50 real stream stars, kick B : found along +0.343 across +0.076 scatter 0.017 0.011, true/found number 0.96
+50 real stream stars, kick C : found along +0.514 across +0.127 scatter 0.028 0.010, true/found number 0.97
+on the stream -60..-54         stars   63 of them with one motion 61.2 | along +0.005 +- 0.018 across +0.003 +- 0.012 | own scatter 0.105 0.033
+on the stream -54..-48         stars  124 of them with one motion 116.0 | along +0.008 +- 0.013 across -0.000 +- 0.008 | own scatter 0.101 0.038
+on the stream -25..-20         stars   60 of them with one motion 45.0 | along +0.008 +- 0.016 across -0.001 +- 0.010 | own scatter 0.069 0.030
+on the stream -20..-15         stars   72 of them with one motion 59.3 | along +0.001 +- 0.017 across +0.004 +- 0.009 | own scatter 0.097 0.041
+RESULT m2 controls done

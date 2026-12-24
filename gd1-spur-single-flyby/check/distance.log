@@ -1,0 +1,23 @@
+chain_log19_1.npz steps kept 1500 walkers 48 lnL median -7.1 max -2.0
+chain_log19_2.npz steps kept 660 walkers 48 lnL median -7.1 max -2.3
+## log19 : states 103680  spur really at the seen place (height within 0.45 deg at -33.7 and -31.5, end between -31.5 and -20): 31894
+  picture              along at -33.7 -0.06/0.18/0.33/0.46/1.20  at -31.5 -0.19/0.22/0.47/0.62/1.30  across at -31.5 -0.27/0.05/0.13/0.21/0.41 | share along(-31.5)<0.05: 0.0695, >0.1: 0.912 | chi2(6)<12.6 (2 sigma): 0.0053  <20 (3 sigma): 0.0104
+  picture + |dVr|<1    along at -33.7 0.10/0.23/0.33/0.41/1.04  at -31.5 0.13/0.28/0.49/0.57/1.12  across at -31.5 0.03/0.09/0.17/0.22/0.36 | share along(-31.5)<0.05: 0.0137, >0.1: 0.980 | chi2(6)<12.6 (2 sigma): 0.0023  <20 (3 sigma): 0.0039
+  agree with everything: 34
+   T 0.38/0.38/0.39/0.40/0.40 b 4/6/14/16/16 V 243/306/306/386/386 logM 6.8/6.8/7.1/7.1/7.1 rs 4.9/5.3/8.1/8.3/15.1 lnL -8.6/-8.6/-6.5/-6.3/-6.3 dist pc at -31.5 -38/-38/-3/5/5 dvr at -35,-31.5,-30 -0.1/0.0/0.0/0.1/0.1 0.3/0.4/0.6/6.4/6.4 0.9/0.9/0.9/16.7/16.7
+log19 phi1 -33.7 along = +0.012 +0.175 per 100 pc, scatter 0.017 | across = +0.003 +0.049 per 100 pc, scatter 0.078 | dist q 56/132/181/224/616
+    measured along -0.055 -> spur minus stream distance -38 +- 23 pc
+log19 phi1 -31.5 along = -0.002 +0.178 per 100 pc, scatter 0.021 | across = +0.004 +0.050 per 100 pc, scatter 0.098 | dist q 76/149/274/317/653
+    measured along -0.033 -> spur minus stream distance -18 +- 21 pc
+    all pieces together (-0.028 +- 0.014 +- 0.015): -15 +- 17 pc
+chain_modmw_11.npz steps kept 386 walkers 48 lnL median -5.3 max -1.7
+## modmw : states 18528  spur really at the seen place (height within 0.45 deg at -33.7 and -31.5, end between -31.5 and -20): 3397
+  picture              along at -33.7 -0.20/0.14/0.41/0.63/0.68  at -31.5 -0.38/0.17/0.46/0.81/0.96  across at -31.5 -0.16/0.05/0.12/0.31/0.42 | share along(-31.5)<0.05: 0.1021, >0.1: 0.881 | chi2(6)<12.6 (2 sigma): 0.0082  <20 (3 sigma): 0.0082
+  picture + |dVr|<1    along at -33.7 -0.17/0.12/0.41/0.60/0.67  at -31.5 -0.38/0.14/0.42/0.96/1.07  across at -31.5 -0.05/0.05/0.15/0.24/0.42 | share along(-31.5)<0.05: 0.1468, >0.1: 0.853 | chi2(6)<12.6 (2 sigma): 0.0572  <20 (3 sigma): 0.0572
+  agree with everything: 23
+   T 1.13/1.13/1.13/1.13/1.13 b 1/1/1/1/1 V 129/129/129/129/129 logM 5.8/5.8/5.8/5.8/5.8 rs 1.0/1.0/1.0/1.0/1.0 lnL -4.3/-4.3/-4.3/-4.3/-4.3 dist pc at -31.5 -1/-1/-1/-1/-1 dvr at -35,-31.5,-30 -0.3/-0.3/-0.3/-0.3/-0.3 -0.5/-0.5/-0.5/-0.5/-0.5 9.1/9.1/9.1/9.1/9.1
+modmw phi1 -33.7 along = -0.000 +0.191 per 100 pc, scatter 0.014 | across = +0.005 +0.060 per 100 pc, scatter 0.087 | dist q -81/62/213/323/362
+    measured along -0.055 -> spur minus stream distance -29 +- 21 pc
+modmw phi1 -31.5 along = -0.015 +0.188 per 100 pc, scatter 0.022 | across = -0.006 +0.060 per 100 pc, scatter 0.099 | dist q -178/76/222/543/607
+    measured along -0.033 -> spur minus stream distance -10 +- 20 pc
+    all pieces together (-0.028 +- 0.014 +- 0.015): -7 +- 16 pc

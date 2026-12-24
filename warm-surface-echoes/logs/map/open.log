@@ -1,0 +1,10 @@
+event windows with a burst (plain peak >= 6): []
+int+  k=0: limit 0.072 expected 0.095 (0.079-0.116) chance 0.93 | main range: weakest limit 0.154 at k=4.5, median 0.091, expected median 0.096; wide range: weakest 0.145 at k=27 | time free 15%: CLs 0.132 expected 0.122, plain 0.123 expected 0.106 | depth free in each event 0.144 expected 0.139 (0.116-0.164)
+int-  k=0: limit 0.112 expected 0.100 (0.089-0.119) chance 0.25 | main range: weakest limit 0.156 at k=2, median 0.084, expected median 0.096; wide range: weakest 0.129 at k=30 | time free 15%: CLs 0.145 expected 0.124, plain 0.142 expected 0.110 | depth free in each event 0.144 expected 0.140 (0.119-0.162)
+ext+  k=0: limit 1.015 expected 1.211 (1.020-1.505) chance 0.88 | main range: weakest limit 1.715 at k=-8.5, median 1.184, expected median 1.230; wide range: weakest 1.611 at k=25.5
+R     k=0: limit 0.039 expected 0.055 (0.046-0.066) chance 0.95 | main range: weakest limit 0.091 at k=3, median 0.051, expected median 0.055; wide range: weakest 0.077 at k=25.5
+p0+   k=0: limit 0.111 expected 0.143 (0.119-0.175) chance 0.93
+p10+  k=0: limit 0.240 expected 0.299 (0.260-0.365) chance 0.92
+scan, main range: {'lowest': 0.00325, 'sign': 'int-', 'k': 2.0, 'global_chance': 0.1095}
+scan, wide range: {'lowest': 0.00325, 'sign': 'int-', 'k': 2.0, 'global_chance': 0.203}
+RESULT opened, events 42 record condition True

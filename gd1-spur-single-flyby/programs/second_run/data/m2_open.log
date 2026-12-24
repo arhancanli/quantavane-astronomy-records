@@ -1,0 +1,24 @@
+printed A from -36.7 to -31.0 at -34,-33,-32,-31.2: [0.376 0.46  0.542 0.615] [0.066 0.082 0.097 0.111]
+printed B from -38.4 to -28.8 at -34,-33,-32,-31.2: [0.295 0.329 0.358 0.377] [0.068 0.077 0.084 0.089]
+printed C from -38.0 to -29.2 at -34,-33,-32,-31.2: [0.422 0.49  0.555 0.604] [0.097 0.118 0.14  0.162]
+stream track from 648 stars; colour-selected stars without cut on motion 6691
+off-stream stars 3393
+strongest cells of the whole plane (along, across, stars, expected): [(np.float64(0.0), np.float64(0.0), 35, np.float64(0.43)), (np.float64(-0.25), np.float64(0.0), 8, np.float64(0.33)), (np.float64(7.75), np.float64(2.0), 10, np.float64(2.55)), (np.float64(0.25), np.float64(0.0), 5, np.float64(0.52))]
+CLEAN SPUR 0.62..1.85 deg      stars  989 of them with one motion 60.7 | along -0.035 +- 0.016 across +0.001 +- 0.009 | own scatter 0.073 0.018
+   lnL lost at zero 2.19  total error along 0.022 across 0.017
+  phi1 -36.0..-33.0            stars  324 of them with one motion 22.3 | along -0.062 +- 0.029 across +0.000 +- 0.021 | own scatter 0.082 0.026
+  phi1 -33.0..-30.0            stars  311 of them with one motion 24.1 | along -0.041 +- 0.024 across +0.001 +- 0.013 | own scatter 0.073 0.020
+  phi1 -30.0..-26.5            stars  354 of them with one motion 14.6 | along +0.005 +- 0.037 across +0.002 +- 0.022 | own scatter 0.064 0.027
+  G<19.3                       stars  482 of them with one motion 27.6 | along -0.050 +- 0.015 across -0.000 +- 0.009 | own scatter 0.055 0.018
+  G>=19.3                      stars  507 of them with one motion 34.6 | along +0.011 +- 0.039 across +0.012 +- 0.027 | own scatter 0.147 0.031
+  0.62..1.1 deg                stars  394 of them with one motion 29.6 | along -0.010 +- 0.022 across -0.001 +- 0.014 | own scatter 0.068 0.023
+  1.1..1.85 deg                stars  595 of them with one motion 31.2 | along -0.059 +- 0.022 across +0.006 +- 0.013 | own scatter 0.074 0.019
+  size of the printed kick A   stars  556 of them with one motion 42.6 | along -0.086 +- 0.042 across +0.001 +- 0.000 | own scatter 0.083 0.017
+   mean printed offset 0.42; lnL(none)-lnL(printed) 58.5
+  size of the printed kick B   stars  763 of them with one motion 52.7 | along -0.080 +- 0.050 across -0.000 +- 0.000 | own scatter 0.082 0.018
+   mean printed offset 0.33; lnL(none)-lnL(printed) 59.3
+  size of the printed kick C   stars  722 of them with one motion 53.0 | along -0.038 +- 0.032 across -0.000 +- 0.000 | own scatter 0.086 0.018
+   mean printed offset 0.51; lnL(none)-lnL(printed) 87.5
+probable spur stars (P>0.5): 62
+against the stream stars within 1.5 deg, no polynomial: along -0.025 +- 0.015 across +0.001 +- 0.010
+RESULT m2 open done

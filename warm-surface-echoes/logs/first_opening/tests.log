@@ -1,0 +1,13 @@
+int+  events 42 quad rho 48.8 | expected UL90 0.091 (68%: 0.043-0.135), with the older statistic 0.096 | reach: amplitude seen with p<0.05 half of the time 0.095
+int-  events 42 quad rho 48.8 | expected UL90 0.090 (68%: 0.031-0.126), with the older statistic 0.096 | reach: amplitude seen with p<0.05 half of the time 0.097
+ext+  events 42 quad rho 3.9 | expected UL90 1.237 (68%: 0.551-1.640), with the older statistic 1.296 | reach: amplitude seen with p<0.05 half of the time 1.252
+R     events 42 quad rho 92.2 | expected UL90 0.050 (68%: 0.020-0.071), with the older statistic 0.053 | reach: amplitude seen with p<0.05 half of the time 0.052
+copy  events 42 quad rho 96.8 | expected UL90 0.048 (68%: 0.023-0.069), with the older statistic 0.052 | reach: amplitude seen with p<0.05 half of the time 0.049
+events used 42 left out by the noise rule: [] | scatter after the rule: [1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.01, 1.0, 1.0, 0.99, 1.01, 1.0, 0.99, 1.0, 1.0, 0.99, 0.99, 1.0, 0.99, 0.99, 1.0, 1.0, 1.0, 1.0, 1.0, 0.99, 1.0, 1.01, 1.0, 1.0, 0.99, 0.99, 1.01, 1.01, 1.01, 1.0, 1.0, 1.0, 1.01, 1.0, 1.0, 1.0]
+relativity mergers in real noise, int+  n=40 median p 0.52, share p<0.1 0.10, KS against flat p=0.66
+relativity mergers in real noise, ext+  n=40 median p 0.60, share p<0.1 0.17, KS against flat p=0.11
+relativity mergers in real noise, R     n=40 median p 0.44, share p<0.1 0.10, KS against flat p=0.47
+relativity mergers in real noise, copy  n=40 median p 0.46, share p<0.1 0.10, KS against flat p=0.67
+relativity mergers in real noise, ada   n=40 median p 0.46, share p<0.1 0.07, KS against flat p=0.97
+relativity mergers in real noise, free  n=40 median p 0.45, share p<0.1 0.10, KS against flat p=0.77
+RESULT tests done

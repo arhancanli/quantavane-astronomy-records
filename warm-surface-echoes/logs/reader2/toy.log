@@ -1,0 +1,14 @@
+GW250114_082203    loudness of a full echo 23.4, steps 3: median found/true 1.00
+GW240920_124024    loudness of a full echo 11.8, steps 5: median found/true 1.03
+GW230814_230901    loudness of a full echo 12.1, steps 3: median found/true 1.03
+GW250207_115645    loudness of a full echo 13.4, steps 3: median found/true 1.03
+GW231226_101520    loudness of a full echo 11.8, steps 6: median found/true 0.98
+GW241127_061008    loudness of a full echo 12.2, steps 13: median found/true 1.00
+GW240621_195059    loudness of a full echo 8.8, steps 5: median found/true 0.93
+GW240615_113620    loudness of a full echo 8.2, steps 5: median found/true 0.88
+toy, all eight: median found/true 1.00 (lane 0.90 to 1.00)
+H1 samples 2097152 t0-gps -256.2 nan 0
+L1 samples 2097152 t0-gps -256.2 nan 0
+merger SNR 78.42 mass factor 1.00 dchi 0.0  t_H-t_L 2.43 ms
+GW250114: full echo with the barrier 23.9, without it 24.1: factor 1.01
+RESULT toy done

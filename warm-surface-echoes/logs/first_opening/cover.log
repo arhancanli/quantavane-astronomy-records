@@ -1,0 +1,3 @@
+M3 A=0.1: coverage of the frequentist limit 0.885, of the Bayesian limit 0.812; best fit median 0.090
+M3 A=0.2: coverage of the frequentist limit 0.892, of the Bayesian limit 0.752; best fit median 0.190
+RESULT M3 PASS

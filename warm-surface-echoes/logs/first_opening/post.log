@@ -1,0 +1,12 @@
+unit check on 36 common events: my loudness of a full echo / theirs: weighted mean 1.02, median 1.00
+int+  all                        n 42 p 0.875 CLs limit 90% 0.089 | expected 0.107 (0.091-0.131) | raw 0.030
+int-  all                        n 42 p 0.135 CLs limit 90% 0.133 | expected 0.105 (0.092-0.132) | raw 0.130
+ext+  all                        n 42 p 0.926 CLs limit 90% 1.127 | expected 1.377 (1.173-1.694) | raw 0.000
+R     all                        n 42 p 0.949 CLs limit 90% 0.045 | expected 0.058 (0.049-0.070) | raw 0.000
+int+  without GW250114           n 41 p 0.740 CLs limit 90% 0.131 | expected 0.148 (0.123-0.175) | raw 0.089
+int-  without GW250114           n 41 p 0.116 CLs limit 90% 0.184 | expected 0.143 (0.119-0.174) | raw 0.180
+int+  GW250114 alone             n  1 p 0.803 CLs limit 90% 0.111 | expected 0.126 (0.111-0.154) | raw 0.063
+int-  GW250114 alone             n  1 p 0.303 CLs limit 90% 0.136 | expected 0.124 (0.105-0.149) | raw 0.126
+int+  after January 2025         n 20 p 0.607 CLs limit 90% 0.209 | expected 0.220 (0.180-0.268) | raw 0.159
+int+  without the two oddest     n 40 p 0.917 CLs limit 90% 0.089 | expected 0.111 (0.091-0.133) | raw 0.000
+RESULT post done

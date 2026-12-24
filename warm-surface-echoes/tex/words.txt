@@ -1,0 +1,3 @@
+Noise does this now and then.
+--
+The first look, with masses and spins from the catalogue tables, had given 0.09 and 0.13 at the Planck length. The samples, a delay without an extra one per cent for the depth, and other stretches of noise moved this to \nPp{} and \nPm; the third program gives \nRefP{} and \nRefM. Together with the second program this shows that single limits can move by up to about \nChoice{} per cent with the choices of the analysis.

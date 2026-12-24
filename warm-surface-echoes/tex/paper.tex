@@ -1,0 +1,124 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}\usepackage{newtxtext,newtxmath}\usepackage[margin=1.95cm,top=1.6cm,bottom=1.75cm]{geometry}\usepackage[compact]{titlesec}\usepackage{multicol}\usepackage{graphicx,booktabs,natbib,xcolor,microtype}
+\usepackage[colorlinks,allcolors=blue!50!black]{hyperref}
+\bibpunct{(}{)}{;}{a}{}{,}
+\setlength{\parskip}{1.5pt}\setlength{\textfloatsep}{10pt plus 2pt minus 3pt}\setlength{\floatsep}{8pt}\setlength{\abovecaptionskip}{4pt}\titlespacing*{\section}{0pt}{7pt}{3pt}
+\input{numbers.tex}
+\makeatletter\newcommand{\rawinput}[1]{\@@input #1 }\makeatother
+\title{\vspace{-1.1cm}\bfseries No echo from a warm surface just outside black holes:\\limits from \boldmath$10^{-48}$~m to one metre, with \nEv{} mergers}
+\author{Arhan Canli\\[2pt]\normalsize Quantavane, Dubai, United Arab Emirates\\\normalsize\href{mailto:arhan@quantavane.com}{arhan@quantavane.com}}
+\date{24 December 2026. Preprint, not peer reviewed.\vspace{-.35cm}}
+\begin{document}
+\maketitle
+\begin{abstract}\noindent
+If quantum effects put a surface that reflects like a warm body just outside the horizon of a black hole, a merger should be followed by an echo. The delay tells how far from the horizon the surface lies. We look for the first echo in the public data of \nEv{} mergers seen from 2015 to November 2025, for every distance between $10^{-48}$~m and one metre, the same in all mergers. We see none. For a surface one Planck length outside the horizon the echo is weaker than \textbf{about 0.1 of its full size, for either sign of the phase of the reflection} (90\% limits; the main program gives \nPp{} and \nPm{} for the two signs, a separate one \nRefP{} and \nRefM; noise alone would give \nPpE). Over the 26 powers of ten around the Planck length the limit is nowhere weaker than \nMx. If the distance is left free in each merger, as in the study that gave 0.4, we find \nFp{} for both signs. With the delay as free as in the latest search at the Planck length we get \nTp{} and \nTm{}, where it has 0.183 and 0.187. ``Full size'' means that the whole observed wave started inside the barrier around the black hole; if only the wave after the peak did, the limits weaken by a factor of \nLpF. An echo made only by waves that fall in from outside is not excluded. Choices of the analysis move a single limit by up to about \nChoice{} per cent. The result does not show that black holes have horizons. It does not test weaker reflection, nor the case in which the growing horizon swallows most of the echo.
+\end{abstract}
+
+\section{The question}
+A horizon takes everything and gives nothing back. Some ideas about quantum gravity replace it by a surface that sends back a part of the waves that fall on it \citep{Cardoso2016,Oshita2019}. After a merger, waves would then run to and fro between this surface and the barrier of curved space around the black hole. Each time a part leaks out: an echo. The delay of the first echo grows with the logarithm of the distance between surface and horizon. For the loudest merger, GW250114, it is \nDelay~ms for one Planck length ($1.6\times10^{-35}$~m), and \nStep~ms less for each power of ten further out.
+
+A search in the first three events reported such echoes at 2.5 sigma \citep{Abedi2017}. Later searches found no significant evidence \citep{Westerweck2018,Nielsen2019,Lo2019,Uchikata2019,Uchikata2023,TGR4,Wu2026}, and the LIGO, Virgo and KAGRA collaborations (LVK) have ended theirs because they were ``not expected to provide significantly stronger constraints'' \citep{TGR5}. Three limits are close to our question. \citet{Abedi2023} took a surface that reflects like a warm body (below) in 47 events, with its distance free in each event over 26 powers of ten, and found the echo weaker than 0.4 of its full size. One event stood out there: GW190521 (GW190521\_030229) favoured an echo, with a Bayes factor of 9.2 (Section 5). \citet{Adamenko2026} fixed the distance to the Planck length and found 0.183 and 0.187 for the two signs of the phase, from 66 events that include \nCommon{} of ours. \citet{Prasad2026} took a surface that reflects the same fraction at all frequencies; from GW250114 alone this fraction is below 0.059 for distances from a Planck length to about ten kilometres, and they show the limit against the delay as well. Others take a surface that reflects everything and ask how far from the horizon it can be: less than $2.5\times10^{-26}$~m in the radial coordinate, which is about $10^{-10}$~m of proper distance by our conversion, from six events together \citep{Mondal2025}; see also \citet{Hamoudy2025}.
+
+We ask: \textit{how strong can the first echo of a warm surface be, as a function of its distance from the horizon, if this distance is the same for all black holes?}
+
+\section{The echo}
+We follow the template of \citet{Wang2020} for waves that start inside the barrier. The first echo is the merger wave $\tilde h(f)=\int h(t)\,e^{-2\pi ift}dt$, filtered and delayed:
+\begin{equation}
+\tilde h_{\rm echo}(f)=A\;\tilde h(f)\;|R_{\rm bar}(\omega)|\;e^{-|\tilde\omega|/2T_{\rm H}}\;e^{\pm i(\tilde\omega/\pi T_{\rm H})\ln|\tilde\omega|}\;e^{i\varphi}\,e^{-2\pi i f\Delta t},\qquad \tilde\omega=\omega-2\Omega_{\rm H}.
+\end{equation}
+$R_{\rm bar}$ is the reflection of the barrier for the main tone, from our own solution of the Teukolsky equation; its phase, which we leave out, shifts the echo by about two milliseconds. The surface reflects fully at the frequency $2\Omega_{\rm H}$ with which the horizon turns the main tone, and less on both sides, on the scale of the Hawking temperature $T_{\rm H}$. The sign of the phase depends on the theory, so we give both. The phase $\varphi$ is free. The delay is
+\begin{equation}
+\Delta t=\frac{4GM}{c^3}\Bigl(1+\frac{1}{\sqrt{1-a^2}}\Bigr)\Bigl[\ln\frac{1.8\,M}{m_{\rm P}}-\ln\frac{d}{\ell_{\rm P}}\Bigr]
+\end{equation}
+for a surface at the proper distance $d$ from the horizon of a black hole of (redshifted) mass $M$ and spin $a$. $A=1$ is the full size: the whole observed wave started inside the barrier. In the logarithm of equation (1) $\tilde\omega$ is in units of $c^3/GM$.
+
+\section{Data and method}
+\textit{Events.} The \nEv{} events were chosen before any echo was looked for: 34 loud mergers of a study of the ringdown, and eight more for which an earlier search \citep{Adamenko2026} expects loud echoes. The strain is the public 4~kHz strain of LIGO \citep{Open6}, about 512~s per event. For three events, among them GW250207, only the Livingston detector is used. Masses and spins, and their errors, come from the posterior samples of the LVK, about 2100 for each event \citep{GWTC5,GWTC6}. In all \nEv{} events together a full echo would have a signal-to-noise ratio of \nRho; in GW250114 alone \nRhoG.
+
+\textit{Search.} The merger is fitted (waveform IMRPhenomXAS) and taken out. The rest is filtered with the echo template, coherently in the two detectors. For each distance $d$ every event gives a likelihood ratio, averaged over the phase and over the delays that the samples of $M$ and $a$ allow; these are multiplied over the events.
+
+\textit{Limit.} We use the CL$_{\rm s}$ recipe of particle physics \citep{Read2002}: an echo of size $A$ is excluded at 90\% if a result as low as the one seen is ten times less likely with it than without it. The noise is the real noise around each event: 600 stretches per event, combined to 4000 artificial catalogues. Echoes are added with random phase and with masses and spins drawn from the samples.
+
+\textit{A change after the first look.} Our first rule, frozen before we looked at one distance, the Planck length, had a simpler recipe. It gave 0.030 for one sign, where noise alone gives 0.091. Such a number is a gift of the noise. We replaced it by CL$_{\rm s}$, which can only be weaker. A second rule, for all distances, was frozen before the map of this paper was computed, but not blind: we knew the result at the Planck length, an exploratory map by the hostile check, and from the files of \citet{Adamenko2026} the chances of noise in about 20 single events. Both rules are in the files.
+
+\textit{Tests.} \nSimG{} simulated mergers without echo in real noise give flat chances at all distances. Echoes put into the raw data come back with \nRecLo{} to \nRecHi{} of their size. The limit covers \nCov{}\% or more of the echoes put in. Two of the 26 single tests at first missed their marks narrowly (coverage \nFirstCov{} against 0.88; \nFirstRec{} of the size against 0.85, from 16 simulations). Before the events were opened we repeated all tests of these two kinds, also those that had passed, with more simulations and the same marks, and all passed. Both logs are in the files.
+
+\textit{Three programs.} A second program (other waveform, other noise estimate, the merger cut away instead of fitted, phase free in each detector) repeats the ten loudest events at five distances. A third one was written for a hostile check of the first result, with its own barrier from the Sasaki--Nakamura equation. All were written with the same AI system (see the acknowledgements), so they are separate but not independent.
+
+\begin{figure}[t]\centering\includegraphics[width=.99\textwidth]{fig_map.pdf}
+\caption{Largest first echo of a warm surface that the \nEv{} mergers still allow, for every distance of the surface from the horizon (90\% CL$_{\rm s}$ limits), for both signs of the phase. Grey: where the limit would lie in 68\% of the cases if there were only noise. Dashed: the limits if the distance is free in each event, ours and the one in print.}\label{fig:map}\end{figure}
+
+\section{No echo between \boldmath$10^{-48}$~m and one metre}
+Figure~\ref{fig:map} and Table~\ref{tab:lim} show the result. At the Planck length the limits are \nPp{} and \nPm{} (\nPpC{} and \nPmC{} with 60\,000 artificial catalogues instead of 4000); within a factor of ten on both sides of it they are at most \nNearP{} and \nNearM. Over the 26 powers of ten around it they are nowhere weaker than \nMxP{} (sign $+$) and \nMxM{} (sign $-$), with medians of \nMdP{} and \nMdM, and between $10^{-22}$~m and one metre nowhere weaker than \nMwP{} and \nMwM. The strongest excess over the noise lies near $10^{\nScanM}$~m (sign \nScanS). The chance to find one as strong somewhere in the range is \nScan. \nScanWord
+
+\begin{table}[t]\centering\small
+\caption{90\% CL$_{\rm s}$ limits on the first echo, in units of the full echo. In brackets: the median for noise alone. The full table, in steps of half a power of ten, is a file of this note. $^{a}$ \citet{Adamenko2026}; $^{b}$ \citet{Abedi2023}.}\label{tab:lim}\vspace{3pt}
+\begin{tabular}{lccc}\toprule
+Surface & sign $+$ & sign $-$ & in print\\\midrule
+\rawinput{tab_lim.tex}\bottomrule
+\end{tabular}
+\end{table}
+
+\textit{Against the limits in print.} The three numbers 0.4, 0.183 and 0.059 answer different questions. The partner of 0.4 is our stack with the distance free in each event, \nFp{} for both signs. (That study keeps two echoes, leaves out the barrier and the phase factor, and gives a Bayesian limit, so the comparison is not exact; the barrier changes a full echo of GW250114 by only about one per cent.) The partner of 0.183 and 0.187 is a stack in which the delay is free by $-15$ to $+17$ per cent, as in that search: \nTp{} and \nTm, or \nTpr{} and \nTmr{} with its simpler recipe. So the gain over that search is a factor of about \nGain. It leaves the phase free in each detector; we add the detectors coherently, which is more sensitive. The step from there to about 0.1 comes from holding the delay to what mass and spin allow. For a surface that reflects the same fraction at all frequencies we find \nFlat{} at the Planck length but up to \nFlatMx{} elsewhere, so we do not improve on the 0.059 for all distances.
+
+\textit{Which events matter.} GW250114 carries \nWeight{}\% of the weight (the fourth power of the loudness of a full echo). Without it the limits at the Planck length are \nNp{} and \nNm, and with the distance free in each event \nFnP{} for both signs. On the ten loudest events the second program gives limits between \nSecLo{} and \nSecHi{} at its five distances and two signs; the first program gives \nSecRatLo{} to \nSecRatHi{} times these values. In \nSecN{} of the ten cases they agree within the factor of 1.5 that our rule allowed; at $10^{30}$ Planck lengths, sign $+$, the first program is lower by a factor of \nSecOut. That case rests on \nTenN{} of the 4000 catalogues; with 60\,000 the first program gives \nTenLo{} to \nTenHi{} times the values of the second in all ten cases. The third program, on all events, gives \nRefP{} and \nRefM{} at the Planck length. The LVK report a glitch in Livingston during GW241127, mainly below 30~Hz \citep{TGR5}; without this event the limits at the Planck length are \nNoGP{} and \nNoGM, and nowhere in the 26 powers of ten weaker than \nNoGMx.
+
+\begin{figure}[t]\centering\includegraphics[width=.99\textwidth]{fig_events.pdf}
+\caption{(a) Size of the echo that fits best at each time after the loudest merger, for both signs; the upper axis gives the distance of the surface. (b) The chance of noise in each of the \nEv{} events for a surface at the Planck length, sorted. Grey: 95\% of noise at each single time in (a), 90\% in (b).}\label{fig:ev}\end{figure}
+
+\section{Two earlier claims}
+\textit{The train of 2016.} \citet{Abedi2017} fitted a train of copies of the end of the merger: in GW150914 the first had about 0.1 of its size and each next one 0.9 of the one before. In GW250114 such a train would have a signal-to-noise ratio of \nTrain. The third program finds \nTrainF, where noise gives \nTrainN{} (Figure~\ref{fig:ev}a shows the same event for the warm surface). An echo train of the size and decay fitted to GW150914 is thus absent in GW250114, so it is not common to all mergers. GW150914 itself is too quiet to say anything: \nTrainOld{} expected, \nTrainOldF{} found, \nTrainOldN{} from noise. The two weaker events of 2016 had fitted sizes of 0.33 and 0.34, which we do not test.
+
+\textit{GW190521.} \citet{Abedi2022} searched this merger for the echo of equation (1) without the barrier and the phase factor. They found a Bayes factor of 8, a first echo of 1.07 ($+0.57$, $-0.62$) of the full size, and a chance of 1.5\% for a false detection of this strength; the later study of 47 events gave a Bayes factor of 9.2 \citep{Abedi2023}. \citet{Adamenko2026} looked again with their template and found a chance of noise of 0.045, a first echo below 0.77, and the excess almost only in Livingston. The merger is not among our \nEv{}, because neither of the two lists from which we took our events contains it, and we have not tested it alone. What our limit adds is this: if every merger had an echo of about the relative size fitted in GW190521, the \nEv{} mergers would have shown it, since with the distance free in each event they stay below \nFp. An echo in GW190521 only, or one that grows with the mass, is not excluded.
+
+\section{What the limit means}
+For GW250114 a full echo of a warm surface would have about 0.3 of the signal-to-noise ratio of the merger itself. At the Planck length at most about a tenth of that is there. Four things limit what follows from this.
+
+\textit{Where the wave starts.} The full size assumes that the whole observed wave started inside the barrier. If only the wave after the peak did, the limit at the Planck length for the sign $+$ becomes \nLp; with only the wave later than $10\,GM/c^3$ after the peak it becomes \nLt. From noise alone one expects limits weaker by factors of \nLpF{} and \nLtF. The full echo stays excluded in all these cases. If instead the echo is made by waves that fall in from outside the barrier, it is much weaker, and our limit is \nOut{} times its predicted size at the Planck length (noise alone: \nOutE) and up to \nOutMx{} times at other distances: not excluded.
+
+\textit{Growing horizons.} The energy that falls in makes the black hole grow, and a new horizon may form outside the surface before the echo gets out \citep{Guo2022}. \citet{Abedi2026} studies the case that a narrow band still escapes, finds it one to two orders of magnitude below the limit of 0.4, and concludes that present searches do not test it. Ours does not either.
+
+\textit{Other laws of reflection.} The limit holds for the reflection in equation (1). A surface that reflects less, or at other frequencies, needs its own template; the distance axis of our table stays valid.
+
+\textit{Horizons.} A missing echo does not prove a horizon. It says that this kind of surface, with the merger wave starting inside the barrier, is not there at full strength at any distance that we tested.
+
+\section{Limits of the work}
+Only the main tone is used, without precession, and only the first echo. We assume one size $A$ and one distance for all events. The constant 1.8 in equation (2) is good to about one per cent of the delay, which is 0.4 powers of ten in $d$. The phase factor moves the middle of the echo of GW250114 by another \nShift~ms, later for the sign $+$ and earlier for the sign $-$, which is about one power of ten in $d$. Between the first and the second look the final spin of GW241127 was corrected from 0.46 to \nSpinFix, the median of the LVK samples that we use; the hostile check had found this error. \nLoose
+
+On 24 December 2026 we searched arXiv, the DataCite index (which includes Zenodo) and GitHub by title and topic, and opened the files of the closest record. \textbf{We found no other limit on a warm surface as a function of its distance, and no tighter limit on its first echo.} For a surface that reflects the same fraction at all frequencies such a curve exists, from GW250114 alone \citep{Prasad2026}. The LVK paper on tests of relativity with GWTC-6.0 has not appeared yet.
+
+\section*{Data and code}
+The limits for every distance and both signs, with the values for noise alone, the table of the events, the logs and programs of all three sides and of a last check, and the frozen rules with their checksums are published with this note. A script compares every number of the text with the files.
+
+\section*{Acknowledgements}
+{\footnotesize This research has made use of data or software obtained from the Gravitational Wave Open Science Center (gwosc.org), a service of the LIGO Scientific Collaboration, the Virgo Collaboration, and KAGRA. This material is based upon work supported by NSF's LIGO Laboratory which is a major facility fully funded by the National Science Foundation, as well as the Science and Technology Facilities Council (STFC) of the United Kingdom, the Max-Planck-Society (MPS), and the State of Niedersachsen/Germany for support of the construction of Advanced LIGO and construction and operation of the GEO600 detector. Additional support for Advanced LIGO was provided by the Australian Research Council. Virgo is funded, through the European Gravitational Observatory (EGO), by the French Centre National de Recherche Scientifique (CNRS), the Italian Istituto Nazionale di Fisica Nucleare (INFN) and the Dutch Nikhef, with contributions by institutions from Belgium, Germany, Greece, Hungary, Ireland, Japan, Monaco, Poland, Portugal, Spain. KAGRA is supported by Ministry of Education, Culture, Sports, Science and Technology (MEXT), Japan Society for the Promotion of Science (JSPS) in Japan; National Research Foundation (NRF) and Ministry of Science and ICT (MSIT) in Korea; Academia Sinica (AS) and National Science and Technology Council (NSTC) in Taiwan.
+
+The work was done with the help of Claude (Anthropic), an AI system, which carried out the searches, wrote the analysis code including the second and third programs, inspected the results, and made the figures and the draft of the text, under the author's direction. The author is responsible for the content.}
+
+\begin{multicols}{2}\begin{thebibliography}{}\setlength{\itemsep}{0pt}\setlength{\parsep}{0pt}\fontsize{6.6}{7.4}\selectfont\raggedright
+\bibitem[Abedi et~al.(2017)]{Abedi2017} Abedi, J., Dykaar, H., \& Afshordi, N. 2017, Echoes from the abyss: Tentative evidence for Planck-scale structure at black hole horizons, Phys. Rev. D, 96, 082004 (arXiv:1612.00266)
+\bibitem[Abedi et~al.(2023)]{Abedi2022} Abedi, J., Longo Micchi, L. F., \& Afshordi, N. 2023, GW190521: Search for echoes due to stimulated Hawking radiation from black holes, Phys. Rev. D, 108, 044047 (arXiv:2201.00047)
+\bibitem[Abedi(2025)]{Abedi2023} Abedi, J. 2025, Search for echoes on the edge of quantum black holes, Class. Quantum Grav., 42, 205004 (arXiv:2301.00025)
+\bibitem[Abedi(2026)]{Abedi2026} Abedi, J. 2026, The window that survives: detectability of gravitational-wave echoes after horizon backreaction, arXiv:2611.41157
+\bibitem[Adamenko(2026)]{Adamenko2026} Adamenko, Y. 2026, A search for Boltzmann gravitational-wave echoes with exact Kerr transmission coefficients in 50 binary black hole mergers, version 1.8, Zenodo, doi:10.5281/zenodo.25396992
+\bibitem[Cardoso et~al.(2016)]{Cardoso2016} Cardoso, V., Franzin, E., \& Pani, P. 2016, Is the gravitational-wave ringdown a probe of the event horizon?, Phys. Rev. Lett., 116, 171101 (arXiv:1602.07309)
+\bibitem[Guo \& Mathur(2022)]{Guo2022} Guo, B., \& Mathur, S. D. 2022, Are there echoes of gravitational waves?, Int. J. Mod. Phys. D, 31, 2242009 (arXiv:2205.10921)
+\bibitem[Hamoudy et~al.(2025)]{Hamoudy2025} Hamoudy, I., Westerweck, J., \& Birnholtz, O. 2025, Constraining black hole horizon properties through long-duration gravitational wave observations, arXiv:2511.06536
+\bibitem[LVK(2026a)]{TGR4} LIGO Scientific Collaboration, Virgo Collaboration, \& KAGRA Collaboration (LVK) 2026a, GWTC-4.0: Tests of General Relativity. III. Tests of the Remnants, arXiv:2603.19021
+\bibitem[LVK(2026b)]{GWTC5} LVK 2026b, GWTC-5.0: Observations from the Second Part of the Fourth LIGO-Virgo-KAGRA Observing Run and Updates to the Gravitational-Wave Transient Catalog, arXiv:2605.27225
+\bibitem[LVK(2026c)]{TGR5} LVK 2026c, GWTC-5.0: Tests of General Relativity, arXiv:2607.19293
+\bibitem[LVK(2026d)]{GWTC6} LVK 2026d, GWTC-6.0: Observations Up to the End of the Fourth LIGO-Virgo-KAGRA Observing Run, arXiv:2612.23563; samples: Zenodo, doi:10.5281/zenodo.24406113
+\bibitem[LVK(2026e)]{Open6} LVK 2026e, Open Data from LIGO, Virgo, and KAGRA through the End of the Fourth Observing Run, arXiv:2612.24172
+\bibitem[Lo et~al.(2019)]{Lo2019} Lo, R. K. L., Li, T. G. F., \& Weinstein, A. J. 2019, Template-based gravitational-wave echoes search using Bayesian model selection, Phys. Rev. D, 99, 084052 (arXiv:1811.07431)
+\bibitem[Mondal et~al.(2025)]{Mondal2025} Mondal, R., Westerweck, J., Sherf, Y., Capano, C. D., \& Brustein, R. 2025, Hierarchical constraints on gravitational waves from horizonless compact objects, arXiv:2506.17215
+\bibitem[Nielsen et~al.(2019)]{Nielsen2019} Nielsen, A. B., Capano, C. D., Birnholtz, O., \& Westerweck, J. 2019, Parameter estimation for black hole echo signals and their statistical significance, Phys. Rev. D, 99, 104012 (arXiv:1811.04904)
+\bibitem[Oshita \& Afshordi(2019)]{Oshita2019} Oshita, N., \& Afshordi, N. 2019, Probing microstructure of black hole spacetimes with gravitational wave echoes, Phys. Rev. D, 99, 044002 (arXiv:1807.10287)
+\bibitem[Prasad et~al.(2026)]{Prasad2026} Prasad, R., Sarkar, S., \& Sarkar, S. 2026, Listening to the Horizon: Probing Near-Horizon Reflectivity with GW250114, arXiv:2610.12429
+\bibitem[Read(2002)]{Read2002} Read, A. L. 2002, Presentation of search results: the CL$_{\rm s}$ technique, J. Phys. G, 28, 2693
+\bibitem[Uchikata et~al.(2019)]{Uchikata2019} Uchikata, N., Nakano, H., Narikawa, T., et~al. 2019, Searching for black hole echoes from the LIGO-Virgo Catalog GWTC-1, Phys. Rev. D, 100, 062006 (arXiv:1906.00838)
+\bibitem[Uchikata et~al.(2023)]{Uchikata2023} Uchikata, N., Narikawa, T., Nakano, H., et~al. 2023, Searching for gravitational wave echoes from black hole binary events in the third observing run of LIGO, Virgo, and KAGRA collaborations, arXiv:2309.01894
+\bibitem[Wang et~al.(2020)]{Wang2020} Wang, Q., Oshita, N., \& Afshordi, N. 2020, Echoes from quantum black holes, Phys. Rev. D, 101, 024031 (arXiv:1905.00446)
+\bibitem[Westerweck et~al.(2018)]{Westerweck2018} Westerweck, J., Nielsen, A. B., Fischer-Birnholtz, O., et~al. 2018, Low significance of evidence for black hole echoes in gravitational wave data, Phys. Rev. D, 97, 124037 (arXiv:1712.09966)
+\bibitem[Wu et~al.(2026)]{Wu2026} Wu, D., Zhang, X.-L., Huang, Q.-G., \& Ren, J. 2026, Model-agnostic search of gravitational wave echoes in LVK data, Phys. Rev. D, 113, 124023 (arXiv:2512.24730)
+\end{thebibliography}\end{multicols}
+\end{document}

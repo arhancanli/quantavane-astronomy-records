@@ -1,0 +1,11 @@
+int+ k=-10 program 1 converged 0.119 (lane [0.11867811426176515, 0.09525798350890641]) program 2 0.136 ratio 0.87 P(T<=obs|noise) 0.854
+int+ k=  0 program 1 converged 0.078 (lane [0.0743031376444738, 0.0965928520827135]) program 2 0.076 ratio 1.02 P(T<=obs|noise) 0.068
+int+ k= 10 program 1 converged 0.094 (lane [0.09244544605089282, 0.0927112352838123]) program 2 0.089 ratio 1.06 P(T<=obs|noise) 0.489
+int+ k= 20 program 1 converged 0.084 (lane [0.084342282189448, 0.09485458694004775]) program 2 0.091 ratio 0.92 P(T<=obs|noise) 0.289
+int+ k= 30 program 1 converged 0.066 (lane [0.0586359655186601, 0.09278525875641476]) program 2 0.092 ratio 0.72 P(T<=obs|noise) 0.009
+int- k=-10 program 1 converged 0.073 (lane [0.0736234526305066, 0.09588508958491465]) program 2 0.103 ratio 0.71 P(T<=obs|noise) 0.111
+int- k=  0 program 1 converged 0.112 (lane [0.11286513312745466, 0.10153426575069059]) program 2 0.139 ratio 0.81 P(T<=obs|noise) 0.734
+int- k= 10 program 1 converged 0.081 (lane [0.0802401721204766, 0.09352381940532949]) program 2 0.104 ratio 0.77 P(T<=obs|noise) 0.193
+int- k= 20 program 1 converged 0.114 (lane [0.11536373925912294, 0.09632374220204859]) program 2 0.142 ratio 0.80 P(T<=obs|noise) 0.856
+int- k= 30 program 1 converged 0.118 (lane [0.11842212323180899, 0.09310934287105445]) program 2 0.122 ratio 0.97 P(T<=obs|noise) 0.905
+RESULT ratios 0.71 to 1.06, median 0.84, beyond 1.5: 0

@@ -1,0 +1,26 @@
+GW250114_082203    stretches 160 loudness + 23.9 - 23.9
+GW240920_124024    stretches 160 loudness + 12.1 - 12.1
+GW230814_230901    stretches 160 loudness + 12.3 - 12.3
+GW250207_115645    stretches 160 loudness + 13.5 - 13.5
+GW231226_101520    stretches 160 loudness + 12.1 - 12.1
+GW241127_061008    stretches 160 loudness + 12.6 - 12.6
+GW240621_195059    stretches 160 loudness + 9.3 - 9.3
+GW240615_113620    stretches 160 loudness + 8.5 - 8.5
+GW250813_021200    stretches 160 loudness + 7.4 - 7.4
+GW241225_082815    stretches 160 loudness + 7.8 - 7.8
+10^-10 Planck lengths, sign +: noise alone 0.103 (0.093-0.125)
+10^-10 Planck lengths, sign -: noise alone 0.103 (0.089-0.126)
+10^0 Planck lengths, sign +: noise alone 0.110 (0.086-0.129)
+10^0 Planck lengths, sign -: noise alone 0.103 (0.086-0.128)
+10^10 Planck lengths, sign +: noise alone 0.101 (0.081-0.125)
+10^10 Planck lengths, sign -: noise alone 0.112 (0.095-0.134)
+10^20 Planck lengths, sign +: noise alone 0.094 (0.075-0.115)
+10^20 Planck lengths, sign -: noise alone 0.105 (0.086-0.122)
+10^30 Planck lengths, sign +: noise alone 0.095 (0.080-0.117)
+10^30 Planck lengths, sign -: noise alone 0.091 (0.078-0.111)
+raw strain echo 0.3 at 10^-10: n 15 found/true median 0.93
+raw strain echo 0.3 at 10^0: n 15 found/true median 0.90
+raw strain echo 0.3 at 10^10: n 15 found/true median 1.00
+raw strain echo 0.3 at 10^20: n 15 found/true median 1.03
+raw strain echo 0.3 at 10^30: n 15 found/true median 1.10
+RESULT program 2 off

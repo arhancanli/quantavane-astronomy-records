@@ -1,0 +1,112 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}\usepackage{newtxtext,newtxmath}\usepackage[margin=1.8cm]{geometry}\usepackage{graphicx,booktabs,natbib,xcolor,microtype,multicol}
+\usepackage[colorlinks,allcolors=blue!50!black]{hyperref}
+\bibpunct{(}{)}{;}{a}{}{,}\setlength{\parskip}{1pt}\setlength{\belowcaptionskip}{2pt}\setlength{\textfloatsep}{10pt plus 2pt}\emergencystretch=1em
+\newcommand{\masyr}{\,mas\,yr$^{-1}$}\newcommand{\kms}{\,km\,s$^{-1}$}\newcommand{\Gaia}{{\it Gaia}}
+\title{\vspace{-1.5cm}\bfseries The spur of the GD-1 stream moves with the stream:\\ a test of the single flyby}
+\author{Arhan Canli\\[2pt]\normalsize Quantavane, Dubai, United Arab Emirates\\\normalsize\href{mailto:arhan@quantavane.com}{arhan@quantavane.com}}
+\date{24 December 2026. Preprint, not peer reviewed.}
+\begin{document}
+\maketitle
+\begin{abstract}\noindent
+GD-1 is a thin stream of stars with a gap and, beside the gap, a spur. Bonaca et al.\ (2019, 2020) explained both by one compact object that flew past the stream, and printed how the spur should move today. We compare this with \Gaia\ Data Release 4. The stars of the spur, chosen by place and colour with no cut on their motion, move with the stream: the difference is $-0.035\pm0.016$ ($\pm0.015$) \masyr\ along the stream and $+0.001\pm0.009$ ($\pm0.015$) \masyr\ across it. The main published model has an offset along the stream of $+0.46$ \masyr\ at the middle of the spur. In flyby models this offset is almost entirely an effect of distance: they put the spur behind the stream, in most cases by 150\,pc or more. Read in this way, the measured motion puts the spur at the stream's own distance: spur minus stream is $-26\pm17$\,pc. Of our simulated flybys that make the gap and the spur, at most a few in a hundred agree with the measured motion. So a flyby caught at the right moment remains possible. Other causes were not tested. A distance of the spur good to 50\,pc, from deep images, would test this reading without any assumption about velocities.
+\end{abstract}
+
+\section{The question}
+GD-1 is a stream about 8\,kpc from the Sun \citep{Grillmair2006,Koposov2010}, probably the remains of a star cluster that was pulled apart. With \Gaia, \citet{PWB2018} found a gap in it near $\phi_1=-40^\circ$ and, rising from the edge of the gap, a spur of stars about one degree beside the stream ($\phi_1$ is the angle along the stream). \citet{Bonaca2019} showed that one flyby of a massive, compact object about half a billion years ago makes both. No known cluster or dwarf galaxy fitted, so an unseen clump of dark matter was the most plausible candidate.
+
+The same paper printed what the motions of the spur should be. Its Figure~4 gives the offset of the spur from the stream at the same $\phi_1$ for three models: the main model A, and two more, B and C, ``selected to display the diversity''. The authors wrote that the direction of the offsets along the stream ``is universal and can be used to falsify the encounter scenario'': the spur should lag behind. \citet{Bonaca2020} then measured the radial velocities of spur and stream and found them equal within about 1\kms. They kept the flybys that agree with this, which are closer, with a less massive and more compact object, and suggested a globular cluster or a very compact clump of dark matter that came with the Sagittarius dwarf galaxy. Their Figure~3 colours these by the motion across the stream, with a scale from 0.1 to 0.4\masyr\ for the spur minus the stream (we have turned the sign). They named the relative proper motion as the next step, and so did the review by \citet{BPW2025}. The fourth data release of \Gaia\ \citep{GaiaDR4} makes this test possible.
+
+\section{What was known}
+That the spur moves nearly like the stream is not new. With DR2, \citet{deBoer2020} found the outer part of the spur ($\phi_1>-30^\circ$) offset by $+0.10\pm0.18$\masyr\ along and $+0.28\pm0.22$ across (our difference of their numbers), and wrote that its stars ``likely received a noticeable velocity kick''. With DR3, \citet{TPW2025} found the motions of the spur ``entirely consistent'' with the stream; from their Figure~10 we read about $-0.04\pm0.035$\masyr\ along it. \citet{Tavangar2026} discovered a similar spur beside another stream, ATLAS--Aliqa Uma, with DR4, and noted that neither spur ``shows a significant velocity offset''. \citet{Nibauer2026}, \citet{Jarvis2026} and a public audit \citep{Tornado2026} studied the spread of velocities along GD-1, which is a different test. What we add is the comparison of the measured motion with the printed flybys and with the whole family of flybys that make the gap and the spur, and the reading of the motion as a distance.
+
+\section{Stars and motions}
+We start from the public table of \citet{TPW2025} and take all stars that have the colour and brightness of GD-1 in Pan-STARRS \citep{Chambers2016}. The table contains stars whose DR3 motion is within about 2\masyr\ of the stream. We do not use its membership probabilities, because these pull a star's motion towards that of the stream. For every star we use the DR4 motion, and ask for a good astrometric solution (RUWE below 1.4), a parallax that fits the distance, and an error below 0.25\masyr.
+
+The spur box runs from $\phi_1=-36^\circ$ to $-26.5^\circ$ and from 0.62 to 1.85 degrees above the stream, whose own stars scatter by about 0.15 degrees. It contains 989 stars. The motion of the stream at each $\phi_1$ comes from 648 stars on the stream, and the density of unrelated stars in the plane of motions from 3,393 stars farther away. We then look for one common motion anywhere in this plane, with its own scatter, on top of the unrelated stars.
+
+\begin{figure}[t]\centering\includegraphics[width=.87\textwidth]{../figures/motion.pdf}
+\caption{Left: every star of the right colour in the spur box, with no cut on motion. The stream is at zero. Stars mark the printed models of \citet{Bonaca2019} at $\phi_1=-31.5^\circ$. The shaded areas hold 68 and 95 per cent of our simulated flybys that make the gap and the spur, leave the radial velocity unchanged and are older than 0.25 billion years (Section~\ref{sec:family}), in the Galaxy of 2019. Right: motion along the stream against position. The curves are drawn only where each model has a spur. The right-hand scale turns the motion into a distance (Section~\ref{sec:dist}).}\label{fig:motion}\end{figure}
+
+\begin{table}[t]\centering\small
+\caption{Motion of the spur minus motion of the stream, in \masyr\ (0.1\masyr\ is 3.7\kms). The errors are statistical; 0.015 per axis has to be added for systematic errors. The check is a separate program with its own frame, stream track and background.}\label{tab:motion}
+\begin{tabular}{lrrr@{\hskip 16pt}rrr}\toprule
+ & \multicolumn{3}{c}{this work} & \multicolumn{3}{c}{check}\\
+ & stars & along & across & stars & along & across\\\midrule
+whole spur & 61 & $-0.035\pm0.016$ & $+0.001\pm0.009$ & 60 & $-0.028\pm0.014$ & $+0.005\pm0.007$\\
+\hbox{$\phi_1$ from $-36^\circ$ to $-33^\circ$} & 22 & $-0.062\pm0.029$ & $0.000\pm0.021$ & 22 & $-0.055\pm0.034$ & $+0.002\pm0.014$\\
+\hbox{$\phi_1$ from $-33^\circ$ to $-30^\circ$} & 24 & $-0.041\pm0.024$ & $+0.001\pm0.013$ & 23 & $-0.033\pm0.026$ & $+0.005\pm0.010$\\
+\hbox{$\phi_1$ from $-30^\circ$ to $-26.5^\circ$} & 15 & $+0.005\pm0.037$ & $+0.002\pm0.022$ & 15 & $+0.013\pm0.043$ & $+0.004\pm0.020$\\
+\hbox{brighter than $G=19.3$} & 28 & $-0.050\pm0.015$ & $0.000\pm0.009$ & 28 & $-0.044\pm0.020$ & $+0.003\pm0.009$\\
+\hbox{fainter than $G=19.3$} & 35 & $+0.011\pm0.039$ & $+0.012\pm0.027$ & 35 & $+0.020\pm0.045$ & $+0.015\pm0.018$\\
+\bottomrule\end{tabular}\end{table}
+
+\section{The spur does not lag behind}
+Figure~\ref{fig:motion} (left) shows the result. The strongest concentration in the whole plane of motions is at zero: 35 stars in a cell where 0.4 are expected. There is none at the places of the printed models. About 61 stars share one motion, which differs from that of the stream by $-0.035\pm0.016$ ($\pm0.015$)\masyr\ along and $+0.001\pm0.009$ ($\pm0.015$)\masyr\ across, or $-1.3\pm0.8$ and $0.0\pm0.6$\kms\ with both errors combined. Counting both errors, no piece of the spur is offset by more than two sigma (Table~\ref{tab:motion}). The largest deviation, that of the brighter stars, is 2.4 sigma and points the other way than the flybys want. If we compare each spur star only with stream stars within 1.5 degrees, with no fitted track, we get $-0.025\pm0.015$ and $+0.001\pm0.010$. The outer part does not show the kick that DR2 seemed to show. It also lacks the offset across the stream at $\phi_1=-30^\circ$, the quantity coloured in Figure~3 of \citet{Bonaca2020}. In our flybys that leave the radial velocity unchanged this is 0.12 to 0.24\masyr\ (68 per cent, Galaxy of 2019); we find $+0.002\pm0.022$ ($\pm0.015$).
+
+As a control, 50 real stars of the stream were put into a similar piece of sky, with and without the printed offsets; on average they came back to 0.01\masyr. Four windows on the stream itself, far from the gap, gave offsets below 0.01\masyr.
+
+The printed models look different. Model A has offsets of $+0.46$\masyr\ along and $+0.08$ across at $\phi_1=-33^\circ$; B has $+0.33$ and $+0.08$, C has $+0.49$ and $+0.12$. We fitted the size of each printed curve, where 0 means no offset and 1 the printed one, only over the range where the model has a spur. For the main model we get $-0.09\pm0.04$; for B and C $-0.08\pm0.05$ and $-0.04\pm0.03$. The systematic error adds 0.04. We give no number of sigmas: A, B and C are examples from a large family, and what counts is how many of its members agree.
+
+\section{The offset is a distance}\label{sec:dist}
+A star that has fallen behind the stream along the orbit must on average be on a slightly larger orbit. From the Sun it is then farther away, and moves more slowly across the sky even with the same velocity in space. The stream moves by 13.0\masyr\ at 7.8\,kpc, so every 100\,pc of extra distance gives $+0.17$\masyr. In our flybys the relation is just this one: $+0.171$\masyr\ per 100\,pc, with a scatter of 0.033\masyr\ around the line. The offset printed in 2019 is a distance in disguise.
+
+This allows the motion to be read as a distance. Spur minus stream is $-26\pm17$\,pc with the Galaxy of 2019 and $-40\pm30$\,pc with a modern one; the separate check, with its own flybys, gives $-15\pm17$\,pc. This holds if spur and stream have the same velocity in space to about 1\kms, as they do in flyby models.
+
+The spur stands about 160\,pc beside the stream on the sky. Together with the distance this gives its place in space: about 160\,pc out of the plane of the stream's orbit, and only about 40\,pc farther out within that plane. A spur 250\,pc behind the stream, as in many flybys, would be the other way round, some 290\,pc farther out and 50\,pc out of the plane. So the stars of the spur stand mostly sideways, and little is left for a larger orbit.
+
+\begin{figure}[t]\centering\includegraphics[width=.87\textwidth]{../figures/sky_distance.pdf}
+\caption{Left: stars with the colour and motion of GD-1 in DR4. The box is the clean spur box. Right: how far behind the stream the simulated flybys put the spur, and the distance read from the measured motion (line of the 2019 Galaxy; width: one sigma). The filled area and the blue line are flybys more than 0.25 billion years ago; the recent, heavy ones of Section~\ref{sec:family} are dotted. Each group adds up to one, and the outermost bins hold what lies beyond the edges.}\label{fig:sky}\end{figure}
+
+\section{How many flybys agree}\label{sec:family}
+We drew flybys at random: time 0.1 to 1.5 billion years ago, closest distance up to 200\,pc in each of two directions, speed up to 600\kms\ in each of two directions, mass $10^{5.5}$ to $10^9$ suns and size 1 to 1000\,pc (both even in the logarithm). The stream is a line of stars on the orbit, as in \citet{Bonaca2019}, and the object a Hernquist sphere. Each flyby was weighted by how well it makes the gap and the spur \emph{on the sky}, with a score fixed before any DR4 motion was seen. This was done in the Galaxy of the 2019 paper with its orbit, and in a modern one (disc, bulge, flattened halo, Sun at 8.12\,kpc) with the orbit fitted anew to the main stream, in four runs of 640,000 draws each. A flyby agrees if the measured motions have a chance above 0.0027, given its own offsets.
+
+In the Galaxy of 2019, 1.4 per cent of the family agree, and the four runs give 0.8 to 2.5 per cent. In the modern Galaxy the share is below 0.1 per cent in every run. If only flybys count that leave the radial velocity unchanged within 1\kms, it is 2.7 per cent (1.3 to 5.5) and at most 0.2 per cent. Inside the ranges printed in 2019 (closest distance below 50\,pc, mass below $10^8$ suns, size below 20\,pc) the share in the Galaxy of 2019 is 2.1 per cent (0.8 to 4.3), and 3.6 (1.7 to 6.5) with the radial velocity unchanged. The separate check sampled the score printed in 2019 with its own program and found about 1 per cent (0.05 to 1.6) in the Galaxy of 2019. Its value for the modern Galaxy rests on two flybys, one of them too close for its time step, and is not used. By our own rule the runs did not converge. We therefore give an order of magnitude only: at most a few flybys in a hundred.
+
+The family puts the spur 210 to 670\,pc behind the stream (68 per cent, Galaxy of 2019; 510 to 1060\,pc in the modern one), the check 150 to 320\,pc for flybys that leave the radial velocity unchanged. The two programs give the same offset for the same flyby; the families differ in the flybys they contain. In ours, 37 per cent of the weight (98 per cent in the modern Galaxy) lies in flybys less than 0.25 billion years ago, mostly of about $10^8$ suns at about 100\,pc. Nine tenths of these are outside the ranges printed in 2019, and the check hardly sampled them. The older flybys of our family give 170 to 360\,pc, and 160 to 280\,pc in the modern Galaxy, as in the check; these are the numbers to use. About 4 per cent of the family have an offset below $+0.05$\masyr\ at $\phi_1=-31.5^\circ$, so its sign is common but not strictly universal.
+
+A modern Galaxy does not remove the offset. With the orbit fitted anew the median at $\phi_1=-31.5^\circ$, for flybys more than 0.25 billion years ago, is $+0.51$\masyr\ in the old Galaxy and $+0.37$ in the modern one ($+0.47$ and $+0.46$ in the check). With the recent, heavy flybys it is $+0.61$ and $+1.21$.
+
+\section{What this does and does not say}
+The result speaks against one compact object flying past GD-1 in the way worked out in 2019 and 2020, whatever the object is: a clump of dark matter, an unseen star cluster and a gas cloud act alike here. It does not exclude it. A few flybys caught at the right moment remain. It says nothing about dark matter as such, or about the number of small clumps in the Galaxy.
+
+Other explanations have been proposed: the Sagittarius dwarf galaxy \citep{Dillamore2022}, the parent dwarf galaxy of the cluster \citep{Segovia2026}, the breaking up of the cluster itself \citep{Palau2026}, and the bar of the Milky Way or a past merger \citep{Guillaume2026}. The Large Magellanic Cloud also pulls on the stream. We have tested none of them. \citet{Guillaume2026} show the motions of spurs made by a merger, by the bar and by many small clumps in simulated streams: offset along the stream and in radial velocity, but not across it. As we read their figures, the offset along is 0.3 to 0.4\masyr\ for the merger and for the clumps, a tenth or more of the motion of the stream; in GD-1 it is 0.035 out of 13.0. Their streams are not fitted to GD-1, so this is a remark, not a test. For the other causes we found no printed prediction for the motion of this spur. 
+
+Weak points: in the models the stream is a line without width and one flyby acts alone; the share depends on the ranges drawn and on what counts as a good picture; the systematic error of 0.015\masyr\ is our estimate.
+
+\section{How free we were, and what went wrong}
+A first rule was written and hashed before the DR4 motions of the spur were opened, but the DR3 result was known. Our first version then claimed that the three printed models were excluded at 9.6, 7.6 and 9.6 sigma. A critical check, made within this project and not by an outside specialist, found the measurement right and the claim wrong: the three models are examples, the paper of 2020 had been overlooked, the box touched the main stream, and the curves were used beyond the ends of their spurs. The check also found that the offset is a distance. A second rule, hashed before our own second run but with the results of the check known, fixed the method used here. The split into recent and older flybys and the shares inside the ranges of 2019 came last, from a second reading.
+
+\section{The next measurement}
+The distance of the spur can be measured directly from colours, with no assumption about velocities. With Pan-STARRS, 42 main-sequence stars of the spur give $+210\pm270$\,pc relative to the stream, which decides nothing. An error of 50\,pc, or 0.014\,mag in brightness, would separate the stream's own distance from the 150\,pc and more of most flybys. It would not touch the few flybys that agree with the motion, because they too put the spur within about 50\,pc of the stream. By our estimate this needs images of about ten square degrees that reach $g$ near 23, four magnitudes below the turn-off of the stream, where most spur stars are.
+
+{\small\textbf{Files.} The programs, both rules with their hashes (SHA-256, beginning 9e337e7feab00d35 and 894ccd02efc11485), all output, the spur stars, a sample of the flybys, and a script that checks the numbers of this text are deposited with this paper.}
+
+\section*{Acknowledgements}
+{\small We thank A.~Bonaca, D.~W.~Hogg, A.~M.~Price-Whelan, C.~Conroy and their co-authors: they printed a prediction that could be tested, and made their programs public (\url{https://github.com/abonaca/gd1_spur}, MIT licence). K.~Tavangar and A.~M.~Price-Whelan published the table of stars this work starts from \citep{TPW2025data}. This work has made use of data from the European Space Agency (ESA) mission \Gaia\ \citep[\url{https://www.cosmos.esa.int/gaia}]{Gaia2016}, processed by the \Gaia\ Data Processing and Analysis Consortium (DPAC, \url{https://www.cosmos.esa.int/web/gaia/dpac/consortium}). Funding for the DPAC has been provided by national institutions, in particular the institutions participating in the \Gaia\ Multilateral Agreement. It uses photometry of the Pan-STARRS1 Surveys, and for the orbit the public tables of \citet{Jarvis2026} from the DESI survey and of \citet{Palau2026}.
+
+The work was done with the help of Claude (Anthropic), an AI system, which carried out the search, wrote the programs, and made the figures and the draft of the text, under the author's direction. The author is responsible for the content.\par}
+
+\begin{multicols}{2}\begin{thebibliography}{}\scriptsize\raggedright\setlength{\itemsep}{0pt}
+\bibitem[Bonaca et~al.(2019)]{Bonaca2019} Bonaca, A., Hogg, D. W., Price-Whelan, A. M., \& Conroy, C. 2019, ApJ, 880, 38 (arXiv:1811.03631)
+\bibitem[Bonaca et~al.(2020)]{Bonaca2020} Bonaca, A., Conroy, C., Hogg, D. W., et~al. 2020, ApJL, 892, L37 (arXiv:2001.07215)
+\bibitem[Bonaca \& Price-Whelan(2025)]{BPW2025} Bonaca, A., \& Price-Whelan, A. M. 2025, New Astron. Rev., 100, 101713 (arXiv:2405.19410)
+\bibitem[Chambers et~al.(2016)]{Chambers2016} Chambers, K. C., Magnier, E. A., Metcalfe, N., et~al. 2016, arXiv:1612.05560
+\bibitem[de Boer et~al.(2020)]{deBoer2020} de Boer, T. J. L., Erkal, D., \& Gieles, M. 2020, MNRAS, 494, 5315 (arXiv:1911.05745)
+\bibitem[Dillamore et~al.(2022)]{Dillamore2022} Dillamore, A. M., Belokurov, V., Evans, N. W., \& Price-Whelan, A. M. 2022, MNRAS, 516, 1685 (arXiv:2205.13547)
+\bibitem[Gaia Collaboration et~al.(2016)]{Gaia2016} Gaia Collaboration, Prusti, T., de Bruijne, J. H. J., et~al. 2016, A\&A, 595, A1
+\bibitem[Gaia Collaboration et~al.(2026)]{GaiaDR4} Gaia Collaboration, Brown, A. G. A., Vallenari, A., et~al. 2026, arXiv:2612.06191
+\bibitem[Grillmair \& Dionatos(2006)]{Grillmair2006} Grillmair, C. J., \& Dionatos, O. 2006, ApJL, 643, L17
+\bibitem[Guillaume et~al.(2026)]{Guillaume2026} Guillaume, C., Rivero, A., Le Guillois, T., et~al. 2026, arXiv:2610.41842
+\bibitem[Jarvis et~al.(2026)]{Jarvis2026} Jarvis, E., Li, T. S., Koposov, S. E., et~al. 2026, arXiv:2604.20958; tables: Zenodo, doi:10.5281/zenodo.23599156
+\bibitem[Koposov et~al.(2010)]{Koposov2010} Koposov, S. E., Rix, H.-W., \& Hogg, D. W. 2010, ApJ, 712, 260
+\bibitem[Nibauer et~al.(2026)]{Nibauer2026} Nibauer, J., Bonaca, A., Price-Whelan, A. M., et~al. 2026, ApJ, 1004, 62 (arXiv:2510.02247)
+\bibitem[Palau et~al.(2026)]{Palau2026} Palau, C. G., Wang, W., Gao, B., \& Han, J. 2026, arXiv:2612.34204; tables: Zenodo, doi:10.5281/zenodo.24887521
+\bibitem[Price-Whelan \& Bonaca(2018)]{PWB2018} Price-Whelan, A. M., \& Bonaca, A. 2018, ApJL, 863, L20 (arXiv:1805.00425)
+\bibitem[Segovia et~al.(2026)]{Segovia2026} Segovia, B., Valluri, M., \& Chen, Y. 2026, arXiv:2612.04488
+\bibitem[Tavangar \& Price-Whelan(2025)]{TPW2025} Tavangar, K., \& Price-Whelan, A. M. 2025, ApJ, 988, 45 (arXiv:2502.13236)
+\bibitem[Price-Whelan \& Tavangar(2025)]{TPW2025data} Price-Whelan, A. M., \& Tavangar, K. 2025, GD-1 Stream Membership Probability Table, Zenodo, doi:10.5281/zenodo.15428120
+\bibitem[Tavangar et~al.(2026)]{Tavangar2026} Tavangar, K., Price-Whelan, A. M., Chandra, V., et~al. 2026, arXiv:2612.15636
+\bibitem[Tornado guy(2026)]{Tornado2026} Tornado guy 2026, The GD-1 Stellar Stream Kinematic Tail Audit, GitHub, \url{https://github.com/Tornadoguy69/gd1-stream-kinematic-audit}
+\end{thebibliography}\end{multicols}
+\end{document}

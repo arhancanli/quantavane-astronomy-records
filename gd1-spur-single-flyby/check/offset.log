@@ -1,0 +1,32 @@
+spur box, NO cut on motion: stars 967  off-stream 1896
+area ratio from stars with other motions 0.475
+five strongest cells (centre along, across, stars, expected): [(np.float64(0.0), np.float64(0.0), 34, 0.38), (np.float64(-0.25), np.float64(0.0), 8, 0.27), (np.float64(0.25), np.float64(0.0), 5, 0.36), (np.float64(0.25), np.float64(-0.25), 4, 0.34), (np.float64(0.0), np.float64(0.25), 3, 0.38)]
+zero (0, 0) stars, expected background (np.int64(55), np.float64(1.5))
+A (0.46, 0.08) stars, expected background (np.int64(11), np.float64(1.6))
+B (0.33, 0.08) stars, expected background (np.int64(20), np.float64(1.5))
+C (0.48, 0.13) stars, expected background (np.int64(8), np.float64(1.3))
+mirror (-0.46, -0.08) stars, expected background (np.int64(10), np.float64(1.0))
+up (0, 0.3) stars, expected background (np.int64(13), np.float64(1.5))
+down (0, -0.3) stars, expected background (np.int64(13), np.float64(1.2))
+clean spur d 0.62..1.85            n=105 stream stars 60.3  along -0.028 +- 0.014  across +0.005 +- 0.007  own scatter 0.073 0.019
+  lnL loss at zero 1.6
+  lnL loss at A33 85.8
+  lnL loss at B33 74.0
+  lnL loss at C33 104.1
+phi1<-33                           n= 34 stream stars 22.4  along -0.055 +- 0.034  across +0.002 +- 0.014  own scatter 0.082 0.029
+-33..-30                           n= 42 stream stars 23.4  along -0.033 +- 0.026  across +0.005 +- 0.010  own scatter 0.069 0.022
+-30..-26.5                         n= 29 stream stars 14.8  along +0.013 +- 0.043  across +0.004 +- 0.020  own scatter 0.067 0.030
+G<19.3                             n= 52 stream stars 27.5  along -0.044 +- 0.020  across +0.003 +- 0.009  own scatter 0.055 0.019
+G>=19.3                            n= 53 stream stars 34.7  along +0.020 +- 0.045  across +0.015 +- 0.018  own scatter 0.147 0.035
+d>0.75                             n=102 stream stars 58.4  along -0.030 +- 0.022  across +0.001 +- 0.005  own scatter 0.077 0.018
+main stream itself, same phi1      n=154 stream stars 137.7  along -0.006 +- 0.012  across +0.001 +- 0.006  own scatter 0.068 0.021
+printed curve A only where it reaches: stars in window 68 stream stars 42  amplitude -0.068 +- 0.040  lnL(0)-lnL(1) 61.5
+printed curve B only where it reaches: stars in window 89 stream stars 52  amplitude -0.057 +- 0.048  lnL(0)-lnL(1) 61.0
+printed curve C only where it reaches: stars in window 86 stream stars 52  amplitude -0.023 +- 0.035  lnL(0)-lnL(1) 91.9
+mirror strip below the stream (d -0.62..-1.3) comoving stars: 2  same width above (0.62..1.3): 37  1.3..1.85: 19
+local reference, plain median of the 60 comoving spur stars: along -0.020 +- 0.025  across +0.008 +- 0.008
+  weighted: along -0.019 +- 0.015  across -0.001 +- 0.010
+injected A comes back with amplitude 0.98 +- 0.04
+injected B comes back with amplitude 1.00 +- 0.05
+injected C comes back with amplitude 0.99 +- 0.03
+G quartiles of comoving [13.3 18.5 19.4 20.  20.4] RESULT done

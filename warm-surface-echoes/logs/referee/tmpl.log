@@ -1,0 +1,87 @@
+XLAL Error - XLALSimInspiralGenerateFDWaveform (LALSimInspiral.c:533): generator does not provide a method to generate frequency-domain waveforms
+XLAL Error - XLALSimInspiralGenerateFDWaveform (LALSimInspiral.c:533): Invalid argument
+XLAL Error - SEOBNRv4ROM_Init_LALDATA (LALSimIMRSEOBNRv4ROM.c:1665): Unable to resolve data file 'SEOBNRv4ROM_v3.0.hdf5' in $LAL_DATA_PATH.
+Note: LALSuite versions >= 7.25 require data files that are publicly available at:
+https://git.ligo.org/waveforms/software/lalsuite-waveform-data
+and on Zenodo at: https://zenodo.org/records/14999310.
+For earlier LALSuite versions, use the files in lalsuite-extra, available at:
+https://git.ligo.org/lscsoft/lalsuite-extra
+
+XLAL Error - SEOBNRv4ROM_Init_LALDATA (LALSimIMRSEOBNRv4ROM.c:1665): I/O error
+XLAL Error - SEOBNRv4ROMCore (LALSimIMRSEOBNRv4ROM.c:767): Error setting up SEOBNRv4ROM data - check your $LAL_DATA_PATH
+
+XLAL Error - SEOBNRv4ROMCore (LALSimIMRSEOBNRv4ROM.c:767): Generic failure
+XLAL Error - XLALSimInspiralChooseFDWaveform_legacy (LALSimInspiralGeneratorLegacy.c:2786): Internal function call failed: Generic failure
+XLAL Error - XLALSimInspiralGenerateFDWaveform (LALSimInspiral.c:533): generator does not provide a method to generate frequency-domain waveforms
+XLAL Error - XLALSimInspiralGenerateFDWaveform (LALSimInspiral.c:533): Invalid argument
+XLAL Error - SEOBNRv4ROMCore (LALSimIMRSEOBNRv4ROM.c:767): Error setting up SEOBNRv4ROM data - check your $LAL_DATA_PATH
+
+XLAL Error - SEOBNRv4ROMCore (LALSimIMRSEOBNRv4ROM.c:767): Generic failure
+XLAL Error - XLALSimInspiralChooseFDWaveform_legacy (LALSimInspiralGeneratorLegacy.c:2786): Internal function call failed: Generic failure
+XLAL Error - XLALSimInspiralGenerateFDWaveform (LALSimInspiral.c:533): generator does not provide a method to generate frequency-domain waveforms
+XLAL Error - XLALSimInspiralGenerateFDWaveform (LALSimInspiral.c:533): Invalid argument
+XLAL Error - SEOBNRv4ROMCore (LALSimIMRSEOBNRv4ROM.c:767): Error setting up SEOBNRv4ROM data - check your $LAL_DATA_PATH
+
+XLAL Error - SEOBNRv4ROMCore (LALSimIMRSEOBNRv4ROM.c:767): Generic failure
+XLAL Error - XLALSimInspiralChooseFDWaveform_legacy (LALSimInspiralGeneratorLegacy.c:2786): Internal function call failed: Generic failure
+== GW250114_082203: echo/merger loudness 0.297, band 5-95%: 145-214 Hz, centre 182
+  barrier phase on                               loudness x 1.000  overlap 0.998 at -1.7 ms -> seen size x 1.00
+  other sign of the wall phase                   loudness x 1.000  overlap 0.904 at -17.7 ms -> seen size x 0.90
+  no wall phase, no barrier (2301.00025 kernel)  loudness x 1.006  overlap 0.967 at -8.3 ms -> seen size x 0.97
+  true spin +0.02 mass +0                        loudness x 0.976  overlap 0.955 at -2.1 ms -> seen size x 0.93
+  true spin -0.02 mass +0                        loudness x 1.021  overlap 0.970 at -1.5 ms -> seen size x 0.99
+  true spin +0.05 mass +0                        loudness x 0.928  overlap 0.812 at -2.7 ms -> seen size x 0.75
+  true spin -0.05 mass +0                        loudness x 1.055  overlap 0.863 at -1.1 ms -> seen size x 0.91
+  true spin +0.00 mass +2                        loudness x 0.994  overlap 0.983 at -1.3 ms -> seen size x 0.98
+  true spin +0.00 mass -2                        loudness x 1.003  overlap 0.974 at -2.2 ms -> seen size x 0.98
+  only the wave after -20 M from the peak        loudness x 1.059  overlap 0.988 at -2.2 ms -> seen size x 1.05
+  only the wave after -10 M from the peak        loudness x 1.077  overlap 0.988 at -2.4 ms -> seen size x 1.06
+  only the wave after +0 M from the peak         loudness x 0.743  overlap 0.969 at -1.1 ms -> seen size x 0.72
+  only the wave after +10 M from the peak        loudness x 0.389  overlap 0.960 at +1.3 ms -> seen size x 0.37
+  IMRPhenomD as the merger                       loudness x 1.014  overlap 0.998 at -6.3 ms -> seen size x 1.01
+   IMRPhenomT not available Invalid argument
+   SEOBNRv4_ROM not available Internal function call failed: Generic failure
+   NRSur7dq4 not available in method 'SimInspiralChooseFDWaveform', argument 
+  surface 0.5 times as warm                      loudness x 0.715  overlap 0.948 at +0.0 ms -> seen size x 0.68
+  surface 2.0 times as warm                      loudness x 1.384  overlap 0.947 at +0.0 ms -> seen size x 1.31
+== GW240920_124024: echo/merger loudness 0.316, band 5-95%: 126-186 Hz, centre 158
+  barrier phase on                               loudness x 1.000  overlap 0.998 at -2.0 ms -> seen size x 1.00
+  other sign of the wall phase                   loudness x 1.000  overlap 0.905 at -20.5 ms -> seen size x 0.91
+  no wall phase, no barrier (2301.00025 kernel)  loudness x 1.007  overlap 0.968 at -9.6 ms -> seen size x 0.97
+  true spin +0.02 mass +0                        loudness x 0.978  overlap 0.954 at -2.3 ms -> seen size x 0.93
+  true spin -0.02 mass +0                        loudness x 1.020  overlap 0.970 at -1.7 ms -> seen size x 0.99
+  true spin +0.05 mass +0                        loudness x 0.941  overlap 0.808 at -2.8 ms -> seen size x 0.76
+  true spin -0.05 mass +0                        loudness x 1.045  overlap 0.864 at -1.3 ms -> seen size x 0.90
+  true spin +0.00 mass +2                        loudness x 0.995  overlap 0.987 at -1.6 ms -> seen size x 0.98
+  true spin +0.00 mass -2                        loudness x 1.003  overlap 0.978 at -2.3 ms -> seen size x 0.98
+  only the wave after -20 M from the peak        loudness x 1.073  overlap 0.988 at -2.6 ms -> seen size x 1.06
+  only the wave after -10 M from the peak        loudness x 1.047  overlap 0.988 at -2.7 ms -> seen size x 1.03
+  only the wave after +0 M from the peak         loudness x 0.706  overlap 0.970 at -1.0 ms -> seen size x 0.68
+  only the wave after +10 M from the peak        loudness x 0.360  overlap 0.961 at +1.7 ms -> seen size x 0.35
+  IMRPhenomD as the merger                       loudness x 1.014  overlap 0.998 at -6.8 ms -> seen size x 1.01
+   IMRPhenomT not available Invalid argument
+   SEOBNRv4_ROM not available Internal function call failed: Generic failure
+   NRSur7dq4 not available in method 'SimInspiralChooseFDWaveform', argument 
+  surface 0.5 times as warm                      loudness x 0.715  overlap 0.948 at +0.0 ms -> seen size x 0.68
+  surface 2.0 times as warm                      loudness x 1.376  overlap 0.951 at +0.0 ms -> seen size x 1.31
+== GW231226_101520: echo/merger loudness 0.338, band 5-95%: 109-164 Hz, centre 138
+  barrier phase on                               loudness x 1.000  overlap 0.998 at -2.2 ms -> seen size x 1.00
+  other sign of the wall phase                   loudness x 1.000  overlap 0.902 at -22.2 ms -> seen size x 0.90
+  no wall phase, no barrier (2301.00025 kernel)  loudness x 1.006  overlap 0.967 at -10.5 ms -> seen size x 0.97
+  true spin +0.02 mass +0                        loudness x 0.978  overlap 0.957 at -2.6 ms -> seen size x 0.94
+  true spin -0.02 mass +0                        loudness x 1.017  overlap 0.972 at -1.8 ms -> seen size x 0.99
+  true spin +0.05 mass +0                        loudness x 0.939  overlap 0.820 at -3.2 ms -> seen size x 0.77
+  true spin -0.05 mass +0                        loudness x 1.042  overlap 0.870 at -1.5 ms -> seen size x 0.91
+  true spin +0.00 mass +2                        loudness x 0.994  overlap 0.990 at -1.8 ms -> seen size x 0.98
+  true spin +0.00 mass -2                        loudness x 1.004  overlap 0.982 at -2.6 ms -> seen size x 0.99
+  only the wave after -20 M from the peak        loudness x 1.073  overlap 0.988 at -2.9 ms -> seen size x 1.06
+  only the wave after -10 M from the peak        loudness x 1.047  overlap 0.987 at -2.9 ms -> seen size x 1.03
+  only the wave after +0 M from the peak         loudness x 0.715  overlap 0.967 at -1.2 ms -> seen size x 0.69
+  only the wave after +10 M from the peak        loudness x 0.363  overlap 0.959 at +1.8 ms -> seen size x 0.35
+  IMRPhenomD as the merger                       loudness x 1.015  overlap 0.998 at -7.4 ms -> seen size x 1.01
+   IMRPhenomT not available Invalid argument
+   SEOBNRv4_ROM not available Internal function call failed: Generic failure
+   NRSur7dq4 not available in method 'SimInspiralChooseFDWaveform', argument 
+  surface 0.5 times as warm                      loudness x 0.716  overlap 0.947 at +0.0 ms -> seen size x 0.68
+  surface 2.0 times as warm                      loudness x 1.376  overlap 0.951 at +0.0 ms -> seen size x 1.31
+RESULT templates done
