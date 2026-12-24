@@ -1,0 +1,67 @@
+main                               by 2028: A 0.062 C 0.142 mix 0.095 | by 2030: A 0.174 C 0.387 mix 0.260 | by 2032: A 0.273 C 0.569 mix 0.392 | scatter A 0.12 C 0.10
+V1 Galactic only                   by 2028: A 0.027 C 0.079 mix 0.045 | by 2030: A 0.078 C 0.220 mix 0.128 | by 2032: A 0.126 C 0.336 mix 0.200 | scatter A 0.29 C 0.21
+V2 long intervals undivided        by 2028: A 0.050 C 0.130 mix 0.083 | by 2030: A 0.143 C 0.358 mix 0.228 | by 2032: A 0.226 C 0.531 mix 0.346 | scatter A 0.14 C 0.11
+V3 one scatter for all stars       by 2028: A 0.032 C 0.044 mix 0.037 | by 2030: A 0.094 C 0.128 mix 0.108 | by 2032: A 0.154 C 0.209 mix 0.176 | scatter A 0.23 C 0.22
+without T Pyx                      by 2028: A 0.071 C 0.151 mix 0.105 | by 2030: A 0.200 C 0.408 mix 0.285 | by 2032: A 0.311 C 0.594 mix 0.426 | scatter A 0.10 C 0.09
+without RS Oph                     by 2028: A 0.072 C 0.155 mix 0.107 | by 2030: A 0.201 C 0.418 mix 0.290 | by 2032: A 0.312 C 0.605 mix 0.431 | scatter A 0.10 C 0.08
+without U Sco                      by 2028: A 0.069 C 0.161 mix 0.108 | by 2030: A 0.192 C 0.430 mix 0.290 | by 2032: A 0.297 C 0.617 mix 0.427 | scatter A 0.11 C 0.09
+without V3890 Sgr                  by 2028: A 0.057 C 0.133 mix 0.088 | by 2030: A 0.161 C 0.364 mix 0.242 | by 2032: A 0.254 C 0.540 mix 0.368 | scatter A 0.13 C 0.10
+without M31N2008-12a               by 2028: A 0.056 C 0.146 mix 0.093 | by 2030: A 0.159 C 0.394 mix 0.252 | by 2032: A 0.248 C 0.572 mix 0.376 | scatter A 0.14 C 0.10
+without M31N2017-01e               by 2028: A 0.047 C 0.110 mix 0.072 | by 2030: A 0.134 C 0.307 mix 0.202 | by 2032: A 0.215 C 0.467 mix 0.313 | scatter A 0.15 C 0.13
+without LMC1968-12a                by 2028: A 0.064 C 0.152 mix 0.101 | by 2030: A 0.179 C 0.409 mix 0.272 | by 2032: A 0.278 C 0.593 mix 0.405 | scatter A 0.11 C 0.09
+
+## score 2, control and leave one out (added later)
+sum -12.50 without one: {'M31N2008-12a-2015': np.float64(-10.1), 'M31N2008-12a-2016': np.float64(-10.6), 'M31N2017-01e-2024': np.float64(-10.7), 'M31N2017-01e-next': np.float64(-12.9), 'RS Oph-2021': np.float64(-12.5), 'T CrB-next': np.float64(-10.8), 'T Pyx-2011': np.float64(-8.2), 'U Sco-2010': np.float64(-13.7), 'U Sco-2022': np.float64(-10.6)}
+finished cases only: -11.19 over 7 clusters
+sort E alone: sum -10.43 over 9 clusters
+honest invented forecasters with the same errors: sum 11.6 (95% 6.3 to 14.4); chance of a sum as low as seen: 0.0000
+
+## all tier P forecasts: early or late (added later)
+  T CrB         Knight and Lindley 1946      2027.00  >   -0.02 yr      -0% of the interval  open
+  T CrB         Schaefer 2010                2026.00  >    0.98 yr       1% of the interval  late
+  T CrB         Schaefer 2019                2023.60  >    3.38 yr       4% of the interval  late
+  T CrB         Luna 2020 (interval)         2026.00  >    0.98 yr       1% of the interval  late
+  T CrB         Luna 2020 (high state)       2025.23  >    1.75 yr       2% of the interval  late
+  T CrB         Schaefer 2023a               2025.50  >    1.48 yr       2% of the interval  late
+  T CrB         Schaefer and others 2023b    2024.40  >    2.58 yr       3% of the interval  late
+  T CrB         Maslennikova 2023            2024.04  >    2.94 yr       4% of the interval  late
+  T CrB         Toala 2024                   2024.90  >    2.08 yr       3% of the interval  late
+  T CrB         Starrfield 2025              2026.00  >    0.98 yr       1% of the interval  late
+  T CrB         Luna 2026                    2026.00  >    0.98 yr       1% of the interval  late
+  T CrB         Sello 2026                   2027.15  >   -0.17 yr      -0% of the interval  open
+  T CrB         Pei 2026 (intervals)         2025.97  >    1.01 yr       1% of the interval  late
+  T CrB         Aydi 2026                    2026.10  >    0.88 yr       1% of the interval  late
+  T CrB         Binder and Graun 2026        2027.28  >   -0.30 yr      -0% of the interval  open
+  U Sco         Schaefer 2005                2009.30       0.78 yr       8% of the interval  late
+  U Sco         Schaefer 2010b               2020.00       2.43 yr      24% of the interval  late
+  U Sco         Schaefer 2019                2020.00       2.43 yr      24% of the interval  late
+  T Pyx         Schaefer 2005                2052.00     -40.72 yr     -48% of the interval  early
+  T Pyx         Selvelli 2008                2025.00     -13.72 yr     -24% of the interval  early
+  T Pyx         Schaefer 2010              501504.50   -499493.22 yr    -100% of the interval  early
+  RS Oph        van Loon 2009                2015.00       6.60 yr      74% of the interval  late
+  RS Oph        Schaefer 2010                2021.00       0.60 yr       4% of the interval  late
+  RS Oph        Schaefer 2019                2021.00       0.60 yr       4% of the interval  late
+  IM Nor        Schaefer 2010                2084.00  >  -57.02 yr     -70% of the interval  open
+  CI Aql        Schaefer 2010                2024.00  >    2.98 yr      13% of the interval  late
+  V2487 Oph     Schaefer 2010                2016.00  >   10.98 yr      63% of the interval  late
+  V394 CrA      Schaefer 2010                2017.00  >    9.98 yr      34% of the interval  late
+  V745 Sco      Schaefer 2010                2010.00       4.10 yr      20% of the interval  late
+  V3890 Sgr     Schaefer 2010                2015.00       4.65 yr      19% of the interval  late
+  M31N2008-12a  Henze 2015a                  2015.88      -0.22 yr     -20% of the interval  early
+  M31N2008-12a  Henze 2015b                  2015.74      -0.08 yr      -8% of the interval  early
+  M31N2008-12a  Darnley 2016                 2016.71       0.24 yr      22% of the interval  late
+  M31N2017-01e  Shafter 2022                 2024.75      -0.15 yr      -6% of the interval  early
+  M31N2017-01e  Shafter 2024                 2027.20  >   -0.22 yr      -8% of the interval  open
+{'late': 10, 'early': 3, 'open': 2} {'T CrB-next': 'late', 'U Sco-2010': 'late', 'U Sco-2022': 'late', 'T Pyx-2011': 'early', 'RS Oph-2021': 'late', 'IM Nor-next': 'open', 'CI Aql-next': 'late', 'V2487 Oph-next': 'late', 'V394 CrA-next': 'late', 'V745 Sco-2014': 'late', 'V3890 Sgr-2019': 'late', 'M31N2008-12a-2015': 'early', 'M31N2008-12a-2016': 'late', 'M31N2017-01e-2024': 'early', 'M31N2017-01e-next': 'open'}
+
+## what the next eruption of T CrB will decide: chance by luck under the mixture
+  Schneider 8 Feb 2027 +-8 d                    0.0042
+  Sello 2027.1545 +-0.09                        0.0171
+  Binder and Graun late Feb to late May 2027    0.0246
+  Knight and Lindley 1946, until end of 2027    0.0952
+  Schaefer 2023a within 2 sigma, until 2028.1   0.1042
+  Pei 2026 within 2 sigma, until 2029.03        0.1844
+  Pei 2026 deficit case, May 2029 or later      0.7716
+  Kamaya and Endo Jan to Aug 2027 (Z)           0.0631
+  Liu Dec 2029 to Feb 2031 (Z)                  0.0836
+any Schneider date +-8 d, in any year: 0.070

@@ -1,0 +1,19 @@
+first list                                     n 17 cases 9 | K 2.63 (0.78-13.57) | inside 1: hit 0.22 + still open 0.18, outside 0.60
+without the two whose date is still ahead      n 15 cases 8 | K 2.84 (1.22-13.57) | inside 1: hit 0.25 + still open 0.07, outside 0.68
+and without 3 widths that are no dated forecast n 12 cases 8 | K 2.84 (1.22-13.57) | inside 1: hit 0.25 + still open 0.03, outside 0.72
+finished cases only                            n  8 cases 7 | K 2.84 (0.78-13.57) | inside 1: hit 0.29 + still open 0.00, outside 0.71
+  clean list without one group of authors (1)  n  4 cases 4 | K 2.63 (0.33-2.84) | inside 1: hit 0.00 + still open 0.25, outside 0.75
+  clean list without one group of authors (2)  n 10 cases 6 | K 3.38 (0.78-13.57) | inside 1: hit 0.33 + still open 0.04, outside 0.63
+  clean list without one group of authors (3)  n 11 cases 7 | K 2.84 (1.14-13.57) | inside 1: hit 0.29 + still open 0.04, outside 0.68
+  clean list without one group of authors (4)  n 11 cases 8 | K 2.84 (1.47-13.57) | inside 1: hit 0.25 + still open 0.00, outside 0.75
+  finished, without one group of authors (1)   n  3 cases 3 | K 2.84 (1.47-2.84) | inside 1: hit 0.00 + still open 0.00, outside 1.00
+  clean list without case Tn                   n  8 cases 7 | K 2.84 (0.78-13.57) | inside 1: hit 0.29 + still open 0.00, outside 0.71
+  clean list without case U22                  n 10 cases 7 | K 2.84 (1.14-13.57) | inside 1: hit 0.29 + still open 0.04, outside 0.68
+  clean list without case P11                  n 11 cases 7 | K 2.63 (1.14-2.84) | inside 1: hit 0.29 + still open 0.04, outside 0.68
+  clean list without case U10                  n 11 cases 7 | K 2.84 (1.47-13.57) | inside 1: hit 0.14 + still open 0.04, outside 0.82
+  clean list without case R21                  n 11 cases 7 | K 2.84 (1.47-13.57) | inside 1: hit 0.14 + still open 0.04, outside 0.82
+  clean list without case M15                  n 11 cases 7 | K 2.84 (1.14-13.57) | inside 1: hit 0.29 + still open 0.04, outside 0.68
+  clean list without case M16                  n 11 cases 7 | K 2.63 (1.14-13.57) | inside 1: hit 0.29 + still open 0.04, outside 0.68
+  clean list without case E24                  n 11 cases 7 | K 2.84 (1.14-13.57) | inside 1: hit 0.29 + still open 0.04, outside 0.68
+U Sco with an eruption in 2016.78 taken as real n 12 cases 9 | K 2.84 (1.47-13.57) | inside 1: hit 0.22 + still open 0.03, outside 0.75
+finished: 7 cases, 2 inside one error: chance 0.037; 3 or more of 7 beyond two errors: 0.0029

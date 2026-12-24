@@ -1,0 +1,18 @@
+ig all novae A silent till now 0.45 | 0.041 0.078 0.146 0.205 0.257 0.304
+ig all novae B silent till now 0.35 | 0.098 0.180 0.311 0.410 0.487 0.549
+ig all novae C silent till now 0.50 | 0.115 0.221 0.404 0.545 0.648 0.722
+ig all novae mix                      0.073 0.139 0.252 0.343 0.414 0.471 | 8 Feb+-8d 0.0063, 2027.1545+-.09 0.0257, late Feb-May 0.0365, any of the three 0.0488
+ig Galactic  A silent till now 0.46 | 0.025 0.048 0.092 0.131 0.168 0.201
+ig Galactic  B silent till now 0.38 | 0.069 0.128 0.225 0.302 0.364 0.416
+ig Galactic  C silent till now 0.49 | 0.102 0.195 0.359 0.488 0.584 0.656
+ig Galactic  mix                      0.056 0.106 0.194 0.265 0.324 0.372 | 8 Feb+-8d 0.0048, 2027.1545+-.09 0.0194, late Feb-May 0.0277, any of the three 0.0369
+wb all novae A silent till now 0.44 | 0.040 0.076 0.141 0.197 0.246 0.290
+wb all novae B silent till now 0.29 | 0.110 0.198 0.332 0.431 0.507 0.568
+wb all novae C silent till now 0.51 | 0.122 0.234 0.423 0.562 0.663 0.736
+wb all novae mix                      0.077 0.145 0.259 0.348 0.417 0.473 | 8 Feb+-8d 0.0067, 2027.1545+-.09 0.0271, late Feb-May 0.0384, any of the three 0.0514
+wb Galactic  A silent till now 0.44 | 0.029 0.056 0.105 0.148 0.186 0.222
+wb Galactic  B silent till now 0.31 | 0.092 0.165 0.280 0.365 0.432 0.487
+wb Galactic  C silent till now 0.50 | 0.117 0.223 0.403 0.535 0.631 0.701
+wb Galactic  mix                      0.067 0.126 0.225 0.302 0.363 0.412 | 8 Feb+-8d 0.0058, 2027.1545+-.09 0.0234, late Feb-May 0.0332, any of the three 0.0444
+ratio of successive intervals all novae n 38 smoothing 0.094 silent 0.47 | 0.029 0.056 0.109 0.160 0.208 0.254
+ratio of successive intervals Galactic n 16 smoothing 0.143 silent 0.48 | 0.017 0.033 0.064 0.095 0.125 0.154

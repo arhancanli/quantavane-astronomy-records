@@ -1,0 +1,55 @@
+window,law,learnt_from,chance_mixture,chance_1866_1946_only
+24 January to 30 March 2027,ln interval normal,all seven novae,0.01712,0.01107
+31 January to 16 February 2027,ln interval normal,all seven novae,0.00419,0.00271
+late February to late May 2027,ln interval normal,all seven novae,0.02457,0.01591
+any of these three,ln interval normal,all seven novae,0.03272,0.02118
+January to August 2027,ln interval normal,all seven novae,0.06503,0.04215
+until the end of 2027,ln interval normal,all seven novae,0.09521,0.06188
+24 January to 30 March 2027,ln interval normal,four novae of our Galaxy,0.00807,0.00478
+31 January to 16 February 2027,ln interval normal,four novae of our Galaxy,0.00198,0.00117
+late February to late May 2027,ln interval normal,four novae of our Galaxy,0.01162,0.00689
+any of these three,ln interval normal,four novae of our Galaxy,0.01545,0.00916
+January to August 2027,ln interval normal,four novae of our Galaxy,0.03077,0.01826
+until the end of 2027,ln interval normal,four novae of our Galaxy,0.04523,0.02691
+24 January to 30 March 2027,ln interval normal,"all seven, U Sco with 2016.78",0.01657,0.01048
+31 January to 16 February 2027,ln interval normal,"all seven, U Sco with 2016.78",0.00406,0.00257
+late February to late May 2027,ln interval normal,"all seven, U Sco with 2016.78",0.02380,0.01506
+any of these three,ln interval normal,"all seven, U Sco with 2016.78",0.03168,0.02005
+January to August 2027,ln interval normal,"all seven, U Sco with 2016.78",0.06297,0.03990
+until the end of 2027,ln interval normal,"all seven, U Sco with 2016.78",0.09220,0.05860
+24 January to 30 March 2027,Brownian passage,all seven novae,0.02569,0.01428
+31 January to 16 February 2027,Brownian passage,all seven novae,0.00632,0.00351
+late February to late May 2027,Brownian passage,all seven novae,0.03654,0.02038
+any of these three,Brownian passage,all seven novae,0.04881,0.02720
+January to August 2027,Brownian passage,all seven novae,0.09629,0.05382
+until the end of 2027,Brownian passage,all seven novae,0.13891,0.07817
+24 January to 30 March 2027,Brownian passage,four novae of our Galaxy,0.01941,0.00875
+31 January to 16 February 2027,Brownian passage,four novae of our Galaxy,0.00477,0.00215
+late February to late May 2027,Brownian passage,four novae of our Galaxy,0.02767,0.01253
+any of these three,Brownian passage,four novae of our Galaxy,0.03693,0.01670
+January to August 2027,Brownian passage,four novae of our Galaxy,0.07296,0.03314
+until the end of 2027,Brownian passage,four novae of our Galaxy,0.10558,0.04837
+24 January to 30 March 2027,Brownian passage,"all seven, U Sco with 2016.78",0.02492,0.01347
+31 January to 16 February 2027,Brownian passage,"all seven, U Sco with 2016.78",0.00613,0.00331
+late February to late May 2027,Brownian passage,"all seven, U Sco with 2016.78",0.03545,0.01923
+any of these three,Brownian passage,"all seven, U Sco with 2016.78",0.04735,0.02566
+January to August 2027,Brownian passage,"all seven, U Sco with 2016.78",0.09343,0.05080
+until the end of 2027,Brownian passage,"all seven, U Sco with 2016.78",0.13482,0.07381
+24 January to 30 March 2027,Weibull,all seven novae,0.02708,0.01408
+31 January to 16 February 2027,Weibull,all seven novae,0.00667,0.00346
+late February to late May 2027,Weibull,all seven novae,0.03840,0.02001
+any of these three,Weibull,all seven novae,0.05135,0.02673
+January to August 2027,Weibull,all seven novae,0.10103,0.05276
+until the end of 2027,Weibull,all seven novae,0.14499,0.07624
+24 January to 30 March 2027,Weibull,four novae of our Galaxy,0.02342,0.01030
+31 January to 16 February 2027,Weibull,four novae of our Galaxy,0.00576,0.00253
+late February to late May 2027,Weibull,four novae of our Galaxy,0.03324,0.01466
+any of these three,Weibull,four novae of our Galaxy,0.04443,0.01958
+January to August 2027,Weibull,four novae of our Galaxy,0.08744,0.03869
+until the end of 2027,Weibull,four novae of our Galaxy,0.12559,0.05606
+24 January to 30 March 2027,Weibull,"all seven, U Sco with 2016.78",0.02600,0.01318
+31 January to 16 February 2027,Weibull,"all seven, U Sco with 2016.78",0.00640,0.00324
+late February to late May 2027,Weibull,"all seven, U Sco with 2016.78",0.03689,0.01874
+any of these three,Weibull,"all seven, U Sco with 2016.78",0.04932,0.02504
+January to August 2027,Weibull,"all seven, U Sco with 2016.78",0.09707,0.04944
+until the end of 2027,Weibull,"all seven, U Sco with 2016.78",0.13943,0.07151

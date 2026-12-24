@@ -1,0 +1,10 @@
+law,learnt_from,A,B,C
+ln interval normal,all seven novae,0.4668,0.4085,0.5023
+ln interval normal,four novae of our Galaxy,0.4852,0.4592,0.5013
+ln interval normal,"all seven, U Sco with 2016.78",0.4685,0.4109,0.5023
+Brownian passage,all seven novae,0.4497,0.3480,0.4952
+Brownian passage,four novae of our Galaxy,0.4601,0.3838,0.4919
+Brownian passage,"all seven, U Sco with 2016.78",0.4508,0.3516,0.4949
+Weibull,all seven novae,0.4428,0.2945,0.5076
+Weibull,four novae of our Galaxy,0.4446,0.3116,0.5046
+Weibull,"all seven, U Sco with 2016.78",0.4440,0.2997,0.5077

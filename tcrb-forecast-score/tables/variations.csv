@@ -1,0 +1,115 @@
+law,learnt_from,record,by_end_2027,by_end_2029,by_end_2031
+ln interval normal,all seven novae,A,0.0619,0.1743,0.2730
+ln interval normal,all seven novae,B,0.1132,0.3007,0.4457
+ln interval normal,all seven novae,C,0.1425,0.3874,0.5688
+ln interval normal,all seven novae,mix,0.0952,0.2604,0.3918
+ln interval normal,four novae of our Galaxy,A,0.0269,0.0780,0.1265
+ln interval normal,four novae of our Galaxy,B,0.0471,0.1321,0.2078
+ln interval normal,four novae of our Galaxy,C,0.0790,0.2199,0.3361
+ln interval normal,four novae of our Galaxy,mix,0.0452,0.1277,0.2002
+ln interval normal,"all seven, U Sco with 2016.78",A,0.0586,0.1653,0.2593
+ln interval normal,"all seven, U Sco with 2016.78",B,0.1097,0.2918,0.4332
+ln interval normal,"all seven, U Sco with 2016.78",C,0.1406,0.3823,0.5616
+ln interval normal,"all seven, U Sco with 2016.78",mix,0.0922,0.2523,0.3800
+ln interval normal,"all seven, 6 cycles from 1217 to 1787",C,0.0301,0.0934,0.1614
+ln interval normal,"all seven, 6 cycles from 1217 to 1787",mix,0.0605,0.1699,0.2666
+ln interval normal,"all seven, 8 cycles from 1217 to 1787",C,0.1200,0.3132,0.4607
+ln interval normal,"all seven, 8 cycles from 1217 to 1787",mix,0.0829,0.2255,0.3427
+ln interval normal,without T Pyx,A,0.0714,0.1999,0.3107
+ln interval normal,without T Pyx,C,0.1513,0.4083,0.5940
+ln interval normal,without T Pyx,mix,0.1051,0.2852,0.4258
+ln interval normal,without RS Oph,A,0.0722,0.2014,0.3122
+ln interval normal,without RS Oph,C,0.1553,0.4176,0.6047
+ln interval normal,without RS Oph,mix,0.1073,0.2901,0.4313
+ln interval normal,without U Sco,A,0.0692,0.1925,0.2975
+ln interval normal,without U Sco,C,0.1609,0.4299,0.6173
+ln interval normal,without U Sco,mix,0.1079,0.2896,0.4274
+ln interval normal,without V3890 Sgr,A,0.0568,0.1610,0.2538
+ln interval normal,without V3890 Sgr,C,0.1328,0.3639,0.5400
+ln interval normal,without V3890 Sgr,mix,0.0878,0.2422,0.3678
+ln interval normal,without M31N2008-12a,A,0.0564,0.1587,0.2484
+ln interval normal,without M31N2008-12a,C,0.1462,0.3936,0.5716
+ln interval normal,without M31N2008-12a,mix,0.0928,0.2516,0.3758
+ln interval normal,without M31N2017-01e,A,0.0469,0.1343,0.2145
+ln interval normal,without M31N2017-01e,C,0.1104,0.3074,0.4668
+ln interval normal,without M31N2017-01e,mix,0.0720,0.2019,0.3128
+ln interval normal,without LMC1968-12a,A,0.0639,0.1789,0.2784
+ln interval normal,without LMC1968-12a,C,0.1522,0.4092,0.5926
+ln interval normal,without LMC1968-12a,mix,0.1006,0.2720,0.4048
+Brownian passage,all seven novae,A,0.0782,0.2054,0.3036
+Brownian passage,all seven novae,B,0.1797,0.4101,0.5486
+Brownian passage,all seven novae,C,0.2206,0.5447,0.7223
+Brownian passage,all seven novae,mix,0.1389,0.3427,0.4715
+Brownian passage,four novae of our Galaxy,A,0.0484,0.1315,0.2011
+Brownian passage,four novae of our Galaxy,B,0.1278,0.3018,0.4162
+Brownian passage,four novae of our Galaxy,C,0.1953,0.4875,0.6555
+Brownian passage,four novae of our Galaxy,mix,0.1056,0.2654,0.3715
+Brownian passage,"all seven, U Sco with 2016.78",A,0.0738,0.1947,0.2888
+Brownian passage,"all seven, U Sco with 2016.78",B,0.1740,0.3985,0.5347
+Brownian passage,"all seven, U Sco with 2016.78",C,0.2182,0.5394,0.7162
+Brownian passage,"all seven, U Sco with 2016.78",mix,0.1348,0.3333,0.4593
+Brownian passage,"all seven, 6 cycles from 1217 to 1787",C,0.0306,0.0941,0.1613
+Brownian passage,"all seven, 6 cycles from 1217 to 1787",mix,0.0790,0.2015,0.2956
+Brownian passage,"all seven, 8 cycles from 1217 to 1787",C,0.1139,0.2965,0.4359
+Brownian passage,"all seven, 8 cycles from 1217 to 1787",mix,0.1075,0.2670,0.3803
+Brownian passage,without T Pyx,A,0.0897,0.2341,0.3434
+Brownian passage,without T Pyx,C,0.2244,0.5535,0.7326
+Brownian passage,without T Pyx,mix,0.1484,0.3652,0.5014
+Brownian passage,without RS Oph,A,0.0898,0.2334,0.3411
+Brownian passage,without RS Oph,C,0.2284,0.5612,0.7398
+Brownian passage,without RS Oph,mix,0.1504,0.3683,0.5034
+Brownian passage,without U Sco,A,0.0824,0.2143,0.3138
+Brownian passage,without U Sco,C,0.2292,0.5619,0.7391
+Brownian passage,without U Sco,mix,0.1459,0.3564,0.4859
+Brownian passage,without V3890 Sgr,A,0.0716,0.1899,0.2830
+Brownian passage,without V3890 Sgr,C,0.2138,0.5306,0.7074
+Brownian passage,without V3890 Sgr,mix,0.1313,0.3262,0.4515
+Brownian passage,without M31N2008-12a,A,0.0745,0.1958,0.2895
+Brownian passage,without M31N2008-12a,C,0.2219,0.5465,0.7229
+Brownian passage,without M31N2008-12a,mix,0.1370,0.3371,0.4627
+Brownian passage,without M31N2017-01e,A,0.0625,0.1681,0.2541
+Brownian passage,without M31N2017-01e,C,0.2012,0.5032,0.6774
+Brownian passage,without M31N2017-01e,mix,0.1190,0.2991,0.4186
+Brownian passage,without LMC1968-12a,A,0.0795,0.2076,0.3052
+Brownian passage,without LMC1968-12a,C,0.2257,0.5547,0.7318
+Brownian passage,without LMC1968-12a,mix,0.1422,0.3487,0.4770
+Weibull,all seven novae,A,0.0762,0.1970,0.2905
+Weibull,all seven novae,B,0.1978,0.4313,0.5679
+Weibull,all seven novae,C,0.2343,0.5621,0.7356
+Weibull,all seven novae,mix,0.1450,0.3477,0.4728
+Weibull,four novae of our Galaxy,A,0.0561,0.1476,0.2216
+Weibull,four novae of our Galaxy,B,0.1655,0.3649,0.4865
+Weibull,four novae of our Galaxy,C,0.2235,0.5347,0.7008
+Weibull,four novae of our Galaxy,mix,0.1256,0.3019,0.4118
+Weibull,"all seven, U Sco with 2016.78",A,0.0715,0.1860,0.2757
+Weibull,"all seven, U Sco with 2016.78",B,0.1891,0.4154,0.5499
+Weibull,"all seven, U Sco with 2016.78",C,0.2289,0.5515,0.7246
+Weibull,"all seven, U Sco with 2016.78",mix,0.1394,0.3360,0.4586
+Weibull,"all seven, 6 cycles from 1217 to 1787",C,0.0216,0.0673,0.1175
+Weibull,"all seven, 6 cycles from 1217 to 1787",mix,0.0742,0.1838,0.2674
+Weibull,"all seven, 8 cycles from 1217 to 1787",C,0.1477,0.3727,0.5313
+Weibull,"all seven, 8 cycles from 1217 to 1787",mix,0.1122,0.2715,0.3832
+Weibull,without T Pyx,A,0.0858,0.2205,0.3233
+Weibull,without T Pyx,C,0.2366,0.5675,0.7430
+Weibull,without T Pyx,mix,0.1523,0.3651,0.4966
+Weibull,without RS Oph,A,0.0871,0.2222,0.3240
+Weibull,without RS Oph,C,0.2452,0.5821,0.7557
+Weibull,without RS Oph,mix,0.1569,0.3723,0.5024
+Weibull,without U Sco,A,0.0794,0.2026,0.2960
+Weibull,without U Sco,C,0.2473,0.5839,0.7547
+Weibull,without U Sco,mix,0.1526,0.3604,0.4843
+Weibull,without V3890 Sgr,A,0.0699,0.1824,0.2712
+Weibull,without V3890 Sgr,C,0.2249,0.5445,0.7181
+Weibull,without V3890 Sgr,mix,0.1367,0.3309,0.4532
+Weibull,without M31N2008-12a,A,0.0780,0.1994,0.2916
+Weibull,without M31N2008-12a,C,0.2463,0.5818,0.7525
+Weibull,without M31N2008-12a,mix,0.1512,0.3573,0.4805
+Weibull,without M31N2017-01e,A,0.0604,0.1604,0.2422
+Weibull,without M31N2017-01e,C,0.2075,0.5090,0.6803
+Weibull,without M31N2017-01e,mix,0.1223,0.3009,0.4177
+Weibull,without LMC1968-12a,A,0.0793,0.2028,0.2965
+Weibull,without LMC1968-12a,C,0.2458,0.5815,0.7526
+Weibull,without LMC1968-12a,mix,0.1519,0.3594,0.4837
+ln interval normal,one common spread,A,0.0324,0.0945,0.1543
+ln interval normal,one common spread,C,0.0440,0.1282,0.2089
+ln interval normal,one common spread,mix,0.0371,0.1081,0.1763

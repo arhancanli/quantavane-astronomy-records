@@ -1,0 +1,18 @@
+ln interval normal   all seven novae                silent until now A 0.467 B 0.409 C 0.502 | by end 2027 A 0.062 mix 0.095 C 0.142 | by end 2031 A 0.273 mix 0.392 C 0.569
+ln interval normal   four novae of our Galaxy       silent until now A 0.485 B 0.459 C 0.501 | by end 2027 A 0.027 mix 0.045 C 0.079 | by end 2031 A 0.126 mix 0.200 C 0.336
+ln interval normal   all seven, U Sco with 2016.78  silent until now A 0.468 B 0.411 C 0.502 | by end 2027 A 0.059 mix 0.092 C 0.141 | by end 2031 A 0.259 mix 0.380 C 0.562
+Brownian passage     all seven novae                silent until now A 0.450 B 0.348 C 0.495 | by end 2027 A 0.078 mix 0.139 C 0.221 | by end 2031 A 0.304 mix 0.471 C 0.722
+Brownian passage     four novae of our Galaxy       silent until now A 0.460 B 0.384 C 0.492 | by end 2027 A 0.048 mix 0.106 C 0.195 | by end 2031 A 0.201 mix 0.372 C 0.656
+Brownian passage     all seven, U Sco with 2016.78  silent until now A 0.451 B 0.352 C 0.495 | by end 2027 A 0.074 mix 0.135 C 0.218 | by end 2031 A 0.289 mix 0.459 C 0.716
+Weibull              all seven novae                silent until now A 0.443 B 0.295 C 0.508 | by end 2027 A 0.076 mix 0.145 C 0.234 | by end 2031 A 0.290 mix 0.473 C 0.736
+Weibull              four novae of our Galaxy       silent until now A 0.445 B 0.312 C 0.505 | by end 2027 A 0.056 mix 0.126 C 0.223 | by end 2031 A 0.222 mix 0.412 C 0.701
+Weibull              all seven, U Sco with 2016.78  silent until now A 0.444 B 0.300 C 0.508 | by end 2027 A 0.072 mix 0.139 C 0.229 | by end 2031 A 0.276 mix 0.459 C 0.725
+mixture, every variation: end 2027 0.037 to 0.157, end 2031 0.176 to 0.503
+every record, every variation: end 2027 0.022 to 0.247, end 2031 0.117 to 0.756
+24 January to 30 March 2027        luck, mixture 0.0081 to 0.0271; 1866 and 1946 only 0.0048 to 0.0143
+31 January to 16 February 2027     luck, mixture 0.0020 to 0.0067; 1866 and 1946 only 0.0012 to 0.0035
+late February to late May 2027     luck, mixture 0.0116 to 0.0384; 1866 and 1946 only 0.0069 to 0.0204
+any of these three                 luck, mixture 0.0155 to 0.0513; 1866 and 1946 only 0.0092 to 0.0272
+January to August 2027             luck, mixture 0.0308 to 0.1010; 1866 and 1946 only 0.0183 to 0.0538
+until the end of 2027              luck, mixture 0.0452 to 0.1450; 1866 and 1946 only 0.0269 to 0.0782
+RESULT chances 1440 rows 114 variations 54 windows

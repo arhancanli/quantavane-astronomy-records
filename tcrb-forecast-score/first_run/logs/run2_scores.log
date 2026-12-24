@@ -1,0 +1,49 @@
+## main
+sort E: forecasts 17 clusters 9
+  M31N2008-12a Henze 2015b                  2015.74 +- 0.06  2015.66 |z| 1.47
+  M31N2008-12a Darnley 2016                 2016.71 +- 0.08  2016.95 |z| 2.84
+  M31N2017-01e Shafter 2022                 2024.75 +- 0.06  2024.60 |z| 2.63
+  M31N2017-01e Shafter 2024                 2027.20 +- 0.09   silent |z| open0.00
+  RS Oph       Schaefer 2019                2021.00 +- 6.00  2021.60 |z| 0.10
+  T CrB        Schaefer 2019                2023.60 +- 1.00   silent |z| >3.38
+  T CrB        Luna 2020 (interval)         2026.00 +- 3.00   silent |z| >0.33
+  T CrB        Schaefer 2023a               2025.50 +- 1.30   silent |z| >1.14
+  T CrB        Schaefer and others 2023b    2024.40 +- 0.30   silent |z| >8.60
+  T CrB        Luna 2026                    2026.00 +-10.00   silent |z| >0.10
+  T CrB        Sello 2026                   2027.15 +- 0.09   silent |z| open0.00
+  T CrB        Pei 2026 (intervals)         2025.97 +- 1.53   silent |z| >0.66
+  T CrB        Aydi 2026                    2026.10 +-12.00   silent |z| >0.07
+  T Pyx        Schaefer 2005                2052.00 +- 3.00  2011.28 |z| 13.57
+  U Sco        Schaefer 2005                2009.30 +- 1.00  2010.08 |z| 0.78
+  U Sco        Schaefer 2010b               2020.00 +- 2.00  2022.43 |z| 1.22
+  U Sco        Schaefer 2019                2020.00 +- 0.70  2022.43 |z| 3.47
+K 2.63  95% 0.78 to 13.57 (68% 1.47 to 2.84) | inside 1 sigma 0.40, 2 sigma 0.58 | median |z| 1.47
+  T CrB        Knight and Lindley 1946      literal        0.1 forgiving   0.05 bits
+  T CrB        Schaefer 2019                literal      -11.1 forgiving  -4.31 bits
+  T CrB        Luna 2020 (interval)         literal       -1.1 forgiving  -0.97 bits
+  T CrB        Luna 2020 (high state)       literal       -inf forgiving  -4.32 bits
+  T CrB        Schaefer 2023a               literal       -2.7 forgiving  -2.34 bits
+  T CrB        Schaefer and others 2023b    literal      -57.6 forgiving  -4.32 bits
+  T CrB        Starrfield 2025              literal       -6.4 forgiving  -4.03 bits
+  T CrB        Luna 2026                    literal       -0.0 forgiving  -0.03 bits
+  T CrB        Sello 2026                   literal        0.0 forgiving   0.00 bits
+  T CrB        Pei 2026 (intervals)         literal       -0.4 forgiving  -0.42 bits
+  T CrB        Aydi 2026                    literal       -0.0 forgiving  -0.00 bits
+  T CrB        Binder and Graun 2026        literal        0.0 forgiving   0.01 bits
+  U Sco        Schaefer 2005                literal        1.2 forgiving   1.20 bits
+  U Sco        Schaefer 2010b               literal        0.2 forgiving   0.20 bits
+  U Sco        Schaefer 2019                literal       -6.3 forgiving  -4.00 bits
+  T Pyx        Schaefer 2005                literal     -131.4 forgiving  -4.32 bits
+  T Pyx        Schaefer 2010                literal       -inf forgiving  -4.32 bits
+  RS Oph       Schaefer 2019                literal       -0.0 forgiving  -0.01 bits
+  M31N2008-12a Henze 2015a                  literal       -inf forgiving  -4.32 bits
+  M31N2008-12a Henze 2015b                  literal       -0.6 forgiving  -0.53 bits
+  M31N2008-12a Darnley 2016                 literal       -2.1 forgiving  -1.90 bits
+  M31N2017-01e Shafter 2022                 literal       -2.0 forgiving  -1.83 bits
+  M31N2017-01e Shafter 2024                 literal        0.4 forgiving   0.42 bits
+forgiving bits: sum over 9 clusters -12.50 (95% -22.0 to -3.3), mean -1.39; forecasts better than baseline 6 of 23
+  per cluster {'T CrB-next': -1.72, 'U Sco-2010': 1.2, 'U Sco-2022': -1.9, 'T Pyx-2011': -4.32, 'RS Oph-2021': -0.01, 'M31N2008-12a-2015': -2.43, 'M31N2008-12a-2016': -1.9, 'M31N2017-01e-2024': -1.83, 'M31N2017-01e-next': 0.42}
+## V1 Galactic only
+K 2.63  95% 0.78 to 13.57 (68% 1.47 to 2.84) | inside 1 sigma 0.40, 2 sigma 0.58 | median |z| 1.47
+forgiving bits: sum over 9 clusters -11.99 (95% -21.6 to -3.0), mean -1.33; forecasts better than baseline 6 of 23
+  per cluster {'T CrB-next': -1.75, 'U Sco-2010': 1.2, 'U Sco-2022': -1.9, 'T Pyx-2011': -4.32, 'RS Oph-2021': 0.04, 'M31N2008-12a-2015': -2.43, 'M31N2008-12a-2016': -1.9, 'M31N2017-01e-2024': -1.38, 'M31N2017-01e-next': 0.45}

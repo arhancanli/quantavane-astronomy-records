@@ -1,0 +1,12 @@
+ig eps .05 sum -12.09 {'Tn': -1.7, 'U10': 1.03, 'U22': -1.9, 'P11': -4.32, 'R21': 0.1, 'M15': -2.51, 'M16': -1.06, 'E24': -2.03, 'E27': 0.3} | eps .01 -17.3, .10 -9.6, .20 -6.8
+   without quoted window, T Pyx far window, season word, 3 widths: -10.58
+   without one group of authors 1 sum -6.36 over 5
+   without one group of authors 2 sum -8.52 over 7
+   without one group of authors 3 sum -10.36 over 7
+   without case P11 -7.77   without case Tn -10.40   without case U22 -10.20
+wb eps .05 sum -11.35 {'Tn': -1.69, 'U10': 0.63, 'U22': -1.93, 'P11': -4.32, 'R21': 0.3, 'M15': -2.38, 'M16': -0.47, 'E24': -1.88, 'E27': 0.39} | eps .01 -16.4, .10 -8.9, .20 -6.3
+   without quoted window, T Pyx far window, season word, 3 widths: -9.70
+   without one group of authors 1 sum -5.38 over 5
+   without one group of authors 2 sum -8.50 over 7
+   without one group of authors 3 sum -9.86 over 7
+   without case P11 -7.03   without case Tn -9.66   without case U22 -9.42

@@ -1,0 +1,4 @@
+ig all n 40 KS p 0.12 middle 68: 0.68, middle 95: 0.90
+ig Galactic n 18 KS p 0.07 middle 68: 0.67, middle 95: 0.89
+wb all n 40 KS p 0.22 middle 68: 0.72, middle 95: 0.90
+wb Galactic n 18 KS p 0.14 middle 68: 0.67, middle 95: 0.89

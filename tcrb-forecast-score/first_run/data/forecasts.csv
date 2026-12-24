@@ -1,0 +1,39 @@
+id,star,cluster,who,issue,last,sort,centre,err,lo,hi,actual,tier,reason,src
+1,T CrB,T CrB-next,Knight and Lindley 1946,1946.3,1946.107,W,,,2026.0,2028.0,,P,interval 1866 to 1946,"letters quoted by Shears 2024, RNAAS 8 157, abstract"
+2,T CrB,T CrB-next,Schaefer 2010,2009.95,1946.107,C,2026.0,,,,,P,mean interval 80 yr,0912.4426 Table 21
+3,T CrB,T CrB-next,Schaefer 2019,2019.45,1946.107,E,2023.6,1.0,,,,P,high state like 1938,AAS 234; quoted in 2303.04933 and 2009.11902
+4,T CrB,T CrB-next,Luna 2020 (interval),2020.73,1946.107,E,2026.0,3.0,,,,P,interval of the last two,2009.11902 abstract
+5,T CrB,T CrB-next,Luna 2020 (high state),2020.73,1946.107,W,,,2023.73,2026.73,,P,accretion in the high state,2009.11902: within 3-6 years
+6,T CrB,T CrB-next,Schaefer 2023a,2023.18,1946.107,E,2025.5,1.3,,,,P,light curve like 1936 to 1946,2303.04933 title
+7,T CrB,T CrB-next,Schaefer and others 2023b,2023.5,1946.107,E,2024.4,0.3,,,,P,dip like 1945,ATel 16107
+8,T CrB,T CrB-next,Maslennikova 2023,2023.63,1946.107,C,2024.04,,,,,P,light curve like 1946,2308.10011 abstract: January 2024
+9,T CrB,T CrB-next,Toala 2024,2024.37,1946.107,C,2024.9,,,,,P,light curves shifted by 78.8 yr,2405.08980 section 2: 2024.9
+10,T CrB,T CrB-next,Schneider 2024,2024.83,1946.107,L,2025.236,0.022,,,,P,whole number of orbits,"RNAAS 8 272: 27 Mar 2025, 10 Nov 2025 or later; list with 25 Jun 2026, 8 Feb 2027 in 2607.05200 Table 2 (+-8 d)"
+11,T CrB,T CrB-next,Starrfield 2025,2025.12,1946.107,W,,,2025.0,2027.0,,P,several studies,2502.10925 abstract: in 2025 or 2026
+12,T CrB,T CrB-next,Luna 2026,2026.06,1946.107,E,2026.0,10.0,,,,P,"interval, scatter as U Sco",2601.16190 section 4.4: about 10 years
+13,T CrB,T CrB-next,Sello 2026,2026.51,1946.107,E,2027.1545,0.09,,,,P,weights fitted to two intervals,2607.05200 Table 4
+14,T CrB,T CrB-next,Pei 2026 (intervals),2026.53,1946.107,E,2025.967,1.53,,,,P,"three intervals, 1217 and 1787 taken as real",2607.15245 section 3.1
+15,T CrB,T CrB-next,Aydi 2026,2026.68,1946.107,E,2026.1,12.0,,,,P,"interval, scatter of other novae",2609.06201 section on recurrence
+16,T CrB,T CrB-next,Binder and Graun 2026,2026.82,1946.107,W,,,2027.15,2027.41,,P,empirical timing,"RNAAS 10 306 abstract: late Feb to late May 2027, most likely 5 March"
+17,T CrB,T CrB-next,Kamaya and Endo 2026,2026.89,1946.107,W,,,2027.0,2027.67,,Z,stretched 1946 template,zenodo 24432611
+18,T CrB,T CrB-next,Liu 2026,2026.5,1946.107,W,,,2029.92,2031.12,,Z,own theory,zenodo 21058686
+19,U Sco,U Sco-2010,Schaefer 2005,2004.95,1999.153,E,2009.3,1.0,,,2010.077,P,accreted mass from blue light,"ApJ 621 L53, quoted in 0912.4426 and 1004.2842"
+20,U Sco,U Sco-2022,Schaefer 2010b,2010.29,2010.077,E,2020.0,2.0,,,2022.43,P,"accreted mass, mean interval",1004.2842 abstract
+21,U Sco,U Sco-2022,Schaefer 2019,2019.45,2010.077,E,2020.0,0.7,,,2022.43,P,accreted mass,"AAS 234 title, quoted in 2607.05200"
+22,T Pyx,T Pyx-2011,Schaefer 2005,2004.95,1967.04,E,2052.0,3.0,,,2011.283,P,accreted mass from blue light,"ApJ 621 L53, quoted in 0912.4426 and 1109.0065"
+23,T Pyx,T Pyx-2011,Selvelli 2008,2008.9,1967.04,C,2025.0,,,,2011.283,P,accreted mass from ultraviolet,quoted in 0912.4426 section 9
+24,T Pyx,T Pyx-2011,Schaefer 2010,2009.95,1967.04,W,,,3009.0,1000000.0,2011.283,P,"fading, end of recurrence",0912.4426 Table 21: 10^3 to 10^6 years from now
+25,RS Oph,RS Oph-2021,van Loon 2009,2009.0,2006.118,C,2015.0,,,,2021.601,P,"pattern of intervals 9, 22, 22",quoted in 0912.4426 section 9
+26,RS Oph,RS Oph-2021,Schaefer 2010,2009.95,2006.118,C,2021.0,,,,2021.601,P,mean interval 14.7 yr,0912.4426 Table 21
+27,RS Oph,RS Oph-2021,Schaefer 2019,2019.45,2006.118,E,2021.0,6.0,,,2021.601,P,mean interval,"AAS 234 title, quoted in 2607.05200"
+28,IM Nor,IM Nor-next,Schaefer 2010,2009.95,2002.045,C,2084.0,,,,,P,"mean interval, missed eruptions allowed for",0912.4426 Table 21
+29,CI Aql,CI Aql-next,Schaefer 2010,2009.95,2000.35,C,2024.0,,,,,P,"mean interval, missed eruptions allowed for",0912.4426 Table 21
+30,V2487 Oph,V2487 Oph-next,Schaefer 2010,2009.95,1998.46,C,2016.0,,,,,P,"mean interval, missed eruptions allowed for",0912.4426 Table 21
+31,V394 CrA,V394 CrA-next,Schaefer 2010,2009.95,1987.57,C,2017.0,,,,,P,"mean interval, missed eruptions allowed for",0912.4426 Table 21
+32,V745 Sco,V745 Sco-2014,Schaefer 2010,2009.95,1989.578,C,2010.0,,,,2014.101,P,mean interval 21 yr,0912.4426 Table 21
+33,V3890 Sgr,V3890 Sgr-2019,Schaefer 2010,2009.95,1990.32,C,2015.0,,,,2019.655,P,mean interval 25 yr,0912.4426 Table 21
+34,M31N2008-12a,M31N2008-12a-2015,Henze 2015a,2015.31,2014.753,W,,,2015.75,2016.0,2015.656,P,one-year interval,1504.06237 abstract: Oct-Dec 2015
+35,M31N2008-12a,M31N2008-12a-2015,Henze 2015b,2015.645,2014.753,E,2015.737,0.055,,,2015.656,P,"175 +- 11 d, two eruptions a year","1508.06205 section 3: late Sep, 1 sigma early Sep to mid Oct"
+36,M31N2008-12a,M31N2008-12a-2016,Darnley 2016,2016.57,2015.656,E,2016.71,0.083,,,2016.946,P,fit with 174 +- 10 d,"1607.08082: mid Sep 2016, 1 sigma about 1 month"
+37,M31N2017-01e,M31N2017-01e-2024,Shafter 2022,2022.87,2022.174,E,2024.749,0.0575,,,2024.598,P,mean interval 929.5 d,2211.06834: 01 October 2024 +- 3 weeks
+38,M31N2017-01e,M31N2017-01e-next,Shafter 2024,2024.77,2024.598,E,2027.2,0.085,,,,P,mean interval 924.0 d,"2410.07105: 2027 March, give or take about a month"

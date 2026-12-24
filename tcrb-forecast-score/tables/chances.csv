@@ -1,0 +1,1441 @@
+law,learnt_from,record,date,chance
+ln interval normal,all seven novae,A,2027.0,0.00124
+ln interval normal,all seven novae,A,2027.0645,0.00522
+ln interval normal,all seven novae,A,2027.082,0.00630
+ln interval normal,all seven novae,A,2027.126,0.00901
+ln interval normal,all seven novae,A,2027.15,0.01049
+ln interval normal,all seven novae,A,2027.2445,0.01629
+ln interval normal,all seven novae,A,2027.25,0.01662
+ln interval normal,all seven novae,A,2027.41,0.02640
+ln interval normal,all seven novae,A,2027.5,0.03187
+ln interval normal,all seven novae,A,2027.67,0.04215
+ln interval normal,all seven novae,A,2027.75,0.04696
+ln interval normal,all seven novae,A,2028.0,0.06188
+ln interval normal,all seven novae,A,2028.25,0.07663
+ln interval normal,all seven novae,A,2028.5,0.09119
+ln interval normal,all seven novae,A,2028.75,0.10556
+ln interval normal,all seven novae,A,2029.0,0.11973
+ln interval normal,all seven novae,A,2029.25,0.13369
+ln interval normal,all seven novae,A,2029.5,0.14744
+ln interval normal,all seven novae,A,2029.75,0.16098
+ln interval normal,all seven novae,A,2030.0,0.17430
+ln interval normal,all seven novae,A,2030.25,0.18741
+ln interval normal,all seven novae,A,2030.5,0.20029
+ln interval normal,all seven novae,A,2030.75,0.21295
+ln interval normal,all seven novae,A,2031.0,0.22540
+ln interval normal,all seven novae,A,2031.25,0.23762
+ln interval normal,all seven novae,A,2031.5,0.24962
+ln interval normal,all seven novae,A,2031.75,0.26140
+ln interval normal,all seven novae,A,2032.0,0.27296
+ln interval normal,all seven novae,A,2032.25,0.28431
+ln interval normal,all seven novae,A,2032.5,0.29545
+ln interval normal,all seven novae,A,2032.75,0.30637
+ln interval normal,all seven novae,A,2033.0,0.31708
+ln interval normal,all seven novae,A,2033.25,0.32759
+ln interval normal,all seven novae,A,2033.5,0.33789
+ln interval normal,all seven novae,A,2033.75,0.34800
+ln interval normal,all seven novae,A,2034.0,0.35790
+ln interval normal,all seven novae,A,2034.25,0.36761
+ln interval normal,all seven novae,A,2034.5,0.37713
+ln interval normal,all seven novae,A,2034.75,0.38646
+ln interval normal,all seven novae,A,2035.0,0.39560
+ln interval normal,all seven novae,B,2027.0,0.00233
+ln interval normal,all seven novae,B,2027.0645,0.00981
+ln interval normal,all seven novae,B,2027.082,0.01183
+ln interval normal,all seven novae,B,2027.126,0.01690
+ln interval normal,all seven novae,B,2027.15,0.01966
+ln interval normal,all seven novae,B,2027.2445,0.03045
+ln interval normal,all seven novae,B,2027.25,0.03108
+ln interval normal,all seven novae,B,2027.41,0.04913
+ln interval normal,all seven novae,B,2027.5,0.05916
+ln interval normal,all seven novae,B,2027.67,0.07787
+ln interval normal,all seven novae,B,2027.75,0.08656
+ln interval normal,all seven novae,B,2028.0,0.11324
+ln interval normal,all seven novae,B,2028.25,0.13920
+ln interval normal,all seven novae,B,2028.5,0.16443
+ln interval normal,all seven novae,B,2028.75,0.18894
+ln interval normal,all seven novae,B,2029.0,0.21272
+ln interval normal,all seven novae,B,2029.25,0.23578
+ln interval normal,all seven novae,B,2029.5,0.25813
+ln interval normal,all seven novae,B,2029.75,0.27978
+ln interval normal,all seven novae,B,2030.0,0.30074
+ln interval normal,all seven novae,B,2030.25,0.32104
+ln interval normal,all seven novae,B,2030.5,0.34067
+ln interval normal,all seven novae,B,2030.75,0.35967
+ln interval normal,all seven novae,B,2031.0,0.37804
+ln interval normal,all seven novae,B,2031.25,0.39581
+ln interval normal,all seven novae,B,2031.5,0.41299
+ln interval normal,all seven novae,B,2031.75,0.42960
+ln interval normal,all seven novae,B,2032.0,0.44566
+ln interval normal,all seven novae,B,2032.25,0.46118
+ln interval normal,all seven novae,B,2032.5,0.47618
+ln interval normal,all seven novae,B,2032.75,0.49069
+ln interval normal,all seven novae,B,2033.0,0.50471
+ln interval normal,all seven novae,B,2033.25,0.51826
+ln interval normal,all seven novae,B,2033.5,0.53136
+ln interval normal,all seven novae,B,2033.75,0.54403
+ln interval normal,all seven novae,B,2034.0,0.55627
+ln interval normal,all seven novae,B,2034.25,0.56812
+ln interval normal,all seven novae,B,2034.5,0.57957
+ln interval normal,all seven novae,B,2034.75,0.59064
+ln interval normal,all seven novae,B,2035.0,0.60135
+ln interval normal,all seven novae,C,2027.0,0.00284
+ln interval normal,all seven novae,C,2027.0645,0.01199
+ln interval normal,all seven novae,C,2027.082,0.01447
+ln interval normal,all seven novae,C,2027.126,0.02071
+ln interval normal,all seven novae,C,2027.15,0.02411
+ln interval normal,all seven novae,C,2027.2445,0.03748
+ln interval normal,all seven novae,C,2027.25,0.03825
+ln interval normal,all seven novae,C,2027.41,0.06080
+ln interval normal,all seven novae,C,2027.5,0.07342
+ln interval normal,all seven novae,C,2027.67,0.09712
+ln interval normal,all seven novae,C,2027.75,0.10820
+ln interval normal,all seven novae,C,2028.0,0.14248
+ln interval normal,all seven novae,C,2028.25,0.17613
+ln interval normal,all seven novae,C,2028.5,0.20905
+ln interval normal,all seven novae,C,2028.75,0.24115
+ln interval normal,all seven novae,C,2029.0,0.27237
+ln interval normal,all seven novae,C,2029.25,0.30264
+ln interval normal,all seven novae,C,2029.5,0.33192
+ln interval normal,all seven novae,C,2029.75,0.36019
+ln interval normal,all seven novae,C,2030.0,0.38743
+ln interval normal,all seven novae,C,2030.25,0.41362
+ln interval normal,all seven novae,C,2030.5,0.43877
+ln interval normal,all seven novae,C,2030.75,0.46289
+ln interval normal,all seven novae,C,2031.0,0.48600
+ln interval normal,all seven novae,C,2031.25,0.50811
+ln interval normal,all seven novae,C,2031.5,0.52926
+ln interval normal,all seven novae,C,2031.75,0.54946
+ln interval normal,all seven novae,C,2032.0,0.56875
+ln interval normal,all seven novae,C,2032.25,0.58716
+ln interval normal,all seven novae,C,2032.5,0.60473
+ln interval normal,all seven novae,C,2032.75,0.62148
+ln interval normal,all seven novae,C,2033.0,0.63745
+ln interval normal,all seven novae,C,2033.25,0.65268
+ln interval normal,all seven novae,C,2033.5,0.66719
+ln interval normal,all seven novae,C,2033.75,0.68102
+ln interval normal,all seven novae,C,2034.0,0.69421
+ln interval normal,all seven novae,C,2034.25,0.70677
+ln interval normal,all seven novae,C,2034.5,0.71874
+ln interval normal,all seven novae,C,2034.75,0.73015
+ln interval normal,all seven novae,C,2035.0,0.74103
+ln interval normal,all seven novae,mix,2027.0,0.00191
+ln interval normal,all seven novae,mix,2027.0645,0.00808
+ln interval normal,all seven novae,mix,2027.082,0.00975
+ln interval normal,all seven novae,mix,2027.126,0.01394
+ln interval normal,all seven novae,mix,2027.15,0.01623
+ln interval normal,all seven novae,mix,2027.2445,0.02520
+ln interval normal,all seven novae,mix,2027.25,0.02572
+ln interval normal,all seven novae,mix,2027.41,0.04080
+ln interval normal,all seven novae,mix,2027.5,0.04923
+ln interval normal,all seven novae,mix,2027.67,0.06503
+ln interval normal,all seven novae,mix,2027.75,0.07241
+ln interval normal,all seven novae,mix,2028.0,0.09521
+ln interval normal,all seven novae,mix,2028.25,0.11759
+ln interval normal,all seven novae,mix,2028.5,0.13951
+ln interval normal,all seven novae,mix,2028.75,0.16095
+ln interval normal,all seven novae,mix,2029.0,0.18189
+ln interval normal,all seven novae,mix,2029.25,0.20231
+ln interval normal,all seven novae,mix,2029.5,0.22220
+ln interval normal,all seven novae,mix,2029.75,0.24155
+ln interval normal,all seven novae,mix,2030.0,0.26035
+ln interval normal,all seven novae,mix,2030.25,0.27861
+ln interval normal,all seven novae,mix,2030.5,0.29633
+ln interval normal,all seven novae,mix,2030.75,0.31352
+ln interval normal,all seven novae,mix,2031.0,0.33018
+ln interval normal,all seven novae,mix,2031.25,0.34632
+ln interval normal,all seven novae,mix,2031.5,0.36196
+ln interval normal,all seven novae,mix,2031.75,0.37711
+ln interval normal,all seven novae,mix,2032.0,0.39177
+ln interval normal,all seven novae,mix,2032.25,0.40597
+ln interval normal,all seven novae,mix,2032.5,0.41971
+ln interval normal,all seven novae,mix,2032.75,0.43301
+ln interval normal,all seven novae,mix,2033.0,0.44589
+ln interval normal,all seven novae,mix,2033.25,0.45836
+ln interval normal,all seven novae,mix,2033.5,0.47043
+ln interval normal,all seven novae,mix,2033.75,0.48211
+ln interval normal,all seven novae,mix,2034.0,0.49343
+ln interval normal,all seven novae,mix,2034.25,0.50439
+ln interval normal,all seven novae,mix,2034.5,0.51500
+ln interval normal,all seven novae,mix,2034.75,0.52528
+ln interval normal,all seven novae,mix,2035.0,0.53525
+ln interval normal,four novae of our Galaxy,A,2027.0,0.00053
+ln interval normal,four novae of our Galaxy,A,2027.0645,0.00225
+ln interval normal,four novae of our Galaxy,A,2027.082,0.00271
+ln interval normal,four novae of our Galaxy,A,2027.126,0.00388
+ln interval normal,four novae of our Galaxy,A,2027.15,0.00452
+ln interval normal,four novae of our Galaxy,A,2027.2445,0.00703
+ln interval normal,four novae of our Galaxy,A,2027.25,0.00718
+ln interval normal,four novae of our Galaxy,A,2027.41,0.01141
+ln interval normal,four novae of our Galaxy,A,2027.5,0.01379
+ln interval normal,four novae of our Galaxy,A,2027.67,0.01826
+ln interval normal,four novae of our Galaxy,A,2027.75,0.02037
+ln interval normal,four novae of our Galaxy,A,2028.0,0.02691
+ln interval normal,four novae of our Galaxy,A,2028.25,0.03342
+ln interval normal,four novae of our Galaxy,A,2028.5,0.03990
+ln interval normal,four novae of our Galaxy,A,2028.75,0.04633
+ln interval normal,four novae of our Galaxy,A,2029.0,0.05274
+ln interval normal,four novae of our Galaxy,A,2029.25,0.05910
+ln interval normal,four novae of our Galaxy,A,2029.5,0.06542
+ln interval normal,four novae of our Galaxy,A,2029.75,0.07171
+ln interval normal,four novae of our Galaxy,A,2030.0,0.07795
+ln interval normal,four novae of our Galaxy,A,2030.25,0.08416
+ln interval normal,four novae of our Galaxy,A,2030.5,0.09033
+ln interval normal,four novae of our Galaxy,A,2030.75,0.09645
+ln interval normal,four novae of our Galaxy,A,2031.0,0.10254
+ln interval normal,four novae of our Galaxy,A,2031.25,0.10858
+ln interval normal,four novae of our Galaxy,A,2031.5,0.11459
+ln interval normal,four novae of our Galaxy,A,2031.75,0.12055
+ln interval normal,four novae of our Galaxy,A,2032.0,0.12647
+ln interval normal,four novae of our Galaxy,A,2032.25,0.13235
+ln interval normal,four novae of our Galaxy,A,2032.5,0.13819
+ln interval normal,four novae of our Galaxy,A,2032.75,0.14399
+ln interval normal,four novae of our Galaxy,A,2033.0,0.14975
+ln interval normal,four novae of our Galaxy,A,2033.25,0.15546
+ln interval normal,four novae of our Galaxy,A,2033.5,0.16113
+ln interval normal,four novae of our Galaxy,A,2033.75,0.16677
+ln interval normal,four novae of our Galaxy,A,2034.0,0.17236
+ln interval normal,four novae of our Galaxy,A,2034.25,0.17791
+ln interval normal,four novae of our Galaxy,A,2034.5,0.18342
+ln interval normal,four novae of our Galaxy,A,2034.75,0.18889
+ln interval normal,four novae of our Galaxy,A,2035.0,0.19432
+ln interval normal,four novae of our Galaxy,B,2027.0,0.00095
+ln interval normal,four novae of our Galaxy,B,2027.0645,0.00400
+ln interval normal,four novae of our Galaxy,B,2027.082,0.00482
+ln interval normal,four novae of our Galaxy,B,2027.126,0.00689
+ln interval normal,four novae of our Galaxy,B,2027.15,0.00802
+ln interval normal,four novae of our Galaxy,B,2027.2445,0.01245
+ln interval normal,four novae of our Galaxy,B,2027.25,0.01271
+ln interval normal,four novae of our Galaxy,B,2027.41,0.02016
+ln interval normal,four novae of our Galaxy,B,2027.5,0.02432
+ln interval normal,four novae of our Galaxy,B,2027.67,0.03214
+ln interval normal,four novae of our Galaxy,B,2027.75,0.03579
+ln interval normal,four novae of our Galaxy,B,2028.0,0.04710
+ln interval normal,four novae of our Galaxy,B,2028.25,0.05825
+ln interval normal,four novae of our Galaxy,B,2028.5,0.06925
+ln interval normal,four novae of our Galaxy,B,2028.75,0.08010
+ln interval normal,four novae of our Galaxy,B,2029.0,0.09080
+ln interval normal,four novae of our Galaxy,B,2029.25,0.10134
+ln interval normal,four novae of our Galaxy,B,2029.5,0.11173
+ln interval normal,four novae of our Galaxy,B,2029.75,0.12198
+ln interval normal,four novae of our Galaxy,B,2030.0,0.13208
+ln interval normal,four novae of our Galaxy,B,2030.25,0.14203
+ln interval normal,four novae of our Galaxy,B,2030.5,0.15184
+ln interval normal,four novae of our Galaxy,B,2030.75,0.16151
+ln interval normal,four novae of our Galaxy,B,2031.0,0.17105
+ln interval normal,four novae of our Galaxy,B,2031.25,0.18044
+ln interval normal,four novae of our Galaxy,B,2031.5,0.18970
+ln interval normal,four novae of our Galaxy,B,2031.75,0.19883
+ln interval normal,four novae of our Galaxy,B,2032.0,0.20783
+ln interval normal,four novae of our Galaxy,B,2032.25,0.21671
+ln interval normal,four novae of our Galaxy,B,2032.5,0.22545
+ln interval normal,four novae of our Galaxy,B,2032.75,0.23408
+ln interval normal,four novae of our Galaxy,B,2033.0,0.24258
+ln interval normal,four novae of our Galaxy,B,2033.25,0.25096
+ln interval normal,four novae of our Galaxy,B,2033.5,0.25923
+ln interval normal,four novae of our Galaxy,B,2033.75,0.26738
+ln interval normal,four novae of our Galaxy,B,2034.0,0.27542
+ln interval normal,four novae of our Galaxy,B,2034.25,0.28334
+ln interval normal,four novae of our Galaxy,B,2034.5,0.29116
+ln interval normal,four novae of our Galaxy,B,2034.75,0.29887
+ln interval normal,four novae of our Galaxy,B,2035.0,0.30647
+ln interval normal,four novae of our Galaxy,C,2027.0,0.00157
+ln interval normal,four novae of our Galaxy,C,2027.0645,0.00663
+ln interval normal,four novae of our Galaxy,C,2027.082,0.00800
+ln interval normal,four novae of our Galaxy,C,2027.126,0.01144
+ln interval normal,four novae of our Galaxy,C,2027.15,0.01332
+ln interval normal,four novae of our Galaxy,C,2027.2445,0.02071
+ln interval normal,four novae of our Galaxy,C,2027.25,0.02114
+ln interval normal,four novae of our Galaxy,C,2027.41,0.03361
+ln interval normal,four novae of our Galaxy,C,2027.5,0.04060
+ln interval normal,four novae of our Galaxy,C,2027.67,0.05374
+ln interval normal,four novae of our Galaxy,C,2027.75,0.05990
+ln interval normal,four novae of our Galaxy,C,2028.0,0.07898
+ln interval normal,four novae of our Galaxy,C,2028.25,0.09780
+ln interval normal,four novae of our Galaxy,C,2028.5,0.11632
+ln interval normal,four novae of our Galaxy,C,2028.75,0.13452
+ln interval normal,four novae of our Galaxy,C,2029.0,0.15237
+ln interval normal,four novae of our Galaxy,C,2029.25,0.16984
+ln interval normal,four novae of our Galaxy,C,2029.5,0.18692
+ln interval normal,four novae of our Galaxy,C,2029.75,0.20361
+ln interval normal,four novae of our Galaxy,C,2030.0,0.21990
+ln interval normal,four novae of our Galaxy,C,2030.25,0.23579
+ln interval normal,four novae of our Galaxy,C,2030.5,0.25128
+ln interval normal,four novae of our Galaxy,C,2030.75,0.26637
+ln interval normal,four novae of our Galaxy,C,2031.0,0.28106
+ln interval normal,four novae of our Galaxy,C,2031.25,0.29538
+ln interval normal,four novae of our Galaxy,C,2031.5,0.30931
+ln interval normal,four novae of our Galaxy,C,2031.75,0.32288
+ln interval normal,four novae of our Galaxy,C,2032.0,0.33609
+ln interval normal,four novae of our Galaxy,C,2032.25,0.34895
+ln interval normal,four novae of our Galaxy,C,2032.5,0.36148
+ln interval normal,four novae of our Galaxy,C,2032.75,0.37367
+ln interval normal,four novae of our Galaxy,C,2033.0,0.38555
+ln interval normal,four novae of our Galaxy,C,2033.25,0.39711
+ln interval normal,four novae of our Galaxy,C,2033.5,0.40838
+ln interval normal,four novae of our Galaxy,C,2033.75,0.41936
+ln interval normal,four novae of our Galaxy,C,2034.0,0.43006
+ln interval normal,four novae of our Galaxy,C,2034.25,0.44049
+ln interval normal,four novae of our Galaxy,C,2034.5,0.45066
+ln interval normal,four novae of our Galaxy,C,2034.75,0.46058
+ln interval normal,four novae of our Galaxy,C,2035.0,0.47025
+ln interval normal,four novae of our Galaxy,mix,2027.0,0.00090
+ln interval normal,four novae of our Galaxy,mix,2027.0645,0.00380
+ln interval normal,four novae of our Galaxy,mix,2027.082,0.00459
+ln interval normal,four novae of our Galaxy,mix,2027.126,0.00656
+ln interval normal,four novae of our Galaxy,mix,2027.15,0.00764
+ln interval normal,four novae of our Galaxy,mix,2027.2445,0.01187
+ln interval normal,four novae of our Galaxy,mix,2027.25,0.01212
+ln interval normal,four novae of our Galaxy,mix,2027.41,0.01926
+ln interval normal,four novae of our Galaxy,mix,2027.5,0.02325
+ln interval normal,four novae of our Galaxy,mix,2027.67,0.03077
+ln interval normal,four novae of our Galaxy,mix,2027.75,0.03430
+ln interval normal,four novae of our Galaxy,mix,2028.0,0.04523
+ln interval normal,four novae of our Galaxy,mix,2028.25,0.05604
+ln interval normal,four novae of our Galaxy,mix,2028.5,0.06672
+ln interval normal,four novae of our Galaxy,mix,2028.75,0.07726
+ln interval normal,four novae of our Galaxy,mix,2029.0,0.08765
+ln interval normal,four novae of our Galaxy,mix,2029.25,0.09789
+ln interval normal,four novae of our Galaxy,mix,2029.5,0.10798
+ln interval normal,four novae of our Galaxy,mix,2029.75,0.11791
+ln interval normal,four novae of our Galaxy,mix,2030.0,0.12768
+ln interval normal,four novae of our Galaxy,mix,2030.25,0.13729
+ln interval normal,four novae of our Galaxy,mix,2030.5,0.14674
+ln interval normal,four novae of our Galaxy,mix,2030.75,0.15604
+ln interval normal,four novae of our Galaxy,mix,2031.0,0.16518
+ln interval normal,four novae of our Galaxy,mix,2031.25,0.17416
+ln interval normal,four novae of our Galaxy,mix,2031.5,0.18300
+ln interval normal,four novae of our Galaxy,mix,2031.75,0.19169
+ln interval normal,four novae of our Galaxy,mix,2032.0,0.20024
+ln interval normal,four novae of our Galaxy,mix,2032.25,0.20864
+ln interval normal,four novae of our Galaxy,mix,2032.5,0.21691
+ln interval normal,four novae of our Galaxy,mix,2032.75,0.22504
+ln interval normal,four novae of our Galaxy,mix,2033.0,0.23304
+ln interval normal,four novae of our Galaxy,mix,2033.25,0.24091
+ln interval normal,four novae of our Galaxy,mix,2033.5,0.24865
+ln interval normal,four novae of our Galaxy,mix,2033.75,0.25627
+ln interval normal,four novae of our Galaxy,mix,2034.0,0.26377
+ln interval normal,four novae of our Galaxy,mix,2034.25,0.27115
+ln interval normal,four novae of our Galaxy,mix,2034.5,0.27842
+ln interval normal,four novae of our Galaxy,mix,2034.75,0.28558
+ln interval normal,four novae of our Galaxy,mix,2035.0,0.29262
+ln interval normal,"all seven, U Sco with 2016.78",A,2027.0,0.00117
+ln interval normal,"all seven, U Sco with 2016.78",A,2027.0645,0.00494
+ln interval normal,"all seven, U Sco with 2016.78",A,2027.082,0.00596
+ln interval normal,"all seven, U Sco with 2016.78",A,2027.126,0.00853
+ln interval normal,"all seven, U Sco with 2016.78",A,2027.15,0.00993
+ln interval normal,"all seven, U Sco with 2016.78",A,2027.2445,0.01542
+ln interval normal,"all seven, U Sco with 2016.78",A,2027.25,0.01574
+ln interval normal,"all seven, U Sco with 2016.78",A,2027.41,0.02499
+ln interval normal,"all seven, U Sco with 2016.78",A,2027.5,0.03017
+ln interval normal,"all seven, U Sco with 2016.78",A,2027.67,0.03990
+ln interval normal,"all seven, U Sco with 2016.78",A,2027.75,0.04446
+ln interval normal,"all seven, U Sco with 2016.78",A,2028.0,0.05860
+ln interval normal,"all seven, U Sco with 2016.78",A,2028.25,0.07257
+ln interval normal,"all seven, U Sco with 2016.78",A,2028.5,0.08638
+ln interval normal,"all seven, U Sco with 2016.78",A,2028.75,0.10000
+ln interval normal,"all seven, U Sco with 2016.78",A,2029.0,0.11344
+ln interval normal,"all seven, U Sco with 2016.78",A,2029.25,0.12670
+ln interval normal,"all seven, U Sco with 2016.78",A,2029.5,0.13976
+ln interval normal,"all seven, U Sco with 2016.78",A,2029.75,0.15262
+ln interval normal,"all seven, U Sco with 2016.78",A,2030.0,0.16529
+ln interval normal,"all seven, U Sco with 2016.78",A,2030.25,0.17775
+ln interval normal,"all seven, U Sco with 2016.78",A,2030.5,0.19001
+ln interval normal,"all seven, U Sco with 2016.78",A,2030.75,0.20207
+ln interval normal,"all seven, U Sco with 2016.78",A,2031.0,0.21393
+ln interval normal,"all seven, U Sco with 2016.78",A,2031.25,0.22558
+ln interval normal,"all seven, U Sco with 2016.78",A,2031.5,0.23703
+ln interval normal,"all seven, U Sco with 2016.78",A,2031.75,0.24828
+ln interval normal,"all seven, U Sco with 2016.78",A,2032.0,0.25933
+ln interval normal,"all seven, U Sco with 2016.78",A,2032.25,0.27018
+ln interval normal,"all seven, U Sco with 2016.78",A,2032.5,0.28084
+ln interval normal,"all seven, U Sco with 2016.78",A,2032.75,0.29129
+ln interval normal,"all seven, U Sco with 2016.78",A,2033.0,0.30156
+ln interval normal,"all seven, U Sco with 2016.78",A,2033.25,0.31164
+ln interval normal,"all seven, U Sco with 2016.78",A,2033.5,0.32153
+ln interval normal,"all seven, U Sco with 2016.78",A,2033.75,0.33123
+ln interval normal,"all seven, U Sco with 2016.78",A,2034.0,0.34075
+ln interval normal,"all seven, U Sco with 2016.78",A,2034.25,0.35009
+ln interval normal,"all seven, U Sco with 2016.78",A,2034.5,0.35926
+ln interval normal,"all seven, U Sco with 2016.78",A,2034.75,0.36825
+ln interval normal,"all seven, U Sco with 2016.78",A,2035.0,0.37707
+ln interval normal,"all seven, U Sco with 2016.78",B,2027.0,0.00225
+ln interval normal,"all seven, U Sco with 2016.78",B,2027.0645,0.00950
+ln interval normal,"all seven, U Sco with 2016.78",B,2027.082,0.01145
+ln interval normal,"all seven, U Sco with 2016.78",B,2027.126,0.01636
+ln interval normal,"all seven, U Sco with 2016.78",B,2027.15,0.01903
+ln interval normal,"all seven, U Sco with 2016.78",B,2027.2445,0.02949
+ln interval normal,"all seven, U Sco with 2016.78",B,2027.25,0.03010
+ln interval normal,"all seven, U Sco with 2016.78",B,2027.41,0.04758
+ln interval normal,"all seven, U Sco with 2016.78",B,2027.5,0.05730
+ln interval normal,"all seven, U Sco with 2016.78",B,2027.67,0.07542
+ln interval normal,"all seven, U Sco with 2016.78",B,2027.75,0.08384
+ln interval normal,"all seven, U Sco with 2016.78",B,2028.0,0.10970
+ln interval normal,"all seven, U Sco with 2016.78",B,2028.25,0.13487
+ln interval normal,"all seven, U Sco with 2016.78",B,2028.5,0.15934
+ln interval normal,"all seven, U Sco with 2016.78",B,2028.75,0.18312
+ln interval normal,"all seven, U Sco with 2016.78",B,2029.0,0.20620
+ln interval normal,"all seven, U Sco with 2016.78",B,2029.25,0.22860
+ln interval normal,"all seven, U Sco with 2016.78",B,2029.5,0.25032
+ln interval normal,"all seven, U Sco with 2016.78",B,2029.75,0.27137
+ln interval normal,"all seven, U Sco with 2016.78",B,2030.0,0.29176
+ln interval normal,"all seven, U Sco with 2016.78",B,2030.25,0.31152
+ln interval normal,"all seven, U Sco with 2016.78",B,2030.5,0.33065
+ln interval normal,"all seven, U Sco with 2016.78",B,2030.75,0.34916
+ln interval normal,"all seven, U Sco with 2016.78",B,2031.0,0.36708
+ln interval normal,"all seven, U Sco with 2016.78",B,2031.25,0.38443
+ln interval normal,"all seven, U Sco with 2016.78",B,2031.5,0.40121
+ln interval normal,"all seven, U Sco with 2016.78",B,2031.75,0.41745
+ln interval normal,"all seven, U Sco with 2016.78",B,2032.0,0.43315
+ln interval normal,"all seven, U Sco with 2016.78",B,2032.25,0.44835
+ln interval normal,"all seven, U Sco with 2016.78",B,2032.5,0.46306
+ln interval normal,"all seven, U Sco with 2016.78",B,2032.75,0.47728
+ln interval normal,"all seven, U Sco with 2016.78",B,2033.0,0.49104
+ln interval normal,"all seven, U Sco with 2016.78",B,2033.25,0.50436
+ln interval normal,"all seven, U Sco with 2016.78",B,2033.5,0.51725
+ln interval normal,"all seven, U Sco with 2016.78",B,2033.75,0.52971
+ln interval normal,"all seven, U Sco with 2016.78",B,2034.0,0.54178
+ln interval normal,"all seven, U Sco with 2016.78",B,2034.25,0.55346
+ln interval normal,"all seven, U Sco with 2016.78",B,2034.5,0.56476
+ln interval normal,"all seven, U Sco with 2016.78",B,2034.75,0.57570
+ln interval normal,"all seven, U Sco with 2016.78",B,2035.0,0.58630
+ln interval normal,"all seven, U Sco with 2016.78",C,2027.0,0.00280
+ln interval normal,"all seven, U Sco with 2016.78",C,2027.0645,0.01183
+ln interval normal,"all seven, U Sco with 2016.78",C,2027.082,0.01428
+ln interval normal,"all seven, U Sco with 2016.78",C,2027.126,0.02043
+ln interval normal,"all seven, U Sco with 2016.78",C,2027.15,0.02378
+ln interval normal,"all seven, U Sco with 2016.78",C,2027.2445,0.03697
+ln interval normal,"all seven, U Sco with 2016.78",C,2027.25,0.03774
+ln interval normal,"all seven, U Sco with 2016.78",C,2027.41,0.05998
+ln interval normal,"all seven, U Sco with 2016.78",C,2027.5,0.07243
+ln interval normal,"all seven, U Sco with 2016.78",C,2027.67,0.09582
+ln interval normal,"all seven, U Sco with 2016.78",C,2027.75,0.10675
+ln interval normal,"all seven, U Sco with 2016.78",C,2028.0,0.14056
+ln interval normal,"all seven, U Sco with 2016.78",C,2028.25,0.17376
+ln interval normal,"all seven, U Sco with 2016.78",C,2028.5,0.20624
+ln interval normal,"all seven, U Sco with 2016.78",C,2028.75,0.23792
+ln interval normal,"all seven, U Sco with 2016.78",C,2029.0,0.26873
+ln interval normal,"all seven, U Sco with 2016.78",C,2029.25,0.29861
+ln interval normal,"all seven, U Sco with 2016.78",C,2029.5,0.32751
+ln interval normal,"all seven, U Sco with 2016.78",C,2029.75,0.35542
+ln interval normal,"all seven, U Sco with 2016.78",C,2030.0,0.38232
+ln interval normal,"all seven, U Sco with 2016.78",C,2030.25,0.40819
+ln interval normal,"all seven, U Sco with 2016.78",C,2030.5,0.43304
+ln interval normal,"all seven, U Sco with 2016.78",C,2030.75,0.45688
+ln interval normal,"all seven, U Sco with 2016.78",C,2031.0,0.47973
+ln interval normal,"all seven, U Sco with 2016.78",C,2031.25,0.50160
+ln interval normal,"all seven, U Sco with 2016.78",C,2031.5,0.52252
+ln interval normal,"all seven, U Sco with 2016.78",C,2031.75,0.54252
+ln interval normal,"all seven, U Sco with 2016.78",C,2032.0,0.56162
+ln interval normal,"all seven, U Sco with 2016.78",C,2032.25,0.57987
+ln interval normal,"all seven, U Sco with 2016.78",C,2032.5,0.59728
+ln interval normal,"all seven, U Sco with 2016.78",C,2032.75,0.61390
+ln interval normal,"all seven, U Sco with 2016.78",C,2033.0,0.62975
+ln interval normal,"all seven, U Sco with 2016.78",C,2033.25,0.64488
+ln interval normal,"all seven, U Sco with 2016.78",C,2033.5,0.65930
+ln interval normal,"all seven, U Sco with 2016.78",C,2033.75,0.67306
+ln interval normal,"all seven, U Sco with 2016.78",C,2034.0,0.68618
+ln interval normal,"all seven, U Sco with 2016.78",C,2034.25,0.69869
+ln interval normal,"all seven, U Sco with 2016.78",C,2034.5,0.71062
+ln interval normal,"all seven, U Sco with 2016.78",C,2034.75,0.72201
+ln interval normal,"all seven, U Sco with 2016.78",C,2035.0,0.73287
+ln interval normal,"all seven, U Sco with 2016.78",mix,2027.0,0.00185
+ln interval normal,"all seven, U Sco with 2016.78",mix,2027.0645,0.00782
+ln interval normal,"all seven, U Sco with 2016.78",mix,2027.082,0.00944
+ln interval normal,"all seven, U Sco with 2016.78",mix,2027.126,0.01350
+ln interval normal,"all seven, U Sco with 2016.78",mix,2027.15,0.01571
+ln interval normal,"all seven, U Sco with 2016.78",mix,2027.2445,0.02439
+ln interval normal,"all seven, U Sco with 2016.78",mix,2027.25,0.02490
+ln interval normal,"all seven, U Sco with 2016.78",mix,2027.41,0.03951
+ln interval normal,"all seven, U Sco with 2016.78",mix,2027.5,0.04767
+ln interval normal,"all seven, U Sco with 2016.78",mix,2027.67,0.06297
+ln interval normal,"all seven, U Sco with 2016.78",mix,2027.75,0.07012
+ln interval normal,"all seven, U Sco with 2016.78",mix,2028.0,0.09220
+ln interval normal,"all seven, U Sco with 2016.78",mix,2028.25,0.11388
+ln interval normal,"all seven, U Sco with 2016.78",mix,2028.5,0.13512
+ln interval normal,"all seven, U Sco with 2016.78",mix,2028.75,0.15591
+ln interval normal,"all seven, U Sco with 2016.78",mix,2029.0,0.17620
+ln interval normal,"all seven, U Sco with 2016.78",mix,2029.25,0.19600
+ln interval normal,"all seven, U Sco with 2016.78",mix,2029.5,0.21529
+ln interval normal,"all seven, U Sco with 2016.78",mix,2029.75,0.23405
+ln interval normal,"all seven, U Sco with 2016.78",mix,2030.0,0.25230
+ln interval normal,"all seven, U Sco with 2016.78",mix,2030.25,0.27002
+ln interval normal,"all seven, U Sco with 2016.78",mix,2030.5,0.28723
+ln interval normal,"all seven, U Sco with 2016.78",mix,2030.75,0.30392
+ln interval normal,"all seven, U Sco with 2016.78",mix,2031.0,0.32010
+ln interval normal,"all seven, U Sco with 2016.78",mix,2031.25,0.33580
+ln interval normal,"all seven, U Sco with 2016.78",mix,2031.5,0.35100
+ln interval normal,"all seven, U Sco with 2016.78",mix,2031.75,0.36573
+ln interval normal,"all seven, U Sco with 2016.78",mix,2032.0,0.38001
+ln interval normal,"all seven, U Sco with 2016.78",mix,2032.25,0.39383
+ln interval normal,"all seven, U Sco with 2016.78",mix,2032.5,0.40722
+ln interval normal,"all seven, U Sco with 2016.78",mix,2032.75,0.42019
+ln interval normal,"all seven, U Sco with 2016.78",mix,2033.0,0.43275
+ln interval normal,"all seven, U Sco with 2016.78",mix,2033.25,0.44491
+ln interval normal,"all seven, U Sco with 2016.78",mix,2033.5,0.45670
+ln interval normal,"all seven, U Sco with 2016.78",mix,2033.75,0.46811
+ln interval normal,"all seven, U Sco with 2016.78",mix,2034.0,0.47918
+ln interval normal,"all seven, U Sco with 2016.78",mix,2034.25,0.48990
+ln interval normal,"all seven, U Sco with 2016.78",mix,2034.5,0.50029
+ln interval normal,"all seven, U Sco with 2016.78",mix,2034.75,0.51036
+ln interval normal,"all seven, U Sco with 2016.78",mix,2035.0,0.52013
+Brownian passage,all seven novae,A,2027.0,0.00161
+Brownian passage,all seven novae,A,2027.0645,0.00678
+Brownian passage,all seven novae,A,2027.082,0.00818
+Brownian passage,all seven novae,A,2027.126,0.01169
+Brownian passage,all seven novae,A,2027.15,0.01360
+Brownian passage,all seven novae,A,2027.2445,0.02107
+Brownian passage,all seven novae,A,2027.25,0.02150
+Brownian passage,all seven novae,A,2027.41,0.03398
+Brownian passage,all seven novae,A,2027.5,0.04091
+Brownian passage,all seven novae,A,2027.67,0.05382
+Brownian passage,all seven novae,A,2027.75,0.05981
+Brownian passage,all seven novae,A,2028.0,0.07817
+Brownian passage,all seven novae,A,2028.25,0.09597
+Brownian passage,all seven novae,A,2028.5,0.11322
+Brownian passage,all seven novae,A,2028.75,0.12990
+Brownian passage,all seven novae,A,2029.0,0.14603
+Brownian passage,all seven novae,A,2029.25,0.16163
+Brownian passage,all seven novae,A,2029.5,0.17671
+Brownian passage,all seven novae,A,2029.75,0.19129
+Brownian passage,all seven novae,A,2030.0,0.20539
+Brownian passage,all seven novae,A,2030.25,0.21904
+Brownian passage,all seven novae,A,2030.5,0.23226
+Brownian passage,all seven novae,A,2030.75,0.24506
+Brownian passage,all seven novae,A,2031.0,0.25747
+Brownian passage,all seven novae,A,2031.25,0.26951
+Brownian passage,all seven novae,A,2031.5,0.28119
+Brownian passage,all seven novae,A,2031.75,0.29254
+Brownian passage,all seven novae,A,2032.0,0.30357
+Brownian passage,all seven novae,A,2032.25,0.31429
+Brownian passage,all seven novae,A,2032.5,0.32471
+Brownian passage,all seven novae,A,2032.75,0.33486
+Brownian passage,all seven novae,A,2033.0,0.34474
+Brownian passage,all seven novae,A,2033.25,0.35436
+Brownian passage,all seven novae,A,2033.5,0.36374
+Brownian passage,all seven novae,A,2033.75,0.37288
+Brownian passage,all seven novae,A,2034.0,0.38179
+Brownian passage,all seven novae,A,2034.25,0.39049
+Brownian passage,all seven novae,A,2034.5,0.39898
+Brownian passage,all seven novae,A,2034.75,0.40726
+Brownian passage,all seven novae,A,2035.0,0.41536
+Brownian passage,all seven novae,B,2027.0,0.00403
+Brownian passage,all seven novae,B,2027.0645,0.01688
+Brownian passage,all seven novae,B,2027.082,0.02033
+Brownian passage,all seven novae,B,2027.126,0.02893
+Brownian passage,all seven novae,B,2027.15,0.03358
+Brownian passage,all seven novae,B,2027.2445,0.05160
+Brownian passage,all seven novae,B,2027.25,0.05264
+Brownian passage,all seven novae,B,2027.41,0.08206
+Brownian passage,all seven novae,B,2027.5,0.09804
+Brownian passage,all seven novae,B,2027.67,0.12713
+Brownian passage,all seven novae,B,2027.75,0.14034
+Brownian passage,all seven novae,B,2028.0,0.17965
+Brownian passage,all seven novae,B,2028.25,0.21618
+Brownian passage,all seven novae,B,2028.5,0.25011
+Brownian passage,all seven novae,B,2028.75,0.28164
+Brownian passage,all seven novae,B,2029.0,0.31099
+Brownian passage,all seven novae,B,2029.25,0.33834
+Brownian passage,all seven novae,B,2029.5,0.36388
+Brownian passage,all seven novae,B,2029.75,0.38776
+Brownian passage,all seven novae,B,2030.0,0.41015
+Brownian passage,all seven novae,B,2030.25,0.43117
+Brownian passage,all seven novae,B,2030.5,0.45094
+Brownian passage,all seven novae,B,2030.75,0.46957
+Brownian passage,all seven novae,B,2031.0,0.48716
+Brownian passage,all seven novae,B,2031.25,0.50379
+Brownian passage,all seven novae,B,2031.5,0.51954
+Brownian passage,all seven novae,B,2031.75,0.53447
+Brownian passage,all seven novae,B,2032.0,0.54865
+Brownian passage,all seven novae,B,2032.25,0.56212
+Brownian passage,all seven novae,B,2032.5,0.57495
+Brownian passage,all seven novae,B,2032.75,0.58718
+Brownian passage,all seven novae,B,2033.0,0.59883
+Brownian passage,all seven novae,B,2033.25,0.60997
+Brownian passage,all seven novae,B,2033.5,0.62061
+Brownian passage,all seven novae,B,2033.75,0.63079
+Brownian passage,all seven novae,B,2034.0,0.64053
+Brownian passage,all seven novae,B,2034.25,0.64987
+Brownian passage,all seven novae,B,2034.5,0.65883
+Brownian passage,all seven novae,B,2034.75,0.66742
+Brownian passage,all seven novae,B,2035.0,0.67568
+Brownian passage,all seven novae,C,2027.0,0.00447
+Brownian passage,all seven novae,C,2027.0645,0.01889
+Brownian passage,all seven novae,C,2027.082,0.02280
+Brownian passage,all seven novae,C,2027.126,0.03261
+Brownian passage,all seven novae,C,2027.15,0.03796
+Brownian passage,all seven novae,C,2027.2445,0.05896
+Brownian passage,all seven novae,C,2027.25,0.06018
+Brownian passage,all seven novae,C,2027.41,0.09546
+Brownian passage,all seven novae,C,2027.5,0.11512
+Brownian passage,all seven novae,C,2027.67,0.15176
+Brownian passage,all seven novae,C,2027.75,0.16874
+Brownian passage,all seven novae,C,2028.0,0.22061
+Brownian passage,all seven novae,C,2028.25,0.27032
+Brownian passage,all seven novae,C,2028.5,0.31759
+Brownian passage,all seven novae,C,2028.75,0.36224
+Brownian passage,all seven novae,C,2029.0,0.40415
+Brownian passage,all seven novae,C,2029.25,0.44330
+Brownian passage,all seven novae,C,2029.5,0.47971
+Brownian passage,all seven novae,C,2029.75,0.51349
+Brownian passage,all seven novae,C,2030.0,0.54475
+Brownian passage,all seven novae,C,2030.25,0.57362
+Brownian passage,all seven novae,C,2030.5,0.60028
+Brownian passage,all seven novae,C,2030.75,0.62487
+Brownian passage,all seven novae,C,2031.0,0.64756
+Brownian passage,all seven novae,C,2031.25,0.66850
+Brownian passage,all seven novae,C,2031.5,0.68784
+Brownian passage,all seven novae,C,2031.75,0.70572
+Brownian passage,all seven novae,C,2032.0,0.72225
+Brownian passage,all seven novae,C,2032.25,0.73757
+Brownian passage,all seven novae,C,2032.5,0.75176
+Brownian passage,all seven novae,C,2032.75,0.76493
+Brownian passage,all seven novae,C,2033.0,0.77718
+Brownian passage,all seven novae,C,2033.25,0.78856
+Brownian passage,all seven novae,C,2033.5,0.79917
+Brownian passage,all seven novae,C,2033.75,0.80906
+Brownian passage,all seven novae,C,2034.0,0.81830
+Brownian passage,all seven novae,C,2034.25,0.82693
+Brownian passage,all seven novae,C,2034.5,0.83501
+Brownian passage,all seven novae,C,2034.75,0.84258
+Brownian passage,all seven novae,C,2035.0,0.84967
+Brownian passage,all seven novae,mix,2027.0,0.00291
+Brownian passage,all seven novae,mix,2027.0645,0.01224
+Brownian passage,all seven novae,mix,2027.082,0.01476
+Brownian passage,all seven novae,mix,2027.126,0.02108
+Brownian passage,all seven novae,mix,2027.15,0.02451
+Brownian passage,all seven novae,mix,2027.2445,0.03793
+Brownian passage,all seven novae,mix,2027.25,0.03871
+Brownian passage,all seven novae,mix,2027.41,0.06105
+Brownian passage,all seven novae,mix,2027.5,0.07341
+Brownian passage,all seven novae,mix,2027.67,0.09629
+Brownian passage,all seven novae,mix,2027.75,0.10685
+Brownian passage,all seven novae,mix,2028.0,0.13891
+Brownian passage,all seven novae,mix,2028.25,0.16952
+Brownian passage,all seven novae,mix,2028.5,0.19863
+Brownian passage,all seven novae,mix,2028.75,0.22622
+Brownian passage,all seven novae,mix,2029.0,0.25232
+Brownian passage,all seven novae,mix,2029.25,0.27695
+Brownian passage,all seven novae,mix,2029.5,0.30019
+Brownian passage,all seven novae,mix,2029.75,0.32208
+Brownian passage,all seven novae,mix,2030.0,0.34271
+Brownian passage,all seven novae,mix,2030.25,0.36216
+Brownian passage,all seven novae,mix,2030.5,0.38050
+Brownian passage,all seven novae,mix,2030.75,0.39782
+Brownian passage,all seven novae,mix,2031.0,0.41419
+Brownian passage,all seven novae,mix,2031.25,0.42967
+Brownian passage,all seven novae,mix,2031.5,0.44434
+Brownian passage,all seven novae,mix,2031.75,0.45826
+Brownian passage,all seven novae,mix,2032.0,0.47148
+Brownian passage,all seven novae,mix,2032.25,0.48406
+Brownian passage,all seven novae,mix,2032.5,0.49603
+Brownian passage,all seven novae,mix,2032.75,0.50745
+Brownian passage,all seven novae,mix,2033.0,0.51836
+Brownian passage,all seven novae,mix,2033.25,0.52879
+Brownian passage,all seven novae,mix,2033.5,0.53876
+Brownian passage,all seven novae,mix,2033.75,0.54833
+Brownian passage,all seven novae,mix,2034.0,0.55750
+Brownian passage,all seven novae,mix,2034.25,0.56630
+Brownian passage,all seven novae,mix,2034.5,0.57477
+Brownian passage,all seven novae,mix,2034.75,0.58291
+Brownian passage,all seven novae,mix,2035.0,0.59076
+Brownian passage,four novae of our Galaxy,A,2027.0,0.00098
+Brownian passage,four novae of our Galaxy,A,2027.0645,0.00415
+Brownian passage,four novae of our Galaxy,A,2027.082,0.00500
+Brownian passage,four novae of our Galaxy,A,2027.126,0.00715
+Brownian passage,four novae of our Galaxy,A,2027.15,0.00832
+Brownian passage,four novae of our Galaxy,A,2027.2445,0.01290
+Brownian passage,four novae of our Galaxy,A,2027.25,0.01316
+Brownian passage,four novae of our Galaxy,A,2027.41,0.02085
+Brownian passage,four novae of our Galaxy,A,2027.5,0.02513
+Brownian passage,four novae of our Galaxy,A,2027.67,0.03314
+Brownian passage,four novae of our Galaxy,A,2027.75,0.03687
+Brownian passage,four novae of our Galaxy,A,2028.0,0.04837
+Brownian passage,four novae of our Galaxy,A,2028.25,0.05962
+Brownian passage,four novae of our Galaxy,A,2028.5,0.07061
+Brownian passage,four novae of our Galaxy,A,2028.75,0.08136
+Brownian passage,four novae of our Galaxy,A,2029.0,0.09185
+Brownian passage,four novae of our Galaxy,A,2029.25,0.10211
+Brownian passage,four novae of our Galaxy,A,2029.5,0.11213
+Brownian passage,four novae of our Galaxy,A,2029.75,0.12192
+Brownian passage,four novae of our Galaxy,A,2030.0,0.13148
+Brownian passage,four novae of our Galaxy,A,2030.25,0.14084
+Brownian passage,four novae of our Galaxy,A,2030.5,0.15000
+Brownian passage,four novae of our Galaxy,A,2030.75,0.15896
+Brownian passage,four novae of our Galaxy,A,2031.0,0.16773
+Brownian passage,four novae of our Galaxy,A,2031.25,0.17633
+Brownian passage,four novae of our Galaxy,A,2031.5,0.18475
+Brownian passage,four novae of our Galaxy,A,2031.75,0.19301
+Brownian passage,four novae of our Galaxy,A,2032.0,0.20111
+Brownian passage,four novae of our Galaxy,A,2032.25,0.20906
+Brownian passage,four novae of our Galaxy,A,2032.5,0.21686
+Brownian passage,four novae of our Galaxy,A,2032.75,0.22453
+Brownian passage,four novae of our Galaxy,A,2033.0,0.23205
+Brownian passage,four novae of our Galaxy,A,2033.25,0.23945
+Brownian passage,four novae of our Galaxy,A,2033.5,0.24671
+Brownian passage,four novae of our Galaxy,A,2033.75,0.25386
+Brownian passage,four novae of our Galaxy,A,2034.0,0.26088
+Brownian passage,four novae of our Galaxy,A,2034.25,0.26779
+Brownian passage,four novae of our Galaxy,A,2034.5,0.27459
+Brownian passage,four novae of our Galaxy,A,2034.75,0.28128
+Brownian passage,four novae of our Galaxy,A,2035.0,0.28786
+Brownian passage,four novae of our Galaxy,B,2027.0,0.00282
+Brownian passage,four novae of our Galaxy,B,2027.0645,0.01182
+Brownian passage,four novae of our Galaxy,B,2027.082,0.01424
+Brownian passage,four novae of our Galaxy,B,2027.126,0.02029
+Brownian passage,four novae of our Galaxy,B,2027.15,0.02355
+Brownian passage,four novae of our Galaxy,B,2027.2445,0.03625
+Brownian passage,four novae of our Galaxy,B,2027.25,0.03698
+Brownian passage,four novae of our Galaxy,B,2027.41,0.05780
+Brownian passage,four novae of our Galaxy,B,2027.5,0.06915
+Brownian passage,four novae of our Galaxy,B,2027.67,0.08992
+Brownian passage,four novae of our Galaxy,B,2027.75,0.09939
+Brownian passage,four novae of our Galaxy,B,2028.0,0.12777
+Brownian passage,four novae of our Galaxy,B,2028.25,0.15440
+Brownian passage,four novae of our Galaxy,B,2028.5,0.17941
+Brownian passage,four novae of our Galaxy,B,2028.75,0.20290
+Brownian passage,four novae of our Galaxy,B,2029.0,0.22501
+Brownian passage,four novae of our Galaxy,B,2029.25,0.24585
+Brownian passage,four novae of our Galaxy,B,2029.5,0.26553
+Brownian passage,four novae of our Galaxy,B,2029.75,0.28415
+Brownian passage,four novae of our Galaxy,B,2030.0,0.30180
+Brownian passage,four novae of our Galaxy,B,2030.25,0.31855
+Brownian passage,four novae of our Galaxy,B,2030.5,0.33450
+Brownian passage,four novae of our Galaxy,B,2030.75,0.34969
+Brownian passage,four novae of our Galaxy,B,2031.0,0.36418
+Brownian passage,four novae of our Galaxy,B,2031.25,0.37804
+Brownian passage,four novae of our Galaxy,B,2031.5,0.39131
+Brownian passage,four novae of our Galaxy,B,2031.75,0.40402
+Brownian passage,four novae of our Galaxy,B,2032.0,0.41622
+Brownian passage,four novae of our Galaxy,B,2032.25,0.42794
+Brownian passage,four novae of our Galaxy,B,2032.5,0.43921
+Brownian passage,four novae of our Galaxy,B,2032.75,0.45006
+Brownian passage,four novae of our Galaxy,B,2033.0,0.46052
+Brownian passage,four novae of our Galaxy,B,2033.25,0.47061
+Brownian passage,four novae of our Galaxy,B,2033.5,0.48035
+Brownian passage,four novae of our Galaxy,B,2033.75,0.48975
+Brownian passage,four novae of our Galaxy,B,2034.0,0.49885
+Brownian passage,four novae of our Galaxy,B,2034.25,0.50765
+Brownian passage,four novae of our Galaxy,B,2034.5,0.51617
+Brownian passage,four novae of our Galaxy,B,2034.75,0.52443
+Brownian passage,four novae of our Galaxy,B,2035.0,0.53244
+Brownian passage,four novae of our Galaxy,C,2027.0,0.00395
+Brownian passage,four novae of our Galaxy,C,2027.0645,0.01670
+Brownian passage,four novae of our Galaxy,C,2027.082,0.02015
+Brownian passage,four novae of our Galaxy,C,2027.126,0.02883
+Brownian passage,four novae of our Galaxy,C,2027.15,0.03356
+Brownian passage,four novae of our Galaxy,C,2027.2445,0.05212
+Brownian passage,four novae of our Galaxy,C,2027.25,0.05320
+Brownian passage,four novae of our Galaxy,C,2027.41,0.08441
+Brownian passage,four novae of our Galaxy,C,2027.5,0.10180
+Brownian passage,four novae of our Galaxy,C,2027.67,0.13424
+Brownian passage,four novae of our Galaxy,C,2027.75,0.14930
+Brownian passage,four novae of our Galaxy,C,2028.0,0.19532
+Brownian passage,four novae of our Galaxy,C,2028.25,0.23955
+Brownian passage,four novae of our Galaxy,C,2028.5,0.28174
+Brownian passage,four novae of our Galaxy,C,2028.75,0.32174
+Brownian passage,four novae of our Galaxy,C,2029.0,0.35944
+Brownian passage,four novae of our Galaxy,C,2029.25,0.39483
+Brownian passage,four novae of our Galaxy,C,2029.5,0.42793
+Brownian passage,four novae of our Galaxy,C,2029.75,0.45880
+Brownian passage,four novae of our Galaxy,C,2030.0,0.48754
+Brownian passage,four novae of our Galaxy,C,2030.25,0.51426
+Brownian passage,four novae of our Galaxy,C,2030.5,0.53909
+Brownian passage,four novae of our Galaxy,C,2030.75,0.56216
+Brownian passage,four novae of our Galaxy,C,2031.0,0.58361
+Brownian passage,four novae of our Galaxy,C,2031.25,0.60355
+Brownian passage,four novae of our Galaxy,C,2031.5,0.62211
+Brownian passage,four novae of our Galaxy,C,2031.75,0.63939
+Brownian passage,four novae of our Galaxy,C,2032.0,0.65551
+Brownian passage,four novae of our Galaxy,C,2032.25,0.67055
+Brownian passage,four novae of our Galaxy,C,2032.5,0.68462
+Brownian passage,four novae of our Galaxy,C,2032.75,0.69778
+Brownian passage,four novae of our Galaxy,C,2033.0,0.71011
+Brownian passage,four novae of our Galaxy,C,2033.25,0.72168
+Brownian passage,four novae of our Galaxy,C,2033.5,0.73255
+Brownian passage,four novae of our Galaxy,C,2033.75,0.74278
+Brownian passage,four novae of our Galaxy,C,2034.0,0.75240
+Brownian passage,four novae of our Galaxy,C,2034.25,0.76148
+Brownian passage,four novae of our Galaxy,C,2034.5,0.77005
+Brownian passage,four novae of our Galaxy,C,2034.75,0.77815
+Brownian passage,four novae of our Galaxy,C,2035.0,0.78582
+Brownian passage,four novae of our Galaxy,mix,2027.0,0.00219
+Brownian passage,four novae of our Galaxy,mix,2027.0645,0.00922
+Brownian passage,four novae of our Galaxy,mix,2027.082,0.01113
+Brownian passage,four novae of our Galaxy,mix,2027.126,0.01589
+Brownian passage,four novae of our Galaxy,mix,2027.15,0.01849
+Brownian passage,four novae of our Galaxy,mix,2027.2445,0.02863
+Brownian passage,four novae of our Galaxy,mix,2027.25,0.02922
+Brownian passage,four novae of our Galaxy,mix,2027.41,0.04615
+Brownian passage,four novae of our Galaxy,mix,2027.5,0.05554
+Brownian passage,four novae of our Galaxy,mix,2027.67,0.07296
+Brownian passage,four novae of our Galaxy,mix,2027.75,0.08102
+Brownian passage,four novae of our Galaxy,mix,2028.0,0.10558
+Brownian passage,four novae of our Galaxy,mix,2028.25,0.12915
+Brownian passage,four novae of our Galaxy,mix,2028.5,0.15169
+Brownian passage,four novae of our Galaxy,mix,2028.75,0.17317
+Brownian passage,four novae of our Galaxy,mix,2029.0,0.19360
+Brownian passage,four novae of our Galaxy,mix,2029.25,0.21300
+Brownian passage,four novae of our Galaxy,mix,2029.5,0.23140
+Brownian passage,four novae of our Galaxy,mix,2029.75,0.24885
+Brownian passage,four novae of our Galaxy,mix,2030.0,0.26540
+Brownian passage,four novae of our Galaxy,mix,2030.25,0.28109
+Brownian passage,four novae of our Galaxy,mix,2030.5,0.29599
+Brownian passage,four novae of our Galaxy,mix,2030.75,0.31015
+Brownian passage,four novae of our Galaxy,mix,2031.0,0.32362
+Brownian passage,four novae of our Galaxy,mix,2031.25,0.33644
+Brownian passage,four novae of our Galaxy,mix,2031.5,0.34868
+Brownian passage,four novae of our Galaxy,mix,2031.75,0.36036
+Brownian passage,four novae of our Galaxy,mix,2032.0,0.37153
+Brownian passage,four novae of our Galaxy,mix,2032.25,0.38223
+Brownian passage,four novae of our Galaxy,mix,2032.5,0.39249
+Brownian passage,four novae of our Galaxy,mix,2032.75,0.40234
+Brownian passage,four novae of our Galaxy,mix,2033.0,0.41181
+Brownian passage,four novae of our Galaxy,mix,2033.25,0.42092
+Brownian passage,four novae of our Galaxy,mix,2033.5,0.42971
+Brownian passage,four novae of our Galaxy,mix,2033.75,0.43818
+Brownian passage,four novae of our Galaxy,mix,2034.0,0.44636
+Brownian passage,four novae of our Galaxy,mix,2034.25,0.45427
+Brownian passage,four novae of our Galaxy,mix,2034.5,0.46192
+Brownian passage,four novae of our Galaxy,mix,2034.75,0.46933
+Brownian passage,four novae of our Galaxy,mix,2035.0,0.47651
+Brownian passage,"all seven, U Sco with 2016.78",A,2027.0,0.00152
+Brownian passage,"all seven, U Sco with 2016.78",A,2027.0645,0.00640
+Brownian passage,"all seven, U Sco with 2016.78",A,2027.082,0.00772
+Brownian passage,"all seven, U Sco with 2016.78",A,2027.126,0.01103
+Brownian passage,"all seven, U Sco with 2016.78",A,2027.15,0.01282
+Brownian passage,"all seven, U Sco with 2016.78",A,2027.2445,0.01987
+Brownian passage,"all seven, U Sco with 2016.78",A,2027.25,0.02028
+Brownian passage,"all seven, U Sco with 2016.78",A,2027.41,0.03206
+Brownian passage,"all seven, U Sco with 2016.78",A,2027.5,0.03860
+Brownian passage,"all seven, U Sco with 2016.78",A,2027.67,0.05080
+Brownian passage,"all seven, U Sco with 2016.78",A,2027.75,0.05646
+Brownian passage,"all seven, U Sco with 2016.78",A,2028.0,0.07381
+Brownian passage,"all seven, U Sco with 2016.78",A,2028.25,0.09066
+Brownian passage,"all seven, U Sco with 2016.78",A,2028.5,0.10700
+Brownian passage,"all seven, U Sco with 2016.78",A,2028.75,0.12282
+Brownian passage,"all seven, U Sco with 2016.78",A,2029.0,0.13814
+Brownian passage,"all seven, U Sco with 2016.78",A,2029.25,0.15297
+Brownian passage,"all seven, U Sco with 2016.78",A,2029.5,0.16732
+Brownian passage,"all seven, U Sco with 2016.78",A,2029.75,0.18122
+Brownian passage,"all seven, U Sco with 2016.78",A,2030.0,0.19467
+Brownian passage,"all seven, U Sco with 2016.78",A,2030.25,0.20771
+Brownian passage,"all seven, U Sco with 2016.78",A,2030.5,0.22035
+Brownian passage,"all seven, U Sco with 2016.78",A,2030.75,0.23260
+Brownian passage,"all seven, U Sco with 2016.78",A,2031.0,0.24450
+Brownian passage,"all seven, U Sco with 2016.78",A,2031.25,0.25605
+Brownian passage,"all seven, U Sco with 2016.78",A,2031.5,0.26728
+Brownian passage,"all seven, U Sco with 2016.78",A,2031.75,0.27819
+Brownian passage,"all seven, U Sco with 2016.78",A,2032.0,0.28881
+Brownian passage,"all seven, U Sco with 2016.78",A,2032.25,0.29914
+Brownian passage,"all seven, U Sco with 2016.78",A,2032.5,0.30920
+Brownian passage,"all seven, U Sco with 2016.78",A,2032.75,0.31900
+Brownian passage,"all seven, U Sco with 2016.78",A,2033.0,0.32855
+Brownian passage,"all seven, U Sco with 2016.78",A,2033.25,0.33786
+Brownian passage,"all seven, U Sco with 2016.78",A,2033.5,0.34695
+Brownian passage,"all seven, U Sco with 2016.78",A,2033.75,0.35581
+Brownian passage,"all seven, U Sco with 2016.78",A,2034.0,0.36447
+Brownian passage,"all seven, U Sco with 2016.78",A,2034.25,0.37292
+Brownian passage,"all seven, U Sco with 2016.78",A,2034.5,0.38117
+Brownian passage,"all seven, U Sco with 2016.78",A,2034.75,0.38924
+Brownian passage,"all seven, U Sco with 2016.78",A,2035.0,0.39712
+Brownian passage,"all seven, U Sco with 2016.78",B,2027.0,0.00389
+Brownian passage,"all seven, U Sco with 2016.78",B,2027.0645,0.01632
+Brownian passage,"all seven, U Sco with 2016.78",B,2027.082,0.01965
+Brownian passage,"all seven, U Sco with 2016.78",B,2027.126,0.02797
+Brownian passage,"all seven, U Sco with 2016.78",B,2027.15,0.03247
+Brownian passage,"all seven, U Sco with 2016.78",B,2027.2445,0.04990
+Brownian passage,"all seven, U Sco with 2016.78",B,2027.25,0.05090
+Brownian passage,"all seven, U Sco with 2016.78",B,2027.41,0.07938
+Brownian passage,"all seven, U Sco with 2016.78",B,2027.5,0.09485
+Brownian passage,"all seven, U Sco with 2016.78",B,2027.67,0.12303
+Brownian passage,"all seven, U Sco with 2016.78",B,2027.75,0.13583
+Brownian passage,"all seven, U Sco with 2016.78",B,2028.0,0.17396
+Brownian passage,"all seven, U Sco with 2016.78",B,2028.25,0.20942
+Brownian passage,"all seven, U Sco with 2016.78",B,2028.5,0.24240
+Brownian passage,"all seven, U Sco with 2016.78",B,2028.75,0.27309
+Brownian passage,"all seven, U Sco with 2016.78",B,2029.0,0.30168
+Brownian passage,"all seven, U Sco with 2016.78",B,2029.25,0.32835
+Brownian passage,"all seven, U Sco with 2016.78",B,2029.5,0.35329
+Brownian passage,"all seven, U Sco with 2016.78",B,2029.75,0.37664
+Brownian passage,"all seven, U Sco with 2016.78",B,2030.0,0.39855
+Brownian passage,"all seven, U Sco with 2016.78",B,2030.25,0.41914
+Brownian passage,"all seven, U Sco with 2016.78",B,2030.5,0.43854
+Brownian passage,"all seven, U Sco with 2016.78",B,2030.75,0.45684
+Brownian passage,"all seven, U Sco with 2016.78",B,2031.0,0.47413
+Brownian passage,"all seven, U Sco with 2016.78",B,2031.25,0.49050
+Brownian passage,"all seven, U Sco with 2016.78",B,2031.5,0.50601
+Brownian passage,"all seven, U Sco with 2016.78",B,2031.75,0.52074
+Brownian passage,"all seven, U Sco with 2016.78",B,2032.0,0.53474
+Brownian passage,"all seven, U Sco with 2016.78",B,2032.25,0.54806
+Brownian passage,"all seven, U Sco with 2016.78",B,2032.5,0.56075
+Brownian passage,"all seven, U Sco with 2016.78",B,2032.75,0.57286
+Brownian passage,"all seven, U Sco with 2016.78",B,2033.0,0.58442
+Brownian passage,"all seven, U Sco with 2016.78",B,2033.25,0.59547
+Brownian passage,"all seven, U Sco with 2016.78",B,2033.5,0.60605
+Brownian passage,"all seven, U Sco with 2016.78",B,2033.75,0.61617
+Brownian passage,"all seven, U Sco with 2016.78",B,2034.0,0.62587
+Brownian passage,"all seven, U Sco with 2016.78",B,2034.25,0.63518
+Brownian passage,"all seven, U Sco with 2016.78",B,2034.5,0.64411
+Brownian passage,"all seven, U Sco with 2016.78",B,2034.75,0.65270
+Brownian passage,"all seven, U Sco with 2016.78",B,2035.0,0.66095
+Brownian passage,"all seven, U Sco with 2016.78",C,2027.0,0.00442
+Brownian passage,"all seven, U Sco with 2016.78",C,2027.0645,0.01868
+Brownian passage,"all seven, U Sco with 2016.78",C,2027.082,0.02254
+Brownian passage,"all seven, U Sco with 2016.78",C,2027.126,0.03225
+Brownian passage,"all seven, U Sco with 2016.78",C,2027.15,0.03753
+Brownian passage,"all seven, U Sco with 2016.78",C,2027.2445,0.05830
+Brownian passage,"all seven, U Sco with 2016.78",C,2027.25,0.05951
+Brownian passage,"all seven, U Sco with 2016.78",C,2027.41,0.09439
+Brownian passage,"all seven, U Sco with 2016.78",C,2027.5,0.11383
+Brownian passage,"all seven, U Sco with 2016.78",C,2027.67,0.15006
+Brownian passage,"all seven, U Sco with 2016.78",C,2027.75,0.16687
+Brownian passage,"all seven, U Sco with 2016.78",C,2028.0,0.21817
+Brownian passage,"all seven, U Sco with 2016.78",C,2028.25,0.26736
+Brownian passage,"all seven, U Sco with 2016.78",C,2028.5,0.31416
+Brownian passage,"all seven, U Sco with 2016.78",C,2028.75,0.35837
+Brownian passage,"all seven, U Sco with 2016.78",C,2029.0,0.39989
+Brownian passage,"all seven, U Sco with 2016.78",C,2029.25,0.43870
+Brownian passage,"all seven, U Sco with 2016.78",C,2029.5,0.47483
+Brownian passage,"all seven, U Sco with 2016.78",C,2029.75,0.50835
+Brownian passage,"all seven, U Sco with 2016.78",C,2030.0,0.53940
+Brownian passage,"all seven, U Sco with 2016.78",C,2030.25,0.56810
+Brownian passage,"all seven, U Sco with 2016.78",C,2030.5,0.59461
+Brownian passage,"all seven, U Sco with 2016.78",C,2030.75,0.61909
+Brownian passage,"all seven, U Sco with 2016.78",C,2031.0,0.64169
+Brownian passage,"all seven, U Sco with 2016.78",C,2031.25,0.66257
+Brownian passage,"all seven, U Sco with 2016.78",C,2031.5,0.68186
+Brownian passage,"all seven, U Sco with 2016.78",C,2031.75,0.69971
+Brownian passage,"all seven, U Sco with 2016.78",C,2032.0,0.71623
+Brownian passage,"all seven, U Sco with 2016.78",C,2032.25,0.73154
+Brownian passage,"all seven, U Sco with 2016.78",C,2032.5,0.74575
+Brownian passage,"all seven, U Sco with 2016.78",C,2032.75,0.75895
+Brownian passage,"all seven, U Sco with 2016.78",C,2033.0,0.77122
+Brownian passage,"all seven, U Sco with 2016.78",C,2033.25,0.78265
+Brownian passage,"all seven, U Sco with 2016.78",C,2033.5,0.79330
+Brownian passage,"all seven, U Sco with 2016.78",C,2033.75,0.80324
+Brownian passage,"all seven, U Sco with 2016.78",C,2034.0,0.81253
+Brownian passage,"all seven, U Sco with 2016.78",C,2034.25,0.82122
+Brownian passage,"all seven, U Sco with 2016.78",C,2034.5,0.82936
+Brownian passage,"all seven, U Sco with 2016.78",C,2034.75,0.83700
+Brownian passage,"all seven, U Sco with 2016.78",C,2035.0,0.84416
+Brownian passage,"all seven, U Sco with 2016.78",mix,2027.0,0.00282
+Brownian passage,"all seven, U Sco with 2016.78",mix,2027.0645,0.01187
+Brownian passage,"all seven, U Sco with 2016.78",mix,2027.082,0.01431
+Brownian passage,"all seven, U Sco with 2016.78",mix,2027.126,0.02044
+Brownian passage,"all seven, U Sco with 2016.78",mix,2027.15,0.02377
+Brownian passage,"all seven, U Sco with 2016.78",mix,2027.2445,0.03679
+Brownian passage,"all seven, U Sco with 2016.78",mix,2027.25,0.03754
+Brownian passage,"all seven, U Sco with 2016.78",mix,2027.41,0.05922
+Brownian passage,"all seven, U Sco with 2016.78",mix,2027.5,0.07121
+Brownian passage,"all seven, U Sco with 2016.78",mix,2027.67,0.09343
+Brownian passage,"all seven, U Sco with 2016.78",mix,2027.75,0.10368
+Brownian passage,"all seven, U Sco with 2016.78",mix,2028.0,0.13482
+Brownian passage,"all seven, U Sco with 2016.78",mix,2028.25,0.16457
+Brownian passage,"all seven, U Sco with 2016.78",mix,2028.5,0.19288
+Brownian passage,"all seven, U Sco with 2016.78",mix,2028.75,0.21973
+Brownian passage,"all seven, U Sco with 2016.78",mix,2029.0,0.24514
+Brownian passage,"all seven, U Sco with 2016.78",mix,2029.25,0.26914
+Brownian passage,"all seven, U Sco with 2016.78",mix,2029.5,0.29178
+Brownian passage,"all seven, U Sco with 2016.78",mix,2029.75,0.31313
+Brownian passage,"all seven, U Sco with 2016.78",mix,2030.0,0.33327
+Brownian passage,"all seven, U Sco with 2016.78",mix,2030.25,0.35226
+Brownian passage,"all seven, U Sco with 2016.78",mix,2030.5,0.37019
+Brownian passage,"all seven, U Sco with 2016.78",mix,2030.75,0.38712
+Brownian passage,"all seven, U Sco with 2016.78",mix,2031.0,0.40313
+Brownian passage,"all seven, U Sco with 2016.78",mix,2031.25,0.41829
+Brownian passage,"all seven, U Sco with 2016.78",mix,2031.5,0.43266
+Brownian passage,"all seven, U Sco with 2016.78",mix,2031.75,0.44631
+Brownian passage,"all seven, U Sco with 2016.78",mix,2032.0,0.45928
+Brownian passage,"all seven, U Sco with 2016.78",mix,2032.25,0.47162
+Brownian passage,"all seven, U Sco with 2016.78",mix,2032.5,0.48338
+Brownian passage,"all seven, U Sco with 2016.78",mix,2032.75,0.49461
+Brownian passage,"all seven, U Sco with 2016.78",mix,2033.0,0.50533
+Brownian passage,"all seven, U Sco with 2016.78",mix,2033.25,0.51560
+Brownian passage,"all seven, U Sco with 2016.78",mix,2033.5,0.52542
+Brownian passage,"all seven, U Sco with 2016.78",mix,2033.75,0.53485
+Brownian passage,"all seven, U Sco with 2016.78",mix,2034.0,0.54389
+Brownian passage,"all seven, U Sco with 2016.78",mix,2034.25,0.55258
+Brownian passage,"all seven, U Sco with 2016.78",mix,2034.5,0.56094
+Brownian passage,"all seven, U Sco with 2016.78",mix,2034.75,0.56899
+Brownian passage,"all seven, U Sco with 2016.78",mix,2035.0,0.57674
+Weibull,all seven novae,A,2027.0,0.00160
+Weibull,all seven novae,A,2027.0645,0.00672
+Weibull,all seven novae,A,2027.082,0.00810
+Weibull,all seven novae,A,2027.126,0.01157
+Weibull,all seven novae,A,2027.15,0.01345
+Weibull,all seven novae,A,2027.2445,0.02080
+Weibull,all seven novae,A,2027.25,0.02123
+Weibull,all seven novae,A,2027.41,0.03346
+Weibull,all seven novae,A,2027.5,0.04022
+Weibull,all seven novae,A,2027.67,0.05276
+Weibull,all seven novae,A,2027.75,0.05855
+Weibull,all seven novae,A,2028.0,0.07624
+Weibull,all seven novae,A,2028.25,0.09328
+Weibull,all seven novae,A,2028.5,0.10972
+Weibull,all seven novae,A,2028.75,0.12557
+Weibull,all seven novae,A,2029.0,0.14086
+Weibull,all seven novae,A,2029.25,0.15563
+Weibull,all seven novae,A,2029.5,0.16990
+Weibull,all seven novae,A,2029.75,0.18369
+Weibull,all seven novae,A,2030.0,0.19705
+Weibull,all seven novae,A,2030.25,0.20998
+Weibull,all seven novae,A,2030.5,0.22252
+Weibull,all seven novae,A,2030.75,0.23468
+Weibull,all seven novae,A,2031.0,0.24649
+Weibull,all seven novae,A,2031.25,0.25795
+Weibull,all seven novae,A,2031.5,0.26910
+Weibull,all seven novae,A,2031.75,0.27994
+Weibull,all seven novae,A,2032.0,0.29048
+Weibull,all seven novae,A,2032.25,0.30074
+Weibull,all seven novae,A,2032.5,0.31074
+Weibull,all seven novae,A,2032.75,0.32049
+Weibull,all seven novae,A,2033.0,0.32998
+Weibull,all seven novae,A,2033.25,0.33925
+Weibull,all seven novae,A,2033.5,0.34829
+Weibull,all seven novae,A,2033.75,0.35711
+Weibull,all seven novae,A,2034.0,0.36572
+Weibull,all seven novae,A,2034.25,0.37414
+Weibull,all seven novae,A,2034.5,0.38236
+Weibull,all seven novae,A,2034.75,0.39039
+Weibull,all seven novae,A,2035.0,0.39825
+Weibull,all seven novae,B,2027.0,0.00467
+Weibull,all seven novae,B,2027.0645,0.01947
+Weibull,all seven novae,B,2027.082,0.02343
+Weibull,all seven novae,B,2027.126,0.03326
+Weibull,all seven novae,B,2027.15,0.03855
+Weibull,all seven novae,B,2027.2445,0.05891
+Weibull,all seven novae,B,2027.25,0.06008
+Weibull,all seven novae,B,2027.41,0.09284
+Weibull,all seven novae,B,2027.5,0.11040
+Weibull,all seven novae,B,2027.67,0.14197
+Weibull,all seven novae,B,2027.75,0.15614
+Weibull,all seven novae,B,2028.0,0.19778
+Weibull,all seven novae,B,2028.25,0.23581
+Weibull,all seven novae,B,2028.5,0.27068
+Weibull,all seven novae,B,2028.75,0.30276
+Weibull,all seven novae,B,2029.0,0.33238
+Weibull,all seven novae,B,2029.25,0.35982
+Weibull,all seven novae,B,2029.5,0.38533
+Weibull,all seven novae,B,2029.75,0.40910
+Weibull,all seven novae,B,2030.0,0.43132
+Weibull,all seven novae,B,2030.25,0.45214
+Weibull,all seven novae,B,2030.5,0.47168
+Weibull,all seven novae,B,2030.75,0.49007
+Weibull,all seven novae,B,2031.0,0.50741
+Weibull,all seven novae,B,2031.25,0.52378
+Weibull,all seven novae,B,2031.5,0.53927
+Weibull,all seven novae,B,2031.75,0.55394
+Weibull,all seven novae,B,2032.0,0.56785
+Weibull,all seven novae,B,2032.25,0.58107
+Weibull,all seven novae,B,2032.5,0.59364
+Weibull,all seven novae,B,2032.75,0.60562
+Weibull,all seven novae,B,2033.0,0.61703
+Weibull,all seven novae,B,2033.25,0.62792
+Weibull,all seven novae,B,2033.5,0.63832
+Weibull,all seven novae,B,2033.75,0.64827
+Weibull,all seven novae,B,2034.0,0.65779
+Weibull,all seven novae,B,2034.25,0.66690
+Weibull,all seven novae,B,2034.5,0.67564
+Weibull,all seven novae,B,2034.75,0.68402
+Weibull,all seven novae,B,2035.0,0.69207
+Weibull,all seven novae,C,2027.0,0.00472
+Weibull,all seven novae,C,2027.0645,0.01997
+Weibull,all seven novae,C,2027.082,0.02411
+Weibull,all seven novae,C,2027.126,0.03453
+Weibull,all seven novae,C,2027.15,0.04021
+Weibull,all seven novae,C,2027.2445,0.06256
+Weibull,all seven novae,C,2027.25,0.06386
+Weibull,all seven novae,C,2027.41,0.10149
+Weibull,all seven novae,C,2027.5,0.12246
+Weibull,all seven novae,C,2027.67,0.16148
+Weibull,all seven novae,C,2027.75,0.17953
+Weibull,all seven novae,C,2028.0,0.23430
+Weibull,all seven novae,C,2028.25,0.28625
+Weibull,all seven novae,C,2028.5,0.33505
+Weibull,all seven novae,C,2028.75,0.38055
+Weibull,all seven novae,C,2029.0,0.42279
+Weibull,all seven novae,C,2029.25,0.46189
+Weibull,all seven novae,C,2029.5,0.49801
+Weibull,all seven novae,C,2029.75,0.53135
+Weibull,all seven novae,C,2030.0,0.56208
+Weibull,all seven novae,C,2030.25,0.59041
+Weibull,all seven novae,C,2030.5,0.61652
+Weibull,all seven novae,C,2030.75,0.64059
+Weibull,all seven novae,C,2031.0,0.66277
+Weibull,all seven novae,C,2031.25,0.68322
+Weibull,all seven novae,C,2031.5,0.70210
+Weibull,all seven novae,C,2031.75,0.71952
+Weibull,all seven novae,C,2032.0,0.73563
+Weibull,all seven novae,C,2032.25,0.75052
+Weibull,all seven novae,C,2032.5,0.76431
+Weibull,all seven novae,C,2032.75,0.77708
+Weibull,all seven novae,C,2033.0,0.78894
+Weibull,all seven novae,C,2033.25,0.79996
+Weibull,all seven novae,C,2033.5,0.81021
+Weibull,all seven novae,C,2033.75,0.81975
+Weibull,all seven novae,C,2034.0,0.82866
+Weibull,all seven novae,C,2034.25,0.83697
+Weibull,all seven novae,C,2034.5,0.84475
+Weibull,all seven novae,C,2034.75,0.85203
+Weibull,all seven novae,C,2035.0,0.85885
+Weibull,all seven novae,mix,2027.0,0.00307
+Weibull,all seven novae,mix,2027.0645,0.01293
+Weibull,all seven novae,mix,2027.082,0.01559
+Weibull,all seven novae,mix,2027.126,0.02226
+Weibull,all seven novae,mix,2027.15,0.02588
+Weibull,all seven novae,mix,2027.2445,0.04001
+Weibull,all seven novae,mix,2027.25,0.04083
+Weibull,all seven novae,mix,2027.41,0.06428
+Weibull,all seven novae,mix,2027.5,0.07720
+Weibull,all seven novae,mix,2027.67,0.10103
+Weibull,all seven novae,mix,2027.75,0.11197
+Weibull,all seven novae,mix,2028.0,0.14499
+Weibull,all seven novae,mix,2028.25,0.17620
+Weibull,all seven novae,mix,2028.5,0.20558
+Weibull,all seven novae,mix,2028.75,0.23318
+Weibull,all seven novae,mix,2029.0,0.25908
+Weibull,all seven novae,mix,2029.25,0.28338
+Weibull,all seven novae,mix,2029.5,0.30618
+Weibull,all seven novae,mix,2029.75,0.32760
+Weibull,all seven novae,mix,2030.0,0.34773
+Weibull,all seven novae,mix,2030.25,0.36667
+Weibull,all seven novae,mix,2030.5,0.38451
+Weibull,all seven novae,mix,2030.75,0.40134
+Weibull,all seven novae,mix,2031.0,0.41723
+Weibull,all seven novae,mix,2031.25,0.43226
+Weibull,all seven novae,mix,2031.5,0.44648
+Weibull,all seven novae,mix,2031.75,0.45997
+Weibull,all seven novae,mix,2032.0,0.47278
+Weibull,all seven novae,mix,2032.25,0.48495
+Weibull,all seven novae,mix,2032.5,0.49654
+Weibull,all seven novae,mix,2032.75,0.50758
+Weibull,all seven novae,mix,2033.0,0.51812
+Weibull,all seven novae,mix,2033.25,0.52820
+Weibull,all seven novae,mix,2033.5,0.53784
+Weibull,all seven novae,mix,2033.75,0.54707
+Weibull,all seven novae,mix,2034.0,0.55593
+Weibull,all seven novae,mix,2034.25,0.56444
+Weibull,all seven novae,mix,2034.5,0.57262
+Weibull,all seven novae,mix,2034.75,0.58049
+Weibull,all seven novae,mix,2035.0,0.58806
+Weibull,four novae of our Galaxy,A,2027.0,0.00117
+Weibull,four novae of our Galaxy,A,2027.0645,0.00491
+Weibull,four novae of our Galaxy,A,2027.082,0.00592
+Weibull,four novae of our Galaxy,A,2027.126,0.00845
+Weibull,four novae of our Galaxy,A,2027.15,0.00982
+Weibull,four novae of our Galaxy,A,2027.2445,0.01520
+Weibull,four novae of our Galaxy,A,2027.25,0.01551
+Weibull,four novae of our Galaxy,A,2027.41,0.02448
+Weibull,four novae of our Galaxy,A,2027.5,0.02945
+Weibull,four novae of our Galaxy,A,2027.67,0.03869
+Weibull,four novae of our Galaxy,A,2027.75,0.04296
+Weibull,four novae of our Galaxy,A,2028.0,0.05606
+Weibull,four novae of our Galaxy,A,2028.25,0.06875
+Weibull,four novae of our Galaxy,A,2028.5,0.08105
+Weibull,four novae of our Galaxy,A,2028.75,0.09297
+Weibull,four novae of our Galaxy,A,2029.0,0.10454
+Weibull,four novae of our Galaxy,A,2029.25,0.11577
+Weibull,four novae of our Galaxy,A,2029.5,0.12668
+Weibull,four novae of our Galaxy,A,2029.75,0.13729
+Weibull,four novae of our Galaxy,A,2030.0,0.14761
+Weibull,four novae of our Galaxy,A,2030.25,0.15767
+Weibull,four novae of our Galaxy,A,2030.5,0.16747
+Weibull,four novae of our Galaxy,A,2030.75,0.17703
+Weibull,four novae of our Galaxy,A,2031.0,0.18636
+Weibull,four novae of our Galaxy,A,2031.25,0.19547
+Weibull,four novae of our Galaxy,A,2031.5,0.20437
+Weibull,four novae of our Galaxy,A,2031.75,0.21307
+Weibull,four novae of our Galaxy,A,2032.0,0.22159
+Weibull,four novae of our Galaxy,A,2032.25,0.22992
+Weibull,four novae of our Galaxy,A,2032.5,0.23808
+Weibull,four novae of our Galaxy,A,2032.75,0.24607
+Weibull,four novae of our Galaxy,A,2033.0,0.25390
+Weibull,four novae of our Galaxy,A,2033.25,0.26157
+Weibull,four novae of our Galaxy,A,2033.5,0.26910
+Weibull,four novae of our Galaxy,A,2033.75,0.27649
+Weibull,four novae of our Galaxy,A,2034.0,0.28373
+Weibull,four novae of our Galaxy,A,2034.25,0.29084
+Weibull,four novae of our Galaxy,A,2034.5,0.29783
+Weibull,four novae of our Galaxy,A,2034.75,0.30469
+Weibull,four novae of our Galaxy,A,2035.0,0.31143
+Weibull,four novae of our Galaxy,B,2027.0,0.00389
+Weibull,four novae of our Galaxy,B,2027.0645,0.01623
+Weibull,four novae of our Galaxy,B,2027.082,0.01953
+Weibull,four novae of our Galaxy,B,2027.126,0.02773
+Weibull,four novae of our Galaxy,B,2027.15,0.03214
+Weibull,four novae of our Galaxy,B,2027.2445,0.04914
+Weibull,four novae of our Galaxy,B,2027.25,0.05011
+Weibull,four novae of our Galaxy,B,2027.41,0.07748
+Weibull,four novae of our Galaxy,B,2027.5,0.09217
+Weibull,four novae of our Galaxy,B,2027.67,0.11861
+Weibull,four novae of our Galaxy,B,2027.75,0.13049
+Weibull,four novae of our Galaxy,B,2028.0,0.16548
+Weibull,four novae of our Galaxy,B,2028.25,0.19754
+Weibull,four novae of our Galaxy,B,2028.5,0.22704
+Weibull,four novae of our Galaxy,B,2028.75,0.25429
+Weibull,four novae of our Galaxy,B,2029.0,0.27956
+Weibull,four novae of our Galaxy,B,2029.25,0.30308
+Weibull,four novae of our Galaxy,B,2029.5,0.32504
+Weibull,four novae of our Galaxy,B,2029.75,0.34562
+Weibull,four novae of our Galaxy,B,2030.0,0.36495
+Weibull,four novae of our Galaxy,B,2030.25,0.38315
+Weibull,four novae of our Galaxy,B,2030.5,0.40033
+Weibull,four novae of our Galaxy,B,2030.75,0.41659
+Weibull,four novae of our Galaxy,B,2031.0,0.43201
+Weibull,four novae of our Galaxy,B,2031.25,0.44665
+Weibull,four novae of our Galaxy,B,2031.5,0.46057
+Weibull,four novae of our Galaxy,B,2031.75,0.47385
+Weibull,four novae of our Galaxy,B,2032.0,0.48651
+Weibull,four novae of our Galaxy,B,2032.25,0.49861
+Weibull,four novae of our Galaxy,B,2032.5,0.51019
+Weibull,four novae of our Galaxy,B,2032.75,0.52129
+Weibull,four novae of our Galaxy,B,2033.0,0.53193
+Weibull,four novae of our Galaxy,B,2033.25,0.54214
+Weibull,four novae of our Galaxy,B,2033.5,0.55196
+Weibull,four novae of our Galaxy,B,2033.75,0.56140
+Weibull,four novae of our Galaxy,B,2034.0,0.57049
+Weibull,four novae of our Galaxy,B,2034.25,0.57925
+Weibull,four novae of our Galaxy,B,2034.5,0.58770
+Weibull,four novae of our Galaxy,B,2034.75,0.59585
+Weibull,four novae of our Galaxy,B,2035.0,0.60373
+Weibull,four novae of our Galaxy,C,2027.0,0.00451
+Weibull,four novae of our Galaxy,C,2027.0645,0.01908
+Weibull,four novae of our Galaxy,C,2027.082,0.02303
+Weibull,four novae of our Galaxy,C,2027.126,0.03298
+Weibull,four novae of our Galaxy,C,2027.15,0.03841
+Weibull,four novae of our Galaxy,C,2027.2445,0.05975
+Weibull,four novae of our Galaxy,C,2027.25,0.06099
+Weibull,four novae of our Galaxy,C,2027.41,0.09690
+Weibull,four novae of our Galaxy,C,2027.5,0.11690
+Weibull,four novae of our Galaxy,C,2027.67,0.15411
+Weibull,four novae of our Galaxy,C,2027.75,0.17130
+Weibull,four novae of our Galaxy,C,2028.0,0.22346
+Weibull,four novae of our Galaxy,C,2028.25,0.27288
+Weibull,four novae of our Galaxy,C,2028.5,0.31925
+Weibull,four novae of our Galaxy,C,2028.75,0.36245
+Weibull,four novae of our Galaxy,C,2029.0,0.40254
+Weibull,four novae of our Galaxy,C,2029.25,0.43963
+Weibull,four novae of our Galaxy,C,2029.5,0.47390
+Weibull,four novae of our Galaxy,C,2029.75,0.50554
+Weibull,four novae of our Galaxy,C,2030.0,0.53473
+Weibull,four novae of our Galaxy,C,2030.25,0.56167
+Weibull,four novae of our Galaxy,C,2030.5,0.58653
+Weibull,four novae of our Galaxy,C,2030.75,0.60949
+Weibull,four novae of our Galaxy,C,2031.0,0.63069
+Weibull,four novae of our Galaxy,C,2031.25,0.65029
+Weibull,four novae of our Galaxy,C,2031.5,0.66842
+Weibull,four novae of our Galaxy,C,2031.75,0.68522
+Weibull,four novae of our Galaxy,C,2032.0,0.70079
+Weibull,four novae of our Galaxy,C,2032.25,0.71524
+Weibull,four novae of our Galaxy,C,2032.5,0.72867
+Weibull,four novae of our Galaxy,C,2032.75,0.74117
+Weibull,four novae of our Galaxy,C,2033.0,0.75282
+Weibull,four novae of our Galaxy,C,2033.25,0.76370
+Weibull,four novae of our Galaxy,C,2033.5,0.77386
+Weibull,four novae of our Galaxy,C,2033.75,0.78338
+Weibull,four novae of our Galaxy,C,2034.0,0.79230
+Weibull,four novae of our Galaxy,C,2034.25,0.80067
+Weibull,four novae of our Galaxy,C,2034.5,0.80855
+Weibull,four novae of our Galaxy,C,2034.75,0.81596
+Weibull,four novae of our Galaxy,C,2035.0,0.82295
+Weibull,four novae of our Galaxy,mix,2027.0,0.00265
+Weibull,four novae of our Galaxy,mix,2027.0645,0.01117
+Weibull,four novae of our Galaxy,mix,2027.082,0.01347
+Weibull,four novae of our Galaxy,mix,2027.126,0.01923
+Weibull,four novae of our Galaxy,mix,2027.15,0.02236
+Weibull,four novae of our Galaxy,mix,2027.2445,0.03458
+Weibull,four novae of our Galaxy,mix,2027.25,0.03529
+Weibull,four novae of our Galaxy,mix,2027.41,0.05559
+Weibull,four novae of our Galaxy,mix,2027.5,0.06679
+Weibull,four novae of our Galaxy,mix,2027.67,0.08744
+Weibull,four novae of our Galaxy,mix,2027.75,0.09693
+Weibull,four novae of our Galaxy,mix,2028.0,0.12559
+Weibull,four novae of our Galaxy,mix,2028.25,0.15268
+Weibull,four novae of our Galaxy,mix,2028.5,0.17821
+Weibull,four novae of our Galaxy,mix,2028.75,0.20219
+Weibull,four novae of our Galaxy,mix,2029.0,0.22469
+Weibull,four novae of our Galaxy,mix,2029.25,0.24582
+Weibull,four novae of our Galaxy,mix,2029.5,0.26567
+Weibull,four novae of our Galaxy,mix,2029.75,0.28432
+Weibull,four novae of our Galaxy,mix,2030.0,0.30187
+Weibull,four novae of our Galaxy,mix,2030.25,0.31841
+Weibull,four novae of our Galaxy,mix,2030.5,0.33402
+Weibull,four novae of our Galaxy,mix,2030.75,0.34877
+Weibull,four novae of our Galaxy,mix,2031.0,0.36272
+Weibull,four novae of our Galaxy,mix,2031.25,0.37595
+Weibull,four novae of our Galaxy,mix,2031.5,0.38850
+Weibull,four novae of our Galaxy,mix,2031.75,0.40043
+Weibull,four novae of our Galaxy,mix,2032.0,0.41179
+Weibull,four novae of our Galaxy,mix,2032.25,0.42262
+Weibull,four novae of our Galaxy,mix,2032.5,0.43297
+Weibull,four novae of our Galaxy,mix,2032.75,0.44286
+Weibull,four novae of our Galaxy,mix,2033.0,0.45233
+Weibull,four novae of our Galaxy,mix,2033.25,0.46142
+Weibull,four novae of our Galaxy,mix,2033.5,0.47014
+Weibull,four novae of our Galaxy,mix,2033.75,0.47853
+Weibull,four novae of our Galaxy,mix,2034.0,0.48661
+Weibull,four novae of our Galaxy,mix,2034.25,0.49440
+Weibull,four novae of our Galaxy,mix,2034.5,0.50192
+Weibull,four novae of our Galaxy,mix,2034.75,0.50917
+Weibull,four novae of our Galaxy,mix,2035.0,0.51620
+Weibull,"all seven, U Sco with 2016.78",A,2027.0,0.00149
+Weibull,"all seven, U Sco with 2016.78",A,2027.0645,0.00629
+Weibull,"all seven, U Sco with 2016.78",A,2027.082,0.00758
+Weibull,"all seven, U Sco with 2016.78",A,2027.126,0.01082
+Weibull,"all seven, U Sco with 2016.78",A,2027.15,0.01258
+Weibull,"all seven, U Sco with 2016.78",A,2027.2445,0.01947
+Weibull,"all seven, U Sco with 2016.78",A,2027.25,0.01987
+Weibull,"all seven, U Sco with 2016.78",A,2027.41,0.03132
+Weibull,"all seven, U Sco with 2016.78",A,2027.5,0.03767
+Weibull,"all seven, U Sco with 2016.78",A,2027.67,0.04944
+Weibull,"all seven, U Sco with 2016.78",A,2027.75,0.05488
+Weibull,"all seven, U Sco with 2016.78",A,2028.0,0.07151
+Weibull,"all seven, U Sco with 2016.78",A,2028.25,0.08758
+Weibull,"all seven, U Sco with 2016.78",A,2028.5,0.10309
+Weibull,"all seven, U Sco with 2016.78",A,2028.75,0.11808
+Weibull,"all seven, U Sco with 2016.78",A,2029.0,0.13257
+Weibull,"all seven, U Sco with 2016.78",A,2029.25,0.14658
+Weibull,"all seven, U Sco with 2016.78",A,2029.5,0.16015
+Weibull,"all seven, U Sco with 2016.78",A,2029.75,0.17329
+Weibull,"all seven, U Sco with 2016.78",A,2030.0,0.18603
+Weibull,"all seven, U Sco with 2016.78",A,2030.25,0.19838
+Weibull,"all seven, U Sco with 2016.78",A,2030.5,0.21038
+Weibull,"all seven, U Sco with 2016.78",A,2030.75,0.22204
+Weibull,"all seven, U Sco with 2016.78",A,2031.0,0.23337
+Weibull,"all seven, U Sco with 2016.78",A,2031.25,0.24439
+Weibull,"all seven, U Sco with 2016.78",A,2031.5,0.25511
+Weibull,"all seven, U Sco with 2016.78",A,2031.75,0.26556
+Weibull,"all seven, U Sco with 2016.78",A,2032.0,0.27573
+Weibull,"all seven, U Sco with 2016.78",A,2032.25,0.28565
+Weibull,"all seven, U Sco with 2016.78",A,2032.5,0.29533
+Weibull,"all seven, U Sco with 2016.78",A,2032.75,0.30477
+Weibull,"all seven, U Sco with 2016.78",A,2033.0,0.31398
+Weibull,"all seven, U Sco with 2016.78",A,2033.25,0.32298
+Weibull,"all seven, U Sco with 2016.78",A,2033.5,0.33177
+Weibull,"all seven, U Sco with 2016.78",A,2033.75,0.34036
+Weibull,"all seven, U Sco with 2016.78",A,2034.0,0.34875
+Weibull,"all seven, U Sco with 2016.78",A,2034.25,0.35696
+Weibull,"all seven, U Sco with 2016.78",A,2034.5,0.36499
+Weibull,"all seven, U Sco with 2016.78",A,2034.75,0.37285
+Weibull,"all seven, U Sco with 2016.78",A,2035.0,0.38054
+Weibull,"all seven, U Sco with 2016.78",B,2027.0,0.00444
+Weibull,"all seven, U Sco with 2016.78",B,2027.0645,0.01854
+Weibull,"all seven, U Sco with 2016.78",B,2027.082,0.02231
+Weibull,"all seven, U Sco with 2016.78",B,2027.126,0.03167
+Weibull,"all seven, U Sco with 2016.78",B,2027.15,0.03672
+Weibull,"all seven, U Sco with 2016.78",B,2027.2445,0.05614
+Weibull,"all seven, U Sco with 2016.78",B,2027.25,0.05725
+Weibull,"all seven, U Sco with 2016.78",B,2027.41,0.08853
+Weibull,"all seven, U Sco with 2016.78",B,2027.5,0.10532
+Weibull,"all seven, U Sco with 2016.78",B,2027.67,0.13554
+Weibull,"all seven, U Sco with 2016.78",B,2027.75,0.14912
+Weibull,"all seven, U Sco with 2016.78",B,2028.0,0.18909
+Weibull,"all seven, U Sco with 2016.78",B,2028.25,0.22569
+Weibull,"all seven, U Sco with 2016.78",B,2028.5,0.25931
+Weibull,"all seven, U Sco with 2016.78",B,2028.75,0.29033
+Weibull,"all seven, U Sco with 2016.78",B,2029.0,0.31903
+Weibull,"all seven, U Sco with 2016.78",B,2029.25,0.34568
+Weibull,"all seven, U Sco with 2016.78",B,2029.5,0.37050
+Weibull,"all seven, U Sco with 2016.78",B,2029.75,0.39368
+Weibull,"all seven, U Sco with 2016.78",B,2030.0,0.41540
+Weibull,"all seven, U Sco with 2016.78",B,2030.25,0.43578
+Weibull,"all seven, U Sco with 2016.78",B,2030.5,0.45495
+Weibull,"all seven, U Sco with 2016.78",B,2030.75,0.47303
+Weibull,"all seven, U Sco with 2016.78",B,2031.0,0.49010
+Weibull,"all seven, U Sco with 2016.78",B,2031.25,0.50625
+Weibull,"all seven, U Sco with 2016.78",B,2031.5,0.52155
+Weibull,"all seven, U Sco with 2016.78",B,2031.75,0.53608
+Weibull,"all seven, U Sco with 2016.78",B,2032.0,0.54988
+Weibull,"all seven, U Sco with 2016.78",B,2032.25,0.56301
+Weibull,"all seven, U Sco with 2016.78",B,2032.5,0.57552
+Weibull,"all seven, U Sco with 2016.78",B,2032.75,0.58745
+Weibull,"all seven, U Sco with 2016.78",B,2033.0,0.59884
+Weibull,"all seven, U Sco with 2016.78",B,2033.25,0.60973
+Weibull,"all seven, U Sco with 2016.78",B,2033.5,0.62014
+Weibull,"all seven, U Sco with 2016.78",B,2033.75,0.63012
+Weibull,"all seven, U Sco with 2016.78",B,2034.0,0.63968
+Weibull,"all seven, U Sco with 2016.78",B,2034.25,0.64885
+Weibull,"all seven, U Sco with 2016.78",B,2034.5,0.65765
+Weibull,"all seven, U Sco with 2016.78",B,2034.75,0.66610
+Weibull,"all seven, U Sco with 2016.78",B,2035.0,0.67423
+Weibull,"all seven, U Sco with 2016.78",C,2027.0,0.00461
+Weibull,"all seven, U Sco with 2016.78",C,2027.0645,0.01949
+Weibull,"all seven, U Sco with 2016.78",C,2027.082,0.02353
+Weibull,"all seven, U Sco with 2016.78",C,2027.126,0.03369
+Weibull,"all seven, U Sco with 2016.78",C,2027.15,0.03924
+Weibull,"all seven, U Sco with 2016.78",C,2027.2445,0.06106
+Weibull,"all seven, U Sco with 2016.78",C,2027.25,0.06232
+Weibull,"all seven, U Sco with 2016.78",C,2027.41,0.09906
+Weibull,"all seven, U Sco with 2016.78",C,2027.5,0.11954
+Weibull,"all seven, U Sco with 2016.78",C,2027.67,0.15767
+Weibull,"all seven, U Sco with 2016.78",C,2027.75,0.17531
+Weibull,"all seven, U Sco with 2016.78",C,2028.0,0.22889
+Weibull,"all seven, U Sco with 2016.78",C,2028.25,0.27977
+Weibull,"all seven, U Sco with 2016.78",C,2028.5,0.32763
+Weibull,"all seven, U Sco with 2016.78",C,2028.75,0.37233
+Weibull,"all seven, U Sco with 2016.78",C,2029.0,0.41389
+Weibull,"all seven, U Sco with 2016.78",C,2029.25,0.45242
+Weibull,"all seven, U Sco with 2016.78",C,2029.5,0.48808
+Weibull,"all seven, U Sco with 2016.78",C,2029.75,0.52104
+Weibull,"all seven, U Sco with 2016.78",C,2030.0,0.55148
+Weibull,"all seven, U Sco with 2016.78",C,2030.25,0.57959
+Weibull,"all seven, U Sco with 2016.78",C,2030.5,0.60554
+Weibull,"all seven, U Sco with 2016.78",C,2030.75,0.62949
+Weibull,"all seven, U Sco with 2016.78",C,2031.0,0.65161
+Weibull,"all seven, U Sco with 2016.78",C,2031.25,0.67205
+Weibull,"all seven, U Sco with 2016.78",C,2031.5,0.69093
+Weibull,"all seven, U Sco with 2016.78",C,2031.75,0.70840
+Weibull,"all seven, U Sco with 2016.78",C,2032.0,0.72457
+Weibull,"all seven, U Sco with 2016.78",C,2032.25,0.73955
+Weibull,"all seven, U Sco with 2016.78",C,2032.5,0.75345
+Weibull,"all seven, U Sco with 2016.78",C,2032.75,0.76635
+Weibull,"all seven, U Sco with 2016.78",C,2033.0,0.77834
+Weibull,"all seven, U Sco with 2016.78",C,2033.25,0.78950
+Weibull,"all seven, U Sco with 2016.78",C,2033.5,0.79991
+Weibull,"all seven, U Sco with 2016.78",C,2033.75,0.80961
+Weibull,"all seven, U Sco with 2016.78",C,2034.0,0.81868
+Weibull,"all seven, U Sco with 2016.78",C,2034.25,0.82717
+Weibull,"all seven, U Sco with 2016.78",C,2034.5,0.83511
+Weibull,"all seven, U Sco with 2016.78",C,2034.75,0.84257
+Weibull,"all seven, U Sco with 2016.78",C,2035.0,0.84957
+Weibull,"all seven, U Sco with 2016.78",mix,2027.0,0.00295
+Weibull,"all seven, U Sco with 2016.78",mix,2027.0645,0.01241
+Weibull,"all seven, U Sco with 2016.78",mix,2027.082,0.01496
+Weibull,"all seven, U Sco with 2016.78",mix,2027.126,0.02136
+Weibull,"all seven, U Sco with 2016.78",mix,2027.15,0.02483
+Weibull,"all seven, U Sco with 2016.78",mix,2027.2445,0.03840
+Weibull,"all seven, U Sco with 2016.78",mix,2027.25,0.03919
+Weibull,"all seven, U Sco with 2016.78",mix,2027.41,0.06172
+Weibull,"all seven, U Sco with 2016.78",mix,2027.5,0.07414
+Weibull,"all seven, U Sco with 2016.78",mix,2027.67,0.09707
+Weibull,"all seven, U Sco with 2016.78",mix,2027.75,0.10760
+Weibull,"all seven, U Sco with 2016.78",mix,2028.0,0.13943
+Weibull,"all seven, U Sco with 2016.78",mix,2028.25,0.16955
+Weibull,"all seven, U Sco with 2016.78",mix,2028.5,0.19795
+Weibull,"all seven, U Sco with 2016.78",mix,2028.75,0.22467
+Weibull,"all seven, U Sco with 2016.78",mix,2029.0,0.24978
+Weibull,"all seven, U Sco with 2016.78",mix,2029.25,0.27336
+Weibull,"all seven, U Sco with 2016.78",mix,2029.5,0.29553
+Weibull,"all seven, U Sco with 2016.78",mix,2029.75,0.31639
+Weibull,"all seven, U Sco with 2016.78",mix,2030.0,0.33601
+Weibull,"all seven, U Sco with 2016.78",mix,2030.25,0.35450
+Weibull,"all seven, U Sco with 2016.78",mix,2030.5,0.37195
+Weibull,"all seven, U Sco with 2016.78",mix,2030.75,0.38842
+Weibull,"all seven, U Sco with 2016.78",mix,2031.0,0.40400
+Weibull,"all seven, U Sco with 2016.78",mix,2031.25,0.41874
+Weibull,"all seven, U Sco with 2016.78",mix,2031.5,0.43272
+Weibull,"all seven, U Sco with 2016.78",mix,2031.75,0.44599
+Weibull,"all seven, U Sco with 2016.78",mix,2032.0,0.45860
+Weibull,"all seven, U Sco with 2016.78",mix,2032.25,0.47061
+Weibull,"all seven, U Sco with 2016.78",mix,2032.5,0.48205
+Weibull,"all seven, U Sco with 2016.78",mix,2032.75,0.49296
+Weibull,"all seven, U Sco with 2016.78",mix,2033.0,0.50339
+Weibull,"all seven, U Sco with 2016.78",mix,2033.25,0.51337
+Weibull,"all seven, U Sco with 2016.78",mix,2033.5,0.52293
+Weibull,"all seven, U Sco with 2016.78",mix,2033.75,0.53210
+Weibull,"all seven, U Sco with 2016.78",mix,2034.0,0.54091
+Weibull,"all seven, U Sco with 2016.78",mix,2034.25,0.54937
+Weibull,"all seven, U Sco with 2016.78",mix,2034.5,0.55751
+Weibull,"all seven, U Sco with 2016.78",mix,2034.75,0.56535
+Weibull,"all seven, U Sco with 2016.78",mix,2035.0,0.57291

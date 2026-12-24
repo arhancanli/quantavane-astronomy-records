@@ -1,0 +1,7 @@
+Fekel 2000                 P 227.5687 cycles 127.983 off by 0.0167 (error 0.0056) = 3.8 d, chance 0.033, after 8 looks 0.238, after 2 looks 0.066
+Hinkle 2025 circular       P 227.5494 cycles 127.994 off by 0.0058 (error 0.0028) = 1.3 d, chance 0.012, after 8 looks 0.089, after 2 looks 0.023
+Schaefer 2025 after 1946   P 227.6043 cycles 127.963 off by 0.0367 (error 0.0000) = 8.4 d, chance 0.073, after 8 looks 0.456, after 2 looks 0.141
+before 1946                P 227.4586 cycles 128.045 off by 0.0453 (error 0.0000) = 10.3 d, chance 0.091, after 8 looks 0.532, after 2 looks 0.173
+P 227.5687 128 cycles after 1946 plus k: [(127, 2025.234), (128, 2025.857), (129, 2026.48), (130, 2027.103), (131, 2027.726)]
+P 227.5494 128 cycles after 1946 plus k: [(127, 2025.227), (128, 2025.85), (129, 2026.473), (130, 2027.096), (131, 2027.719)]
+P 227.6043 128 cycles after 1946 plus k: [(127, 2025.246), (128, 2025.87), (129, 2026.493), (130, 2027.116), (131, 2027.739)]

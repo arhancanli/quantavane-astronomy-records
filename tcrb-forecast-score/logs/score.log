@@ -1,0 +1,19 @@
+frozen: 17 forecasts, 9 cases, inside 0.403 of the weight (hits 0.222, not yet decided 0.181), K 2.63 (0.78 to 13.57), chance of a resampled K up to 1: 0.0369
+finished, forecast with printed error:
+  19 U Sco 2010             2009.3 +- 1.0                                    came 2010.08, +0.78 yr, +0.78 errors
+  20 U Sco 2022             2020 +- 2                                        came 2022.43, +2.43 yr, +1.22 errors
+  21 U Sco 2022             2020.0 +- 0.7                                    came 2022.43, +2.43 yr, +3.47 errors
+  22 T Pyx 2011             2052 +- 3                                        came 2011.28, -40.72 yr, -13.57 errors
+  27 RS Oph 2021            2021 +- 6                                        came 2021.60, +0.60 yr, +0.10 errors
+  35 M31N 2008-12a 2015     late September 2015, 1 sigma early September to mid-October came 2015.66, -0.08 yr, -1.47 errors
+  36 M31N 2008-12a 2016     16 September 2016 (21 August 2016 to 13 October 2016, 1 sigma) came 2016.95, +0.24 yr, +3.28 errors
+  37 M31N 2017-01e 2024     1 October 2024, plus or minus about 3 weeks      came 2024.60, -0.15 yr, -2.63 errors
+  40 M31N 2008-12a 2017     7 September 2017 (11 August 2017 to 4 October 2017, 1 sigma) came 2018.00, +0.32 yr, +4.29 errors
+  42 M31N 2008-12a 2018     26 August 2018 (30 July 2018 to 22 September 2018, 1 sigma) came 2018.85, +0.20 yr, +2.69 errors
+  44 M31N 2008-12a 2019     15 August 2019 (19 July 2019 to 11 September 2019, 1 sigma) came 2019.85, +0.23 yr, +3.10 errors
+  46 M31N 2008-12a 2020     2 August 2020 (6 July 2020 to 30 August 2020, 1 sigma) came 2020.83, +0.24 yr, +3.24 errors
+U Sco 2010 to 2022 as one interval; five dates of one fit for M31N 2008-12a as one case: 12 forecasts, 7 cases, 2 inside, K 3.10 (1.22 to 13.57), chance of a resampled K up to 1: 0.0233, chance of so few inside if the errors held: 0.0367
+U Sco 2010 to 2022 as one interval; each of the five dates as its own case: 12 forecasts, 11 cases, 2 inside, K 3.28 (2.69 to 4.29), chance of a resampled K up to 1: 0.0001, chance of so few inside if the errors held: 0.0009
+U Sco with an eruption in 2016.78; five dates of one fit for M31N 2008-12a as one case: 12 forecasts, 8 cases, 2 inside, K 3.24 (1.47 to 13.57), chance of a resampled K up to 1: 0.0042, chance of so few inside if the errors held: 0.0152
+U Sco with an eruption in 2016.78; each of the five dates as its own case: 12 forecasts, 12 cases, 2 inside, K 3.28 (2.69 to 4.29), chance of a resampled K up to 1: 0.0000, chance of so few inside if the errors held: 0.0003
+RESULT score 5 countings, 12 finished forecasts

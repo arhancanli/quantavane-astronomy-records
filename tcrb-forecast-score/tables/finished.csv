@@ -1,0 +1,13 @@
+number,star,case,printed,came,years_after_the_date,printed_errors
+19,U Sco,U Sco 2010,2009.3 +- 1.0,2010.077,0.78,0.78
+20,U Sco,U Sco 2022,2020 +- 2,2022.43,2.43,1.22
+21,U Sco,U Sco 2022,2020.0 +- 0.7,2022.43,2.43,3.47
+22,T Pyx,T Pyx 2011,2052 +- 3,2011.283,-40.72,-13.57
+27,RS Oph,RS Oph 2021,2021 +- 6,2021.601,0.60,0.10
+35,M31N 2008-12a,M31N 2008-12a 2015,"late September 2015, 1 sigma early September to mid-October",2015.656,-0.08,-1.47
+36,M31N 2008-12a,M31N 2008-12a 2016,"16 September 2016 (21 August 2016 to 13 October 2016, 1 sigma)",2016.946,0.24,3.28
+37,M31N 2017-01e,M31N 2017-01e 2024,"1 October 2024, plus or minus about 3 weeks",2024.598,-0.15,-2.63
+40,M31N 2008-12a,M31N 2008-12a 2017,"7 September 2017 (11 August 2017 to 4 October 2017, 1 sigma)",2017.999,0.32,4.29
+42,M31N 2008-12a,M31N 2008-12a 2018,"26 August 2018 (30 July 2018 to 22 September 2018, 1 sigma)",2018.848,0.20,2.69
+44,M31N 2008-12a,M31N 2008-12a 2019,"15 August 2019 (19 July 2019 to 11 September 2019, 1 sigma)",2019.848,0.23,3.10
+46,M31N 2008-12a,M31N 2008-12a 2020,"2 August 2020 (6 July 2020 to 30 August 2020, 1 sigma)",2020.829,0.24,3.24

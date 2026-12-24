@@ -1,0 +1,6 @@
+counting,forecasts,eruptions,inside_one_error,K,K_low,K_high,when
+"frozen rule, first list, finished and unfinished",17,9,3.62,2.63,0.78,13.57,first run
+U Sco 2010 to 2022 as one interval; five dates of one fit for M31N 2008-12a as one case,12,7,2.0,3.10,1.22,13.57,added later
+U Sco 2010 to 2022 as one interval; each of the five dates as its own case,12,11,2.0,3.28,2.69,4.29,added later
+U Sco with an eruption in 2016.78; five dates of one fit for M31N 2008-12a as one case,12,8,2.0,3.24,1.47,13.57,added later
+U Sco with an eruption in 2016.78; each of the five dates as its own case,12,12,2.0,3.28,2.69,4.29,added later

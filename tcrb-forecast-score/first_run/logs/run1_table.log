@@ -1,0 +1,28 @@
+## main
+silence so far: {'A': np.float64(0.467), 'B': np.float64(0.409), 'C': np.float64(0.502)} weights now {'A': np.float64(0.506), 'B': np.float64(0.221), 'C': np.float64(0.272)} typical scatter in ln {'A': np.float64(0.115), 'B': np.float64(0.104), 'C': np.float64(0.096)}
+  2026.98-2027.00  A 0.001 B 0.002 C 0.003 | mix 0.002  sum 0.002  if silent until then 0.002
+  2027.00-2027.50  A 0.031 B 0.057 C 0.071 | mix 0.047  sum 0.049  if silent until then 0.047
+  2027.50-2028.00  A 0.030 B 0.054 C 0.069 | mix 0.046  sum 0.095  if silent until then 0.048
+  2028.00-2028.50  A 0.029 B 0.051 C 0.067 | mix 0.044  sum 0.140  if silent until then 0.049
+  2028.50-2029.00  A 0.029 B 0.048 C 0.063 | mix 0.042  sum 0.182  if silent until then 0.049
+  2029.00-2029.50  A 0.028 B 0.045 C 0.060 | mix 0.040  sum 0.222  if silent until then 0.049
+  2029.50-2030.00  A 0.027 B 0.043 C 0.056 | mix 0.038  sum 0.260  if silent until then 0.049
+  2030.00-2030.50  A 0.026 B 0.040 C 0.051 | mix 0.036  sum 0.296  if silent until then 0.049
+  2030.50-2031.00  A 0.025 B 0.037 C 0.047 | mix 0.034  sum 0.330  if silent until then 0.048
+  2031.00-2031.50  A 0.024 B 0.035 C 0.043 | mix 0.032  sum 0.362  if silent until then 0.047
+  2031.50-2032.00  A 0.023 B 0.033 C 0.039 | mix 0.030  sum 0.392  if silent until then 0.047
+median date {'A': 2039.0, 'B': 2033.0, 'C': 2032.0} mix 2035.0 | next 12 months A 0.061 B 0.111 C 0.140 mix 0.093 | 5 years mix 0.391
+## V1 Galactic only
+silence so far: {'A': np.float64(0.485), 'B': np.float64(0.459), 'C': np.float64(0.501)} weights now {'A': np.float64(0.503), 'B': np.float64(0.238), 'C': np.float64(0.26)} typical scatter in ln {'A': np.float64(0.289), 'B': np.float64(0.252), 'C': np.float64(0.207)}
+  2026.98-2027.00  A 0.001 B 0.001 C 0.002 | mix 0.001  sum 0.001  if silent until then 0.001
+  2027.00-2027.50  A 0.013 B 0.023 C 0.039 | mix 0.022  sum 0.023  if silent until then 0.022
+  2027.50-2028.00  A 0.013 B 0.023 C 0.038 | mix 0.022  sum 0.045  if silent until then 0.022
+  2028.00-2028.50  A 0.013 B 0.022 C 0.037 | mix 0.021  sum 0.067  if silent until then 0.023
+  2028.50-2029.00  A 0.013 B 0.022 C 0.036 | mix 0.021  sum 0.088  if silent until then 0.022
+  2029.00-2029.50  A 0.013 B 0.021 C 0.035 | mix 0.020  sum 0.108  if silent until then 0.022
+  2029.50-2030.00  A 0.013 B 0.020 C 0.033 | mix 0.020  sum 0.128  if silent until then 0.022
+  2030.00-2030.50  A 0.012 B 0.020 C 0.031 | mix 0.019  sum 0.147  if silent until then 0.022
+  2030.50-2031.00  A 0.012 B 0.019 C 0.030 | mix 0.018  sum 0.165  if silent until then 0.022
+  2031.00-2031.50  A 0.012 B 0.019 C 0.028 | mix 0.018  sum 0.183  if silent until then 0.021
+  2031.50-2032.00  A 0.012 B 0.018 C 0.027 | mix 0.017  sum 0.200  if silent until then 0.021
+median date {'A': 2054.0, 'B': 2043.0, 'C': 2036.0} mix 2045.0 | next 12 months A 0.026 B 0.046 C 0.077 mix 0.044 | 5 years mix 0.200

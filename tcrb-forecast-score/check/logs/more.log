@@ -1,0 +1,15 @@
+finished only: chance that a resampled K is 0.78 or less: 0.0233 (the lower 2.5 per cent end jumps from 0.78 to 1.22 at 0.025)
+all cycles 1217 to 1787 = 6 by 2028 0.079 by 2030 0.201 by 2032 0.296
+all cycles 1217 to 1787 = 7 by 2028 0.139 by 2030 0.343 by 2032 0.471
+all cycles 1217 to 1787 = 8 by 2028 0.107 by 2030 0.267 by 2032 0.380
+all weights (1, 0, 0) by 2028 0.078 by 2030 0.205 by 2032 0.304
+all weights (0.8, 0.1, 0.1) by 2028 0.102 by 2030 0.259 by 2032 0.369
+all weights (0.34, 0.33, 0.33) by 2028 0.159 by 2030 0.389 by 2032 0.528
+Galactic cycles 1217 to 1787 = 6 by 2028 0.057 by 2030 0.150 by 2032 0.225
+Galactic cycles 1217 to 1787 = 7 by 2028 0.106 by 2030 0.265 by 2032 0.372
+Galactic cycles 1217 to 1787 = 8 by 2028 0.074 by 2030 0.190 by 2032 0.278
+Galactic weights (1, 0, 0) by 2028 0.048 by 2030 0.131 by 2032 0.201
+Galactic weights (0.8, 0.1, 0.1) by 2028 0.071 by 2030 0.184 by 2032 0.268
+Galactic weights (0.34, 0.33, 0.33) by 2028 0.124 by 2030 0.310 by 2032 0.428
+raw count: next interval longer than 1.0142 times the last one: 18 of 38; star-weighted 0.50
+years covered until 2032: all open windows 2.02 of 5.02, narrow ones 0.39
