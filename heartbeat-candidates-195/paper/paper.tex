@@ -1,0 +1,165 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[T1]{fontenc}\usepackage{newtxtext,newtxmath}\usepackage[margin=1.95cm]{geometry}\usepackage{graphicx,booktabs,natbib,xcolor,microtype}
+\usepackage[colorlinks,allcolors=blue!50!black]{hyperref}
+\bibpunct{(}{)}{;}{a}{}{,}
+\setlength{\parskip}{2pt}
+\makeatletter\newcommand{\rawinput}[1]{\@@input #1 }\makeatother
+\title{\bfseries 195 heartbeat star candidates from Gaia DR4 orbits\\ and TESS light curves}
+\author{Arhan Canli\\[2pt]\normalsize Quantavane, Dubai, United Arab Emirates\\\normalsize\href{mailto:arhan@quantavane.com}{arhan@quantavane.com}}
+\date{Version 1, 24 December 2026. Preprint, not peer reviewed.}
+\begin{document}
+\maketitle
+\begin{abstract}\noindent
+Heartbeat stars are pairs of stars on stretched orbits. Each time the two stars pass closest to each other, tides change their shape and the light shows a short pulse. The orbits of the fourth Gaia data release (DR4) say when this pulse is due, and the TESS satellite shows whether it comes. In a first paper we tested the 230 most promising orbits. Here we test the next 8,266. We find 195 stars with a light pulse that returns at the closest approach predicted by Gaia, seen by two programs, in a blind look and at the place of the star. Of these, 182 are in no list of heartbeat stars that we could check; one is a published heartbeat star and 12 are candidates of others. For 131 of the 195 (119 of the 182) the light has the shape and the direction of a tide in two tests. For the other 64 the pulse is real, but its nature is open: light and heat of the companion could explain it, or the angle of the orbit cannot be read from the light. A test with the direction of the orbits suggests that about 5 per cent of the 195 (3 to 15 per cent) follow the orbit for a reason other than a tide. All 195 are therefore called candidates. The programs and the blind looks were made by one AI system, and no person has looked at the light curves yet. The table and the folded light curves are public.
+\end{abstract}
+
+\section{Introduction}
+Two stars on an eccentric orbit raise tides on each other that are strongest at periastron, the point of closest approach. The stars are stretched for a short time, and the brightness rises, falls, or does both within a small part of the orbit. \citet{Kumar1995} worked out the light curve of such a pulse. KOI-54 was the first bright example \citep{Welsh2011}, and the Kepler satellite soon showed that it was one of a class \citep{Thompson2012}. The pulses look much like an electrocardiogram, which gave the class its name. Large lists have come from Kepler \citep{Kirk2016}, from OGLE \citep{Wrona2022} and from TESS \citep{Kolaczek2021,Li2024b,Li2024,Li2025,Solanki2024,Callahan2025,Callahan2026,Kalapotharakou2026}.
+
+Gaia DR4 \citep{GaiaDR4} gives the period, the shape, the direction and the time of closest approach for hundreds of thousands of pairs, all from velocities \citep{Damerdji2026}. This allows a strict test, because the time and the rough shape of the pulse are known before the light curve is opened. The idea is not ours alone. \citet{Kadlec2026} looked for tides at the predicted periastron in TESS data of 429 stars with orbits from Gaia DR3 and from an older catalogue, \citet{Flanagan2026a,Flanagan2026b} used DR4 orbits and Gaia's own light curves, and \citet{Jimenez2026} tested 22 stars.
+
+In our first paper \citep{Canli2026} we tested the 230 orbits with the strongest expected tides among bright stars and found 61 stars of class A, the class of accepted heartbeat stars. This paper goes down the list. The pulses are weaker, so chance and other causes matter more, and the checks are stricter. The result is a list of candidates and not of proven heartbeat stars.
+
+\section{Orbits and light curves}
+We start from the 19,731 DR4 orbits of the first paper. They are based on velocities and have periods of 1 to 40 days, eccentricities above 0.25 and magnitudes $G<12.5$, and they pass cuts on the quality of the orbit. We removed the 171 in published lists of heartbeat stars and the 230 tested before. We kept orbits with an expected tide above 100 parts per million (ppm) of the light and an error of the predicted phase below 0.15 of an orbit. This leaves 13,557. They were put in order of the expected tide divided by the expected noise. The run on a computer in the cloud had a time limit and stopped at place 8,400 of this order. Of the 8,393 stars with a result, 8,266 have TESS light curves with enough points. The other 5,157 places were not tested.
+
+The light curves are those of the TESS mission \citep{Ricker2014} made from the full images \citep{Caldwell2020,Huang2020a,Huang2020} and, where they exist, the two-minute data. They were read, cleaned and averaged as in the first paper, with up to four sectors for the first program and up to six for the third.
+
+\section{How a star becomes a candidate}\label{sec:how}
+\paragraph{The rule.} The first program and its rule are those of the first paper, unchanged. The model of \citet{Kumar1995} is fitted at the period, time and eccentricity of the Gaia orbit, within the errors. A star passes if the pulse is more than 2 times stronger than in all of 40 searches at wrong periods in the same light curve (this ratio is called $z$), comes at the predicted time, has a positive tide and a possible inclination, covers at least two passages, and has a direction that agrees with the angle of the Gaia orbit within $30^\circ$ or three standard errors. Of the 8,266 stars, 399 pass. As a test of chance, 700 light curves were given the orbit of another star: none passes.
+
+\paragraph{Second program.} It was written separately for the first paper and used unchanged. It got the 399 stars without names, mixed with 60 of them with a wrong time. It accepts none of the 60. The blind list on disk was found to be five rows short; the five stars were run later with the same program.
+
+\paragraph{Looks at the pictures.} The first look failed. Its pictures had been made with the fitted model added back, and 28 of 60 scrambled light curves were called clear. A ``clear'' from it is no evidence, and it was replaced; it only kept its power to take stars away. The second look used pictures without any model for the 155 stars with $z$ below 5 that were left; there 1 of 60 scrambled curves was called clear, and 120 of the 155 stars. The third look had 405 pictures without a model, made by the third program, with 120 false orbits among them. None of the 120 was called clear. The marks were fixed by a checksum before the key was opened.
+
+\paragraph{Third program.} After the results of the first two were known, a third program was written with a different treatment of the noise and with the angle of the orbit held at Gaia's value. Its rule was fixed before it saw any of the 399 stars. On 798 false orbits (the own orbit with a moved time, or the orbit of another star) it accepts 29. None of these 29 passes the first program. Figure~\ref{fig:false} compares the strengths.
+
+\paragraph{Place of the pulse.} A TESS pixel is 21 arcsec wide. For every candidate the pulse was measured in single pixels, and it lies on the star. For 42 of the 195 this holds only after the small motion of the image on the camera is fitted as well; without that step their position is unclear.
+
+\paragraph{Candidates.} A star is a candidate (class A) if it passes the rule, both other programs say yes, a picture without a model shows the pulse (for $z$ of 5 and more the third look says clear; below that the second look says clear and the third does not say ``nothing''), the pulse lies on the star, and eclipses or plain waves do not rule the light curve. This holds for 195 stars. Another 31 are clear but ruled by eclipses (class B), 156 are doubtful (class C) and 17 were rejected.
+
+\paragraph{What was changed after results were seen.} The rule for this work was written before any light curve of the new stars was looked at, but it was amended twice after results had been seen: once because the first look had failed, and once for two side questions that gave no result we could rely on. The last conditions for class A were fixed when nearly all results were known. They made the class smaller: of the 224 stars that had been in it, 31 left, and 2 of the five late stars came in. All rules, amendments and reasons are in the files.
+
+\begin{figure}[t]\centering\includegraphics[width=0.74\textwidth]{fig1_curves.pdf}
+\caption{Twelve candidates: the strongest pulses among the plain ones (Section~\ref{sec:cand}) that are in no list we could check and for which both tests show a tide. Blue: TESS brightness, medians in 50 steps of phase over all passages, with their errors. Only a straight line was taken off each stretch of data; no model was used. Orange, moved upwards: the tide for the period, eccentricity, time and angle of the Gaia orbit, with only its height, its tilt and the small effect of the velocity matched. TIC 200398115 also has an eclipse, near phase $-0.25$.}\label{fig:curves}\end{figure}
+
+\section{How many could be wrong}\label{sec:wrong}
+\paragraph{Chance.} Of the 700 light curves with a wrong orbit, 2 show a pulse with $z>2$ and fail only on the direction. Weighted to all 8,266 stars and with a chance of one in three for the direction, this means about 7 false stars among the 399. The second program, the looks and the third program then have to agree too. We expect fewer than one chance case among the 195.
+
+\paragraph{Real signals that are not tides.} This is the larger danger. A light change can follow the orbit without being a tide. The angle of the orbit helps here, because the light of a tide gives this angle too, and it should agree with Gaia. For other signals there is no reason to agree. There are 658 stars with $z>2$ that pass everything except the condition on the angle. For 427 of them the angle can be measured ($\sin^2 i$ of 0.25 or more): 344 agree with Gaia within $30^\circ$, and 32 are more than $45^\circ$ off (Figure~\ref{fig:angle}). The third program confirms 27 of these 32 as real pulses that do not rest on the times of eclipses. If such signals fall evenly on all angles, there are 18 of them among the 344, or 5 per cent (3 to 8 per cent from the counts alone). That would be some 9 of the 176 candidates with a measurable angle. For the other 19 candidates the angle says little. If all of these were wrong as well, the share would be 14 per cent. We therefore give 3 to 15 per cent for the whole list. The same doubt applies to the list of the first paper.
+
+\begin{figure}[t]\centering\includegraphics[width=0.98\textwidth]{fig2_angle.pdf}
+\caption{Angle of the orbit from the light minus the angle from Gaia, for the 658 stars that pass everything except the condition on the angle. Shaded: within $30^\circ$. Dashed: the level of a flat distribution that fits the stars beyond $45^\circ$.}\label{fig:angle}\end{figure}
+
+\paragraph{Light and heat of the companion.} Near closest approach a star also reflects more light of its companion and is heated by it. We fitted such a model without a tide, in two versions (Figure~\ref{fig:heat}). In the first program it does about as well as the tide for 52 of the 195 candidates, in the third for 23, in one or the other for 57 and in both for 18. In the third program the tide is clearly better for 172, neither for 18, and light and heat for 5. We say that a tide is shown only where both tests prefer the tide and the angle can be measured. That holds for 131 candidates. The other 64 are real pulses of an open nature.
+
+\begin{figure}[t]\centering
+\begin{minipage}[t]{0.485\textwidth}\centering\includegraphics[width=\textwidth]{fig3_false_orbits.pdf}
+\caption{Strength of the pulse in the third program ($D$, twice the gain in the logarithm of the likelihood) for the candidates and for false orbits. The false orbits use the light curves of the 399 stars themselves, so some still catch part of a real pulse. None of the 29 that the program accepts passes the first program.}\label{fig:false}\end{minipage}\hfill
+\begin{minipage}[t]{0.485\textwidth}\centering\includegraphics[width=\textwidth]{fig4_tide_heat.pdf}
+\caption{Tide against light and heat of the companion for each candidate, in the same units. Above the grey band (9 or less either way) the third program prefers the tide. Open symbols: light and heat fit about as well in the first program.}\label{fig:heat}\end{minipage}\end{figure}
+
+\paragraph{Other causes.} All of the following was tested with the third program. With every point removed that lies within the longest possible eclipse around the two places in the Gaia orbit where eclipses can happen, the pulse still stands in all 195 (21 of the candidates do have eclipses). Half or twice the period, or spots on a star that turns at the speed of the closest approach, fit better in none. Plain waves at the period and half the period fit somewhat better in one, TIC 11594113, which is marked. A neighbour would have to share the period and the time that Gaia found from the velocities of the star itself, and no two of the 399 stars are closer than 17 arcmin to each other.
+
+\section{The candidates}\label{sec:cand}
+\begin{table}[t]\centering\footnotesize
+\caption{The numbers side by side.}\label{tab:num}
+\begin{tabular}{rp{12.6cm}}\toprule stars & what they are\\\midrule
+195 & pulse at the predicted time, seen by all programs, in a picture without a model and on the star\\
+182 & of these, in no list of heartbeat stars that we could check\\
+131 & of the 195, with the shape and the direction of a tide in both tests\\
+119 & of the 182, the same\\\midrule
+149 & of the 182, also in no list of variable stars (24 of them are flagged as variable by Gaia DR4 without a type)\\
+33 & of the 182, listed as variable or eclipsing, but not as heartbeat stars\\
+12 & of the 195, heartbeat candidates of others\\
+1 & of the 195, a published heartbeat star\\\bottomrule\end{tabular}\end{table}
+
+Table~\ref{tab:num} gives the main numbers. The periods run from 2.4 to 29.8 days, 47 of them above 13 days, and the eccentricities from 0.25 to 0.65 (Figure~\ref{fig:pe}). The magnitudes lie between 7.3 and 12.5. The pulses are 0.5 to 31.5 parts per thousand high, with a median of 2.3. The orbits are single-lined for 185 stars and double-lined for 10. For 116 of the 195 stars Gaia DR3 gave no orbit. For 7 of the other 79 it gave a different period, and the light follows DR4.
+
+Not all pulses are easy to see. In the table a pulse is called plain if $z$ is 5 or more and weak below that, a limit fixed before the stars were counted with it. There are 117 plain and 78 weak ones. The word describes the light curve only and changes no class. Table~\ref{tab:twelve} lists the twelve stars of Figure~\ref{fig:curves}, all plain. The files give one line for each star.
+
+\begin{table}[t]\centering\footnotesize
+\caption{The twelve stars of Figure~\ref{fig:curves}. $P$, $T_0$: period and time of closest approach fitted to the light near the Gaia orbit (BTJD = BJD $-$ 2457000). $e$: eccentricity from Gaia. $A$: full height of the pulse in parts per thousand.}\label{tab:twelve}
+\begin{tabular}{rlrrrrrr}\toprule TIC & Gaia DR4 & $G$ & $P$ (d) & $e$ & $T_0$ & $A$ & $z$\\\midrule
+\rawinput{tab_twelve.tex}\bottomrule\end{tabular}\end{table}
+
+\begin{figure}[t]\centering\includegraphics[width=0.55\textwidth]{fig5_period_ecc.pdf}
+\caption{Period and eccentricity of the candidates and of all tested stars.}\label{fig:pe}\end{figure}
+
+\paragraph{Possible pulsations.} In some heartbeat stars the tide keeps an oscillation going at an exact multiple of the orbital frequency \citep{Fuller2017}. In 11 candidates the first and the third program find a signal at the same multiple, between 9 and 19 times the orbital frequency. They are candidates for such pulsations and no more. In the third program, frequencies moved away from the multiples gave 32 false signals in 1,130 trials. Two of the 11 have another ready explanation: TIC 332516661 (HD 78198) is listed as a delta Scuti star, which pulsates by itself, and the signal of TIC 209708399, with a period of 1.062 days, could be the light of a fainter neighbour that is listed as an eclipsing binary with a period of 1.054 days.
+
+\section{Earlier lists}\label{sec:earlier}
+\begin{table}[t]\centering\footnotesize
+\caption{Candidates that stand in lists of heartbeat stars or were measured for one. Kadlec's words are those of the table of \citet{Kadlec2026}.}\label{tab:listed}
+\begin{tabular}{rlll}\toprule TIC & name & source & tide shown by both tests\\\midrule
+\rawinput{tab_listed.tex}\bottomrule\end{tabular}\end{table}
+
+We compared all 399 stars by their Gaia, TIC and other numbers, by name and by position with the published lists of heartbeat stars named in the introduction, the heartbeat class of Gaia DR4, the AAVSO variable star index, SIMBAD \citep{Wenger2000}, the TESS list of eclipsing binaries \citep{Prsa2022}, the public notes of TESS and K2 observers, and the files of public deposits since the release of DR4. Table~\ref{tab:listed} names what was found.
+\begin{itemize}\setlength{\itemsep}{0pt}
+\item HD 181793 (TIC 412014494) is a published heartbeat star with a full study by \citet{Uronen2024}. We found it again.
+\item Three candidates are in the list of \citet{Flanagan2026b}, and nine are candidates of \citet{Kadlec2026}, who confirmed four of them in two TESS sectors. One of the nine, TIC 344718513, was called a possible heartbeat binary in the public K2 notes of 2016.
+\item Ten more stand in Kadlec's table as ambiguous (seven) or rejected because of an edge or gap in the data (three). They are counted among the 182, since they are not candidates there, but their light at closest approach was measured there before us.
+\item Of the 182, 33 are listed as variable or eclipsing. For six of them the entry belongs, by its brightness, to a fainter star nearby; we still count them as listed. For another one, TIC 411829454, eclipses were measured by \citet{Elbehidy2026}, public since 21 December 2026.
+\end{itemize}
+The OGLE collection of 1.3 million eclipsing and ellipsoidal binaries \citep{Soszynski2026} holds none of the candidates and one star of class B (TIC 125340462). The 6,224 ellipsoidal stars with possible dark companions of \citet{Pawlak2026} hold none of the 399.
+
+Some lists could not be checked. One deposit that may hold some of our stars was removed by its author (\nolinkurl{doi:10.5281/zenodo.24757887}; its later version, \nolinkurl{doi:10.5281/zenodo.25581101}, has none of the 399), and three have no files that can be read (\nolinkurl{doi:10.5281/zenodo.24955463}, \nolinkurl{doi:10.5281/zenodo.25082086}, \nolinkurl{doi:10.5281/zenodo.25579765}). The 26 new heartbeat stars of \citet{Wang2026a}, published on 23 December 2026, and the ten stars of \citet{Wang2026b} were known to us only from their abstracts; none of the eight stars named there is in our list. New lists appear almost daily, so ``in no list that we could check'' is all that we claim.
+
+\section{Relation to the first paper}
+The first paper \citep{Canli2026} tested the first 230 stars, and this one the next 8,266. No star is in both. Class A has 61 stars there and 195 here, 256 together. These are stars with a pulse at the predicted time and not a count of new discoveries: both lists contain stars that others had found. The first paper had no third program, and its test of light and heat was a single one, so its numbers of stars with a shown tide should not be added to those given here.
+
+\section{Limits}
+\begin{itemize}\setlength{\itemsep}{0pt}
+\item All three programs and all looks were made by one AI system. They are separate, but they can share blind spots. No person has looked at the light curves yet. A look by a specialist at the 18 stars where both tests allow light and heat would be the best next check.
+\item The first two programs come from the same work, and the classes were set by the same system that ran the programs.
+\item The list is not complete. In the first paper the rule found 22 of 36 published heartbeat stars. We therefore give no share of pairs that show a pulse and compare no groups of stars. The number of candidates falls along the order of the list (79, 65, 28, 11, 8 and 4 in the first six thousands, then none), so few are to be expected in the part that was not reached.
+\item The eccentricity and the angle are those of Gaia. A wrong orbit would change the shape of the model. Periods and times come from the fit to the light and have no error in the table; the errors of the Gaia values are given.
+\item The heights are lower limits where the light of neighbours is mixed in. Radii, masses and temperatures come from Gaia photometry and treat each pair as a single star.
+\item No spectra were taken.
+\end{itemize}
+
+\section*{Data and code}
+All data are public: Gaia DR4 (ESA archive) and TESS light curves and pixel data (MAST; \href{https://doi.org/10.17909/t9-wpz1-8s54}{doi:10.17909/t9-wpz1-8s54}, \href{https://doi.org/10.17909/t9-r086-e880}{doi:10.17909/t9-r086-e880}). The table of the 195 candidates, the table of all 399 stars with the reason for each class, the folded light curves, the results for all 8,393 stars, the rules with their checksums and amendments, the pictures, marks and keys of the looks, the programs, and a script that checks the numbers in this text are at \url{https://github.com/arhancanli/quantavane-astronomy-records} in the folder heartbeat-candidates-195.
+
+\section*{Acknowledgements}
+This work has made use of data from the European Space Agency (ESA) mission {\it Gaia} \citep{Gaia2016} (\url{https://www.cosmos.esa.int/gaia}), processed by the {\it Gaia} Data Processing and Analysis Consortium (DPAC, \url{https://www.cosmos.esa.int/web/gaia/dpac/consortium}). Funding for the DPAC has been provided by national institutions, in particular the institutions participating in the {\it Gaia} Multilateral Agreement. This paper includes data collected with the TESS mission, obtained from the MAST data archive at the Space Telescope Science Institute (STScI). Funding for the TESS mission is provided by the NASA Explorer Program. STScI is operated by the Association of Universities for Research in Astronomy, Inc., under NASA contract NAS 5--26555. This research has made use of the SIMBAD database and the VizieR catalogue access tool, CDS, Strasbourg, France, and of the International Variable Star Index (VSX) database, operated at AAVSO, Cambridge, Massachusetts, USA.
+
+The work was done with the help of Claude (Anthropic), an AI system, which carried out the search, wrote all programs, made the blind looks at the light curves, and made the figures and the draft of the text, under the author's direction. The author is responsible for the content.
+
+\begin{thebibliography}{}\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}\footnotesize
+\bibitem[Caldwell et~al.(2020)]{Caldwell2020} Caldwell, D. A., Tenenbaum, P., Twicken, J. D., et~al. 2020, RNAAS, 4, 201
+\bibitem[Callahan et~al.(2025)]{Callahan2025} Callahan, J., Rowan, D. M., Kochanek, C. S., et~al. 2025, The Open Journal of Astrophysics, 8, doi:10.33232/001c.142226 (arXiv:2506.14869)
+\bibitem[Callahan et~al.(2026)]{Callahan2026} Callahan, J., Rowan, D. M., Kochanek, C. S., \& Fausnaugh, M. M. 2026, The Open Journal of Astrophysics, 9, doi:10.33232/001c.175687 (arXiv:2608.12474)
+\bibitem[Canli(2026)]{Canli2026} Canli, A. 2026, New heartbeat stars at the periastron times predicted by Gaia DR4, version 3, Zenodo, doi:10.5281/zenodo.25583146
+\bibitem[Damerdji et~al.(2026)]{Damerdji2026} Damerdji, Y., Gosset, E., Delchambre, L., et~al. 2026, Gaia DR4: Single-lined spectroscopic binaries and multiple systems, arXiv:2612.07386
+\bibitem[Elbehidy(2026)]{Elbehidy2026} Elbehidy, S. A. A. 2026, Recovery of the Predicted Secondary-Eclipse Phase in Gaia DR4 Single-Lined Spectroscopic Binaries: A Photometric Test of 209 Eccentric Orbits against TESS Light Curves, Zenodo, doi:10.5281/zenodo.25501288
+\bibitem[Flanagan(2026a)]{Flanagan2026a} Flanagan, R. 2026a, 183 heartbeat star candidates with orbits of 29 to 872 days from Gaia DR4, 82 of them confirmed by ASAS-SN, Zenodo, doi:10.5281/zenodo.25091874
+\bibitem[Flanagan(2026b)]{Flanagan2026b} Flanagan, R. 2026b, 22 heartbeat star candidates with orbits of 3 to 26 days from Gaia DR4, 13 of them confirmed by TESS, Zenodo, doi:10.5281/zenodo.25139782
+\bibitem[Fuller(2017)]{Fuller2017} Fuller, J. 2017, MNRAS, 472, 1538
+\bibitem[Gaia Collaboration et~al.(2016)]{Gaia2016} Gaia Collaboration, Prusti, T., de Bruijne, J. H. J., et~al. 2016, A\&A, 595, A1
+\bibitem[Gaia Collaboration et~al.(2026)]{GaiaDR4} Gaia Collaboration, Brown, A. G. A., Vallenari, A., et~al. 2026, Gaia Data Release 4: Content and properties, arXiv:2612.06191
+\bibitem[Huang et~al.(2020a)]{Huang2020a} Huang, C. X., Vanderburg, A., P\'al, A., et~al. 2020a, RNAAS, 4, 204
+\bibitem[Huang et~al.(2020b)]{Huang2020} Huang, C. X., Vanderburg, A., P\'al, A., et~al. 2020b, RNAAS, 4, 206
+\bibitem[Jimenez Alba(2026)]{Jimenez2026} Jimenez Alba, D. 2026, HD 59756: 24-Year Eccentric Optical Heartbeat and TESS Higher-Harmonic Evolution, Zenodo, doi:10.5281/zenodo.25386880
+\bibitem[Kadlec(2026)]{Kadlec2026} Kadlec, R. 2026, Negative Results, Vetted Exclusions, and Two-Sector TESS Heartbeat Benchmark (HB32 / 429), Zenodo, version 1.0.0 of 30 November: doi:10.5281/zenodo.24698348; version 2.0.0: doi:10.5281/zenodo.25580166; version 3.0.0, with the title Vetting Ledger, Pipeline Attenuation Audit, and Two-Sector Candidate Ablation for 429 TESS Eccentric Binaries: doi:10.5281/zenodo.25583670
+\bibitem[Kalapotharakou et~al.(2026)]{Kalapotharakou2026} Kalapotharakou, G., Olmschenk, G., Solanki, S., Schnittman, J., \& Cieplak, A. M. 2026, Heartbeat binary catalog identified via convolutional neural networks, arXiv:2611.37910
+\bibitem[Kirk et~al.(2016)]{Kirk2016} Kirk, B., Conroy, K., Pr\v{s}a, A., et~al. 2016, AJ, 151, 68
+\bibitem[Ko{\l}aczek-Szyma\'nski et~al.(2021)]{Kolaczek2021} Ko{\l}aczek-Szyma\'nski, P. A., Pigulski, A., Michalska, G., Mo\'zdzierski, D., \& R\'o\.za\'nski, T. 2021, A\&A, 647, A12
+\bibitem[Kumar et~al.(1995)]{Kumar1995} Kumar, P., Ao, C. O., \& Quataert, E. J. 1995, ApJ, 449, 294
+\bibitem[Li et~al.(2024a)]{Li2024b} Li, M.-Y., Qian, S.-B., Zhou, A.-Y., et~al. 2024a, ApJ, 974, 278
+\bibitem[Li et~al.(2024b)]{Li2024} Li, M.-Y., Qian, S.-B., Zhou, A.-Y., et~al. 2024b, MNRAS, 534, 281
+\bibitem[Li et~al.(2025)]{Li2025} Li, M.-Y., Qian, S.-B., Zhou, A.-Y., et~al. 2025, ApJ, 993, 64
+\bibitem[Pawlak et~al.(2026)]{Pawlak2026} Pawlak, M., Mazeh, T., Ratajczak, M., et~al. 2026, Gaia Data Release 4. Search for binaries with compact companions through large-amplitude ellipsoidal modulation, arXiv:2612.27483
+\bibitem[Pr\v{s}a et~al.(2022)]{Prsa2022} Pr\v{s}a, A., Kochoska, A., Conroy, K. E., et~al. 2022, ApJS, 258, 16
+\bibitem[Ricker et~al.(2014)]{Ricker2014} Ricker, G. R., Winn, J. N., Vanderspek, R., et~al. 2014, Proc. SPIE, 9143, 914320
+\bibitem[Solanki et~al.(2024)]{Solanki2024} Solanki, S., Cieplak, A. M., Schnittman, J., et~al. 2024, ApJS, 276, 17
+\bibitem[Soszy\'nski et~al.(2026)]{Soszynski2026} Soszy\'nski, I., G{\l}owacki, M., Urbanowicz, M. A., et~al. 2026, The OGLE Collection of Variable Stars. Over 1.3 Million Human-Verified Eclipsing and Ellipsoidal Binaries in the Milky Way, arXiv:2611.25024
+\bibitem[Thompson et~al.(2012)]{Thompson2012} Thompson, S. E., Everett, M., Mullally, F., et~al. 2012, ApJ, 753, 86
+\bibitem[Uronen et~al.(2024)]{Uronen2024} Uronen, L. E., Cameron, A. C., \& Wilson, T. G. 2024, MNRAS, 532, 4304
+\bibitem[Wang et~al.(2026a)]{Wang2026a} Wang, T., Qian, S.-B., Li, M.-Y., et~al. 2026a, ApJ, 1014, 55
+\bibitem[Wang et~al.(2026b)]{Wang2026b} Wang, T., Qian, S.-B., Li, M.-Y., et~al. 2026b, MNRAS, 554, stag2161
+\bibitem[Welsh et~al.(2011)]{Welsh2011} Welsh, W. F., Orosz, J. A., Aerts, C., et~al. 2011, ApJS, 197, 4
+\bibitem[Wenger et~al.(2000)]{Wenger2000} Wenger, M., Ochsenbein, F., Egret, D., et~al. 2000, A\&AS, 143, 9
+\bibitem[Wrona et~al.(2022)]{Wrona2022} Wrona, M., Ratajczak, M., Ko{\l}aczek-Szyma\'nski, P. A., et~al. 2022, ApJS, 259, 16
+\end{thebibliography}
+\end{document}

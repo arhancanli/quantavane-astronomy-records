@@ -1,0 +1,8 @@
+{
+ "comment": "counts of the list of orbits, from which the 8,400 first places were tested",
+ "orbits_after_quality_cuts": 19731,
+ "in_published_heartbeat_lists": 171,
+ "tested_in_the_first_paper": 230,
+ "ordered_list": 13557,
+ "places_reached": 8400
+}

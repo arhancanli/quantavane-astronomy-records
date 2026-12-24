@@ -1,0 +1,460 @@
+label,gaia_dr4,time_moved_by_periods,verdict,note,pulse_ppm,run
+N001,3362622053153896192,0.0,yes,only in corrected flux; other: a pulse below 904 ppm would be missed,433.1,blind
+N002,2006804506791598720,0.498,other phase,at phase +0.49,102.8,blind
+N003,2148282584933795328,0.0,yes,both fluxes,1054.5,blind
+N004,5359130179013640064,0.72,other phase,at phase +0.28,309.6,blind
+N005,5642563420284021504,0.0,yes,both fluxes,14893.7,blind
+N006,3046571593283775744,0.0,yes,both fluxes,2056.4,blind
+N007,2913740658681952512,0.0,yes,"only in corrected flux; other: pulse near the predicted time, but orientation does not fit the orbit",81757.9,blind
+N008,5260864106105606016,0.0,yes,both fluxes,1637.1,blind
+N009,781696249874547840,0.0,yes,"only in simple-aperture flux; other: pulse at the predicted time, but it does not repeat in enough passages",444.1,blind
+N010,1933842942382302208,0.0,yes,both fluxes,578.1,blind
+N011,255691948734025856,0.235,other phase,at phase -0.23,1552.8,blind
+N012,5600865090331411200,0.0,yes,only in corrected flux; other: marginal signal at the predicted time,2533.9,blind
+N013,6126283734043185536,0.405,no,limit 432 ppm,371.5,blind
+N014,433010841779547648,0.0,yes,both fluxes,3924.6,blind
+N015,830961204091682688,0.0,other phase,at phase -0.50,5947.7,blind
+N016,2244524452622831104,0.0,yes,both fluxes,3849.1,blind
+N017,1982767980006715136,0.0,yes,both fluxes,4185.4,blind
+N018,1969792918177915520,0.448,other phase,at phase -0.46,1076.5,blind
+N019,196033787841083392,0.0,unclear,"pulse near the predicted time, but orientation does not fit the orbit",3543.7,blind
+N020,2299851224894967808,0.723,other phase,at phase +0.29,51.1,blind
+N021,5463558250052462592,0.0,yes,both fluxes,1823.1,blind
+N022,2205924378947019904,0.0,unclear,a pulse below 1173 ppm would be missed; a pulse below 3072 ppm would be missed,740.1,blind
+N023,1711346937616564224,0.0,yes,both fluxes,2119.8,blind
+N024,5615364590685022976,0.0,yes,both fluxes,2068.2,blind
+N025,2150555447266812288,0.0,yes,both fluxes,1209.5,blind
+N026,6003345479206258176,0.0,yes,"only in corrected flux; other: pulse at the predicted time, but it does not repeat in enough passages",2060.6,blind
+N027,5552891168924406784,0.0,yes,both fluxes,2936.5,blind
+N028,2804395842202251648,0.0,yes,both fluxes,4763.5,blind
+N029,5198953733082914944,0.0,unclear,"a pulse below 901 ppm would be missed; pulse at the predicted time, but it does not repeat in enough passages",621.7,blind
+N030,540387871740152448,0.0,unclear,a pulse below 795 ppm would be missed; marginal signal at the predicted time,366.0,blind
+N031,128042187799346432,0.0,yes,both fluxes,3701.5,blind
+N032,5432600057063174272,0.0,yes,both fluxes,1641.0,blind
+N033,1088785621265308032,0.0,yes,both fluxes,1961.0,blind
+N034,255691948734025856,0.0,yes,both fluxes,4862.7,blind
+N035,2837287492029656832,0.0,yes,both fluxes,2182.0,blind
+N036,5531460622155578496,0.0,yes,only in corrected flux; other: marginal signal at the predicted time,1224.2,blind
+N037,411055239544653952,0.716,other phase,at phase +0.28,367.5,blind
+N038,1980434094799226368,0.0,yes,both fluxes,1598.4,blind
+N039,5993487910786616448,0.0,yes,both fluxes,17369.1,blind
+N040,1919980437220007296,0.0,yes,both fluxes,1789.4,blind
+N041,1971273165758210944,0.0,yes,both fluxes,3655.3,blind
+N042,4858803185211795072,0.0,yes,both fluxes,1779.1,blind
+N043,5696529478197549440,0.749,unclear,"pulse near the predicted time, but orientation does not fit the orbit",4023.7,blind
+N044,5251882165586833920,0.0,yes,both fluxes,2648.3,blind
+N045,941932919818048256,0.0,yes,only in simple-aperture flux; other: a pulse below 3046 ppm would be missed,2895.5,blind
+N046,288023908483881856,0.0,yes,both fluxes,2937.4,blind
+N047,6069146478430013568,0.0,yes,both fluxes,4848.4,blind
+N048,5715654452170603904,0.246,other phase,at phase -0.25,1702.0,blind
+N049,2059948851592675456,0.0,yes,both fluxes,4058.8,blind
+N050,3382346737703839744,0.0,yes,both fluxes,4932.8,blind
+N051,5341102483299248256,0.0,yes,both fluxes,2617.4,blind
+N052,6069146478430013568,0.459,other phase,at phase -0.46,5317.9,blind
+N053,6512267875076964864,0.0,unclear,"pulse at the predicted time, but it does not repeat in enough passages",2808.0,blind
+N054,6071313718946735232,0.0,yes,both fluxes,1415.0,blind
+N055,3056348553754572160,0.0,yes,only in corrected flux; other: marginal signal at the predicted time,1246.5,blind
+N056,1973140621840344192,0.0,yes,both fluxes,3007.4,blind
+N057,6739279810321205120,0.0,yes,both fluxes,1118.5,blind
+N058,1433908165012554112,0.0,yes,"only in corrected flux; other: pulse at the predicted time, but it does not repeat in enough passages",946.3,blind
+N059,2027889635140588928,0.0,yes,both fluxes,1686.3,blind
+N060,2927735758084167040,0.0,unclear,a pulse below 1913 ppm would be missed; weak pulse-like signal at the predicted time that fails the shape test,3511.1,blind
+N061,411055239544653952,0.0,yes,only in corrected flux; other: a pulse below 3168 ppm would be missed,1718.1,blind
+N062,2907179318742364928,0.0,yes,only in corrected flux; other: marginal signal at the predicted time,965.1,blind
+N063,2008572899440047872,0.0,yes,both fluxes,10880.8,blind
+N064,2173722741392913152,0.0,unclear,a pulse below 17408 ppm would be missed; a pulse below 7365 ppm would be missed,21951.6,blind
+N065,239439586327543296,0.0,yes,only in simple-aperture flux; other: marginal signal at the predicted time,2290.5,blind
+N066,267623196082008960,0.0,yes,both fluxes,2902.5,blind
+N067,3493270113574092928,0.0,yes,only in simple-aperture flux; other: a pulse below 3921 ppm would be missed,4332.4,blind
+N068,6053135939894089600,0.0,yes,both fluxes,2911.1,blind
+N069,3368313331498706304,0.0,yes,both fluxes,856.1,blind
+N070,180449928503175680,0.0,yes,only in simple-aperture flux; other: marginal signal at the predicted time,1355.7,blind
+N071,990125171594851200,0.0,yes,both fluxes,2542.5,blind
+N072,6040373186845356800,0.0,yes,only in corrected flux; other: a pulse below 1441 ppm would be missed,1222.5,blind
+N073,5392838113129028608,0.0,yes,only in corrected flux; other: marginal signal at the predicted time,703.9,blind
+N074,2603920405345338112,0.0,unclear,"a pulse below 1300 ppm would be missed; pulse at the predicted time, but it does not repeat in enough passages",306.9,blind
+N075,1775505880638434432,0.0,yes,both fluxes,2803.4,blind
+N076,3103143287596830976,0.0,yes,both fluxes,9496.6,blind
+N077,2067039430242637440,0.0,yes,both fluxes,2156.9,blind
+N078,5286285678230291712,0.0,yes,both fluxes,900.4,blind
+N079,1755453949646548352,0.0,yes,both fluxes,8399.1,blind
+N080,4178408244442558976,0.0,yes,both fluxes,16549.2,blind
+N081,392131033818720128,0.488,other phase,at phase +0.49,2311.5,blind
+N082,5238930360961110400,0.0,yes,both fluxes,1610.4,blind
+N083,2160339618988626688,0.0,yes,both fluxes,1239.0,blind
+N084,2000518770604675840,0.0,yes,both fluxes,1134.7,blind
+N085,4512852777987956608,0.0,yes,both fluxes,4017.3,blind
+N086,5788422433796831488,0.0,yes,only in corrected flux; other: a pulse below 2805 ppm would be missed,2289.5,blind
+N087,663602413221820672,0.0,yes,both fluxes,1824.3,blind
+N088,1095875718921625984,0.0,yes,both fluxes,1517.1,blind
+N089,6194938511377793280,0.0,yes,only in corrected flux; other: a pulse below 1323 ppm would be missed,1147.8,blind
+N090,3108440661601189120,0.0,yes,both fluxes,5589.6,blind
+N091,3119862697626175104,0.0,yes,both fluxes,13678.4,blind
+N092,6653566865980338432,0.0,yes,both fluxes,4949.1,blind
+N093,138773313912417536,0.0,yes,both fluxes,1709.0,blind
+N094,5228388896307422080,0.0,yes,both fluxes,2767.3,blind
+N095,5607086509376512896,0.0,yes,only in simple-aperture flux; other: a pulse below 8542 ppm would be missed,6727.8,blind
+N096,709426175216415616,0.0,yes,both fluxes,2117.8,blind
+N097,1872847603567024640,0.279,other phase,at phase -0.28,221.5,blind
+N098,6728144751164183936,0.0,yes,both fluxes,9736.5,blind
+N099,5448581527292746880,0.0,yes,both fluxes,1602.0,blind
+N100,1019013873245636608,0.0,unclear,"marginal signal at the predicted time; pulse near the predicted time, but orientation does not fit the orbit",1291.5,blind
+N101,1833970693475124352,0.0,yes,both fluxes,3408.8,blind
+N102,4579681438267208320,0.0,yes,only in corrected flux; other: weak pulse-like signal at the predicted time that fails the shape test,873.1,blind
+N103,5424743569751334400,0.0,yes,both fluxes,1162.3,blind
+N104,2003528958572332416,0.0,yes,both fluxes,779.8,blind
+N105,4511600296754174080,0.0,yes,both fluxes,1034.7,blind
+N106,5644290443815712000,0.0,yes,both fluxes,1459.7,blind
+N107,1999547833120955648,0.0,yes,both fluxes,12135.8,blind
+N108,1861337159934828160,0.0,yes,both fluxes,3603.2,blind
+N109,2027732473695067008,0.0,yes,both fluxes,2082.4,blind
+N110,5542806066020004352,0.0,yes,only in corrected flux; other: a pulse below 5583 ppm would be missed,570.4,blind
+N111,3331868124514698752,0.0,yes,both fluxes,1603.2,blind
+N112,5597873113032943744,0.606,other phase,at phase +0.42,407.4,blind
+N113,2948203235747068288,0.0,yes,both fluxes,1969.4,blind
+N114,2220741741235997056,0.0,yes,"only in corrected flux; other: pulse at the predicted time, but it does not repeat in enough passages",666.0,blind
+N115,180449928503175680,0.772,no,limit 392 ppm,78.8,blind
+N116,1845956126121053184,0.0,yes,both fluxes,2796.6,blind
+N117,3150322678707032192,0.268,other phase,at phase -0.32,1240.7,blind
+N118,6445176465824182272,0.0,yes,only in corrected flux; other: marginal signal at the predicted time,1124.9,blind
+N119,190780218203931264,0.0,yes,both fluxes,9171.1,blind
+N120,2027387364478719488,0.0,yes,both fluxes,5963.0,blind
+N121,3358209846133395328,0.421,other phase,at phase -0.41,665.8,blind
+N122,1638720621189842176,0.251,other phase,at phase -0.27,212.8,blind
+N123,3050694933687200896,0.0,yes,both fluxes,1604.3,blind
+N124,1951294356586328064,0.0,unclear,a pulse below 23666 ppm would be missed; a pulse below 25056 ppm would be missed,7459.8,blind
+N125,1648668383922008320,0.0,unclear,a pulse below 3063 ppm would be missed; a pulse below 3228 ppm would be missed,1900.6,blind
+N126,3381758056603030016,0.0,yes,both fluxes,551.7,blind
+N127,2282775805019889792,0.0,yes,both fluxes,10625.8,blind
+N128,6085054693693569920,0.0,yes,only in corrected flux; other: a pulse below 1061 ppm would be missed,674.2,blind
+N129,5320643178918798080,0.0,unclear,"pulse at the predicted time, but it does not repeat in enough passages",961.4,blind
+N130,3007416644183479680,0.0,yes,both fluxes,1272.4,blind
+N131,1771015750028523520,0.0,yes,both fluxes,3432.7,blind
+N132,6164146585163708800,0.0,unclear,"pulse near the predicted time, but orientation does not fit the orbit",3440.0,blind
+N133,2003125880171296000,0.0,yes,both fluxes,3210.1,blind
+N134,5290921356693837568,0.0,yes,both fluxes,5957.1,blind
+N135,2947331387445169536,0.0,yes,both fluxes,3255.0,blind
+N136,5626162898685713024,0.0,yes,both fluxes,5355.5,blind
+N137,1989432875902490368,0.0,unclear,"pulse at the predicted time, but it does not repeat in enough passages",6365.4,blind
+N138,5815521787653416576,0.595,other phase,at phase +0.47,557.9,blind
+N139,3295132036576571776,0.0,yes,both fluxes,1114.9,blind
+N140,532065328936320256,0.0,yes,only in simple-aperture flux; other: a pulse below 2375 ppm would be missed,978.2,blind
+N141,356881309508027904,0.649,other phase,at phase +0.35,28.8,blind
+N142,2219601066642201856,0.0,unclear,a pulse below 3750 ppm would be missed; marginal signal at the predicted time,634.3,blind
+N143,5256912328200724736,0.0,yes,both fluxes,2620.1,blind
+N144,1960140992778970880,0.0,yes,both fluxes,689.2,blind
+N145,2088491825514045824,0.0,yes,both fluxes,2912.2,blind
+N146,5292806572457437056,0.0,yes,both fluxes,5413.8,blind
+N147,1651546252529375872,0.0,yes,both fluxes,1648.3,blind
+N148,450770046214560512,0.0,yes,only in simple-aperture flux; other: a pulse below 5601 ppm would be missed,3012.3,blind
+N149,192159860480332160,0.0,yes,only in corrected flux; other: a pulse below 1375 ppm would be missed,489.3,blind
+N150,5243441936348012288,0.0,yes,both fluxes,1762.3,blind
+N151,485298838794256640,0.0,yes,both fluxes,3634.2,blind
+N152,5286285678230291712,0.519,other phase,at phase +0.49,107.1,blind
+N153,5506367327263034112,0.0,unclear,"a pulse below 1135 ppm would be missed; variation tied to the period, but not of pulse shape",818.5,blind
+N154,259175579531361024,0.0,yes,only in corrected flux; other: a pulse below 1664 ppm would be missed,835.6,blind
+N155,994531258284604416,0.0,yes,both fluxes,746.0,blind
+N156,1809274356637483264,0.0,yes,both fluxes,5682.8,blind
+N157,5534585743440017664,0.0,yes,"only in corrected flux; other: pulse at the predicted time, but it does not repeat in enough passages",1342.6,blind
+N158,143309731386010368,0.0,unclear,"marginal signal at the predicted time; pulse at the predicted time, but it does not repeat in enough passages",446.5,blind
+N159,574665391550734976,0.0,yes,both fluxes,15858.8,blind
+N160,427806750172737664,0.469,unclear,a pulse below 7763 ppm would be missed; a pulse below 9405 ppm would be missed,4844.1,blind
+N161,4777352974438325504,0.0,unclear,marginal signal at the predicted time,898.7,blind
+N162,2173722741392913152,0.652,unclear,a pulse below 1389 ppm would be missed; a pulse below 1736 ppm would be missed,938.0,blind
+N163,6347350575542151040,0.458,unclear,a pulse below 671 ppm would be missed; a pulse below 942 ppm would be missed,129.1,blind
+N164,6700516944496428928,0.0,yes,both fluxes,7910.9,blind
+N165,2278017604026886272,0.0,yes,only in corrected flux; other: marginal signal at the predicted time,436.8,blind
+N166,6564349640643195776,0.0,yes,both fluxes,1604.8,blind
+N167,2006804506791598720,0.0,yes,both fluxes,1560.1,blind
+N168,3150322678707032192,0.0,yes,"only in corrected flux; other: pulse at the predicted time, but it does not repeat in enough passages",1449.6,blind
+N169,41988150041524096,0.0,yes,both fluxes,1302.3,blind
+N170,5700080728955892608,0.0,yes,both fluxes,1152.6,blind
+N171,3387756919027795072,0.0,unclear,a pulse below 699 ppm would be missed; a pulse below 980 ppm would be missed,525.1,blind
+N172,4127324723755373568,0.0,yes,both fluxes,6355.6,blind
+N173,993921991405421696,0.0,yes,both fluxes,2666.8,blind
+N174,6126283734043185536,0.0,yes,both fluxes,1261.9,blind
+N175,352600253609122560,0.0,unclear,a pulse below 6747 ppm would be missed; a pulse below 8879 ppm would be missed,3463.5,blind
+N176,890095756932684288,0.0,unclear,a pulse below 38124 ppm would be missed; a pulse below 4202 ppm would be missed,25027.6,blind
+N177,367741563810397312,0.0,yes,only in corrected flux; other: a pulse below 777 ppm would be missed,619.9,blind
+N178,2161749609516161280,0.0,yes,both fluxes,2840.4,blind
+N179,1952865455621333376,0.493,other phase,at phase -0.48,22.8,blind
+N180,2041635385884168576,0.0,yes,both fluxes,4379.0,blind
+N181,1149453408711849984,0.0,unclear,a pulse below 1001 ppm would be missed; marginal signal at the predicted time,788.7,blind
+N182,5524378530314098304,0.0,yes,only in corrected flux; other: a pulse below 4226 ppm would be missed,951.0,blind
+N183,422535279111594880,0.0,yes,both fluxes,2812.2,blind
+N184,1380673144890260992,0.0,yes,both fluxes,1925.6,blind
+N185,2892392575274649344,0.0,yes,both fluxes,2944.2,blind
+N186,4826309318076755968,0.0,yes,both fluxes,1548.7,blind
+N187,3086148376883898752,0.0,yes,only in corrected flux; other: a pulse below 1226 ppm would be missed,447.7,blind
+N188,4757755317842274432,0.0,yes,only in corrected flux; other: a pulse below 976 ppm would be missed,771.1,blind
+N189,2183355665843300736,0.0,unclear,"marginal signal at the predicted time; pulse at the predicted time, but it does not repeat in enough passages",1047.9,blind
+N190,651214795529260672,0.0,yes,both fluxes,4231.1,blind
+N191,2927735758084167040,0.256,unclear,a pulse below 1997 ppm would be missed; a pulse below 2349 ppm would be missed,874.1,blind
+N192,6535574150034813696,0.0,unclear,marginal signal at the predicted time,964.7,blind
+N193,5579633353298742912,0.0,yes,only in corrected flux; other: a pulse below 1500 ppm would be missed,948.2,blind
+N194,1114549854468221824,0.0,yes,only in corrected flux; other: marginal signal at the predicted time,764.8,blind
+N195,2002544208469359360,0.0,yes,both fluxes,7954.1,blind
+N196,5355289206946587520,0.0,yes,both fluxes,1283.1,blind
+N197,5198348971625057920,0.0,yes,only in corrected flux; other: marginal signal at the predicted time,1470.5,blind
+N198,939228331668521344,0.0,yes,both fluxes,554.1,blind
+N199,5426816488463081984,0.0,yes,only in corrected flux; other: a pulse below 5457 ppm would be missed,1663.6,blind
+N200,675983395185734144,0.0,yes,both fluxes,5436.4,blind
+N201,678955546914217600,0.0,unclear,"pulse at the predicted time, but it does not repeat in enough passages",272.5,blind
+N202,5910878715975015424,0.553,other phase,at phase +0.45,332.9,blind
+N203,2017377268855012352,0.0,yes,both fluxes,10187.4,blind
+N204,5546922229548239488,0.0,yes,both fluxes,3055.5,blind
+N205,1048472611548215552,0.0,yes,both fluxes,1271.5,blind
+N206,5230737835405465856,0.0,yes,both fluxes,2939.4,blind
+N207,2773743691403148800,0.0,unclear,"pulse at the predicted time, but it does not repeat in enough passages",1442.6,blind
+N208,5043418231261195776,0.0,unclear,a pulse below 4200 ppm would be missed; a pulse below 8628 ppm would be missed,3424.6,blind
+N209,6911343042080176896,0.0,yes,only in simple-aperture flux; other: a pulse below 1203 ppm would be missed,1200.0,blind
+N210,5330260130391265664,0.0,yes,both fluxes,23011.7,blind
+N211,5870909376719769984,0.0,yes,both fluxes,8199.3,blind
+N212,5335363101336254848,0.0,yes,both fluxes,10145.1,blind
+N213,2064572156209011200,0.0,yes,both fluxes,4138.8,blind
+N214,2062193946924275968,0.0,yes,both fluxes,2361.7,blind
+N215,1940786804993353984,0.0,yes,both fluxes,1567.2,blind
+N216,721504924625540864,0.636,other phase,at phase +0.38,271.6,blind
+N217,1809793566651609216,0.0,yes,both fluxes,7914.5,blind
+N218,3400788880598351488,0.0,yes,both fluxes,3292.6,blind
+N219,5644290443815712000,0.796,other phase,at phase +0.21,280.0,blind
+N220,5299099695994054528,0.482,no,limit 597 ppm,390.9,blind
+N221,5715654452170603904,0.0,yes,both fluxes,5487.0,blind
+N222,5299740848707816704,0.0,yes,both fluxes,551.4,blind
+N223,5931688283511628288,0.0,yes,both fluxes,6799.6,blind
+N224,5564464800119033216,0.0,yes,both fluxes,1237.9,blind
+N225,192960201867600512,0.0,yes,both fluxes,4057.9,blind
+N226,2921556262213967616,0.0,yes,only in corrected flux; other: marginal signal at the predicted time,1099.2,blind
+N227,278180431855732736,0.0,yes,both fluxes,2444.1,blind
+N228,2091474800560554112,0.0,unclear,"a pulse below 1433 ppm would be missed; pulse at the predicted time, but it does not repeat in enough passages",1154.2,blind
+N229,3562482652555932416,0.0,yes,both fluxes,2511.5,blind
+N230,5494301939493862272,0.0,yes,both fluxes,7377.6,blind
+N231,2299851224894967808,0.0,yes,both fluxes,4606.3,blind
+N232,6062113280559616128,0.0,yes,both fluxes,1530.7,blind
+N233,1087199163425418624,0.0,unclear,the two fluxes disagree: PULSE AT PREDICTED TIME / PULSE AT OTHER PHASE,673.2,blind
+N234,5369005923715943680,0.0,yes,both fluxes,2089.8,blind
+N235,1002080913141751296,0.0,yes,only in corrected flux; other: marginal signal at the predicted time,696.5,blind
+N236,3220440321916302976,0.0,yes,both fluxes,4596.9,blind
+N237,2080564728937118336,0.0,yes,"only in corrected flux; other: variation tied to the period, but not of pulse shape",876.7,blind
+N238,5263990262478293376,0.0,unclear,a pulse below 22615 ppm would be missed; a pulse below 23479 ppm would be missed,28528.9,blind
+N239,1862540609767730688,0.0,yes,both fluxes,5477.4,blind
+N240,883657467812828672,0.0,unclear,"a pulse below 1080 ppm would be missed; pulse near the predicted time, but orientation does not fit the orbit",1250.1,blind
+N241,2166416001280647040,0.0,yes,both fluxes,3625.3,blind
+N242,267088970871296000,0.0,unclear,a pulse below 1350 ppm would be missed; a pulse below 1865 ppm would be missed,789.0,blind
+N243,1863542883336696320,0.0,unclear,a pulse below 718 ppm would be missed; marginal signal at the predicted time,568.8,blind
+N244,2921708441497343872,0.0,yes,both fluxes,4567.7,blind
+N245,3364639588272630016,0.0,yes,both fluxes,2247.4,blind
+N246,6347350575542151040,0.0,yes,only in corrected flux; other: a pulse below 903 ppm would be missed,864.3,blind
+N247,5311696182251368192,0.0,yes,both fluxes,773.3,blind
+N248,5423740952586543744,0.0,yes,both fluxes,2609.0,blind
+N249,5698773169114450432,0.0,yes,both fluxes,2000.2,blind
+N250,1986778586111123968,0.0,yes,both fluxes,16062.2,blind
+N251,5840399406468706688,0.0,yes,both fluxes,1660.9,blind
+N252,5243962039710736128,0.0,unclear,"variation tied to the period, but not of pulse shape",387.8,blind
+N253,3456970596179014144,0.0,yes,both fluxes,1696.8,blind
+N254,391412193733783552,0.442,other phase,at phase -0.43,1044.4,blind
+N255,4520848460866292352,0.0,yes,only in corrected flux; other: weak pulse-like signal at the predicted time that fails the shape test,439.7,blind
+N256,2623009580766442880,0.0,unclear,a pulse below 2162 ppm would be missed; a pulse below 2251 ppm would be missed,1094.7,blind
+N257,2001752938056947456,0.0,yes,both fluxes,1450.3,blind
+N258,2160468914684907264,0.0,yes,both fluxes,1163.2,blind
+N259,690341711375316992,0.0,yes,only in corrected flux; other: marginal signal at the predicted time,1320.5,blind
+N260,3358209846133395328,0.0,yes,only in simple-aperture flux; other: marginal signal at the predicted time,4562.1,blind
+N261,3325009542778393472,0.0,yes,both fluxes,1389.3,blind
+N262,670884066415231872,0.0,unclear,"pulse near the predicted time, but orientation does not fit the orbit",29824.2,blind
+N263,2196616772495388672,0.0,yes,both fluxes,2827.0,blind
+N264,5802624859851954304,0.0,yes,both fluxes,2777.7,blind
+N265,5506367327263034112,0.327,no,limit 558 ppm,477.4,blind
+N266,5299099695994054528,0.0,yes,only in corrected flux; other: a pulse below 647 ppm would be missed,700.6,blind
+N267,5346936801225088640,0.0,yes,both fluxes,3937.8,blind
+N268,1732618879841185280,0.0,yes,both fluxes,2520.1,blind
+N269,5411760158497143680,0.532,other phase,at phase +0.46,266.5,blind
+N270,512027966474167680,0.0,yes,both fluxes,22453.5,blind
+N271,391072337262831616,0.0,yes,only in corrected flux; other: marginal signal at the predicted time,760.7,blind
+N272,5729370550482397952,0.0,yes,both fluxes,1236.1,blind
+N273,5411760158497143680,0.0,yes,both fluxes,3420.1,blind
+N274,438287329362614784,0.0,unclear,"marginal signal at the predicted time; pulse near the predicted time, but orientation does not fit the orbit",4369.2,blind
+N275,3778539706774474240,0.0,yes,both fluxes,3007.3,blind
+N276,2925231689064510464,0.0,yes,"only in simple-aperture flux; other: pulse near the predicted time, but orientation does not fit the orbit",2284.6,blind
+N277,395898441698986880,0.0,yes,both fluxes,2964.8,blind
+N278,1830498294007202304,0.0,yes,only in corrected flux; other: marginal signal at the predicted time,585.5,blind
+N279,391412193733783552,0.0,yes,both fluxes,2568.6,blind
+N280,1638720621189842176,0.0,yes,"only in corrected flux; other: pulse at the predicted time, but it does not repeat in enough passages",774.1,blind
+N281,4302303787338392832,0.0,yes,both fluxes,1704.0,blind
+N282,3415201798705745920,0.0,yes,both fluxes,597.5,blind
+N283,1941375352950066304,0.0,yes,"only in simple-aperture flux; other: pulse at the predicted time, but it does not repeat in enough passages",3478.9,blind
+N284,2948632728175686656,0.0,yes,both fluxes,2467.0,blind
+N285,5712693158120315392,0.0,yes,both fluxes,5838.1,blind
+N286,1199614778439650048,0.0,yes,only in simple-aperture flux; other: marginal signal at the predicted time,8375.3,blind
+N287,2027732473695067008,0.575,other phase,at phase +0.38,641.2,blind
+N288,3049560890520135808,0.0,yes,both fluxes,23189.5,blind
+N289,6763450069501206016,0.0,yes,both fluxes,2570.0,blind
+N290,4534622043017676672,0.0,yes,both fluxes,4656.8,blind
+N291,1925830766795095424,0.0,unclear,"pulse at the predicted time, but it does not repeat in enough passages",1183.4,blind
+N292,5559639936937004160,0.646,other phase,at phase +0.35,49.9,blind
+N293,1969792918177915520,0.0,yes,both fluxes,4790.1,blind
+N294,3030513535197409792,0.0,yes,both fluxes,2804.2,blind
+N295,3344848512113839488,0.0,unclear,marginal signal at the predicted time,2578.2,blind
+N296,2218840651271551104,0.0,yes,"only in corrected flux; other: pulse at the predicted time, but it does not repeat in enough passages",1984.6,blind
+N297,245344341728564736,0.616,other phase,at phase +0.39,55.9,blind
+N298,1950876125547372544,0.0,yes,both fluxes,3398.4,blind
+N299,267154941570702848,0.0,yes,both fluxes,3169.1,blind
+N300,5642563420284021504,0.598,other phase,at phase +0.36,228.5,blind
+N301,2191735250112180864,0.0,yes,both fluxes,2084.8,blind
+N302,5717103814655460224,0.0,yes,"only in simple-aperture flux; other: variation tied to the period, but not of pulse shape",11096.2,blind
+N303,2920158400673222144,0.0,yes,both fluxes,2033.7,blind
+N304,3264551422750608000,0.0,yes,both fluxes,1612.1,blind
+N305,243859726151641600,0.0,yes,"only in simple-aperture flux; other: pulse near the predicted time, but orientation does not fit the orbit",3625.1,blind
+N306,199313356147430784,0.0,yes,only in corrected flux; other: marginal signal at the predicted time,2894.0,blind
+N307,3045463526078595584,0.0,yes,both fluxes,719.6,blind
+N308,5343832570657803392,0.0,yes,both fluxes,1337.3,blind
+N309,2166416001280647040,0.232,other phase,at phase -0.17,3657.7,blind
+N310,1888263581209325440,0.0,yes,both fluxes,2555.5,blind
+N311,427806750172737664,0.0,unclear,a pulse below 7143 ppm would be missed; a pulse below 8705 ppm would be missed,3936.1,blind
+N312,2165172045635213696,0.0,yes,only in corrected flux; other: a pulse below 1341 ppm would be missed,1303.4,blind
+N313,467247125611947904,0.0,yes,both fluxes,13405.8,blind
+N314,245344341728564736,0.0,yes,both fluxes,1501.9,blind
+N315,2092738483018768512,0.0,yes,both fluxes,1739.2,blind
+N316,3136821672351904384,0.0,unclear,"pulse at the predicted time, but it does not repeat in enough passages",1536.0,blind
+N317,2220903060207824896,0.0,yes,only in corrected flux; other: a pulse below 1648 ppm would be missed,785.5,blind
+N318,3045262143654628480,0.0,yes,both fluxes,1202.7,blind
+N319,4321947455922807424,0.0,unclear,a pulse below 21233 ppm would be missed,15077.2,blind
+N320,313650672669048192,0.0,yes,both fluxes,739.3,blind
+N321,2552122588655164928,0.0,yes,both fluxes,1653.3,blind
+N322,3383206177839788416,0.0,yes,both fluxes,1248.7,blind
+N323,1490671827185617280,0.0,yes,both fluxes,1591.8,blind
+N324,5259403477944676608,0.0,yes,only in corrected flux; other: marginal signal at the predicted time,984.7,blind
+N325,5317409004135330560,0.0,yes,both fluxes,4620.1,blind
+N326,4466753347753594624,0.0,yes,both fluxes,1196.0,blind
+N327,270668357959688960,0.0,yes,both fluxes,4530.8,blind
+N328,4510364720568431872,0.0,yes,both fluxes,3618.8,blind
+N329,5557613708805368960,0.0,yes,only in corrected flux; other: marginal signal at the predicted time,1045.0,blind
+N330,3357771450232561152,0.653,other phase,at phase +0.34,2038.5,blind
+N331,2921788254864403456,0.0,yes,both fluxes,10784.3,blind
+N332,1850652891895837824,0.0,yes,both fluxes,4350.9,blind
+N333,865572322603338240,0.0,yes,both fluxes,4928.2,blind
+N334,1814232840536066816,0.0,yes,both fluxes,4905.3,blind
+N335,463013043770676224,0.0,yes,both fluxes,2054.4,blind
+N336,5259403477944676608,0.575,other phase,at phase +0.37,782.2,blind
+N337,5238226914038716288,0.0,yes,only in corrected flux; other: a pulse below 1535 ppm would be missed,1004.4,blind
+N338,5711910993038042624,0.0,yes,both fluxes,10245.9,blind
+N339,1873021257683017984,0.0,yes,both fluxes,3116.8,blind
+N340,5591759519146641536,0.0,yes,both fluxes,5094.5,blind
+N341,5492659883298995200,0.0,yes,both fluxes,1808.9,blind
+N342,2837287492029656832,0.531,other phase,at phase +0.46,47.5,blind
+N343,5384086893925005696,0.0,yes,both fluxes,860.6,blind
+N344,2999193396719586176,0.0,yes,both fluxes,5518.6,blind
+N345,1775505880638434432,0.634,other phase,at phase +0.34,869.1,blind
+N346,1380673144890260992,0.278,unclear,"pulse near the predicted time, but orientation does not fit the orbit",1164.7,blind
+N347,5359130179013640064,0.0,yes,both fluxes,1654.1,blind
+N348,454886759487982336,0.0,yes,only in corrected flux; other: marginal signal at the predicted time,1266.5,blind
+N349,1980434094799226368,0.228,other phase,at phase -0.21,1248.6,blind
+N350,6148376118088996864,0.0,yes,"only in corrected flux; other: variation tied to the period, but not of pulse shape",2916.0,blind
+N351,2207504342795449344,0.0,yes,only in corrected flux; other: a pulse below 2457 ppm would be missed,796.8,blind
+N352,5588823754382710656,0.0,yes,both fluxes,1901.9,blind
+N353,5546922229548239488,0.776,other phase,at phase +0.21,2348.2,blind
+N354,558868398758762624,0.0,yes,both fluxes,1669.6,blind
+N355,5910878715975015424,0.0,yes,"only in simple-aperture flux; other: variation tied to the period, but not of pulse shape",1388.2,blind
+N356,5277921246603618304,0.0,yes,both fluxes,793.8,blind
+N357,145436702271111168,0.0,unclear,a pulse below 734 ppm would be missed; marginal signal at the predicted time,675.7,blind
+N358,721504924625540864,0.0,yes,both fluxes,1242.6,blind
+N359,1095875718921625984,0.513,other phase,at phase +0.44,277.0,blind
+N360,3369620169788812928,0.0,yes,both fluxes,1121.2,blind
+N361,5597873113032943744,0.0,yes,both fluxes,3122.4,blind
+N362,6125153229928637568,0.0,yes,only in corrected flux; other: marginal signal at the predicted time,1002.5,blind
+N363,1986778586111123968,0.767,other phase,at phase +0.26,7265.4,blind
+N364,5853425939245650176,0.0,yes,"only in simple-aperture flux; other: pulse near the predicted time, but orientation does not fit the orbit",14497.9,blind
+N365,335633517880912256,0.0,yes,both fluxes,2449.0,blind
+N366,2175055761804469248,0.0,yes,both fluxes,8085.4,blind
+N367,5442486766839408000,0.0,yes,both fluxes,3362.8,blind
+N368,5290921356693837568,0.608,other phase,at phase +0.43,860.9,blind
+N369,2160468914684907264,0.541,other phase,at phase +0.41,1433.1,blind
+N370,5240665978745462656,0.0,yes,only in corrected flux; other: marginal signal at the predicted time,653.2,blind
+N371,4141872465179590528,0.0,yes,both fluxes,4379.2,blind
+N372,1811147198593190528,0.0,yes,both fluxes,2584.1,blind
+N373,5696529478197549440,0.0,yes,both fluxes,5697.2,blind
+N374,4594555150528464768,0.0,yes,both fluxes,1317.5,blind
+N375,5426063877057680256,0.0,yes,both fluxes,9638.1,blind
+N376,517546999440656512,0.0,unclear,"pulse near the predicted time, but orientation does not fit the orbit",111039.0,blind
+N377,5252907185302463104,0.0,yes,both fluxes,2992.5,blind
+N378,6059471635122025472,0.0,yes,both fluxes,6169.5,blind
+N379,3331868124514698752,0.782,other phase,at phase +0.24,285.8,blind
+N380,2776372108308193024,0.0,unclear,"pulse at the predicted time, but it does not repeat in enough passages",786.0,blind
+N381,5872394438950250368,0.0,yes,both fluxes,3364.2,blind
+N382,428870390238850432,0.0,unclear,"pulse near the predicted time, but orientation does not fit the orbit",17869.1,blind
+N383,2160339618988626688,0.565,other phase,at phase -0.48,182.7,blind
+N384,2420857530412523008,0.0,yes,only in corrected flux; other: limit 354 ppm,257.8,blind
+N385,6216935478443823232,0.0,yes,both fluxes,13225.6,blind
+N386,5243848480771973248,0.0,yes,both fluxes,2863.5,blind
+N387,5359496625618841472,0.0,yes,both fluxes,4814.1,blind
+N388,3357771450232561152,0.0,yes,only in simple-aperture flux; other: marginal signal at the predicted time,1815.5,blind
+N389,1547547295949189120,0.0,yes,"only in corrected flux; other: variation tied to the period, but not of pulse shape",315.4,blind
+N390,956149609462184576,0.0,yes,both fluxes,3715.5,blind
+N391,2299245634506163712,0.0,other phase,at phase +0.23,29568.0,blind
+N392,6062113280559616128,0.745,other phase,at phase +0.27,164.0,blind
+N393,3055977537302245632,0.0,yes,both fluxes,3927.5,blind
+N394,953901550563003392,0.0,yes,only in corrected flux; other: marginal signal at the predicted time,431.7,blind
+N395,2998400610178434688,0.0,yes,both fluxes,1780.1,blind
+N396,5524378530314098304,0.795,other phase,at phase +0.20,12.7,blind
+N397,5815521787653416576,0.0,yes,only in simple-aperture flux; other: marginal signal at the predicted time,2425.9,blind
+N398,1827151625460621824,0.0,yes,both fluxes,6622.4,blind
+N399,3359061868865619584,0.0,yes,both fluxes,1711.8,blind
+N400,5138606418916259584,0.0,unclear,"pulse near the predicted time, but orientation does not fit the orbit",9075.1,blind
+N401,5786398473408247936,0.0,yes,both fluxes,1286.8,blind
+N402,1980400765849921280,0.0,yes,"only in corrected flux; other: pulse at the predicted time, but it does not repeat in enough passages",616.7,blind
+N403,2684599102553783680,0.0,yes,both fluxes,2117.2,blind
+N404,2021683334348959616,0.0,yes,both fluxes,1010.8,blind
+N405,1925830766795095424,0.288,other phase,at phase -0.28,73.1,blind
+N406,3020795398591464576,0.0,unclear,"pulse near the predicted time, but orientation does not fit the orbit",24021.5,blind
+N407,6653566865980338432,0.548,other phase,at phase +0.43,506.3,blind
+N408,3108440661601189120,0.599,other phase,at phase +0.37,1433.8,blind
+N409,228843661493236992,0.0,yes,only in corrected flux; other: a pulse below 3040 ppm would be missed,1996.5,blind
+N410,1872847603567024640,0.0,yes,only in corrected flux; other: a pulse below 716 ppm would be missed,742.6,blind
+N411,5369005923715943680,0.383,other phase,at phase -0.38,300.0,blind
+N412,2017377268855012352,0.609,unclear,a pulse below 7321 ppm would be missed; a pulse below 7426 ppm would be missed,2338.7,blind
+N413,5414647128125402240,0.0,yes,both fluxes,20627.5,blind
+N414,1417211050153108992,0.0,yes,"only in corrected flux; other: pulse at the predicted time, but it does not repeat in enough passages",1423.3,blind
+N415,3046186936013202688,0.0,yes,both fluxes,1862.2,blind
+N416,1083734293048365312,0.0,yes,"only in corrected flux; other: pulse at the predicted time, but it does not repeat in enough passages",450.7,blind
+N417,1950597094415314816,0.0,yes,both fluxes,457.3,blind
+N418,1952865455621333376,0.0,yes,both fluxes,1595.0,blind
+N419,711242705864554496,0.0,yes,both fluxes,1177.9,blind
+N420,2138154124339863552,0.0,yes,both fluxes,1789.8,blind
+N421,1039614361760085632,0.0,yes,both fluxes,5511.4,blind
+N422,3163033857757093120,0.0,yes,both fluxes,639.5,blind
+N423,5667545969429294848,0.0,yes,only in corrected flux; other: a pulse below 3622 ppm would be missed,1508.0,blind
+N424,6653817073595702400,0.0,yes,both fluxes,5216.4,blind
+N425,306271235955262464,0.0,unclear,a pulse below 1085 ppm would be missed; marginal signal at the predicted time,305.4,blind
+N426,5594662474661538560,0.0,unclear,a pulse below 3067 ppm would be missed; marginal signal at the predicted time,3102.7,blind
+N427,5866140657321338880,0.0,unclear,"pulse near the predicted time, but orientation does not fit the orbit",27226.7,blind
+N428,356881309508027904,0.0,unclear,"marginal signal at the predicted time; pulse near the predicted time, but orientation does not fit the orbit",1762.0,blind
+N429,1854402780609645056,0.0,unclear,a pulse below 629 ppm would be missed; marginal signal at the predicted time,515.7,blind
+N430,2092541846536982400,0.0,unclear,marginal signal at the predicted time,2481.1,blind
+N431,5481937411545250432,0.0,yes,both fluxes,2172.4,blind
+N432,2552122588655164928,0.684,other phase,at phase +0.31,530.8,blind
+N433,5530301702541745280,0.0,yes,both fluxes,3804.8,blind
+N434,5300516794687002624,0.0,yes,both fluxes,2977.0,blind
+N435,2019994763674749440,0.0,yes,both fluxes,5262.7,blind
+N436,4042420783807350528,0.0,yes,both fluxes,3528.5,blind
+N437,2023822571657215360,0.0,yes,both fluxes,1408.8,blind
+N438,4683252100704664704,0.0,yes,both fluxes,674.8,blind
+N439,2925231689064510464,0.402,other phase,at phase -0.46,543.6,blind
+N440,392131033818720128,0.0,yes,both fluxes,5123.2,blind
+N441,5422462289280514816,0.0,yes,both fluxes,4334.9,blind
+N442,1950597094415314816,0.295,other phase,at phase -0.29,268.3,blind
+N443,1138011100438593792,0.0,yes,both fluxes,852.2,blind
+N444,892001348022122752,0.0,yes,both fluxes,2984.5,blind
+N445,180488686289674368,0.0,unclear,marginal signal at the predicted time,2731.8,blind
+N446,2189932532075468032,0.0,unclear,marginal signal at the predicted time,1596.0,blind
+N447,4791446003383056768,0.0,yes,"only in corrected flux; other: pulse at the predicted time, but it does not repeat in enough passages",522.9,blind
+N448,3164827607898730752,0.0,yes,both fluxes,1473.1,blind
+N449,245065684250522112,0.0,yes,both fluxes,3799.9,blind
+N450,79954497002705024,0.0,yes,"only in corrected flux; other: pulse at the predicted time, but it does not repeat in enough passages",693.6,blind
+N451,2195886868574308608,0.0,yes,both fluxes,1413.7,blind
+N452,3845758148275527936,0.0,yes,both fluxes,761.5,blind
+N453,405588472026941184,0.0,yes,both fluxes,5291.5,blind
+N454,5559639936937004160,0.0,yes,both fluxes,3781.3,blind
+N455,5297218496004898176,0.0,unclear,a pulse below 1120 ppm would be missed; marginal signal at the predicted time,791.3,later (the blind list was five rows short)
+N456,5446028603032511744,0.0,unclear,"a pulse below 2173 ppm would be missed; pulse at the predicted time, but it does not repeat in enough passages",1674.3,later (the blind list was five rows short)
+N457,5526120053658969216,0.0,yes,both fluxes,3360.4,later (the blind list was five rows short)
+N458,2077514065208914432,0.0,yes,both fluxes,816.5,later (the blind list was five rows short)
+N459,453746119255815936,0.0,yes,both fluxes,12935.0,later (the blind list was five rows short)

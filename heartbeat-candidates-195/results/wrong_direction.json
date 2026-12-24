@@ -1,0 +1,6 @@
+{
+ "comment": "32 stars with sin2i of 0.25 or more whose light asks for an angle more than 45 degrees away from the angle of Gaia, put through the third program with the angle of the light",
+ "confirmed_and_stands_without_eclipse_times": 27,
+ "rests_on_eclipse_times": 2,
+ "not_confirmed": 3
+}
