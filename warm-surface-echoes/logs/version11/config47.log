@@ -1,0 +1,5 @@
+Configuration file of the study of 47 events, GW150914 at size 0.4, read 24 Dec 2026:
+https://www.atlas.aei.uni-hannover.de/work/jahed.abedi/Echoes/combine_all/all/fixed_A/0.4/GW150914/Echoes.ini
+approximant = TDBechoes3
+n_echoes = 2
+amplitude = 0.4

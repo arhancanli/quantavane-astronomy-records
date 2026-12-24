@@ -74,3 +74,17 @@ number,times,file,words,what
 30,1,,,arXiv:2607.19293 (glitch below 30 Hz)
 47,1,,,events of arXiv:2301.00025
 5,1,,,Section 5
+0.2,3,logs/version11/config47.log,amplitude = 0.4,"0.4 in the unit of the code, half of it in ours"
+0.29,1,,,0.57 / 2 (arXiv:2201.00047)
+0.31,1,,,0.62 / 2 (arXiv:2201.00047)
+0.4,1,logs/version11/config47.log,amplitude = 0.4,limit of arXiv:2301.00025 in the unit of its code
+0.53,3,,,1.07 / 2 (arXiv:2201.00047)
+1.07,1,logs/version11/halfcheck.log,at a size of 1.07,"size fitted in GW190521, unit of the code"
+10.1,1,,,"arXiv:2201.00047, figure 3 (energy, per cent)"
+5.2,1,,,"arXiv:2201.00047, figure 3 (energy, per cent)"
+6.2,1,,,"arXiv:2201.00047, figure 3 (energy, per cent)"
+120,1,logs/version11/halfcheck.log,second echo turned by 109 degrees,"2 pi x delay / (3 delays + length of the merger wave), below 120"
+4,1,,,Section 4
+5,1,,,Section 5
+47,3,logs/version11/config47.log,study of 47 events,events of arXiv:2301.00025
+1.00,1,logs/first_opening/post.log,median 1.00,"loudness of a full echo, ours over theirs"
